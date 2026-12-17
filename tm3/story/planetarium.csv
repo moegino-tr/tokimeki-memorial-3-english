@@ -1,0 +1,357 @@
+version,season,until,caption
+date,spring,3.1,Many constellations circle the North Star.
+date,spring,7.5,"Look at the seven stars that trace
+the Great Bear's back and tail."
+date,spring,10.1,We call them the Big Dipper.
+date,spring,13.2,"Like Cassiopeia in the autumn sky,"
+date,spring,17.2,"they can show us the way
+to the North Star."
+date,summer,4.5,"Vega, the brightest star in Lyra,
+and Altair in Aquila"
+date,summer,10.8,"are the lovers of the Tanabata legend,
+Orihime and Hikoboshi."
+date,summer,13.4,"Along with Deneb in Cygnus,"
+date,summer,17.1,they form the Summer Triangle.
+date,autumn,3.9,"Every November, around midmonth,
+look toward Leo for a meteor shower"
+date,autumn,6.3,called the Leonids.
+date,autumn,10.9,"Tiny grains of dust burn up
+as they rush through our atmosphere."
+date,autumn,14.2,The Leonids are famous for
+date,autumn,17.6,a spectacular display every 33 years.
+date,winter,3.3,"Look at Betelgeuse, a star
+of the first magnitude in Orion."
+date,winter,5.8,"Draw a line to Sirius in Canis Major,"
+date,winter,9.9,"then to Procyon in Canis Minor
+and back again."
+date,winter,13.3,"That's the Winter Triangle,
+a handy guide"
+date,winter,16.3,to the stars of the winter sky.
+show,spring,5.4,"When you think of the constellations
+of spring, which ones come to mind?"
+show,spring,10.3,"One of the best known stretches
+right across the northern sky."
+show,spring,16.2,"It's Ursa Major, the Great Bear,
+the third largest constellation of all."
+show,spring,19.4,Look along the bear's back and tail.
+show,spring,23.0,"Those seven stars of second
+and third magnitude"
+show,spring,25.7,make up the Big Dipper.
+show,spring,29.5,"Here in Japan we've long seen
+a ladle in those stars."
+show,spring,33.3,"Like Cassiopeia in the autumn sky,
+the Big Dipper"
+show,spring,38.3,"can show us where to find Polaris,
+the North Star."
+show,spring,41.6,"See the two stars on the bowl's edge
+opposite the handle?"
+show,spring,44.8,"From the base to the rim,
+go five times that distance."
+show,spring,48.1,That star shining there is Polaris.
+show,spring,52.5,"It marks the tip of the tail
+of Ursa Minor, the Little Bear."
+show,spring,57.5,"All the stars in the sky
+seem to move around Polaris."
+show,spring,61.5,"Now look at the Little Bear,
+the Great Bear and Cassiopeia."
+show,spring,65.5,"Their stars are what we call
+circumpolar stars."
+show,spring,70.3,"They circle the pole, but here they never
+dip below the horizon, all year round."
+show,spring,74.4,"To see why, picture the axis
+the Earth spins on."
+show,spring,80.4,"Extend it northward, straight out
+into space, and it points to Polaris."
+show,spring,83.8,"The stars seem to be turning,"
+show,spring,88.1,"but it's really the Earth beneath our feet
+that's spinning on its axis."
+show,spring,92.5,"That's why, when we speak of the way
+the stars travel across the sky,"
+show,spring,97.5,"we call it the apparent motion
+of the heavenly bodies."
+show,spring,101.2,"For centuries, Polaris has pointed north"
+show,spring,105.5,for sailors and travelers far from home.
+show,spring,111.7,"Today we know it lies just a little
+to one side of the Earth's axis."
+show,spring,117.6,"But for a long time we couldn't say
+quite how far away Polaris was."
+show,spring,121.3,"Polaris is one of the so-called
+fixed stars."
+show,spring,126.5,"It lies far out in space,
+well beyond our solar system."
+show,spring,132.6,"To find its distance, we measure
+what's called annual parallax."
+show,spring,137.5,"The key to this method is the Earth's
+orbit around the sun."
+show,spring,141.3,"First we observe a star at one point
+in the year."
+show,spring,147.7,"Then we observe it again when the Earth
+is on the other side of the sun."
+show,spring,151.3,"The star appears to shift a little
+between the two views."
+show,spring,154.1,That shift tells us how far away it is.
+show,spring,159.5,"Half the angle of that shift
+is what we call annual parallax."
+show,spring,165.7,"The stars are so very far away
+that the angle is tiny."
+show,spring,171.0,"For Polaris, it's only about
+0.008 seconds of arc."
+show,spring,177.6,"That's smaller than the angle a millimeter
+would span from 20 kilometers away."
+show,spring,182.1,"Now imagine looking through
+the shimmering air around the Earth."
+show,spring,187.5,"You can see how difficult it would be
+to measure such a tiny angle."
+show,spring,194.5,"Today we can use satellites to observe
+the stars from above the atmosphere."
+show,spring,200.7,"That's how we know that Polaris is
+about 430 light-years away."
+show,spring,206.6,"And yet, in the vastness of the universe,
+that's hardly any distance at all."
+show,spring,213.9,"Now take a few moments to enjoy
+the beauty of those distant stars."
+show,summer,4.5,"On summer nights we often go out
+to catch a breeze or camp under the stars."
+show,summer,9.0,"I expect many of you have had a chance
+to admire the night sky."
+show,summer,12.3,"One of summer's best-known
+constellations is Lyra."
+show,summer,17.0,"It holds Vega, a star of the first
+magnitude that lights up the summer sky."
+show,summer,20.9,"Look up just after ten at night
+in the middle of July,"
+show,summer,24.8,or just after eight in mid-August.
+show,summer,28.9,"See that brilliant white star
+directly overhead?"
+show,summer,33.3,"That's Vega, the brightest star in Lyra."
+show,summer,36.7,Look just a little southeast of Vega.
+show,summer,41.2,Can you make out a faint parallelogram?
+show,summer,44.0,"This is Lyra, the Lyre."
+show,summer,49.3,"In Greek myth, the musician Orpheus
+played the lyre we see in the stars."
+show,summer,54.6,"The name Vega comes from the Arabic
+for a swooping eagle."
+show,summer,59.7,"Here in Japan, of course, she's Orihime,
+the Weaver in the Tanabata story."
+show,summer,64.4,"And where there's Orihime,
+there must be Hikoboshi."
+show,summer,67.4,Look southeast again from Vega.
+show,summer,71.6,"Hold a fist at arm's length
+and measure off about four fist widths."
+show,summer,75.4,"You'll find a bright star
+with a hint of yellow."
+show,summer,79.8,"It's the Cowherd, Kengyu,
+also known as Hikoboshi."
+show,summer,85.1,"The Arabic name for this star, Altair,
+means a flying eagle."
+show,summer,89.2,"In the West it's the brightest star
+in Aquila, the Eagle."
+show,summer,93.5,"Aquila is the T shape
+with Altair at its center."
+show,summer,97.0,"The Greeks saw it as the eagle
+that Zeus, king of the gods,"
+show,summer,102.0,"turned into when he carried off
+the beautiful young Ganymede."
+show,summer,107.0,"The countless stars between Vega
+and Altair form the Milky Way."
+show,summer,110.3,"You may know the legend.
+Orihime and Hikoboshi"
+show,summer,114.1,"can meet on just one night a year,
+the seventh of July,"
+show,summer,117.6,and only if the sky is clear.
+show,summer,121.4,"Between the two stars,
+as if to bring them together,"
+show,summer,126.1,"Cygnus, the Swan, spreads its great wings."
+show,summer,131.9,"Go back to Vega in Lyra.
+This time, look northeast."
+show,summer,136.0,"With your arm outstretched, measure
+about two and a half fist widths."
+show,summer,139.8,"You'll find a bright, cream-colored star."
+show,summer,143.8,"That's Deneb, the brightest star
+in Cygnus."
+show,summer,147.2,Look around Deneb. Can you see the swan
+show,summer,151.7,"spreading its wings,
+its long neck reaching south?"
+show,summer,155.6,"One Greek tale tells of Phaethon,
+the son of the sun god."
+show,summer,159.0,"He lost control of the sun's chariot
+and fell to his death."
+show,summer,162.4,He rose to the heavens as a swan.
+show,summer,166.7,"Deneb takes its name from the Arabic
+word for tail."
+show,summer,169.6,It marks the tail of the swan.
+show,summer,175.3,"But in the story of Tanabata,
+Deneb is a magpie."
+show,summer,179.6,"Have you heard the old Chinese tale?
+When rain flooded the Milky Way,"
+show,summer,183.3,"magpies lined up wing to wing
+to make a bridge"
+show,summer,188.6,so Orihime and Hikoboshi could meet.
+show,summer,192.4,"Join Deneb in Cygnus to the two stars
+we saw earlier, Vega and Altair."
+show,summer,196.6,"The shape they make is called
+the Summer Triangle."
+show,summer,201.7,"In Greek myth, those three stars
+have little to do with one another."
+show,summer,205.4,"But in the Summer Triangle of Tanabata,
+we see Orihime, Hikoboshi"
+show,summer,210.9,and the magpie that brings them together.
+show,summer,215.0,"Think of their story, set against
+the beauty of the Milky Way,"
+show,summer,219.8,and take a moment to enjoy the night sky.
+show,autumn,3.7,"Autumn is a season for the arts,
+for sports, for hearty appetites."
+show,autumn,6.5,There's so much to enjoy.
+show,autumn,10.6,"Yet the autumn sky has just one
+star of the first magnitude."
+show,autumn,13.0,It looks rather lonely up there.
+show,autumn,17.5,"That one star is Fomalhaut,
+in the Southern Fish."
+show,autumn,23.9,"Look south around ten on an autumn night.
+You'll see it shining all alone."
+show,autumn,27.1,Look up and to the left of Fomalhaut.
+show,autumn,31.9,"You can see the Great Square of Pegasus,
+sometimes called the Autumn Square."
+show,autumn,35.3,"One corner of the square
+leads us to Andromeda,"
+show,autumn,39.7,"a constellation famous
+for the galaxy we call M31."
+show,autumn,45.8,"We think M31 is much the same shape
+as our own galaxy, the Milky Way."
+show,autumn,52.5,"On a clear night, you can even see
+its bright oval with the naked eye."
+show,autumn,59.6,"The stars of Andromeda trace the figure
+of a princess of Ethiopia."
+show,autumn,63.0,"Below her lies Cetus, the Whale,"
+show,autumn,66.7,"the fourth largest constellation
+in the whole sky."
+show,autumn,70.7,"Andromeda was to be sacrificed
+to this monstrous whale."
+show,autumn,74.7,"When it tried to attack her,
+the hero Perseus slew it."
+show,autumn,77.8,"Near the whale's heart is a star
+called Mira."
+show,autumn,81.1,It brightens and dims in a regular cycle.
+show,autumn,84.9,We call this kind of star a variable star.
+show,autumn,87.8,"Lonely as the autumn sky may look,"
+show,autumn,91.6,"in mid-November it gives us a meteor
+shower called the Leonids."
+show,autumn,96.5,"Every 33 years, the Leonids are known
+to put on a spectacular show."
+show,autumn,103.3,"Did any of you see the last big display,
+back in 1999?"
+show,autumn,108.3,"There, in the eastern sky,
+you can see Leo rising."
+show,autumn,115.0,"Look for the great sickle
+that makes Leo so easy to recognize."
+show,autumn,119.6,"Every year in late autumn,
+on November 17 and 18,"
+show,autumn,124.4,"look at the curved blade of that sickle
+in the quiet hours before dawn."
+show,autumn,129.2,"That's where the Leonids
+seem to come from."
+show,autumn,133.4,"What exactly is a meteor? Picture a speck
+of dust drifting through space."
+show,autumn,136.4,It may be no larger than a grain of sand.
+show,autumn,139.6,"As it falls to Earth, it burns up
+in the atmosphere."
+show,autumn,145.6,"If a piece makes it all the way down
+to the ground, we call it a meteorite."
+show,autumn,150.0,"This stream of dust is the trail left
+by Comet Tempel-Tuttle,"
+show,autumn,156.1,"which takes 33 long years
+to make one trip around the sun."
+show,autumn,163.7,"The comet came closest to the sun
+on February 28, 1998."
+show,autumn,168.5,"Now it's on its way back out
+into the depths of space."
+show,autumn,172.6,"Sadly, the dust it left on that visit"
+show,autumn,176.8,produced few meteors visible from Earth.
+show,autumn,180.9,"But on the previous visit, in 1965,
+and again the following year,"
+show,autumn,186.3,"in 1966, the Earth met the stream
+of dust head-on."
+show,autumn,191.1,"High in the atmosphere,
+on the side of Earth facing forward,"
+show,autumn,196.8,"the sky blazed as meteors poured
+like fiery rain from the Sickle of Leo."
+show,autumn,201.8,"Imagine it. Observers reported hundreds
+of thousands of meteors in a single hour!"
+show,autumn,207.7,The comet is due back in 2031.
+show,autumn,213.2,"Until then, we can still see
+the Leonids every November,"
+show,autumn,218.9,"though we may only see
+eight to ten meteors an hour."
+show,autumn,223.4,"For now, let your mind wander
+through the wonders of the universe"
+show,autumn,227.2,and enjoy the sight of the shooting stars.
+show,winter,6.4,"The clear air of winter makes it
+the best time of year to see the stars."
+show,winter,10.5,"One of the most familiar sights
+in the winter sky is Orion."
+show,winter,15.3,"See the neat row of three stars
+at the heart of the constellation?"
+show,winter,19.7,Orion has two first-magnitude stars.
+show,winter,22.7,The blue-white star is Rigel.
+show,winter,26.5,The reddish one is Betelgeuse.
+show,winter,30.3,"Orion is also home
+to two famous clouds of gas and dust,"
+show,winter,34.7,"the Great Orion Nebula
+and the Horsehead Nebula."
+show,winter,40.4,"The Great Orion Nebula spreads its light
+over a wide area. It's a diffuse nebula."
+show,winter,46.1,"You may have seen its beauty captured
+in photographs of the night sky."
+show,winter,50.6,"It's 1,500 light-years from Earth."
+show,winter,54.8,"Think how far that is. Even traveling
+at the speed of light,"
+show,winter,58.6,"it would take you 1,500 years
+to reach it."
+show,winter,64.4,"The Horsehead Nebula looks just
+as its name suggests."
+show,winter,70.3,"A dark cloud lies in front
+of a more distant, glowing nebula."
+show,winter,75.7,"Against that glow, the silhouette
+of a horse's head stands out."
+show,winter,78.7,"Below Orion is Canis Major, the Great Dog."
+show,winter,82.6,"Here we find Sirius, the brightest star
+in the night sky."
+show,winter,86.7,"The name Sirius means ""the scorcher."""
+show,winter,90.5,"Just above and to the left
+is a little dog, Canis Minor."
+show,winter,94.8,"Its star of the first magnitude
+is called Procyon."
+show,winter,99.4,"Connect Betelgeuse in Orion
+to Sirius in Canis Major,"
+show,winter,104.0,"then to Procyon in Canis Minor,
+and you have the Winter Triangle."
+show,winter,108.9,"See how beautifully those three stars
+stand out from the ones around them?"
+show,winter,113.1,"They can help you find your way
+around the winter sky."
+show,winter,117.7,"Inside the Winter Triangle lies
+Monoceros, the Unicorn."
+show,winter,122.6,"Here you'll find a diffuse nebula
+that glows like a rose."
+show,winter,124.9,It's the Rosette Nebula.
+show,winter,128.3,"Above and to the right of Orion
+is Taurus, the Bull."
+show,winter,131.9,Two sights here are especially famous.
+show,winter,135.4,"The first is Messier 1, the Crab Nebula."
+show,winter,139.6,"This cloud is all that remains
+of an aging star"
+show,winter,143.3,"that reached the end of its life
+and exploded."
+show,winter,147.0,"That explosion was the star's
+last burst of light."
+show,winter,151.1,"A faint star that had gone unnoticed
+suddenly blazes into view."
+show,winter,155.8,"It looks for all the world
+as if a new star has been born."
+show,winter,159.3,That's why we call it a supernova.
+show,winter,164.5,"The other sight is the Pleiades,
+a star cluster we call Subaru in Japan."
+show,winter,170.8,"You can make out a group of six or seven
+stars with the naked eye."
+show,winter,178.1,"Now take a few moments to enjoy
+the beauty of the night sky."

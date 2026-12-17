@@ -1,0 +1,1207 @@
+"locations","kind","speaker","bytes","source_sha256","translation"
+"428/47","line","Player","34","b1a282c19f27ffb933bc80e006dcb49434735c79aa606310969865f8ef7f0491",": It's April Fools' Day..."
+"428/90","line","Player","8","0ec87d45d558e3761690e499f71d16cb4217fbdb11dd1f3b010345d33066d659",": Hey, "
+"428/103","line","Player","49","c5338ae19f693c04a95088f11ffc39d69ed6e27821244ac42a61dfcfda9fe675","...
+Maybe I'll play a little
+trick on her."
+"428/326","choice","Menu","14","2ef580b40369be5a094425519487a92f568dfccae6b5112f55ed9030581dedb1","Say hi"
+"428/343","choice","Menu","16","d2994472c5787c6dfd03b81c975a7a93af2f2f908bd3e8305930f3bfac2353a7","Leave her be"
+"428/385 428/1981","line","Player","10","32cb09abcc183682edc67fba8354953842b5aa46041bf7cf8ba315dc1caee6de",": Hey, "
+"428/400 428/1996 469/213 474/926 474/1286 475/317 483/384 483/436 683/261 687/469 13310/908 13310/1268","line","Player, Hotaru","2","3420e8cfecc1fac671a6338ded49d4259808687840e47f302bb0d3c3a18531c7","."
+"428/508 428/867 428/1030 428/1205 428/1473 428/1650 428/2104 428/2423 428/2579 428/2732 449/911 449/1247 449/1401 449/1753 449/1825 469/109 469/337 469/471 469/574 473/318 474/593 474/669 474/707 475/207 475/364 475/561 475/783 475/1022 475/1126 476/348 476/537 477/446 477/796 477/1370 477/1720 477/2192 477/4107 482/43 482/121 482/229 482/328 482/511 482/621 482/715 483/300 483/447 483/535 483/759 483/849 483/989 483/1059 483/1138 483/1407 483/1503 483/1580 483/1763 483/2270 483/2563 483/2598 483/3118 483/3201 483/3426 483/3568 483/3724 483/3792 483/4221 483/4408 483/4468 483/4537 483/4692 483/4809 483/5069 483/5192 483/5525 679/1583 679/2192 679/2302 679/2477 679/2793 679/2921 679/2973 679/3070 679/3138 679/3368 679/3505 679/3594 679/3727 679/3839 680/246 680/413 680/526 680/753 680/960 680/1090 681/107 681/262 681/481 681/646 681/1037 681/1338 681/1590 681/1662 681/1817 681/2029 681/2336 681/2504 681/2761 682/1713 682/2244 682/2354 682/2550 682/2793 682/3197 682/3329 682/3364 682/3501 682/3662 682/3886 682/4042 682/4132 682/4263 682/4384 683/47 683/313 683/459 683/668 683/783 683/994 683/1226 683/1558 683/1715 683/1904 684/232 684/347 684/547 684/631 684/797 684/880 684/1036 684/1212 684/1321 684/1439 684/1607 684/1766 684/1963 685/160 685/302 685/461 685/585 685/759 685/899 685/1052 685/1223 687/385 687/653 687/804 687/868 687/1128 687/1210 690/285 690/366 690/470 691/273 691/354 13310/575 13310/651 13310/689 13311/404 13311/594 13311/937 13311/1078 13311/1315 13311/1456 13311/1800 13311/2131 13311/2300 13311/2442 13311/2663 13311/2727 13311/2764 13311/2801 13311/2838 13311/2875 13311/2928","speaker","Hotaru, Serika, Masaki, Takuo, Chitose","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"428/526 428/2122","line","Hotaru","4","3a709696f91a17f3316a3deb8bd1d2d6dbe0db445c75392eabc4a079da44c1ec","Oh, "
+"428/612 428/2208 449/1909 483/4919 682/4498","line","Hotaru","3","0f1162e5d07d6ce6f390bb67a8dbe153876af963010fb63d7b88a3e1000faf5b",",
+"
+"428/631 428/2227","line","Hotaru","8","3c4b20f2a55cfee0684729ca7b8aa74ba43f4743309b9b48442b432102fd66ba","hello!"
+"428/683","line","Player","63","60a7d969d6dbc9ce3133b92477ba1afba25418abda7c75722237ddc39c27b7d7",": Yeah. I figured I'd better
+tell you. You'd want to know."
+"428/885","line","Hotaru","18","f97043de5259036fd21613eb4b8cdf025726c2b1dfc76b8542ad1a80f903f680","What is it?"
+"428/912","line","Player","37","44fdcf6356d1c353f0b0b1b5948c1ec46709c75d883ce4af0da1c9ead3e7256c",": You have rice on your cheek."
+"428/1048","line","Hotaru","16","a974b14e725e37a9a309d89db7a54e958f26049389c77aef971cf7563272b24f","Oh no! Really?"
+"428/1073","line","Player","38","47fa05783d6adac8f3e362954338ab3c6d85cad0d0d3a1cc02eb32cc51f7f81b",": (She fell for that?)"
+"428/1223","line","Hotaru","30","5297f86ce4547baf4e57034040228945a9e09a983794e4bca6c3876b08138db1","There's nothing there..."
+"428/1262","line","Player","10","c50e0c9d77bdb7e654615994fad20ddcaaae1a277010816edcf92007751c48df",": Hey, "
+"428/1277","line","Player","27","87cc77de3a886fa3ac85b4f683c43f730f5c6c3a603130f6e79611066f129b4e",",
+what day is it?"
+"428/1491","line","Hotaru","75","9d6f67be116a6bd30fbbf6169d875b4754af2aceaff9be4eaca7ea7233554753","Oh... It's April Fools' Day.
+You really did have me fooled."
+"428/1668","line","Hotaru","20","046c3fb2fee9e7f1056dfea104b27ff7a780f6d31716bf1a1401ad15017462a4","You startled me."
+"428/1697","line","Player","8","684344caef1dc4d7d281e046dfd14a0cb68210f217c6211705e39b343e25583f",": (Wow, "
+"428/1710","line","Player","43","2068cc45bca508a1186151cf69eb62b9aadf96c23fdc1e726c1de620eff49108","
+fell for the oldest trick
+in the book...)"
+"428/1828 428/2889","line","Player","28","48c41efe2f88477b4222bcd17a57b40afad5f0cc870751b4a3a74bf50ed93e1d",": No, I won't lie."
+"428/1912","choice","Menu","18","8f8c45bf369b2fea7fcd9e95b63c9a74ae889d337a98a532ce25d5cbb5a11c28","Try again"
+"428/1933","choice","Menu","22","7b8e6fe90bef8ed4ea14a4769e7e7faa1197695586696767fe6dbc8fd895b31e","Let it go"
+"428/2279","line","Player","51","173accfb7940ef1b3c81c100eff6ba9e1d864a3280acc29dc0c724b30b3d4b45",": Well, I thought you'd
+want to know..."
+"428/2441","line","Hotaru","6","b2baf49d7e4273e2137c9a8706a156f4357199c30660851b8f7f3c1fa9cbe56f","What?"
+"428/2456","line","Player","35","20b35e7ab6edc9507f794d8e48dd0d018d4ec996140629919a9630e3942897fe",": You have rice on your cheek."
+"428/2597","line","Hotaru","33","1938afa271f6c1c43dd72b7b26d0d823eada744682f1312b95b40a4048fbd543","I know this one. It's a trick."
+"428/2750","line","Hotaru","34","687f9baa02fc0c515d66463b2ed5bfd9647b6f7647c3e310bd3c8b6b59baba37","Hee hee. I won't fall
+for that again."
+"428/2793","line","Player","32","ef418e1669a96d9cf16dc54742e4f6351b30b34c97ab3ab0061b83d6809d1f49",": (Guess it only works once.)"
+"449/108","line","Player","32","70cae53340cf50857ceebb9dfedf459f0593e521cfb7f3509bd9b12728f15065",": (Is someone outside?)"
+"449/478","line","Player","12","a076add74b3bd174daecda100dedcb35a4e0d6d3033654c63d13d56e48a567bd",": (Oh, it's "
+"449/495","line","Player","4","f8b4984770d5112ae7f2bddf470c2019ff5fd954992e37aa1ae30166dd9798b2",".)"
+"449/771 449/1536 473/123 475/344 476/287 483/5284 679/2588 679/3788 681/232 687/587 690/427","line","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"449/778","line","Player","31","3dc20aa7774535edaeba374690d61fab51f2b86e83aec51931bb3120760bd2e8",", why
+are you up so late?"
+"449/929","line","Hotaru","30","2f1889b88eb09d4c62eb18413f288f89b9bf15aaf1e8fd6d811421d7770ab8ca","Just looking at the stars."
+"449/968","line","Player","18","50b13ec6c58b0846bdfd774f605242aebde6f233e81c75a5693a1d2d2f25a273",": R-Really?"
+"449/1265","line","Hotaru","106","a3701f77d22fce38ccce887a7147c536066256436b57ed6536fcd9657cf74ebb","This sky we're looking at
+is so very old. Light from ages
+ago is only reaching us now..."
+"449/1380","line","Player","12","a84ebaa7ed79af3856e35289511aa5429d21ca9298065e8b4851beaf7546ed8b",": Yeah..."
+"449/1419","line","Hotaru","108","d849b09d1d2a0cf61c3d3af40543d19d2de4a26840086be88899c98904b95c8d","Compared with the twinkling
+of a star, a whole lifetime is
+just an instant. So fleeting..."
+"449/1543","line","Player","4","7ce9aa1d52c8f2e59338ae69ac727c283e2b45e9e57d63f7ab6d73dd97335dcc","...?"
+"449/1771","line","Hotaru","45","c03ab6007da0db5c4e4af1437d63694a129a849d51ebc840cf7a72d16bef78f3","Time for bed.
+We have practice tomorrow."
+"449/1928","addressed","Hotaru","39","b0633dd6086b0d1f9ea833cf0bf4bf855fa429e6d542c3dcedda840c23481c64","You'd better rest too.
+Good night."
+"449/1976","line","Player","14","43ba234cc0f56b4ac7042b910419b3dc0e22a4e8ab7830e6c38b145b4209c5c8",": Good night..."
+"469/127","line","Hotaru","4","b36f3b06c2c60e56309ddc9791a5cf36229a81baa417e514afeec1ca892284de","Oh, "
+"469/224","line","Player","8","4ecb6aa5377843511ddef9de856a0af66f9932401607dbcb0ac15320eb0a51ed",": Oh, "
+"469/237","line","Player","12","74ca5170c786bdc16b3cf651c3d1b631c68cd9111ef4bd6db61bcb4fd5160776",". Hi!"
+"469/355","line","Hotaru","10","b3be91063f4ddcbcacf9a83988d43a3df91caa7a2a36004a087e6cd3fa878964","Y-Yes."
+"469/374","line","Player","57","2e496347e17d80ba5832ce87e5e25a8de731da8bb23870dc8a1acfdac3df8041",": You were at the hospital?
+Are you feeling all right?"
+"469/489","line","Hotaru","53","d1ac8f51f08784cdce68a26c239c1f98bfb92352303c92c9cd358a269dbc82a3","Why do you ask? I'd rather
+you didn't pry."
+"469/551","line","Player","14","b80c1f5c3f4717cdc6b506495c61652f8ac8c9cd259297deb0cc3994222c0e79",": Oh, sorry."
+"469/592","line","Hotaru","45","7a13a72863a5ccaad60ddcc66d48da64bec82a77f9d5db9b4d0ca45cd2d7d225","It's fine. I'm in a hurry.
+See you."
+"469/646","line","Player","16","1aa2184dd0da1a3fcb2e59cd75c28c2ad9337df6c6fa904410cb875819d6db2e",": OK. Bye."
+"473/47","line","Player","16","7e900bfad637e2899b76d27ead0b3c39dfb5cee2b7674c03d5a9781a81ef5abc",": (Time to go.)"
+"473/72","line","Player","25","ae74a4fdd6af68586bf7dfa7917ba88aa3795673581f98badcd60494a6055ae7",": (Is that "
+"473/102","line","Player","12","bbd13b16c820d056e6d282a972e5ef90a92a078bafc4f863e4badfbaf67280ec","?)"
+"473/130 682/4573","line","Player","2","51825c32bf188d6f7e7aca4c6d8608a9a7298c2b0d02cf8c262e96e8580b9533","!"
+"473/336","line","Hotaru","49","1e3e8fe678c335c232c8f81b02cf7cb2e0f535b4418d548d008b4e7c7095afef","I'm sorry... Would you stop
+calling me that?"
+"473/414","line","Player","34","c0e8fda60ad05763dc2d49e1b5082f49460b3fca9d7250dfaf221dfba318c96b",": (What...? What's wrong?)"
+"474/78 13310/60","line","Player","14","01c2afca0991e8072ec1bec16affe59b14cb9f5e51787898112f9b6c1f99945d",": What the...?"
+"474/611 474/725 13310/593 13310/707","line","Hotaru","6","e2a9c2d975120757e6da6a201e17da196e6bbcb22c80917c7c916467de9b35af","Oh!"
+"474/687 13310/669","line","Hotaru","6","f95823115e725ca15f896d33aae19deb19b66a89bff614ae30cd9e43d7e684a0","Oh..."
+"474/913 13310/895","line","Player","8","37cd77f99aeee8c876bff0727e02d4ad595f1ed4c2c17d24f0d9f40eac9b6938",": Hey, "
+"474/1118 474/1190 474/1229 483/4177 664/655 13310/1100 13310/1172 13310/1211","line","Hotaru, Player","8","a88ad4c509034e7e3bb59160705d7cdd38b4ad78e1780cfe01c24679afa74464",": ..."
+"474/1271 13310/1253","line","Player","10","cb12eca6613aecddd0d1b5794c23aa70e79c9f982f7ac7a0c466d98b0906b011",": Oh! "
+"474/1297 13310/1279","line","Player","20","0ae24e2797fc96cde63b74ec676e180b81629ec9363f690dfd10711a46a134e2",": (Did I hurt "
+"474/1322 13310/1304","line","Player","31","8c0a02e44276bc1478ab9e8db242ad2844025b9ef6a917443a75a54494acc453","
+without realizing it?)"
+"475/59","line","Player","30","603b2ba3334a865de3666482a971492b567548c531db0a82e98ede02d6e26f11",": (Who is it this early?)"
+"475/225","line","Hotaru","8","99e24d7bfd275d84e3c99b9744ebef34cc5cbaa73da7a5ed75b01b3a145abea7","Morning"
+"475/310","line","Hotaru","2","2600e793a148cc2f0df4d5702f6719493c629f0bfa929fc02719804a9c8d8855","... "
+"475/351 476/294 680/916","line","Player","4","0652435a4f76e2089277f9956312dd70cb0540a87828e0cdb72c7cc4516826ab","..."
+"475/382","line","Hotaru","34","33b67eb367b42a7483cd7af8a374f02cfdd52e55191bee40667b4e923bf9d146","Walk to school with me?"
+"475/425","choice","Menu","18","e9d00fa616cffc3d9ca24869be2cbbe923f0c970581a03a0e8c543a3be84098b","Walk together"
+"475/446","choice","Menu","28","773445bbd23e162540d6a0a1e9d8618e6c4197dff3724668b3960a2dd7a7e573","Still sleepy..."
+"475/500","line","Player","42","03ff7737592d4c0994fe4ead6d1cd95d59d4de98ded334282bc19f1710ab0e60",": Wait here.
+I'll get ready right away."
+"475/579","line","Hotaru","6","9cde9842c2d7ff6d087e209259f09e67b6eefb01aa3c8f54e5c624c4f54a3dd6","Yes. "
+"475/601","line","Hotaru","12","78d3b23aedda56ff467ae42f90d0d40293a5e58382829c5038192af2648daa2a","All right."
+"475/801","line","Hotaru","56","46047bae99b7bf1793d63f367c7265e1006611bed4b4757fd26c0db355cf7d6b","Thank you. Let's walk
+to school together for a while,
+starting tomorrow."
+"475/866","line","Player","12","87e26b715b23262cf8218b49005403f3e646e80acabf50a115b0ccb09cc3d9b0",": (And so "
+"475/883","line","Player","18","453275269729bebe49772faa536e4ca6e71a17e3df7548cd3273dfa91aa51b41","
+and I walked
+to school.)"
+"475/1040 682/3347 682/3680","line","Hotaru","8","6932a21bda4ebd20ab2c6b32dc106ba0c288e6f56f8c6dad245c2f9bb02904bd","I see."
+"475/1057","line","Player","18","fecb188664c748c27edb545006dd2fefaaa40b530aae4957de009a9f7c5d966f",": Yeah, sorry."
+"475/1144 679/2991 679/3156 683/1922","line","Hotaru","12","cc29d6d96f9f04a0607fb4ba5233b8c9c11a3f9dce6acab6849618f70c698ff0","Well, bye."
+"475/1254","line","Player","59","2cee25bbab5abf2ff51fd92a56820239fdae14ed837f91b530afb523384b0054",": (Was that mean? Oh,
+well. Back to bed...)"
+"476/47","line","Player","25","e1684d7859bd2e532c9f7609db6b63102c8b6b423aa4845b880bd0d3cd158ed7",": (Just my luck...)"
+"476/93","line","Player","25","1761a332e02c3929e509302c6a239fedcdd071aa79d9a30c74779a7f58c19652",": Yeah...? (Who is it?)"
+"476/366","line","Hotaru","43","8adeb396d27a8d63195cd6c46737a233eed77b374eb6e3749b2090adf728a1a0","I heard you went home sick.
+How are you?"
+"476/418","line","Player","20","3376f8d58c85b3e87424179ba2b65b6bf1cc4587a25abf57fc9e1923735e7dd1",": Hanging in there."
+"476/555","line","Hotaru","37","eb51cc3c0b89830af42480ed6f7f6945a68785555744aa7801cc83e2230b6482","I see. Rest up. Take
+care of yourself."
+"476/601","line","Player","37","fd918566edbb9ac582a943f2c59466b00f343777a7ec85633537702d4dce13cd",": Thanks. Sorry I worried you."
+"476/753","line","Player","45","ae5ab401650f8fb8f8ef0ba6cffcde64fad7cace5a4a58a8c7a2f316758a7cfc",": (She came all this way
+for me... Wow.)"
+"477/464 477/814 477/1388 477/1738 477/2210 477/4125","line","Hotaru","37","b7ae866339ea4909d1d951814900d1a71af7703a54af29bd9ed37e9a43604da7","You've worked so hard
+lately. Keep it up."
+"477/4171 681/1756","line","Player","20","5e8fd2e8a0ec29fd4eb9174e0bf48bd35268f7e07f2db53f9326b7a0f8a10cf7",": Thanks!"
+"477/4200","line","Player","28","0bd88072ed5c2c8233086a5e8d2afde7e3aec1ea8cfaa8133aa95054367f2a62",": (I'm glad she said that.)"
+"482/14","line","Player","12","384d903e0132b5348ef29259da444003faed139abea3c6fb44c671f394a22347",": Hello?"
+"482/61","line","Hotaru","16","2f7a62abccfe290878e9a5ad037fcb74e23f8b872c8810765734b0b9c9413db2","It's Izumi..."
+"482/86 483/425 680/609 680/905 682/4562 683/250","line","Player","6","5675ed77d0a1e0acd1299bb14816e69f8fd606c8331cc254d4e7721d1199a884",": Oh, "
+"482/97","line","Player","15","2b45bc27b23b7f402a14cb5df3758f834c66327744608763d211a830f4a03fcc","!
+What's up?"
+"482/139","line","Hotaru","58","a9d30df39af474e860e9d1db03ba047b192fa125725723887993ecd3544a3058","Um... If you're free
+tomorrow evening, would
+you like to go out?"
+"482/206","line","Player","14","0ed3fb749d1dbf5caccfdc866c0c37cd22044c3951dfcf1b4a745d0157c5eba2",": Tomorrow?"
+"482/247","line","Hotaru","72","fe7b496b7334d0ae77acebe68e5e403efc2792e4a5bfc875d4555504fbbdc11c","Yes... They have a special
+display at the park. Lights,
+just for Christmas."
+"482/346","line","Hotaru","70","693de2b89f13816c91ce624f6fb36290e6c043f1da4629bee54f69c6dc819cf1","I'd love to see them,
+but going alone... Well,
+would you come with me?"
+"482/425","choice","Menu","22","b28c62abf407ac92681057c4cf630dddd53a40e082ea96b885051b19dc576493","Let's go!"
+"482/450","choice","Menu","24","bce9251c54dc2eedff2eed48f3dc33a0bf918aacb31758c9f2b0b2b2b7fc2861","Sorry, can't."
+"482/529","line","Hotaru","56","74921578a153daf9dc26c8f041e5e3bb5c05163e2ed8efc7f7b3914162a9da20","Thank you. Let's meet
+at the station tomorrow."
+"482/594","line","Player","18","ce2ff526201eb46ea60a2364e07cd828c2241aeea27b87848d28c37a95f290d1",": Okay, got it."
+"482/639","line","Hotaru","10","33766bc2b431b092e25c4e2489aa1c8cd5682bc75d3920661b0881f480548b29","Goodbye."
+"482/665","line","Player","20","96ed1063b3eaa552e1baf54c1b0300daf84852433bb88facfe40e11bc3ae220e",": (Can't wait.)"
+"482/733","line","Hotaru","31","2bb89e02b9e7ca12c5aa2226628383fbdcb6c741241f384d861c8e474129787d","I see. Never mind, then. Bye."
+"482/780","line","Player","28","f7f1eb0198d6af599780a0a066c93b8cdbcad2fba912e56ad101e3af25c41d68",": (Did I hurt her feelings?)"
+"482/946 482/2859 482/2874 482/2889","line","Sound","6","5da8ff810397be5cb51db6d62f26d4257cb18b6eda20194b29c48e3575e14357","Click"
+"482/2475 482/2698 482/2734","line","Sound","16","c894eec486b75ff289405f734c606207f5f4831209e5fcc9cfa38ff25c30ec8f","Rrrring..."
+"483/57","line","Player","16","c664107b4e957911f9d38f77ad3423f7d9650d6bb3df813d2a6fe38b2e0b5050",": (Time
+to meet "
+"483/78","line","Player","38","969f360fb8567e190dbb59e05320b2d61fcbf4378a45a7e44e1cb20eed3523b8",". I'd
+better get going.)"
+"483/125","line","Player","30","78922b648f835c40f9cb37a23881311aead742ba357d14fd0e30bfd72633c500",": (We're meeting
+at the station.)"
+"483/262","line","Player","12","452e5a67080caac80ec35c9ec97284595f60ff3c92fbba97aef00e8a820c368b",": (Where's "
+"483/279","line","Player","12","1947c0c4479c2308f57b1f335df3eb5d8ae8ebaefe28eed3aeeb2bcaa426c0a8","...?)"
+"483/465","line","Hotaru","22","fc325a656ce1b5e03316200638f3acc982f4a730b2e91c78241e644c1f8fb784","Sorry, did you wait?"
+"483/496","line","Player","30","b0fe239a0009a5988dbfd457a53daba3f462b239bc97cc730b2a665d010de9a5",": No, I just got here."
+"483/553","line","Hotaru","39","02cb13e1fc8beae6ea4e82a4d4b9f293c48f8a615d8b8ba6e1626cfd42d89b6b","I'm glad. Shall we go?"
+"681/2566","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Me too!"
+"483/601","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, let's."
+"483/777","line","Hotaru","63","052e4f818882b665f5bf720768462c01ab625131f0886417009018a54c9c3e9d","What beautiful lights...
+Even the air around us seems
+to sparkle."
+"483/867","line","Hotaru","88","ad3956ef28b314c4d9335c058668e74a1d2e53b5b90697ee381613114c89ddf3","It's as if everything
+here is whispering
+""Merry Christmas"" to us..."
+"483/1007","line","Hotaru","43","7ac1369d6311893c6549f54b19d1e173097baabf56a414508fc1c5770499b1b6","Like we've wandered
+into a dream..."
+"483/1077 483/5291 679/2210 679/3386 679/3857 682/2262 690/488","line","Hotaru, Player","6","e6fcbcd1e3361f26e75622f385d22f244db4bcc39fe874d1c36af79bbaa5de9d","..."
+"483/1156","line","Hotaru","41","26db4ee617029a7542b8246c8d942ebcfac7a42c50a4a53fd14facb90a856586","...Let's go a little farther."
+"483/1206 650/688","line","Player","8","54aede81764cfe6a12ba9f1b4845d81e24a16da2812a8ce4bb7dc0d13c441055",": Yeah."
+"483/1425","line","Hotaru","69","36830b7a95e97054aa393f041dd150f9ead06f42f369f635e8da370602b4c329","Look at the lights on that tree...
+And the decorations
+on that bell beside it..."
+"483/1521","line","Hotaru","35","575eaea52a731a5963e5a19bb619448319f60028d26a1bfc1b82c3f66543f514","Is there something special
+about that bell?"
+"483/1565 680/1044 687/480","line","Player","6","1508751b8f2a253d1f3d4db67afabd2c4a5f7b8593cb34cd76fda02242608470",": Huh?"
+"483/1598","line","Hotaru","55","370f35e0197b43bc7e9b41650e5d94ec9ca8a88a9a91e434e819c971daf8378a","People keep gathering
+underneath it..."
+"483/1662","line","Player","26","c18e3adfe43cfdfc07222dd06c977d39ef4376c000e1e1a8ea7a1985f86ea026",": Let's take a look."
+"483/1781","line","Hotaru","47","0f0a36cb01d3240e9f5b8289b2fbef41073874b6ef1d2d0b634c87470f6457cf","Yes, let's. I'll go on ahead!"
+"483/1892","line","Player","12","c72490b84d99a591b396d70dcfe77dd767207c0f8c860dda9eeb52c033dc5b95",": H-Hey, "
+"483/1909","line","Player","39","e8e07f8861cd90fdc9fa6499ad480e64d91c268335fe1de0221663b8448dd233","...
+(She's so excited tonight.)"
+"483/2288","line","Hotaru","76","c8cbe5962e80b419a193166e4c106cf6a45198dcd72e563efd23d7ce1f0a548a","I wonder what happened.
+The people under the bell suddenly
+looked so disappointed..."
+"483/2373","line","Player","24","f1d51c4cae3643db6608cbeb10c34c649d48e2c2b8fcaeac5164ef535788aae1",": Hmm... I wonder."
+"483/2491","line","Player","32","aa28e465f67babc2b825adad35b9244da0a56d40a710a57e87791508001abcaa",": (Is it rigged somehow?)"
+"483/2546","line","Player","8","87e4d0fec44a125a8131341023cd71389b6f528e8df1e3cf89d63941c99ab897",": Whoa!"
+"483/2581","line","Hotaru","8","0a7a818610c79a2d2560626550b61cedf6871b2cf93f55ff27258879056beadf","Ah!"
+"483/2616","line","Hotaru","33","d760f458c4b19fdc4168da7b029e7294961f9b75361c8c66c9755d2b5b34f4fd","That startled me. Why
+did it...?"
+"483/3136","line","Hotaru","8","00f45eebaecdf434a78d49b369ce87b84fc863c280aab812d54dc5f9797365e1","Oh..."
+"483/3219","line","Hotaru","104","cc15765df1ac231dd20e0e1f9a1dcad04d8b9088f4036306a9b952a66494ab8c","There's a sign here. Let's see...
+""If two people stand here
+and the wedding bell rings..."""
+"483/3444","line","Hotaru","67","4af01e87340b3663b2448628f30a111d3b924dac2ba11fa34e93e96d13fa0066","""...it means the two
+of you are a perfect match."""
+"483/3586","line","Hotaru","10","c7baf3aed6ae17d5147c25fd1cf6a7fec035d3dc888219024d3173693321efc1","...Oh."
+"483/3607","line","Player","8","a63208a8d5c50683997fda7039f5ac08147c7a6b17ca2b02006c5572241b5377",": What?!"
+"483/3742 483/3810 483/4239 483/4555","line","Hotaru","10","0a0a39a23d968038b6135eb7825a35667f28ef942d728f4925e6018672732e6b","..."
+"483/3761","line","Player","22","dabb36bc9ccbe17190cc055cebaedc58c640c3a5b79b557cd5cc9a273d638aaa",": (Does that mean...?)"
+"483/4426","line","Hotaru","14","2030a89fa35d022623cc086685cb4acd0d8aae588897e9df2c551f62b3c9e6d1","...Oh. Snow."
+"483/4449","line","Player","10","15dd713e2104985d0ee904eaf35824b3bda5fed6a61b4232b19dd6ff4da78241",": It is."
+"483/4486","line","Hotaru","32","309889c9e6ebf575733853e0c5763a57a0eee8429bf8f8dff365568e3dc10426","How lovely... A white
+Christmas."
+"483/4710","line","Hotaru","49","93b854a6169cc408ab90e786bcaa6ff5dce16d9c930a0c271e9d260ba621f7cb","I'll never forget
+this Christmas..."
+"483/4827","line","Hotaru","10","b26544d37f775f2d0f55b89bdb37753b0c6348861ec161382fdb1d28eefb991e","Um, "
+"483/4938","line","Hotaru","55","c1750ea7c93133ecbd5cf81806bb91dc4d13c6cfeb75a13a34dbe56a5e8e9795","thank you. I loved spending
+today with you."
+"483/5002","line","Player","22","9d998d73b855fb08bf5fd2ab1145b9a302542acf8609efbc21d596a719df60d5",": So did I."
+"483/5087","line","Hotaru","65","aa931ef879c8a4dddd2bc15c76d2baa40ea4fd736ccc28d923027436595c9a44","...Shall we head home? I'm
+starting to feel a little cold."
+"483/5161","line","Player","22","f2ea86b6822745d81ba85fc25213aa7ff73bb451068be021a526de401f08788c",": Oh, yeah. OK."
+"483/5210","line","Hotaru","65","4477e3381ab0ba720f468af2090ab4c342fb055ee4b2c275de394cd954fe3a79","And I'd like to take this memory
+home while it's still warm..."
+"483/5609 681/191 683/131 687/999","line","Hotaru","2","0e482408b344ed30ceeebe40386ccd82956b39b30d828f4723ef91a918888a16",","
+"671/387 672/546 678/750","line","Hotaru","18","bc94b8afad6a578bf492ed7660a18d679ba178138ed7fabd94096d329f7b1150","See you later."
+"483/5627","addressed","Hotaru","18","bc94b8afad6a578bf492ed7660a18d679ba178138ed7fabd94096d329f7b1150","See you later."
+"483/5654","line","Player","18","0e0d232642798aacfeac0be707a31a227939aa196fef357aef0e079979a10daf",": Yeah, bye."
+"642/7","line","Player","65","8fc143c106132bf8800c433fa4e24ab56dc9537ab1f030fec8bf190ee65fe3e8",": Huh. Someone called Tsukuyomi
+wrote the music on this site."
+"642/81","line","Player","63","441648b50cb938d2da624a64e5feed61a6e50f965b2361f9ca45cc7efe85b1bb",": Since I found it,
+maybe I'll email the composer
+with my thoughts."
+"642/153","line","Player","22","69ba0da705f3c87317e0de4065a78602ca35f5b720698af44718cf733fb5d7a4",": What should I write?"
+"642/184","choice","Menu","22","adc49dcb4718ae38d978dd9b8bcb84e099a31b9db21a2f67fda073fa4e018b90","Beautiful piece."
+"642/209","choice","Menu","22","47ef82a4a684dfe8c8f1db67a2efb06cc9477c1e73885b8cc749ddb0f411c516","Weird piece."
+"642/234","choice","Menu","30","d004061199d808dcb21521287acff0755df45bb9ac05372ba10bc68c3a94677f","Nothing special."
+"642/294","line","Player","88","22a47f0303016a7d960b7d801aaf98d7bd0f9f6d3064acd4621e6d7576bee794",": ""What a beautiful piece.
+I really love it. Keep
+writing music!"" There..."
+"642/424","line","Player","88","286bd2d4e654c0fe4ad865a52874df8f508d90cf2b82574725ef454cd6dcb51b",": ""What a weird piece.
+I really love it. Keep
+writing music!"" There..."
+"642/536","line","Player","98","52519b776c4357d2f761ec45bc63962e5ca75b3aa919b660889e88abccc4455f",": ""Nothing special,
+but I quite like it.
+Keep writing music!"" There..."
+"642/651","full","Player","65","6db5f0e012966b3bf372d98baff0b07429567330e1661216dfa0931b5a9c0618",": What name should I use?
+""{family} {given}""
+is a bit plain..."
+"642/778","alias","Menu","16","7733033aa09dd71ffbe58d8a97ff2bb2dfc747c013141de2b6a733f8977ef3c3","Ketsurin"
+"642/797","alias","Menu","20","22c5868e74f650a7d184e34bb4335a8ffdcf7321116fa40ea7ae29d84dd6c572","NyanToro"
+"642/820","alias","Menu","20","d49d0d5dc63018c326d5d945f326c13063cc0bdb2a23f0386c2b2f24b2e084b0","BaldAsra"
+"642/843","alias","Menu","10","348988afb1b30308b57f72f8a74c59869db89b8cceadea25a18c3a6c2408fd80","Mars"
+"642/856","alias","Menu","10","10767194367757b094c02df18157826df45259377afb07f90266e3560a5974b4","Jupiter"
+"642/869 642/1051 642/1227 642/1417 642/1599 642/1773 642/1945 642/2115 642/2313 642/2495 642/2681","alias","Menu","10","0d32e0a4808aae185908e9d302f56af1a0971e689ec6b9e3c13ddedad6c6c687","More"
+"642/984","alias","Menu","8","9c40541329166d5e446e9c970f3672d1cbd57735de413b5c35046b357d52c15f","Tom"
+"642/995","alias","Menu","8","b626a243df1815845e440dea8f89973a97bbd0cc83737990524a913475e9b201","Bob"
+"642/1006","alias","Menu","8","4fe0cb02fabac7793fcd4f3b3e6f214a92b5cb6aabc3790189bd9bd283e6ff94","Ben"
+"642/1017","alias","Menu","12","d60397e42d634b399843dc21fa97cd05105489097803068320d435c8dad749c8","Michael"
+"642/1032","alias","Menu","16","18cc8316ecc9d6a11dab696a7084dcd927cbcdd69960bdd34f37619950be8149","Seb"
+"642/1166","alias","Menu","8","9dc7dec819b6dbc79502c2b61d7451588f673c612cb1f60645813a92096f2d79","Mack"
+"642/1177","alias","Menu","10","afda103e5b87ffbae9b9330da37237fe89c262f258bd4457a80a2a85be2b26f4","Saury"
+"642/1190","alias","Menu","10","a81a9d052049298191117a14baa577016b5b79b1343ffe26988cc32f504597a7","Tuna"
+"642/1203","alias","Menu","8","1b6af91a192281dd320070868d8ec3fb60675872aed110f588f821cb2f15079e","Jack"
+"642/1214","alias","Menu","10","3b0f5f3811272c1a7b630c3ad87049f4ce2a24133f9cc16300cb1aac8ac7d082","Rockfish"
+"642/1342","alias","Menu","10","da950b5314167e54cae4fe13be70159e540cc23a6113ea7504a5ef00f3668b59","Japan"
+"642/1355","alias","Menu","10","763fe560cd0206c3e75bf18b5e60572c43882d97b26fa2633bf993f507b3b612","Pacific"
+"642/1368","alias","Menu","12","a209691a1da10b6ab7ed23110497a63b694a9b6f6c8f07fa9946b3b23aee5f1c","Seto"
+"642/1383","alias","Menu","12","e809a09712df370b5cd5498ff9cf0f6010920b873ec7973a7693ba321faab96b","E China"
+"642/1398","alias","Menu","16","4eaf58376eea1bb93dd6cbd9b098a4eea9c1ad3788034f8a7072ca940773b7cf","Okhotsk"
+"642/1532","alias","Menu","10","191f0f16708f49165e3431a249958a8d855e6a3414baf01b13ecbb1ef48669d1","Keeper"
+"642/1545","alias","Menu","10","65661e91c9613d2904b738f98a743d959bf1c7b061d5a427bdd2f4864906c891","Chair"
+"642/1558","alias","Menu","10","2fa959397af366f322c34c17ae74aba3e4dba083d0458e97fd0bcd30879332a4","Scribe"
+"642/1571","alias","Menu","10","4bdee979d434d0f653a4ac211f66e2132b7f1bf3fa2e579b5abafdc2ac8ff7ef","Rep"
+"642/1584","alias","Menu","12","222a97f20c69bf1100e992fc448e1ee00ac75e2964b04766a164a4d709ff3b26","Prez"
+"642/1714","alias","Menu","8","b30a7f6a93f08017571041f616b1c76e3f0481348bd25ae211d78f87c53b7217","Boss"
+"642/1725","alias","Menu","8","192146bfad208f14dbb3e6e24727003254ff57a7b72a115b087100de9a22ba5a","Head"
+"642/1736","alias","Menu","8","eedfe830db0e41f949de2c081715a9c9665e5ae56b735dd474f5d6099e49901c","CEO"
+"642/1747","alias","Menu","8","2e45d0c36a9a3218f30ba5d866f99801effc724029f71c8388eabb834e048c23","Lead"
+"642/1758","alias","Menu","12","f40f784c24037087b90e12c35264d4f7726ce8a9fcbd8cf88d91865759e723e8","Party MC"
+"642/1888","alias","Menu","8","1142e4823b7e2ba1e61f0beaf5a9af4134246f4e0a893bc8c093b8d76ad11951","Gen."
+"642/1899","alias","Menu","8","93c6e147b1ca0b77db2d52dde96a53c354cc53423887b1b6542a2f5512714819","Maj."
+"642/1910","alias","Menu","8","ff47182c6e7a31fa18d08cc76aa2d1cb01ab967f8f539c0ebf88ab1e83b3f890","Lt."
+"642/1921","alias","Menu","8","5cdaffbe1fb63de96e5cfb7d206f878c79ab62603deeea20aaf69c0e031d9563","Sgt."
+"642/1932","alias","Menu","10","6901cb785528e123b5a891158a6999cf56944e65ffebca572f3db49b041b6dd7","Pvt."
+"642/2060","alias","Menu","8","638f371a726aa9fd8d6e083d43761d654f24fcfc2ceacfea9d71d95a4eb5fc4f","Sr."
+"642/2071","alias","Menu","8","6a72273442a16f7cad1c65f5fa4ab6ded40f8b04af0b39ccfc32d58eecec0aef","Jr."
+"642/2082","alias","Menu","8","305a77f341fdddbf22ea111c211bb7305b962fde2005319611ace0e6fb9f2158","Prof"
+"642/2093","alias","Menu","8","0cd68ba0dd1b0c99a55dcf640e95a49f4ede2c484b2ddf559f578d92ec1fea4d","Student"
+"642/2104","alias","Menu","8","75f33b6f4a6b0df18b42a22fe2d232b1e83c885b2b89b87d6fa896fd0ede5e9d","Parent"
+"642/2230","alias","Menu","14","7bbba37e00af8bf9b156a557ad2c919df028d1fce424f161241482ad79f05503","Big Bro"
+"642/2247","alias","Menu","12","406e020c324f997ad7720674279123302b47b6c96a855515a77d6f29414ae4fd","Dad"
+"642/2262","alias","Menu","12","fb1b219f6cca3856f973a4e9b9ad8d6754897e1dca2211c63336a32a0cd76628","Mom"
+"642/2277","alias","Menu","14","121364fa7492776b3218a1aab0455c6682220d5e2d9a13a4ef88924cfdcf3894","Big Sis"
+"642/2294","alias","Menu","16","bb223497556f0223abb680e98422c3a9ac5a059c6373af1256b2be99d4b6036a","Grandpa"
+"642/2428","alias","Menu","10","89cfcbe98b4b123292a2104cae6ba9d83934ed4bc625bf4839e9eef633517067","Chikuwa"
+"642/2441","alias","Menu","12","dc76899cad5eaed53f93664b929f11ee6c94660d3636d6d438fdb2ae1783b8d2","Gelatin"
+"642/2456","alias","Menu","8","815e8d3912a6c6d16a4be3a0bfc1ce99c982edfb85f62e929e651962f6c1efa3","Soba"
+"642/2467","alias","Menu","10","b6c710a128bd577aa7b6ea15b5c4adbe5fb1465b4dedff7837a921c320447b82","Puddin"
+"642/2480","alias","Menu","12","6fde317e5586fc120e9d6a3766fa22c9ae14a5515f9f96bf775cb6757f635080","Karukan"
+"642/2610","alias","Menu","12","811125956d4b7b77f29bf191b49ca2b435b32d5d183edd6019b2e20c07e3b57e","Saepy"
+"642/2625","alias","Menu","12","46a4d7ee42f78252f88f57781ad73b9cd214cb2b3e711fbb779e154c7118114b","Ricky"
+"642/2640","alias","Menu","10","77eae7b2c636c4e1feaa6af4bf66748c44bdb917222bcf8c9e7bcc6d9d0d6ef4","Wild"
+"642/2653","alias","Menu","10","30ced906a70aca64cad1587e3e7caf9c9bc805b5f6cdaff0a9f62ca3006e59ce","Hick"
+"642/2666","alias","Menu","12","e03502e1673491db6c4a406f23857f5ae4e11ab8dca956f25d12495218ede5f8","Brains"
+"642/2782 688/86 689/107","line","Player","16","cd0b0f5538e1637799de93e83f6f8fdd8fcff36d463976944b248aac02caf492",": All set..."
+"642/2887 644/876 645/753 646/555 647/806 648/933 649/514 650/807 651/548 652/753 653/1004 654/491 655/898 656/834 657/479 658/1300 659/992 660/520 661/729 662/882 663/1479 664/1154 665/864 666/885 667/498 668/974 669/1141 670/740 671/847 672/1162 673/611 674/1000 675/1085 676/902 677/1037 678/989 688/192 689/213","line","Player","18","5bf630362b07b8edbd14c09f0bfa8fa2be03089951f846fcbb5c98fa9c50aad5","[Mail sent]"
+"643/7","line","Player","74","570d34ac11a9183248895f0d0fa4d40dffb0be2dde3ed312472940a770b1aa26",": Huh? Something's wrong
+with this page. What happened?"
+"643/90","line","Player","14","c9bab3eaea5f0377c026a09f74d3fe37bfe4d7db95ca60e424371c4e327f6ed9",": Oh, well."
+"644/54","line","Player","41","6a2c380a5fd4d7c3d28b40ea1c98c6857794bf70f8b3a285d40a7b4dbdc96127",": New mail?
+I wonder who it's from."
+"644/99","line","Hotaru","24","0a7d46235aec7efac1459304ac65b73923f90679c918f1927441c66c8b7591d5","Hi, I'm Tsukuyomi"
+"644/125 655/120","line","Hotaru","25","c7d5fab63d44d9c9025d8f60abc8830d5ed9d403269eaedb34135fd50f103f6c","
+Thank you for writing."
+"644/154","line","Hotaru","37","714aa8a43558004cf126ed87997a5a8243d144476e8e517dcb163fb682776e22","You liked my music, "
+"644/194","line","Hotaru","71","18448f34862698fdfcee29085357571b1d7457b650837ddcbe7be3bf98bcc22f",".
+Are you a music lover too?
+What do you listen to?"
+"644/269","line","Hotaru","30","f2dd18f0dc009f764f682ac6a8a4fe3ae1b3b996501a438ec19f67fdd98d1aef","I'd love to hear from you."
+"644/303 645/289 646/377 647/311 648/323 649/346 655/451 657/305 666/415 667/337 668/385 669/535 670/556 671/409 672/568 673/448 674/457 675/540 676/525 677/478 678/772","line","Hotaru","10","b8627a6324c471b82c41628739c181d7d9c40aa1842534d7a6b125bb20f904ee","Tsukuyomi"
+"644/322","line","Player","59","aeee4186e4e268cdacdb9d88addd2d4fbeabfe2e8b3780a1ea451e9c1f73558f",": What kind of music do
+I listen to? Let's see..."
+"644/390","choice","Menu","26","875efbc5e143ef768599b67e693352a5d8735f6b55e5295610f7aeea181ab1a8","Hard rock!"
+"644/419","choice","Menu","18","017d340dd566ec16b065026c6d09c1cf23007098671bd3cb2cfe3ebeadd5e3d6","Classical"
+"644/440","choice","Menu","26","ad5b8b2d5ad7b95ace86dec7e99753b2e1e79519f3be1c34bdee6359c18be519","Mostly anime songs."
+"644/496","line","Player","59","ccbefb4cc0db3517250c9765797c014d569cf334d59d827933d3f1ac59cebb2b",": ""I like my rock loud!"" There."
+"644/579","line","Player","51","40339e55de05b0df402155e7c1e9c8ef4b74cf3bb47e5b8d091706dfecb6ebe6",": ""I listen to classical
+music."" There."
+"644/672","line","Player","59","2c472ba557e9db791df8d5690b8a0d264824c1c087301268b3952857c11740e2",": ""Mostly songs from
+anime."" There."
+"644/755 660/308","line","Player","10","07288ff315855889cf7e34ec4ce663b097559ac3b48870b38bf01e533067e606",": All set."
+"645/54 646/54 647/54 648/54 649/54 650/54 651/54 652/54 653/54 654/54 655/54 656/54 657/54 658/54 659/54 661/54 663/54 664/54 665/54 666/54 667/54 668/54 669/54 671/54 672/54 673/54 674/54 675/54 676/54 677/54 678/54","line","Player","38","ad77794b665f15ab028c4b4fe19a89a0c42d61a855e7222956dbadb5770cc10a",": Oh, an email from Tsukuyomi!"
+"645/99 646/99 648/99 651/99 653/99 656/99 657/101 667/99 669/99","line","Hotaru, Player","29","de6f89fc2617740252ffb952f7cd28697fdbe940a9d3604be7d5dc3d56ea244e",", hi!
+Tsukuyomi here"
+"645/130 646/130 647/120 648/130 650/120 651/130 652/120 653/130 656/130 657/132 661/120 663/209 663/868 666/120 667/130 668/120 669/130 671/111 672/111 673/111 674/111 675/111 676/111 677/111","line","Hotaru","25","8f54cdfaa5509b47e6456a9ec62810d81ec1429f39967be94a7eb2543d8c1331","
+Thanks for writing!"
+"645/159","line","Hotaru","90","d589c537e33a7cbb386fa374c56470642da0e8aa9f3803e73756dbb00e2916ca","You like classical music?
+So do I! I can listen
+to a favorite over and over."
+"645/253","line","Hotaru","32","74e13157a13809b56b1c8d43f50fa3f6b644902cbd40ff8a8c3dff6cd9463367","I hope you'll write again."
+"645/308 647/330 648/342 650/323 652/328 653/453 655/470 656/432 668/404 669/554 674/476 675/559 677/497","line","Player","24","d4d54a43075a1c0b3118757d30f9a68fad2627a7073ac4abded902f628b14819",": What do I say?"
+"645/341","choice","Menu","22","7e5c892f8c8599de2155fb314cb6f2fa3ea0ca548bf32a631ca55c1d3ead1f1c","Favorite composer?"
+"645/366","choice","Menu","32","d9f87542d8dd12a08d9166e930650c186ce9e454bc1526412beef21c5ec8934b","Love piano music?"
+"645/424","line","Player","53","b01b53261ce1c83be2ed6d7ff612dd119d6604d23e3157af21a17a24f101aa16",": ""Who's your favorite
+composer?"" There."
+"645/501","line","Player","65","022ece6c7b1d1579479843c1f4a64f007f61b7c92bc664310b88ec371414efe8",": ""Is piano music your favorite,
+by any chance?"" There."
+"645/608","line","Player","34","c43f251fde9f152769a65be58a6a6fbdb6864264c336dc1de04011ca0e19c8bf",": OK. I hope I get a reply."
+"646/159","line","Hotaru","100","daa7c2a95e0db3f404f459284f2b30c54aff816ce606899f8565114681413674","So, to answer your question...
+I love piano music.
+My favorite composer is Chopin."
+"646/263","line","Hotaru","74","6165389e6f3935f2ea46c37a6701afa3baa566d5aafbd1b86994cb91cfd7dfe6","He's written so many beautiful
+pieces, I couldn't pick just one."
+"646/341","line","Hotaru","32","5f0e273e2b96718a3e56f930906617f7ccbcef191bd4e4dd8ce8719228be2cd4","There you go. Bye for now."
+"646/396","line","Player","47","4df2a474d7d7b6894eec3bcdcb918df751b8e074202c04a96b9b7117e6954ed4",": So Tsukuyomi likes Chopin..."
+"647/96 650/96 652/96 655/96 661/96 663/185 663/844 666/96 668/96","line","Hotaru","22","caa6b7ac21673a720c9691be155a4a04d3341ee78af774e21ba9e1f0471f06d2","Hi, it's Tsukuyomi"
+"647/149","line","Hotaru","96","d37df9d5ecf35f5d4af6081d1cfa7c78a5652116b7aaab9c8ada828f3b735178","Lately I can't put a book down.
+There are so many I want to read
+and never enough time!"
+"647/252","line","Hotaru","55","5f7b05b6a72f319a31cf03cb5732152c24e004629a3acbfbde6f3ac415cf21f3",", do you read much?
+Write back if you like."
+"647/363","choice","Menu","20","750aa264666d331bb1f69a5a6caea86355d997e5a2509cc23a6f92ce1530e01b","I love books!"
+"647/386","choice","Menu","22","2ecfef04c8ab44368834e9467b6b46cd47088299a441e3e0fdfe088e75eac7cd","Lots of manga."
+"647/411","choice","Menu","24","bfa44055d91926a14285485d9dbe5c449d85c146ffca9d0ea4c58bff451aef46","Not much."
+"647/465","line","Player","40","813ef11153dd30733f618478dcde7b666e3e10dae768c1d50b2d1be4d7d4f28b",": ""Yeah, I love to read."" There."
+"647/547","line","Player","45","609ae8ea06d18f5eb86fe45b34537a34c3cdfaa11ab66802284332180fdbc2a2",": ""Well, I read a lot
+of manga."" There."
+"647/616","line","Player","47","ebf35b0dbaff017794a391f45e8c8e72fb8e0b5d46a34317cb994ac9603ffd8b",": ""Hmm, I don't read
+much."" There."
+"647/687 648/814 652/634","line","Player","8","f2445a18062deaec3d820a0a89b7f568186b5f6083f2526ef90986ebd6922543",": Done."
+"648/162","line","Hotaru","49","3da54d16e7ec26bc1a18aa943f22ae256a733e12cbfc40bc48f9a065267177cd",", you love books
+too! That makes me happy."
+"648/215","line","Hotaru","13","30994c25da17d510a5c5f6a937524bddf826abf1c9c8ae01859fc5659e45da46","Oh, "
+"648/231","line","Hotaru","39","4dc645c527dbe2cee3b6c76e73cda52ab307997d0952466adcccd9a553ff678f",", any books
+you'd recommend?"
+"648/274","line","Hotaru","45","7c666cb1a09db8b68333f6325e666cc989536a529aae50275ceae439c01b7955","Let me know. I'll look
+forward to it!"
+"648/375","choice","Menu","34","7460860acedaa2717b8c62329e0a01df3bee3cd33bee1d914e0047fdd10edfca","A tearjerker romance"
+"648/412","choice","Menu","30","6e1fecbc0fdedd5997b5c34cba513c70911727277c3949659ea39a03072d5aff","A historical epic"
+"648/445","choice","Menu","28","539c0754d81e7d466e17c42277eef91ec4fcdddd5442b56153e89f13097b1e0a","A twisty mystery"
+"648/503","line","Player","73","2a9d285f3e5488f2485a9fbf0335e4d8bbd212758ed4c6b5c60bd0ecfef94f33",": ""I'd try a good, long
+romance. The kind that makes
+you cry."" There."
+"648/600","line","Player","67","bb086e280a98a83a05e0537b353a55af348c131a48d08587bd77a3d76fadb51b",": ""Try a historical epic.
+You can't beat that sheer
+scale."" There."
+"648/709","line","Player","63","3383528d7f17cb674b3f93b1cc9e393d7f000568493d645afd48515b5a51ec5a",": ""A really twisty mystery
+can be surprisingly good."" There."
+"649/99 654/99","line","Hotaru","29","de6f89fc2617740252ffb952f7cd28697fdbe940a9d3604be7d5dc3d56ea244e",", hi! Tsukuyomi here"
+"649/137","line","Hotaru","41","f51181d71dde238686d57d28570b69a10b2a113b9f8e161e2bea2824d1e7abd4",", I read
+your suggestion right away!"
+"649/182","line","Hotaru","86","3051b458443d10dcfc7ecd8b91aaeef7e8ae6556ff866452f7a1956470e93a4f","My verdict? I loved it!
+I was so caught up in the story
+I stayed up half the night."
+"649/272","line","Hotaru","70","0be49ef78867683f9c954276f984284fdcffb9b9408a0e64ca7fecb333c4936a","Thanks for the idea.
+Do write again. Bye for now!"
+"649/365 654/342","line","Player","37","47c3677565ddbc48a45d9edafec5d4ed77dc2c1aa92d97557d5fb7514253b374",": Good. Sounds like it went
+over well."
+"650/149","line","Hotaru","75","35eac5de70f0c0a6ae06d798d93a428aa3166ad111311a85c055ec176e97823b","A little news from me...
+I've just started trying
+my hand at growing herbs."
+"650/228","line","Hotaru","57","a1f2e3bd16c8aabb776278fa640dd1110795d74b5e75b2e7384d9840b147d60a","I look forward to seeing
+how much they've grown each day!"
+"650/289","line","Hotaru","25","338838250994a40c2e31bc24d4748163c906ee900024aac7636bc3e8109f447f","Bye!
+Tsukuyomi"
+"650/356","choice","Menu","28","5e6c1cd708fc14ac96b0ac0b9a9c7791437963fbfb2d32e6b23c2d459e9b0cd0","Hard to grow?"
+"650/387","choice","Menu","16","e6a335dcc0a931d1032aea76aa434fca32384915ff6b484614b9104d93df869c","Sounds fun."
+"650/406","choice","Menu","24","bd9372237e0f8b0800a0bcb76c17df543456eb26996b0f6ef8198f6a2f08b2ae","Oh, I see..."
+"650/460","line","Player","51","73e9733eb7d28ad00af7d8661aa016f0ecb085d9c76d20df30bdc4afe630b886",": ""Wow. Aren't they hard
+to grow?"" There."
+"650/535","line","Player","51","875efe62004cc7d79d793611a4bc02dabf52e724b0158696955b697e2731eb39",": ""Oh, I see. Sounds
+like fun!"" There."
+"650/628","line","Player","36","205e2b6febf94b24b61a186f0a186ad5b4f61fd18cb38fd89a2611d479cc3f25",": ""Huh. I see..."" There."
+"651/159","line","Hotaru","88","88a06ad24b4312151d9f169948edef1d71e99f9a8c75d94fc70f55e07dbd6178","Herbs aren't so hard to grow,
+really. A little patience
+and a little love, I think."
+"651/251","line","Hotaru","63","6caec39240039ecfe6121470524199f9813abbef5fb727478d852f5b5fd56e35","Imagine a cup of tea made
+with leaves you've just picked!"
+"651/318","line","Hotaru","50","dc397e0cd48cd4991561a20506582ab7b16d74404eb8f21ad40008314fa132ec","Write again. Bye!
+Tsukuyomi"
+"651/377","line","Player","59","b11482d5ef157aad24b0858db440167a03d9f4eeefcb18d91e59286119316c9f",": Hmm. Tsukuyomi likes
+herbal tea..."
+"652/149","line","Hotaru","81","36dc4194a4ba5d3bd0685e72035a31f8fdf304e14dabe26679174a3c82246a1a","I bought a new diary
+the other day. I came across the
+cutest one and couldn't resist."
+"652/234","line","Hotaru","41","425201093bbad9731ec2a37296df6f77d60ec12fdc54165ca1697ee6d61f00b9","I've written every day since.
+"
+"652/278","line","Hotaru","41","1e75ced6f19aa4712adbc53ef488bb8f401e4d2b6a8a1510d89801ed9aef16fb",", do you?
+Tsukuyomi"
+"652/361","choice","Menu","32","d6b8a62abab1e73125d7b84438b1e3654f546ea3699c6a4fc29d9cb8a5d19143","How do you keep it up?"
+"652/396","choice","Menu","34","00bb67c7dc9365aa341829d5d2c6621b84831210b2171c9ad124a099445e9372","I last three days."
+"652/456","line","Player","57","21a29591f246360c0e50483655480bc1d42a9ea3167bd9bc4d5cb6929c4bb983",": ""Really? How do you keep
+it up?"" There."
+"652/537","line","Player","55","4a67cf7b95182ed81312673ec32543338e849c1f7a80d30069fdf21f936d403f",": ""Hmm, I never last more
+than three days."" There."
+"653/159","line","Hotaru","92","8a172aff4bd7ca07636a1bee6598fdd834b81462663ede9df2ea7a31474e6320","There's no trick to it.
+I just let my thoughts wander
+and write about my day."
+"653/255","line","Hotaru","104","5a612a50d75dc2cf22d393ed2ce7c876aaf25f18b7b8dc6ea8c824b36540278f","Sometimes I write poems. Maybe
+it only feels hard if you think
+you HAVE to do it every day."
+"653/366","line","Hotaru","45","1727835c751276178d1f32dce3d8212520623ce1ea302b93cc8d8fb29920c98f",", give it a try
+sometime!"
+"653/415 665/661","line","Hotaru","29","9143dd107553d98fd4061639d42d631fc4e2c153e412cc8110c8cebec007e6df","Bye for now!
+Tsukuyomi"
+"653/486","choice","Menu","40","4bc275a82411e8a661f0cd72f0bbadc476d5e3a96cf947fee9bb26acf46393a7","Set a poem to music!"
+"653/529","choice","Menu","30","c6239957a640f93966b18aa1226a0fc58533f5c7ca1aaa2a4304f60d0f0e9781","Can I read one?"
+"653/562","choice","Menu","36","a6ea83a865cbd0b698860aea2fc0138f7bda946656451dbafe33412d5ac70ba7","That's so girly."
+"653/628","line","Player","66","49b58ab7ecfa18c5c53606c715d7a6883f01dc8db1bf77e2a795f7ab64f87ebd",": ""Why not try setting
+one of your poems to music?
+Could be fun."" There."
+"653/736","line","Player","51","835515d892119084ce20b6b176e30f6386f8c109433191c8e01a01eee17fc6ba",": ""Oh, you write poetry?
+Can I read one?"" There."
+"653/811","line","Player","67","ec330e4c822733cc8da7c12abfabc856e86e7dc8906006adf72e571796f23231",": ""Writing poetry's so girly.
+I kind of like it."" There."
+"654/134","line","Hotaru","78","999b3fa31d1fcdd77f11ff668033500ff44e584994ff70ee1c1312698697fb69","Music for my poems...
+I never thought of that!
+What a lovely idea."
+"654/216","line","Hotaru","69","65ea5cd308fe09377d7875b19e45da5d94c7a003331c1b26eac23610d13b876d","I'll give it a try.
+When I have a song,
+will you listen to it?"
+"654/289","line","Hotaru","44","95f7cddc1871da3d6cbfd2a8ec8171369acde6940a78675a1c1660a78a52aecd","Write soon!
+Tsukuyomi"
+"655/149","line","Hotaru","63","ddf3bbcad1ed49d2812bb1d9970cf844fe6528efa9d0fb75def4defe12b76f4b","Listen to this. I had the most
+incredible dream this morning."
+"655/216","line","Hotaru","91","64ed786bed11ccb497926d109cfde059c870c95c350b1ecf9193788a5d336a6d","I knew right away I had
+to tell someone. And now
+I've forgotten the whole thing."
+"655/311","line","Hotaru","114","72f854d2be2a3befef7d8c4f4cce348447352f320ba250c8ca4394f4dd516fef","I remember ""incredible dream"" and
+""must tell someone."" Next time
+I'll jot it down as I wake up!"
+"655/429","line","Hotaru","18","669e404c6f1fea22260b14390c4ca8e3400567b19b48005209121a8a236f4da1","Bye for now!"
+"655/503","choice","Menu","34","dc5b4877128cf596d574b64b6f6c840e28ade2219f511cf03a73c0c7d12c87c4","That can happen?"
+"655/540","choice","Menu","34","8f9a94576ad886a07896fa5d649a8312b6fcce737be399a2dd894f3a1c3c7ec5","I wish I knew!"
+"655/600","line","Player","67","7492febaea0cd98c49454482dfcc18b6e32d4e54d83198fb2a55773ec6b9c426",": ""Oh, really? I didn't
+know that could happen."" There."
+"655/709","line","Player","63","9a156faf94d90543ca0f9f2ede4fda47948314f174a1fe4399acb65f4ddab45a",": ""Too bad! I'd love to know
+what you dreamed."" There."
+"656/159","line","Hotaru","47","5f1c46892d7d38bbbfbe53cc3770c894917a866ec54befdab2156cc309329b63","Speaking of dreams,
+did you know dogs dream too?"
+"656/210","line","Hotaru","70","e685f20ff56b3bef87a01dcf303a754bebac7bdd82222e722778ce35426ede7e","The other night I heard
+our dog cry out all of a sudden."
+"656/284","line","Hotaru","77","b7f783735a9efe034e1c6d0ba3f85bda15ab80bdae351734325a092953abe132","I went running to see what
+was wrong, and there he was,
+talking in his sleep!"
+"656/365","line","Hotaru","58","17d3e8ab52a6538c50b1cce259e0e88eb7f11f2cf1bc7b3c914e9d74578d43a0","Who knew? Bye for now!
+Tsukuyomi"
+"656/465","choice","Menu","30","f3b7182502a1af51b96d7708214cbf4248ca0ac4eea4d97d24e34066d412a360","Dogs do that?"
+"656/498","choice","Menu","34","1df163a44f9260fefbe1ac42b9eea98344d46daa766a577bb982cc67701538c1","I'd love to hear!"
+"656/558","line","Player","73","6c925088a8c0d73e1b80021a727bc71cb601d368225e5328626cc0c58661eede",": ""A dog talking in its sleep?
+Really? That's hard
+to believe."" There."
+"656/655","line","Player","53","8ca35ce5d2fe796af91837316efe5d150e957d3a429b2d54fede702063adc521",": ""Sleep talking?
+I'd love to hear that."" There."
+"657/161","line","Hotaru","104","c4729022d438ffcf40157e027c02bc0c57cdd8778dbbbc1d07a1ce5b1c0f9d15","It's the sweetest sound.
+I wonder what dogs dream about.
+If only I could ask!"
+"657/269","line","Hotaru","32","3fc4ae9e4a5c8b371a252b5cea56903cb8e0871764d98be8bf9ef3982eb96569","I hope you'll write
+again soon!"
+"657/324","line","Player","43","57626bab9fb36ea70d34fcf628d05b595b939cafa792829bcd3dce2754beaf65",": So Tsukuyomi likes dogs..."
+"658/99","line","Hotaru","31","e73b97dd4dd3af9ab87a608277022de56b24cfdd3f9dd7dbc6a9f58621544cd4",", hi.
+It's Tsukuyomi."
+"658/134","line","Hotaru","85","920eca2c440edba6c1bc74864199cfaff59b4a131dc237ba43f52d1e037cb70b","I know this is sudden,
+but could I ask your advice?
+Something's weighing on me."
+"658/223","line","Hotaru","69","b1d47534db9855f7cc6724e00441f74a88feacaf515d1c864f0556ad6d933b35","The truth is,
+I've been ill for some time.
+I've been recovering at home."
+"658/296","line","Hotaru","81","84f8cda9d7b9092334715d45c8bb64ccd8c89bb25400724e4e63934884ec17b4","Today my doctor said,
+""If you don't have surgery,
+it'll be too late."""
+"658/381","line","Hotaru","71","bc639cbacd370a3807fa8d5e474c5b2f4276ba87438f21821d952aa3688beeb6","But even if I do, they
+say there's only a fifty-fifty
+chance it'll work."
+"658/456","line","Hotaru","67","167da7c223473731459563cae5b533930eb2d63955514101d96fbe26145996bf","It was all so sudden...
+I don't know what to do anymore."
+"658/530","line","Hotaru","43","2f043e73c4ebb5eef6a29c61066947b51503a264082fffd851d380b5be7369e2",", what do you think I should do?"
+"658/577","line","Hotaru","35","ea50847ce85fc4c3faf661f333b6a179386077fd31a84d94a4393ffb44da695a","I'll wait for your reply.
+Tsukuyomi"
+"658/621","line","Player","47","742761180bc0d64744e03f30696952f8ce07be0dafe24e484c3d6b4d6eecc904",": What?! Tsukuyomi's been sick?"
+"658/677","line","Player","20","30955961c35651be5d23e729db2139ed4dd114f7839f60b172277b39d3559e93",": What do I do?"
+"658/706","line","Player","38","816e3709092ad0a4a8d0fe9db71781d24aedd9f3aebff405ef4faf30544ade18",": How can I encourage her?"
+"658/753","choice","Menu","32","e130f017b2fa67098b90c3f808117dc41ca754d7aec3507b0be5e8a3f6c0a371","Be brave. Go for it."
+"658/788","choice","Menu","30","5cdf23c5630d60f8c8ec1eecdefa18d632913224946b4dbdd0098412e8ae92cf","It's up to you."
+"658/821","choice","Menu","30","6f5f92a6a2a47a3de2e4b8dabade3f1adeb91eed9e6cbf59f9dc58c3be39d1d0","It'll work out."
+"658/881","line","Player","71","5da1bc4b16821e8a8e3df80b56e0f9fedfdd80f3ae058722b369a975e322686e",": ""Be brave. Why not
+have the surgery? I'm sure
+it'll go well."" There."
+"658/968","line","Player","71","9c40bd2d853956bc96d6b44481b3d242152fb95fc3c6b4c0bc88aa5ed09726fe",": ""I think you have to decide
+for yourself. But I know
+you'll be okay."" There."
+"658/1055","line","Player","73","9fdb260f19debaff01de8846b37b771e7c8b2aef1746ae375a6977f7dc16d0d5",": ""It'll all work out somehow.
+I know you'll be okay,
+Tsukuyomi."" There."
+"658/1162","line","Player","26","73e20b73df113193a069637f4c8a13cdcfb7da21370afde45dfb2cd6f8fba083",": I hope it goes well..."
+"659/99","line","Hotaru","84","f0bafa483d891614b1a87660ea70d00ac9edfa87f26e33ddfe6aa0f0a15a2b76",", hello. It's been a while.
+It's Tsukuyomi.
+I'm sorry I haven't written."
+"659/187","line","Hotaru","53","e557a3f42cbfb54d4a54842f62fdcde0f16e8acb783a33059128a369616ab5db","I went back to the hospital
+and had the operation."
+"659/244","line","Hotaru","112","2a3587493813d3d001bbf3f5298a2cc6f1b48d40244017649cc8c5fd7ae05130","It worked! I've been in poor
+health ever since the accident,
+but now I feel like myself again."
+"659/365","line","Player","71","4da4008d0d487aa4ae42b27b4026a499e26beff9a0654f0cbbe30fb1997417b2",": Thank goodness... Wait,
+what accident?"
+"659/440","line","Hotaru","4","f85d32489db8f6596bd126960fc5f0abbda4363fd27de4c7433e7a1a981399f0","... "
+"659/447","line","Hotaru","80","5d6e9c6bc009b7e1c6e735fedee3203c3b541c650edfeb588d1fadae82634000",", I'm sorry
+I've made you worry so much.
+And... thank you."
+"659/531","line","Hotaru","62","d9ad8e4f7be1421d3984140d0b9898934d293ac18b89acf51fb1d36aeeeeaaf0","I hope we'll keep
+in touch. Take care!
+Tsukuyomi"
+"659/602","line","Player","39","be6a2b35d825db554487967f1e898d89e9a526f9a877b02aab464d8a389a446d",": Hmm... What do I write?"
+"659/650","choice","Menu","22","efa7c14667f1a597af4660e956ac9434949c9e19055213029bd765de2b48c7e2","Sounds rough..."
+"659/675","choice","Menu","22","f83a267d197396a1d695998c873584f1306682a9d2ddd415d0095f6bf61048db","Accident?"
+"659/723","line","Player","86","6d37c16415c8de6981df69fd3d899cc4c34ee786b8502a6b20d5376d5229f222",": ""I'm so glad you're feeling
+better. You were in an accident?
+What happened?"" There."
+"659/825","line","Player","30","ad1445fbb2b6e9c82522539c9d7f3651673faa9e869097639800b3e4a526de57",": ""Wait, what accident?"" There."
+"660/7","line","Player","39","090dcbaf411ef154a451a79bf231715bd384b73ff72ac4b8ea254f8fd6224892",": Huh?
+This is Moon Drops, right?"
+"660/55","line","Player","49","d6ac9442b252ccb3de4afdc7cf5be13dc14af3d1c556fff4d24206386a947ae1",": This is awful. Who did this?"
+"660/232 662/434","line","Player","60","fa1cd46fed09f4afe5017b3e9ba2c467a144d3c20248350cecc28e8683571bd4",": I'll write a program to keep
+the trolls out and send it over."
+"660/358 662/714","line","Player","53","3833e08611e263edb43fdfbe06c57d55857e1c810b4311e79c01cc642edd4852",": But I don't have the skills
+to help..."
+"660/420","line","Player","10","bebdf3939b0f50fea3be132f77bc65d64fe752e36cf0e36eaa8569167c21529b",": Too bad."
+"661/149 663/897","line","Hotaru","67","0594b447b6d435b7e5ab035cc3defcd648089f082d89e3e7693a6cf15fb16706","Thank you for the program,
+too! That should keep
+the trolls away."
+"661/220 663/968","line","Hotaru","98","5ae7ee18d5413eb5e766a91761f5361fc2dda40ed5e1b97419f84659fc227bac","I couldn't do a thing.
+I was so discouraged, I thought
+I'd have to shut down the site."
+"661/322 663/1070","line","Hotaru","6","d22ac711887b31928fabc3af809003ce8edf8d3da53f433b7822ebfe81899657","But "
+"661/331 663/1079","line","Hotaru","66","3221ee8cb2e36d5615b8872ab6fca80a4020c15814b8807b5f6515e39c29ce49",", thanks
+to you, I think I can fix it.
+It'll take time."
+"661/401 663/1149","line","Hotaru","21","27e35b79a1aa64028834dc95ea385fe566af085d833e21ee1c6e006a1b4b38fa","You saved me!
+"
+"661/425 663/1173","line","Hotaru","24","9667b697267318b08dc2b9416f713c3c1620d2b4f5d61e430bbad5927610934a",", thank you so much!"
+"661/453","line","Hotaru","38","0440f07afa62125e25006342df84a3795d2063732ae48de522deb9f45bdf6503","Let's stay in touch."
+"661/495 663/1264","line","Hotaru","45","d29521225232059a3bd2665213abe18b2d691701778eb01fa2572a75d3545f44","Write again soon!
+Tsukuyomi"
+"661/549 663/1318","line","Player","49","90efcd36098122b5b145b0c163bc95e65782054ba6cb4ab93198e93f097d9781",": Whew. I'm glad Tsukuyomi
+liked it."
+"662/7","line","Player","60","c172479efbc3a17d8078802ec240745e7073b85b134790099c2a443423c501a3",": Huh? This is Moon Drops,
+right? The trolls are back."
+"662/76","line","Player","45","cd54429076e45aa471e0451e265b01fd06cccf88416ff944866439444aed1c59",": Why would anyone do this?"
+"662/338","line","Player","80","8afa909f23e7f42f0e892f0b7b8036644a033b4a9a4636a6f852fbb969f89064",": I'll improve the program I
+sent last time and send it over."
+"662/510","line","Player","20","7825e10d69b9744f553c1a61127a376b456d191516d0b0d8dbb0a4c0e3563252",": There. Done."
+"662/641","line","Player","57","a02cc45b4bad443ca8305cc326303f6941c098663e854ff283c3db12d5752d9f",": I'm not good enough
+to help yet, though."
+"662/776","line","Player","16","72a6c075f5289faca9baebcb9756701d3889546d2305a2abd3ba2a4d0b519663",": It's a shame."
+"663/238","line","Hotaru","82","4d66bce492d742ef2d52121d0ce101c89dc8f0e939cf4adcd246bd756ed3e700","Thank you so much for the new
+program, too!
+You really saved me."
+"663/324","line","Hotaru","104","8994ec54f3a874b802afb91fe556bb807d18073e1eb2ab7bea41ce3157abc6f9","I tried using the one you
+sent before, but I couldn't get
+the page back. I was at a loss."
+"663/432","line","Hotaru","72","edd8d4d521f9ee9c4f2e10c17afa3c4d543de3e5f11e4de671434b9253085a42","It's all right now.
+It may take a while,
+but I can put it all back."
+"663/511","line","Hotaru","54","4afb8f32cce69ec3e0a9a7d57fc39f85c6b6001cf039dda0e550a971aa21fe79",", you're amazing.
+I'm glad we met..."
+"663/569","line","Hotaru","120","1661b800e32b857e140f1f48abc81d8126d9080ff61902a285692893713540a4","I caught myself wishing we could
+meet in person someday... Hee
+hee. How unlike me to say that!"
+"663/693","line","Hotaru","74","e6b365696e8642612609806f87b8c131f629861ecf1219a780aaad05cc3603ae","A-Anyway... Please keep
+visiting Moon Drops.
+And writing to me!"
+"663/773","line","Hotaru","60","f480fd2fa06da784f6b27c268fb80332d31f3bf9241b4dc81c7dffd2cce92d34","I look forward
+to your next email!
+Tsukuyomi"
+"663/1201","line","Hotaru","57","ba24875c541658686ec5c5f3fcd0d25123967a41968365c171c59a8ec13ba81b","Please keep visiting
+Moon Drops. And writing to me!"
+"664/96","line","Hotaru","55","52d7b11a972d69c68f1a956034192a9869119f6793fc2ab7f47f5d675cbd5287","Hi, it's Tsukuyomi.
+Thanks for writing."
+"664/155","line","Hotaru","51","bf00a13735bc52a2d792c955c2bb2a1e426349c148bc70ebdfe5c877e6be5eb4","It hurts to talk about
+the accident... but I'll try."
+"664/210","line","Hotaru","42","4423326b818af9edfe56a0ae8bd694b55487c7725011bf04157ffb490390cf5f","A friend and I went
+skiing together."
+"664/256","line","Hotaru","61","aff8d5ab2a4479f7fd95dc31a82aa0c2a2d84b5a1a18bd84818858e6b170c213","We skied till we could barely
+stand. It was a wonderful trip."
+"664/321","line","Hotaru","55","311126d39e1b72f0ee6fdd5ae03a4b105054e2744b5780bc38c613293e78db9f","But on the way home our bus
+hit another vehicle."
+"664/380","line","Hotaru","36","68964a86978e56a4a029d07cc55e8f0a22c28ea483e9144ab6c9f6036e018206","It went over the edge
+of a cliff..."
+"664/420","line","Hotaru","45","f2312e2c36ed7a0ab4ca9af687798eeca83cf3ee5c6d9971ecdcf4638c5de494","It was awful. People
+screaming, crying..."
+"664/469","line","Hotaru","69","76a9d9c65e1b5ab66d9d15670e2a185cd5aa3fc4a94245e99b4f2bfc1d97f36c","We kept telling each other
+to hang on. Then my friend
+got quieter and quieter."
+"664/542","line","Hotaru","32","5b486ffef3e6f41385497ba7ceaa2eee9ad61b001cc561d5458d1378081e5d33","I screamed for help, but..."
+"664/578","line","Hotaru","10","05a68fe69b0aaf6e9b80332da3e87875d0b7bd118e60b61dafc0fb7bab9f9061","...but..."
+"664/592","line","Hotaru","54","e37960ff88a11e7c2c5bb1687e47f66e4e6310306c75f6a499f3006f6f94b096","...I'm sorry. I'll write again.
+Tsukuyomi"
+"664/672","line","Player","34","47bcc61fea2ec1f420fe49f6e55b75208615a33bc8cd7d9ce3716756fc8e210b",": ...I had no idea."
+"664/715","line","Player","61","4d7a425a65a6f58a06c938f14a4bfb358b0c26cd58cd9fd55ad7c06b3b2940a6",": I made her relive it,
+didn't I? What do I say?"
+"664/785","choice","Menu","34","0b983de94bd577674901beb8fb9b141e2ff65ba01c536a10579f47c4b1db540d","Sorry I asked."
+"664/822","choice","Menu","30","887c5454706ed6d8730b8975f598c8e324fa93d3706440bb524cb110c519681b","Sorry. Hang in there."
+"664/878","line","Player","43","30985292f0c70341cbc86fb0c2fd809778e326ac79f7dd1acea44971ad7a7df9",": ""I'm sorry. I shouldn't
+have asked."""
+"664/937","line","Player","39","1297d47650c15aa33a0ebe934b04c59fa28266d845a44fcdb565b00cc9a4b765",": ""I'm so sorry. Hang
+in there."""
+"664/1010","line","Player","32","5fac991459d3b7068150c2e81fd8fd8bb90dd0a3fece874723cc3f4172c0f1d4",": I hope she feels better..."
+"665/96","line","Hotaru","76","31e3adc7d9c9189ec2c807338c909ece2d4a67fd0ea673a20f959eff3ba52fc5","Hello, it's Tsukuyomi.
+I'm sorry I broke off
+in the middle of my last email."
+"665/176","line","Hotaru","20","4d38b70f31f5d6e85ec37b7db1bb599105e200c0df161b2270fcb3221c543793","I should tell you."
+"665/200","line","Hotaru","67","54498ba8b64180222f8efb828bbe1bfbf5755a4e089b38af8c203a2a31da306b","That ""friend"" I went skiing
+with was someone very dear to me."
+"665/271","line","Hotaru","67","4454f0eded4eb1ea358d62ad1ac8ef096acb4606ab44f563ac5d8362d8cf611c","He was kind.
+Good at every sport he tried.
+Everyone loved him."
+"665/342","line","Hotaru","61","1e6479067cd2335e7dcd40fee367a018ffbd835d07dd6c1eec6a8066557a8bb4","We'd known
+each other all our lives.
+We were each other's first love..."
+"665/407","line","Hotaru","47","a1d2f407a061626a28850558533449de0a7c51f3958cb22113b3793f906c9c49","Even now I can't believe
+he's gone."
+"665/458","line","Hotaru","53","796b7d6eb0c0d82fcafee178fd25d396e20d33a85a4c8f7521fae3063359a577","I'm sorry to write all this.
+"
+"665/514","line","Hotaru","53","d26b1969a429bf64ada3c12053b7e7004c81bb1baed4b589d667fd13e4a0e7a5",", it helps to know
+you're listening."
+"665/571","line","Hotaru","86","74ea1414da5e41a49c1cbc106ba5f6912e2d734740378892a6ce480ef94b71ff","Thank you.
+Please write again if you like.
+I'll be my old self next time."
+"665/718","line","Player","34","1679cd1caf20bb3bf7e1438446b689281778686f3eb5a3ba3864db74fe830b79",": ...She must be hurting."
+"666/152","line","Hotaru","41","b63791fe4c90ed95265053319b056f5a6bb4fa09afd555dde642a8d1617a4d50",", do you have
+a favorite sweet?"
+"666/197","line","Hotaru","102","f75a69502257b94da02efbe028e54f7bd3ea1b0c6a2a36096c0008663ae9815c","Lately it's scones for me. They
+go so well with my favorite tea.
+I keep reaching for just one more"
+"666/305","line","Hotaru","57","be045e1b6cc2963445a254cd0cff1985e36e6f2268938a461fe9eaa0a1857caa","...Maybe I get a little carried
+away when I like something."
+"666/366","line","Hotaru","45","586daa9d4c29dc7d4145a803e2667feee5c3ff2a56108d759e1ee1232db36748","Well, bye! Write when you can."
+"666/434","line","Player","61","7fcc5da20f089e7074c21f4a03f650581471188321f570461b8a793b63246afb",": Scones, huh?
+What should I say?"
+"666/504","choice","Menu","28","5416803af88487c4c5cff62182d3e883db0ffc1554f3fad79a7f4a32368d07c3","I love scones!"
+"666/535","choice","Menu","36","bb6cc16601ae752e009bc00f6730ed69b47c4ee542c8bc6bdded0700f627e078","You'll gain weight..."
+"666/597","line","Player","47","8241fc2ef5d079d439f961118061df37503d73811bd75f660da11d9393a3eaa1",": ""Scones are delicious,
+aren't they?"" There."
+"666/668","line","Player","73","713547f22bc686ab151315b6f4e4303138d36b85fa464dfd93a632dbe86bf370",": ""Careful. Eat too many sweets
+and you'll put on weight."" There."
+"667/159","line","Hotaru","82","1495be0f17727def7ca56aa466b9fcda859402ca38a2940bd8ab64c7039b3d80","The cafe by the station
+just started baking scones.
+One bite and I was in heaven!"
+"667/245","line","Hotaru","45","88136e305a402df4895607ed09b464cceb8705b1b977cef0ad0afbb1167d5e32","Is it silly to get so
+excited about that?"
+"667/294","line","Hotaru","39","3570175b05261a980b1667839a16d4662d368e700c794333ce4b91fc94693262","Do write again. Bye!"
+"667/356","line","Player","30","cd9ac2f8c6a7de4e738c6e7ae974f0e7fe060e3553a72515f7ade174e9719b07",": She sounds happy."
+"668/149","line","Hotaru","67","074bc1d773587aae4fd03c586766ed260241bdacafad59c221fb2f3c04671a90","I've started visiting
+all sorts of sites besides
+the music ones."
+"668/220","line","Hotaru","82","317f0612c0e9e61de7af96f9693a06f43ac04b7881e824a33d67b7ef634bde47","Looking up different teas,
+visiting other people's pet
+pages... I could go on forever."
+"668/309","line","Hotaru","72","7f1c5a0a95370c58b7f438ce1f52d41847d87dbd91891b67aacd1f1cb063687a",", what sites do you visit?
+Write back when you can."
+"668/437","choice","Menu","34","115f90524b4ea42d263d687b8c7f43db4568d9dd4d29cc844cb4b53d52f10be1","I can't tell you..."
+"668/474","choice","Menu","24","3ec0bf54ae6e305b5c351ff299e0cbdd41a611af8e26583d981de3f6192dbefd","Local news"
+"668/501","choice","Menu","26","80e368b0ac6c4fa9b754a8911f2bcb1385e0c9d1515d53e9c7543fb21cb4103c","Shopping sites"
+"668/557","line","Player","69","3759fc73c92cc76017ed990aa41ae239d253594289f0eea708d33a45aeb83621",": ""S-Sorry. I can't really
+tell you that..."" There."
+"668/668","line","Player","71","d713fb8bfd7fed7a9f57a795d4a6bccdb052402992042c1cbc90e15febc126b7",": ""Local news. It's
+surprisingly interesting."" There."
+"668/763","line","Player","67","d9b4279bdb7916f11855546adf4334af96955df249a6a8e62b4348106ff342e6",": ""Shopping sites.
+They're pretty fun."" There."
+"669/162","line","Hotaru","82","c030697b2a8e3f96d4ad83e6d6ff1dc4a621ac4397e3faea576e84625857b501",", you visit those sites too?
+I feel like I know
+you a little better now."
+"669/248","line","Hotaru","63","3420e789ee16c1a04aac1e8d05433df2767c4f5dccb17cbfc49762fe7cffca4b","Lately I've been looking
+at a lot of shopping sites."
+"669/315","line","Hotaru","120","93cef1ec316b3c64fbf1b38dde0048064077ab8e2af9e1e1b8f8c2e22c0254e4","I love window shopping, but
+I'm not good with crowds. So now
+I do my window shopping online."
+"669/439","line","Hotaru","51","56bd0711ad552dc61c48266b78180a2c22734491e875c0bac5c2ce82c0171abc","Just looking at everything
+is fun, isn't it?"
+"669/494 674/416 675/499 677/437","line","Hotaru","37","e4aac9091fcc351c4381cb7282d1b1c64efdd04f2a943a584af792dd449f837b","Bye! I'll wait for your reply."
+"669/587","choice","Menu","40","f7f518fef5a2597402409ef1be7dc1cf15090d09b8e703816707eb6b8af0388f","See it in person first."
+"669/630","choice","Menu","42","b66b94df7165486070d2a9672c85804fbe96a397f0bd0eea4658a48a77516b87","I love finding bargains!"
+"669/675","choice","Menu","40","5672354e5f618b17b4231313fd6f97c133a1fbf049a3b9a9a62a2397756d3a91","Bit of a homebody?"
+"669/745","line","Player","88","b64c1a5039ffca967f6d8a0b42292805588ab317d7da3ebbad6058160b5f0aa6",": ""I'd put up with the crowds
+so I could see what I'm buying
+first."" There."
+"669/857","line","Player","57","d51c5c2c40fee655bf064b9ab512b1252e9d62e20f53aa4c0325dbf82e8fbb98",": ""It's fun when you find
+a bargain!"" There."
+"669/956","line","Player","59","a1ae3174c0fcba469f5c5508e97cd7e0b8742755b78c7932b741d0453b445974",": ""Tsukuyomi, are you a bit
+of a homebody?"" There."
+"670/54","line","Player","36","4476ba839620ba1ef5ba5e86b2dae1dadb315a6fb3fb88e73a42cd8948aa6292",": Oh, mail from Tsukuyomi!"
+"670/97","line","Hotaru","31","49d2af693d8f8c10bca3c284f9f92dd8ddbb377b6401faf19fbbf9674b5d2f89",", hi!
+It's Tsukuyomi."
+"670/132","line","Hotaru","55","3bb4a84febe2b1b69745e0ea6d990a633afbac6789b7e63e05969c10e31868aa","I'm still quite new
+to shopping online."
+"670/194","line","Hotaru","82","cecc800a3c5584dbe3e88fbda6bcd286ce4dce634cbf4e1592a7b8ba73e88e0f",", you seem to know
+a lot about it. Next time
+I'm lost, I'll ask you for tips!"
+"670/280","line","Hotaru","12","1588c1eeb3f994f1ca10a67529c280f2113702a17a71ef95070b8ce281c158c4","You know, "
+"670/295","line","Hotaru","48","59dcd5a859858888f69d03c6a1b4b8d67e12a8ad390d0ed51fb2ac85708b5fca",",
+since we started writing,
+I've noticed something."
+"670/350","line","Hotaru","70","4e23e5f8bfb780409aec5b266bc7364cbe035fc914a5407c3adad079bec05442",", I read your emails
+nodding along, thinking, ""Yes!
+Exactly!"""
+"670/424","line","Hotaru","12","43ecfb6c6b5046dd99f1d1a792e213e891a464ff74c5fbaf53d4b75857045099","Actually, "
+"670/439","line","Hotaru","60","7c0b8451ccfefaff09d39efdcea9c73c75b5b7949a92e2ae0419114cc63a4e2d",",
+I really look forward to seeing
+your name in my inbox."
+"670/503 676/472","line","Hotaru","49","3e93b2dbfb9f071766353f4030e29c93483b14aed867e9d028ca5cfff658e64c","I hope you'll write
+again. Bye!"
+"670/575","line","Player","53","7112bf4cee1d7537fda5c6f32a583d9f259a302e61e867c5f9ee212d2a82dc18",": She looks forward to it...
+That's nice."
+"671/96 672/96 673/96 674/96 675/96 676/96 677/96 678/96","line","Hotaru","10","58f4daa97f82ff3d1e2ddf6f1b750f5c4511fa1e7aea6340c4990ae0eac3974e","Hello"
+"671/140","line","Hotaru","49","2f81f9084aecf89dabf1cf439e0ed3c91c7c37e217a31ec47e572105e2a41986","I've got something
+on my mind lately."
+"671/193","line","Hotaru","67","36f782eae8b493c1d406c6c3cb33086499b589e3e9ff25ab7f98d3e41e3fc03c","I have a dog. He hasn't been
+himself these past few days."
+"671/264","line","Hotaru","80","92a14a1cb3f5626d09dedbb4f07585fe25c551e3a6e4ccdacfddc14c32900ea0","He's hardly eating and...
+well, he just seems so sad."
+"671/348","line","Hotaru","35","17af22fa834999d857fca82487850c9f9a7cf84fdb5245f3a4eb09850b23636b","Did something happen?
+I'm worried."
+"671/428","line","Player","47","4e039f5cb26e36968220cbceb94c5e01e6f2ae748a206422066ef4a107f3fe0b",": Her dog's sick...
+What do I say?"
+"671/484","choice","Menu","24","fe1640c9220c384c8a35c21b7901aa157bae9cd300e26cd52a1d51cfcb12260d","Seen a vet?"
+"671/511","choice","Menu","28","e81afdad3fd2ef396d2f1c12b3a0926d9c0ccb28960fa97c3c07a8bb38512dd4","Is he okay?"
+"671/565","line","Player","63","fb977efa2ed2ac5ea6b33fca2b78d12000785f2093be4b2485313452d33b9f9f",": ""I'd take him to the vet
+as soon as you can."" There."
+"671/652","line","Player","69","6076e1542725782ed80ddb41b652fe05e320ac67b2db2c59e642459c2430cd75",": ""Dogs can be surprisingly
+sensitive. Is he okay?"" There."
+"672/143","line","Hotaru","62","48b4e06004f65ce03c0c1eefd091cea88a1a0a9ebfbd8f55914775d66970dcee",", I'm sorry
+to have made you worry."
+"672/209","line","Hotaru","78","e84e4e067dd1dc6f1df5ff1fb942cf17e7bd058103faa8c912a205af284cd8b4","You can stop worrying now.
+Just like that, my dog's
+his old self again!"
+"672/291","line","Hotaru","106","351d579e8bdf02fa768da44ef8babe2397c0206eefc1d935f20ff6c513294895","No, better! His eyes
+sparkle, his coat shines...
+You'd hardly recognize him."
+"672/401","line","Hotaru","43","8d3c8b3a953bfe80c84b460c70a34ad1384d277811115147d9d9a22654a35d04","I think he's in love"
+"672/450","line","Hotaru","92","45120f6eb35c5b2ae9124fa36df8834e80426d4e5929d1986eff057955c2ae68","Hee hee. Only yesterday
+he was a puppy. And now he's
+old enough to fall in love!"
+"672/587","line","Player","51","c19325d6da7c1c99eca9b796c17a8c78b8669b213ea3e20e03330744f6051830",": So that's it. What do I say?"
+"672/647","choice","Menu","32","0b960cac4c9f807569c4e79965b3e116532f6b1220cd18e2e559302343c415c7","Dogs get lovesick?"
+"672/682","choice","Menu","28","b7005c58390d01f6336636aa89a734e7759b5aaa4da573559e8650c3ae37542d","Glad he's well!"
+"672/713","choice","Menu","30","b010b00a8aa57c35ee746c9f4a37314ac69a10b86b2412b3c4b4f628975ae4e0","Are you in love?"
+"672/773","line","Player","67","8dd297b2e9eef51abb839ab9f6092d6fb6d5301f4eab13fd0ab82bffabe2c810",": ""I never knew dogs could
+get lovesick too!"" There."
+"672/864","line","Player","63","8bd0b8ec52e1b438eb561ef5a0a2d88356cb51ab61aa2d29e25820bf2b7e8959",": ""What a relief. I'm glad
+he wasn't ill."" There."
+"672/951","line","Player","67","5689073102868367365014027970379bf709499c15983ff85a92d1a861642702",": ""And what about you, Tsukuyomi?
+Are you in love?"" There."
+"673/140","line","Hotaru","60","69cfe42fdc74c0693bfd3f1677b2584c246eb0903c01f5899ec1af26bfb715c7","Guess what! My dog
+has a sweet little girlfriend"
+"673/206","line","Hotaru","86","fda5ed0c7f31d5d7be823e1cb8f3c136ff3092861a9fd5386adb2cffec7cec86","She lives in a house
+we pass on our walks.
+They look so good together."
+"673/296","line","Hotaru","112","63fd6583607acfa5d06083f45575248ae4ec2b59bac9c0e92d608b250b29c2c8","They look so happy together
+I can't help smiling too. Love
+really is wonderful, isn't it?"
+"673/412","line","Hotaru","32","3a999023e4f0d70e4c91a892bfb4c1130a22bb28ed4ca1e473d7c1966c108034","Do write again soon!"
+"673/467","line","Player","32","fc61d7eea4614c0697faaa2e10e68a27632b212ce9204c9a1afd6047fb76e4bc",": Tsukuyomi sounds happy."
+"674/140","line","Hotaru","92","d037547e7c6830556a9d1e124bc09be1620aada0d81c5a58471fa345297a7aab","There's a cafe I've fallen in
+love with. The tea is lovely and
+the cakes are out of this world"
+"674/238","line","Hotaru","63","a3be62da588eb11b17cc4dbbe13298a8ad4c12d37c79dacfa3f6858ea884bd2b","I love my town. It has so
+many lovely little places."
+"674/308","line","Hotaru","51","2eba1b188047fa39e5708ceb463c0a312497f14a18a9301c186365f433d8a208",", try exploring
+your neighborhood sometime."
+"674/363","line","Hotaru","49","7f210d5543d0bbbc1f21bf3d0e6412e51045cd10c60ad7727eef98c074acb32b","You might find a gem
+where you'd least expect it!"
+"674/509","choice","Menu","32","cae6522794617eee6c39bd894a6d07f7cd424dad29a694b58984571182803f4b","I'll explore!"
+"674/544","choice","Menu","38","3e6dc266ff7fc1733b3b989ff822a9d7f5e968df273d45f4dd4e78aab6e69432","Where do you live?"
+"674/585","choice","Menu","30","ac7200cd68ef695983198364a8f7861dd1e835da374a03107e8b4c4587a45d13","Sounds lovely."
+"674/645","line","Player","47","f2277f6287088a833e206957c3c079533b1c8a13d01cccef0df325ab92998b06",": ""Good idea. I'll go
+exploring sometime."" There."
+"674/716","line","Player","57","30bea3f470aff9abbd4fcc50c21150a74f9461fc11876befb4b17da8b5bbcf14",": ""Where do you live,
+Tsukuyomi?"" There."
+"674/815","line","Player","59","9335e4dee2bf34e75a131867527dc8cebdadcf74710310d954c0992d87fb9fba",": ""It sounds like you live
+in a lovely town."" There."
+"675/140","line","Hotaru","84","e081744578148e934ec2c5db3fc2ef24997c32f97245152845ed14f7b890644b","About my last email...
+Isn't it nice to have a favorite
+spot? Somewhere to unwind."
+"675/228","line","Hotaru","112","82bed4fc3099b036a061a98696e2be9aec33ecfd1c42fab56d799517e4c4c552","When I sit at my usual
+table and gaze out the window,
+melodies just come to me."
+"675/344","line","Hotaru","84","f192b5258eaee5b9e7ce91390d43f2a3022ac1788a7bd1dc13fccb6e7354138b","I'd love to find more places
+where I feel so at ease...
+Is that greedy of me?"
+"675/432","line","Hotaru","17","69b3d5474f1cebf655b4c2ba3b216a075515a69e225300537e5538dd438235c4","What about you, "
+"675/452","line","Hotaru","43","fc759f6472d14b3181e8e1971bb406163be226c11623e53f1e2d2f8e0900f9bc","?
+Tell me about your favorite spot."
+"675/592","choice","Menu","22","612e48a5e051742d8a26c1a5a043688c9fe0a87cc59e4f6201436398cd7f6308","Planetarium"
+"675/617","choice","Menu","18","8e727c0dbda9a20ef8321cc91616a4edf6b57e48596be0a75589b5d1999850c8","Riverside Park"
+"675/638","choice","Menu","22","f5450bcc3b26a2a3d63128f6a01c06c74b78b408250dc197198b73895db1a1c5","Arcade"
+"675/690","line","Player","69","773d42ba17b6f588655d45e27c424c69b49d3511dc3f719dc02ea0f4d104e7ff",": ""Hmm. I really like
+the planetarium."" There."
+"675/801","line","Player","65","c6e754b360aa56990226eef7cb24adede74b3d43f9dfdccf54dce4477d32671a",": ""Let's see...
+Riverside Park, I think."" There."
+"675/890","line","Player","69","485e60e1e83e2185f2b13972cbecad315667c06128374922a7d6bb1714de69ae",": ""Well... I'd say
+the arcade."" There."
+"676/140","line","Hotaru","10","e9c2c1ea4f3e2b8a52312cf6a24528628c671596375c5189322d5eff550c30ff","Thanks, "
+"676/153","line","Hotaru","58","fdf41589f591081d5e69b52564d99b1731c54b8e60e4837f049c157c4d00dc4f",". I'm glad you told me
+about your favorite spot."
+"676/215","line","Hotaru","80","832297aba1630a0a954dbd8dd626bb7436734d29a3d9e17703a44362319d34d2","What a coincidence.
+There's a place just
+like that near my house."
+"676/299","line","Hotaru","114","dcbe25e3710aae42fea3dc2a7356ade3d79915e19e8089606913fa50119742e6","Well, they're all over the place,
+but it was a surprise.
+It's one of my favorites too."
+"676/417","line","Hotaru","51","cedc5844efaa48e5142042599379b39ce48ae74a4ff68276f2a0366a21b7d709","Places like that are
+worth holding on to."
+"676/651","line","Player","55","2e4c13e2cb4312cf6af78f2aa479507a459f86a17b09c642003be705b10cc6be",": ""A coincidence""...
+She hasn't realized it's me."
+"676/722","line","Player","68","d73f8e0bbdd6df8c80cd67dcaf3c92a45ad24f209661a5574e0c1708831340aa",": What if Tsukuyomi lives
+nearby...? Nah, no way."
+"677/140","line","Hotaru","55","3e245a5c06c33fefdd69449c4b4736851a9f997e032d48a7f468a72c037b59b8","It makes me so happy that
+you keep visiting Moon Drops."
+"677/199","line","Hotaru","57","a8ea1dd247d3120f1d86b0fccec0116468f1a80c0efd3cccb9a58b8d1ac5262a","Did you get a chance
+to hear my new piece?"
+"677/260","line","Hotaru","76","23aeb268d9db49560eb9c1a1483cd6171997ca6aab8cd61e47ac75165b6d6a26","Of the pieces I've written
+lately, I like this one best.
+If I do say so myself"
+"677/342","line","Hotaru","51","a20f46d97d526435507e41df28e9aa4b1ef4485f5bbc41a63ed48236cc1147f3","Tell me what
+you thought, "
+"677/396","line","Hotaru","37","50b8770577a9f906616c6f9c7184812f0a206705dcdb6f884b5c583e75f10c05",". I'd love your honest opinion."
+"677/530","choice","Menu","26","222ec56c740c09bf0ff53438a7abbe9fd3884499a40cd02d60137364507f65bb","It moved me."
+"677/559","choice","Menu","28","64adb9fc702f370f3b41aac288077f7766d84ccb08e4f69688413d9d03bc01f3","So-so."
+"677/590","choice","Menu","28","f35908050aa4be6dc94bbd328eac0ce1e69ea3e897d2269771a9f5254579f9bf","Like a nightmare..."
+"677/648","line","Player","63","9afb718add8995510671d6f80f8ac57f1b7d6d8cef070ae7668c1367bbfb7266",": ""It really struck a chord
+with me. I loved it."" There."
+"677/753","line","Player","69","31bac7cb2db00e7db9a0e7e859d4673ac7f7785475d928b211f3c60f5422f12b",": ""It's nothing special.
+I really liked it."" There."
+"677/846","line","Player","65","389987c1ea988c025cf7f42572c54c55b8bd28a29a16616b57a219f6a676032e",": ""It's like a nightmare...
+I loved it."" There."
+"678/111","line","Hotaru","46","7a9acc52aa178e71d3f0fdbd662b743cc74f3962328e5f2f27869b551244e6f3","
+Thank you for listening and
+telling me what you thought!"
+"678/161","line","Hotaru","108","ed91a2c928520ec57d5c823707891976ed19663dab17c05baa68038d3d1775d8","No one's ever said my music
+moved them before. All that work
+was worth it. Thank you."
+"678/273","line","Hotaru","84","7ee76014e306728a4f3d13c1a42f0ed70be5b237b548a07a22f9058c9e61b2c5","I'm sorry to spring this on you,
+but life has suddenly
+gotten very busy."
+"678/361","line","Hotaru","53","e173ed1711e8c09762595fdcd37a58d8d52a731201a07cfbb0ff898b63b9d1d0","I can barely find time
+to update Moon Drops."
+"678/418","line","Hotaru","19","31a10b70e1d1dd59f88f9994504ed71ef1825282397f223b456bff53c1e525d0","That means, "
+"678/440","line","Hotaru","59","c1918a63b913fa48618de81360e278d20c52c7a67a852c92e14d05456abd750e",",
+I may not be able to answer
+your emails, either."
+"678/503","line","Hotaru","92","d1e7b4acd769390d91ea35c36086ec38a243762cdc2e64685425f8a12d4f6c60","I'm so sorry. But please
+don't think that means we'll
+never write to each other again."
+"678/599","line","Hotaru","67","bc819bbb12477f8a53cd80bf0246cca3884b5989012bc42a4cb5066f8c4a4fe1","A little longer... By spring,
+I think, I'll have time again."
+"678/670","line","Hotaru","76","4390e7bcc0dcecdcf1b0e869d656de61f14c4f4134bff37ede67d9128a208447","I know it's selfish of me
+to ask, but please let me take
+a little break until then."
+"678/791","line","Player","86","02ef1be89c5c213f737f7f91d430b5aa89c1d9520d9071f5eccf154cf34b1234",": I'll miss her a little. But
+this isn't goodbye. I can wait..."
+"679/207","line","Player","44","979281f04fc87825081939252b87bc8ecb0efaa55c2107f7303ebab5146c52b8",": Hmm? A piano. Who's playing?"
+"679/260 682/328","choice","Menu","14","ef8770db0d3f3e18d5627d5b6263d1a62603d24143d339a6fc7cfa85707fc614","Who cares?"
+"679/277 682/345","choice","Menu","20","b9cc26a512bae3ecbadee25de56d50301c73b510e5f1a8e312579bd110ae2350","Go and see"
+"679/323","line","Player","16","8d9ca72c50fd7f7e8ea80f371b352d1035a1634565803ab50aa29399230cc21a",": Never mind."
+"679/419 682/480","line","Player","26","9e5a352299530796a483a8e6ca6b2c2b51214fa74c1cb1c393905fa3f06e056f",": I'll go and see."
+"679/937","line","Player","14","98bac98307890031082e83bf91fe814fe6b4460b98a2c027b2aba7bdbba1f630",": (There!)"
+"679/1416","line","Player","30","986ee56c7e1a20bda257d39d6a4a949912574d599ae54d772d7d6717322249f0",": (What a sad tune...)"
+"679/1601 680/264 682/1731","line","Hotaru","6","1a8e369e83aad9740790d4f7808856d5e3967efeeec267023e41e843c8936e62","...!"
+"679/2230 679/3401 682/2282","line","Player","22","d23356ce854176f0576d893389366fdeb635acd8ceb84080332a1875573b8524",": Oh, h-hello."
+"679/2320 679/3523 682/2372","line","Hotaru","12","3065a9d709c596a4f09ffcba47457c67da2c4d2429b99decac669124274a5984","Need me?"
+"679/2495 682/2568","line","Hotaru","51","c3ff1dcb2f032d339cab74b3c732834c9f59b49adedd46046992322e05dbc29f","You startled me.
+You could've said you were there."
+"679/2555","line","Player","24","3e00245880b3ffd771f7ad779c2c8752e72bb03e67b74d1b64cc058d9cbc0367",": Sorry I startled you."
+"679/2595","line","Player","50","83f42ecda580e96413ab00cc8bf11f5b49027368663399cdc86b26c46aa86ccb",", you play
+piano too? You're really good!"
+"679/2811 682/3904","line","Hotaru","43","62c0ab5cd9d4c3ff060e2c59f5b3cbae8c129ba1f2754fee198861acf87dbd35","It's nothing special.
+Well, bye."
+"679/2939 682/4060","line","Hotaru","25","49ba65167d72aab431db47e7d7b1803b6eadbbceb18d324a1034273b34532e6e","Really? Still... thanks."
+"679/3088 682/4150","line","Hotaru","41","d7f3868ad6b727b1cce04e043ddcb6c9d493fbaa4826eae1580f9d9d3778028a","I'm really not that good.
+But thank you."
+"679/3197","line","Player","36","6778b929b37eb78e7157487941dea77f12375e5af03a8fc6aed0a977b3e30eb0",": (Was I interrupting...?)"
+"679/3544","line","Player","41","0abb414335bc44c4a9aaf4108ade4d28727ca354160e6b51c370f822e6307e4d",": I heard the piano,
+so I came to see."
+"679/3612","line","Hotaru","41","7fe8ee268a0356652783b406bea1f38f7dce3ebc050c1585017cb6faae00a611","I see. Well, now you have."
+"679/3662","full","Player","56","3d650aaa25fe1ecb159aeaa80ffdc5e43db5492d0e4d21e4b8232c160fbd0071",": Y-Yeah. Um,
+I'm {family} {given}.
+And you?"
+"679/3745 690/384","line","Hotaru","16","5f8c33600737c51c779d014592e62868b4d86c88a9942d92553d2cb573570e88","...Hotaru Izumi."
+"679/3795","line","Player","25","2b1274c79731d3e6884e5be022b6371f6cda577313efaf3108f324fa706ed6b2",", huh?
+See you."
+"679/3897 683/2011 684/2036 685/1315 690/528 691/455 13311/2573","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
+"679/3904","line","Player","58","211c597275e49c78095a7c7e77e7074019806917cbb4803768d08e0a409542cf","... Did
+I make her mad by interrupting?)"
+"680/279","line","Player","20","63afa00e7da85a762fc334141fc911b2324a83afbdd594d186fd743bb4518477",": What's
+wrong, "
+"680/304","line","Player","25","a346c7023802bdc81ca04d2a9057c76b6fb8a2a8dfcdd765f3e245bc291be329","?
+Did I scare you?"
+"680/431","line","Hotaru","55","1f8ae6ee63302a749eb1124322fe211ff437792bf3883877af7af8b7e90450b7","No, I'm fine. I was just...
+lost in thought."
+"680/544","line","Hotaru","22","c3ebaacfa10c3e25d73173cb9566427d0b65bbea1a63739832d452e9ff3ce168","Well, see you."
+"680/622","line","Player","44","c0b097668e6b7241588a5a1788b5734031def216aa60d338b34394b409e173bb","
+She's gone. What's the rush?"
+"680/771","line","Serika","47","d9fddb7575fe0072f14939ceaa61083164a2f5ca1462d8451ebb2b3edff11aa7","She's been carrying a lot
+of pain around..."
+"680/978","line","Serika","57","179a0d04fcf91b61c87d7f73d4abc919a0cef2600a9d6f5419eac7dd52cb19dc","She's still caught
+in the past. I can tell."
+"680/1108","line","Serika","49","fb46aef77d89f844fd645b1d5524a8b70b82388ab783f12cb0b1ce4bd00f4a5d","You'll see what I mean
+someday. I'm sure of it."
+"680/1186","line","Player","47","08efe430cf742eac3658a02670b39c5b91bc4ca013c3f263900d1ed9d8b8d6b5",": (Caught in the past?
+What's that mean?)"
+"681/209","addressed","Hotaru","14","b004728a32c20104140f944b52e03040158bea125e0f2e5a9d9242c1679592b2","Have a minute?"
+"681/239","line","Player","14","24ec219425fe9ede7f0acf657d62bcb029b3730b02b23d004768c5d1538a8ad7",", what's up?"
+"681/280","line","Hotaru","82","a653af76fb21b5ef3b36fe455f195152bd0ab2e5515ddcf725b20dc4653b8e0a","Could you help? We need
+to make a sign and we're short
+a few people."
+"681/371","choice","Menu","16","3ca7c7b0325387bb53a65ca6be4c0b7ad15a967d8070ad66992ed76d9554c461","Sure!"
+"681/390","choice","Menu","24","366832475350645e2ab1a91de371d0ad2e4368121d45e3e8b719f8e72d601132","Sorry, busy."
+"681/499","line","Hotaru","16","936162a9a1d20f91bc861fbbcc830ace89b6bddba73bdab898d84b750c0be18f","Thank you..."
+"681/664","line","Hotaru","22","d22f07fc55074e8ab56bef5c4f189dc0adda28c75fab3a029234826eec32e803","I'm counting on you."
+"681/715","line","Player","24","55f9077417a38c3f31d7b00446f440d54f71700c8e899c64540ceed196656218",": (How can I help?)"
+"681/748","choice","Menu","36","8d04142216a2d4a8b0ffcc3c6bad872f4eef5bef03713c6dc4e7686d6b8527fe","Nail down the panels"
+"681/787","choice","Menu","28","7ed8002311143125ad92a1888b4d6cca737d14e05f9ab21752294d8f13586394","Carry the panels"
+"681/841","line","Player","30","e320675fccd6a5cd404d4d1cc621e635b64e13bb9c5874156c7452693ae4e48b",": (OK, grab a hammer...)"
+"681/879","line","Guest","16","d2fd6f17214f671b2c13131469c01505420e61ed5fead571c10afce345ae6d01","Tap tap tap..."
+"681/927 681/1224","line","Guest","6","de61583dfdac6f126974bbb7959f6be8f6144b145f9675e1fb6b321932a005ee","Thud!"
+"681/947","line","Player","10","635f0c7ddf29bd6271c0a23a08c3d3aac42e46da50edd2bbcda38e0a83b11dca",": Ow!"
+"681/1055","line","Hotaru","35","827c7a87d40730bd554703ae6c42262d95ed300519f99936489906fbe41c2d77","Oh! Did you hurt your finger?"
+"681/1121","line","Player","45","80c476b9794e76d46bc991752e856948de4f9f82d35e02ca69f28e7b3889ee58",": (So I take the panels
+over there...)"
+"681/1177","line","Guest","16","c40c2b5a6d1bfa4366e370babc1a5503dc288f387bf585cb564e3c215a89418b","Clunk..."
+"681/1244","line","Player","14","b452df85c50b62bd9b844861e947c7ed27e98e5bb8a4333ecf87b5fde6d1e170",": Owww!"
+"681/1356","line","Hotaru","35","7f50f2091c9954b50e66f7390fece66cce9cb6a1dee834fd0874be04cc7cf33d","Oh! Did you hurt your foot?"
+"681/1608","line","Hotaru","45","480a64e7829002eb4877c8c2eed3a333514c226df4aa137f5f0757a50aee183f","There, all done.
+That must've hurt."
+"681/1680","line","Hotaru","62","630ae5968c86c5d514b8eb4c7b7ba4f1973f6203ef8a6939de8d02dc220ceef0","This is just first aid.
+Go see the nurse later, all right?"
+"681/1835","line","Hotaru","43","f61c72f66e7dc88adffd70bf84fc0e0dcf09dbe987e05188fa087ba2f093af30","You helped me too. Thank you."
+"681/2047","line","Hotaru","39","cc083aaf1d049b4716ddeccc0de6f96300cb04b2fd316b2cca36bebe5f5b4b82","I'm sorry you got hurt, though."
+"681/2100","line","Player","34","df3e417ba3a5fb7fa927c73e1efde30c72b306ea0045367c6c2b65b98c373176",": Oh, this? It's nothing."
+"681/2354","line","Hotaru","28","bee13f5367b605cae2fd6fa2ac57d7bc81b6cf72f0c72f73c180132d59984994","I hope the festival goes well."
+"681/2391","line","Player","12","27ec724bd4632e2e9928bb0664173d9e17ac8e4b1d19ce46cca50c9ef6da2974",": Me too."
+"681/2522","line","Hotaru","35","d88819b509ef79a014dc6c6e3e1429695594d0e7923b7ffe1dfc3e06918e3deb","Um... I'm looking forward
+to the festival."
+"681/2779","line","Hotaru","18","5e54c342fa94ebafe18caef7d9b122cfa4166514cd59d4908815e1c2a01f0a35","Oh. All right."
+"681/2826","line","Player","53","adcc50603fbd8980e20b2121b3664c578cb5b2b8a4e37e7366730cf5ffc307b4",": Oh... She's gone.
+(Was that mean?)"
+"682/231","line","Player","88","923aeb07b76530973663f6557a23e0759e531a085d308f607966d367c6bbaa94",": Hmm? A piano... (I know
+this tune. Where have I heard
+it before?)"
+"682/391","line","Player","28","1f1b38cfebd2e47079d2313c2339b4bec29bc149e74c173d1cd7a3651082acd8",": Never mind. I'll pass."
+"682/1008","line","Player","6","519c676d701b856a03882eb0f970df2fbc9287eb147c5167b9483de79ef1bb4c",": (Oh, "
+"682/1019","line","Player","4","384fe4d49525d1c1e19fed66f8f0471cbfd69869627acef0f0de9172080bd5dc",".)"
+"682/1488","line","Player","68","5f703e943cc01018a20d1d47ff98abab143a977fb721b0c6106089fb5178d57b",": (Wait... Isn't that the music
+from Tsukuyomi's page?)"
+"682/1565","line","Player","17","5a9c7d9f0167511ed0fb8bb33359097684a0b51cb9a2f70b59a661387fbb8f7e",": (Then... "
+"682/1587","line","Player","29","fae5fbb46f41821a23db8d168097bf54f95e0be3672083f5f48e181cbfb38ce3","
+is Tsukuyomi..."
+"682/1618","line","Player","2","4f4b3db09de98c3abc5b671e116f867a6020f9d18adc8bcaa20aaa6e0d0d880a",")"
+"682/2393","line","Player","12","e9e58260caf00ccb56c6ab8a13712b3caa4e89eb9d126c8670a16f3f110cf276",": Uh..."
+"682/2628 682/2898","line","Player","20","67335e3bbc9bce15fd6480e19813aec063145d05d4c3e4de4bc3597ca4852ac8",": Sorry I scared you."
+"682/2811","line","Hotaru","78","2b7ce9459f277360fb8ee3ff25f7658c14d63a34792f64bafec9051b2aa17f37","You did give me a start!
+I didn't know you were here.
+How long have you been watching?"
+"682/2927","line","Player","49","5e1bb36e6c7d9b4316d7d4d4525a96f076d54178193dfeb8cafcbb6e04b493c1",": (Should I tell her
+the truth?)"
+"682/2985","choice","Menu","18","fca290250f44273f09322058818751f94814229c84dfa6fc2ddc097ed6414157","Tell her"
+"682/3006","choice","Menu","26","fbe75bd3ab5ca782388304c13cbdba6984fe224447401912e8c32464dd1226d2","Keep quiet"
+"682/3215","line","Hotaru","12","0fe83ba666f023aff1def50771be94643a2f10df97558b5b4a62b3f1036d70e8","What is it?"
+"682/3236 682/3569","line","Player","84","cade199acf0926c0674388a63dcfd8c8f05016ab0cfa6126f804fb09c62d2bce",": N-No, nothing. (I can't
+just spring it on her, can I?)"
+"682/3382","line","Hotaru","24","a90cd1907dc48e258ab4e77fce34bc5507ba7acf2e1383275983e84ae5d0777c","Well... I'll be going."
+"682/3519","line","Hotaru","41","dfbd090e6d393b9034bcb186a018da03b10f94d15772951cd8be3f030c57c9e7","What's wrong? You look
+miles away."
+"682/3704","line","Player","10","6e0787baa20792b55a97723b3ce54018fcc8b88173fa83969060642bb81e8031",": Um, "
+"682/3719","line","Player","19","82558e4297cc477b7036077aac800a280ea90dce5d708352576c2c0b4fd59f1a",",
+you play well."
+"682/4281","line","Hotaru","62","2a88fe05741ec5e6f78388466360e6538651ece440883e7b47917b7fc8674bef","Oh, no! I forgot.
+My teacher wanted to see me."
+"682/4402","line","Hotaru","14","077204e8aa81a77d762fde0735693cd3bcd953465876f1a866d87a76ca68f2f5","Sorry, "
+"682/4517","line","Hotaru","8","c1deb152183224569135484f6fd048b7a27a3863552470a969f0c4f8384fb33c","see you!"
+"682/4584","line","Player","35","bbda073361165b2f1e12601c487fd194ad15c3cdaa11fdefd1599115de444f8f",": She's gone... Oh, well."
+"683/149","addressed","Hotaru","14","f4d5c4b5b7c31134b70a5a8475e0949eae2be6508b5d8818a46d2da84e03ec58","Got a minute?"
+"683/331","line","Hotaru","62","83376dfd435c32eb9cbf28a5441c721ec9edc3892349956ec301f5b94b530d13","Um... Starting tomorrow, I'll
+be out of school for a while."
+"683/402","line","Player","6","e048b3f22fb08187e3c7fa79a153739ae1463feff1f40b217c4445a6859b658d",": What"
+"683/410","line","Player","9","05f54db29451d3bfeb47f237f843d0e3e88489db504e11cd340dd855554839e1","
+Why?"
+"683/477","line","Hotaru","45","0936d163e5e1afb8484b6ef5023b430b67e26432dc15af0dcbb7310378aa6fbd","I'm going into the hospital
+for surgery."
+"683/531","line","Player","43","bfc56a1d3aca942d638a378209b01b3ec770f4ff83cb782ee740bbb310215570",": But... You look fine to me."
+"683/686","line","Hotaru","57","a07a24b199e5fee03261e94fcaecb485fba35b0aad1761a00514fb09a0753de7","My doctor says I could
+collapse at any moment."
+"683/801","line","Hotaru","43","6a69b8b298a8b34aa74a85d4903ddb4f74c8ed2aefb33cc82ea4d68f02e8e5c3","I never quite healed
+after the accident."
+"683/853","line","Player","20","3872db844c4cfe168fb082deab4bccd5c918347e7b36858c4dbbe7cd3c5a50a2",": I see..."
+"683/1012","line","Hotaru","45","19acdfc8c4a9867cfd8560d9f76dd933bd0ead9eab3a0365459e96ef7352294d","So I'm going through
+with the operation."
+"683/1244","line","Hotaru","61","f7328e64229f79802fb5ec3ab9471f52053e761f31a4e418bc383fcedad88a34","I want to go on living.
+And... I want to be happy."
+"683/1380","choice","Menu","32","03b4f2174d6adaddac67654cb1b718bb469187c196968486876259faff81c205","I'll pray for you."
+"683/1415","choice","Menu","28","8e236e8e46a0df282931f334ec64b0ef671d7cd74d82681afe8513cc458db703","Get well soon!"
+"683/1576","line","Hotaru","12","1729bbec094a14b69bb9d005d0abd68549cf1e583a6d68f93c5b87015e8fc0ee","Thank you."
+"683/1733","line","Hotaru","17","81410c6676f9fee1bd47bea5d77098973275de9b1d047a7889ebdbfe504a8224","Thank you, "
+"683/1832","line","Hotaru","4","bc6585aacbe63fb9d004cf4752c85b5d59b30291a39112e2f8dae8be992c3bbe","."
+"683/1852","line","Hotaru","12","55c2428a8ed02c20facfd37af83f3e0b8ffe89004a097d1ece8f2d5544c261e6"," Wait for me."
+"683/2018","line","Player","4","2c6f9224cf8a4e8be15217c4d2077aae3fe29f8e011785d1bca1863b1decd36d","...)"
+"684/47","line","Player","19","08db663d1190add3246e9a7aaa17614f35edb0cd8f26607cbeb3ff5183f9b93f",": (I haven't
+seen "
+"684/71","line","Player","39","ac68685a9ac65458b3c25487db4ddadcb6d412cd8ed5a29e3f7adf4fa78c5731"," lately.
+I wonder why.)"
+"684/250","line","Masaki","34","c08955655af1461dba078ee0f4bce787e576589d9b00e9016e5f200aa1b608c0","Hello. Have you heard
+about Hotaru?"
+"684/293","line","Player","14","c8014186c4f8e992d54efa0bad8f39d229d92640add394670cd89f85009e4e38",": Heard what?"
+"684/365","line","Masaki","61","b09b13e3f8141e967197f77a06a6d1fbacc071ab765ab604baa7470431eb119d","Heh. I can tell you haven't.
+Very well. I shall enlighten you."
+"684/435","line","Player","39","ad696d421adcf6ff64b5b2d851b70e7350a2c9a482f076393f2257cdaa2e12ee",": Quit dragging it out.
+Tell me!"
+"684/565","line","Masaki","36","ccb4a870a6f71ee0bdaaa0f7a3f395c685d9f16f2b65e3b4c13942ce00c8ec52","It seems Hotaru
+is in the hospital."
+"684/610","line","Player","10","86101d9c4e3699d963ae54afcd901ef67d153e192e5b545f4e864b38908384be",": Really"
+"684/649","line","Masaki","65","acd631198dd45f5791ab5e11ec4c207d47d36937b96acdb7d2088cb05f35ab11","Heh. Carefree as ever.
+Hardly the sort of thing
+one jokes about."
+"684/728 684/1698","line","Player","28","1ee3d252e1e73380c3d9e20812c863b1fb299784e61832fc8a746816f0d7afb5",": How is she?"
+"684/815","line","Masaki","56","fde2c28252149b870fee274778fed32fd35c87097b8ab1a0448dedae6e5cadd4","I couldn't say. I went to visit,
+but I couldn't see her."
+"684/898","line","Masaki","34","cb1fe9f5ecfdd77caf7daed5793b39df14a4d1ee1f2e4b8188fa87d14eddc17f","There was a ""No Visitors"" sign."
+"684/946","line","Player","18","c011cd84f43d5f27e82d712027ae75995c37f37a8e4c65ff08dc9ac6775824b6",": Oh, no...!"
+"684/1054","line","Masaki","51","31a7a391593ef52146be8b91d676f65a549d29766193000c833187b93e2a48aa","Well, now you know.
+You may thank me later."
+"684/1230","line","Takuo","24","157c0a351d4d10086d7a898acfdb256036d9d78ff496b07caee5fd5065d46a7f","Hey, heard the news?"
+"684/1263","line","Player","18","f83a3c193aecbada91e05407924529ce1cdbf2538f8afcd554342526a57e799d",": What news?"
+"684/1339","line","Takuo","34","be4bfb529a6848a62251518c28c099894ea8742e349acafdda82f4c964cbdd58","Hotaru's in the hospital."
+"684/1382","line","Player","4","e54b9a04f3f5597722f90d69f42234deb06df723c24538eb9ef083d8ba15774a",": Huh"
+"684/1388","line","Player","11","dba50b28c0db9df3ceab76b774e4bd1f42713edf6ef9c5ee8ba6aac98ca9b0d3","
+She is?"
+"684/1457","line","Takuo","37","75bed64ef21018c19312220ac3a35d72216e6f1dcd74f6e4fbbd7245778d81d1","You didn't know? Man,
+that's cold."
+"684/1503","line","Player","18","ede256d81003ae3757da8c4ae0a98d0aebfb7405d6f4488e26e8e1d5fbbbcdfb",": Is it true"
+"684/1625","line","Takuo","64","d9ba06495f28e10bb64eb7377e24ba7b1cc18274c8707e174957361fa3c5e587","You think I'd make
+a sick joke like that?
+I'm worried too, you know."
+"684/1784","line","Takuo","70","440303e9a89092aff5c88697963e9076a9fec586bb04a4e5e609ca72f9c20279","Well... I went to see her,
+but they're not letting
+anyone in."
+"684/1863","line","Player","16","27794d6dde0847787387908a2a16cb5206108c0a32c68f3ebc5c14b238643752",": Oh no...!"
+"684/1981","line","Takuo","26","e0a270793f685265a51fa7b68e3482190e9299b36132f28593549239fa4fc295","Figured I'd tell you."
+"684/2043 685/1322","line","Player","31","999ab2946db8e851fda53f10bd75850c1b943582d489d68c194ff826a4287395","'s
+in the hospital... Is she OK?)"
+"685/178","line","Masaki","24","2061f75eb98a501efc293286690f3744f62f081eae613e261fcbf7233e56a761","Ah, there you are."
+"685/211","line","Player","31","519f554c9f80089b2fb28b3d16a48ebf76acc63feb994621b3cb49c4a5c292a3",": What's up? Need something?"
+"685/320","line","Masaki","71","20b0d91c5e16cf9646743daaed1272574fea968a7e1f593757677014d36ee6fb","How carefree you are.
+Hotaru collapsed. They rushed
+her to the hospital."
+"685/400 685/991","line","Player","12","984eea763031bfbcd5716ce36b7382b7c19a9ba41e3a9c795ad695538e5edbdd",": What?! "
+"685/417 685/1008","line","Player","4","e69c9a11032ee37de4facbee19dca4ab7f2c4fae271399f7687fe8e361228f9e","?!"
+"685/479","line","Masaki","72","b14fbb02fae6a801963be6494a4b7b90051dd262b3fa5288418707a83184b724","I went to see her myself,
+but they're allowing
+no visitors at all."
+"685/560","line","Player","16","a9db3db764b1a36c71e46d8436449c13a16f1b11f308f3d34cd19f3fd963fe64",": Oh, no..."
+"685/603","line","Masaki","90","354d1239eb97c92e1e77ee567cb77bb9f4617d9e8fe0f532a87b620cceaa7e33","I thought even you ought
+to know, given the urgency.
+Now, if you'll excuse me."
+"685/777","line","Takuo","24","7893a6b890c17948de1ce1993bd1345769704a185b42af01f3f5f778acc58a57","There you are, damn it."
+"685/810","line","Player","39","ca354b9ea4ae45c0c9473cbaa72db1abd89f150ad3032fd07990c581e301cea9",": Nice to see you too, Yabe."
+"685/917","line","Takuo","65","75ab3afc914908bec40147d63d4cf0da1c34a4651ddd84e1ab4d954b059fd658","No time for that! Hotaru
+collapsed!"
+"685/1070","line","Takuo","90","ef6ae0a5e63272b75534aca2d890fe7fc369db150eba2350974a149cdb127228","They rushed her straight
+to the hospital. I went over,
+but they said no visitors for now."
+"685/1169","line","Player","14","d57ab15678a14e77826b440c171940c8bc33862651bda2fa3c18ae330fa19b8d",": Oh, no..."
+"685/1241","line","Takuo","45","175bfccea60fb9b4330e6086fb0821216770a12b6c75edc0c2ffd33644c64390","Figured I'd tell you,
+too. Later."
+"686/47 687/101","line","Player","17","bf677e0e2cf93ec19c5abdfb822d7479a2c3fb97451783bd1a2c4fa037868339",": (Wow, "
+"686/69 687/123","line","Player","37","47db99ffc677b5634b827ba4d7d98e22ee2f9c25001d217d4b6ef0515e865edf","'s been
+in the hospital almost a month.)"
+"686/115 687/169","line","Player","57","875e37bd679744991e66593e48c9e8232fa63ab16754cb67b6e12f16e6e51327",": (When will they let her out?
+I hope she gets better soon...)"
+"687/252","line","Player","18","b756ea1feada953a87fb8f842ca8ce1b11dc44e6ba34411a2605c620a2a5abe6",": Huh? Petals?"
+"687/344","line","Player","32","cd686a92ad7959f827c3d43216dbf32e4089d2716924a9533aef5149bbe2e26c",": Where'd they blow in from?"
+"687/594","line","Player","19","164a864032f7f93371e0877454e898b292c73981420247c8c7e91b4ec0b6c31e","! You're out!"
+"687/671","line","Hotaru","43","73dd53c31e13a6b69d5aee8e16b64fe2137633b53078f06bf32de424e095964d","Yes... I'm fine now.
+I'm sorry I worried you."
+"687/723","line","Player","41","f13073ce5bcd80819bf866dff84cf5e2617e627a02ef1b6cb792fac0c6ebb4e3",": I'm so glad you're better."
+"687/822","line","Hotaru","6","003fcf74661e17c5deac22708dca5ceb36880722365ced02824c6488e9b35f33","Yes."
+"687/886","line","Hotaru","31","188a09c9e54e5518e0711037735e4a7773928e57fe9db577d0c6c0f8e10d5530","I'm here
+today, "
+"687/1017","addressed","Hotaru","33","e60e9e9191b036f8160ef91cf24c72adc434d4fa5646b03d865c4535f04190a4","Because
+of you. Thank you."
+"687/1059","line","Player","29","4631e510e93964c8cd0fec8c62428a79b174911e09e1738cdca34da9a4b02b33",": Huh? I didn't do anything."
+"687/1146","line","Hotaru","55","6606a59ac6cef00bfdf2dd44a85ea463edc93961ed86fa9969997f347dc18b6a","Hee hee. Yes, you did.
+You just don't know it."
+"687/1228","line","Hotaru","20","2769242bd9eeeeca65b6ddb1371a1c65651e88237df9ed4682f05eee62a78da7","Thank you so much."
+"687/1277","line","Player","36","ece9883ee53d40a7517cc5bacec7bd1e39bb67f884fabb1f815c24f1ad0ea38d",": (I'm just glad she's
+all right.)"
+"688/7","line","Player","63","9a8089facc976882335df01d1ff1e4c8e2b8b229d4ed06a09bfbf61fa27b931e",": Tsukuyomi updated the site.
+I'll send an email."
+"689/7","line","Player","84","eca1504ff41d1ad8688f8ae7c8b0c498433dac22a6d4a8a3921236d2f445494c",": Tsukuyomi updated the site.
+Is she better now...?
+I'll write to her."
+"690/47","line","Player","34","b51a29caaa3dd39861b77eca44edf720f3293b6a5fd68faa857ada0b7c4ed6e7",": (Time to give practice
+my all.)"
+"690/166","line","Player","30","9538a62f91adc1104efec4fd7ea6cdf877121176fb390bdaa949465972dfef59",": (Huh? Never seen her before.)"
+"690/205","line","Player","41","3cd468b265aeeb3af4a2ba7dd6821b03fd799ccd56312638ac0d9d919390f4cb",": Hi! Are you new
+to the tennis club?"
+"690/303 691/291","line","Hotaru","8","b25659d186da9f8d6395c8d0b7463d354157344026c5ad73730253c39159ef07","Yes."
+"690/320 691/308","full","Player","37","ea44f8a39ff196e42323901279bc8f9f2cfe8d2646a3ae16d0f449fdc3fce685",": I'm {family} {given}.
+And you?"
+"690/434","line","Player","17","aacd07d24e4e4157d46f09703b077d7c6a4b23b29e8d71120a3afb81436b88da",". Hi!"
+"690/535","line","Player","39","b0b6027c38fb57dafbec4aef9c39afd2eed7fe39b5fe894e45e821bcd861ded2","...
+She's a bit cold.)"
+"691/47","line","Player","18","eab11277ba8a28da3e994caeb2c9ce518ed3620e263c0a9814f455d6a6f559c4",": (Well, today...)"
+"691/141","line","Player","28","e0746bccf56ad65dbda9ad88899d01c04434b9c6bc593c296d122642aae628bf",": (Huh? She's new.)"
+"691/178","line","Player","39","5b58541a0be35b7565cf1ba4ef57440e0f4098695c716535d362a89cc9d21753",": Hi!
+New to the student council?"
+"691/372","line","Hotaru","31","f4463bfcc3824ad2fe245632b93f60517e8712bd6bd9da645ae6c2b57bf05958","...Hotaru Izumi. Goodbye."
+"691/462","line","Player","35","0e28067488a1811ab3cf8426e5ac47e8156a2f31170f9190162245302ea11990","...
+A bit cold, isn't she?)"
+"13311/367","line","Player","28","4d0d5e61883979fa19f6311535028f817db70fe4316e9bdbcd8d13c352efea87",": (Someone's here already.)"
+"13311/422","line","Chitose","22","95a4f5e67d83da6f141096e3781c969b61b809860ab5400489c13a6671c72b56","Huh? Who're oo?"
+"13311/453","line","Player","8","f1874a4e29c03b4451ba8517dba1a02b3edb44225def59ae7495f67b5bb022a5",": Huh?"
+"13311/612","line","Chitose","64","b908bf01567ed39e583b44f62d48f06636bf91b5ad09c318e09e098bd69a007d","Y-Ya scared me! Who ARE ya?
+Only in this club on paper?"
+"13311/685","full","Player","61","bbe10592f76499691c73ef5be23f100f568a7214441c30b95c82c8aeb158e804",": I-I'm
+{family} {given}.
+I've come here a lot lately."
+"13311/955 13311/1333","line","Chitose","76","e2514caf8730a1ca798b530d24e50ab95340e03425c8f2adb013d5599008a99e","Hey, hang on! You're in my class!
+Chitose Aizawa.
+Nice meetin' ya."
+"13311/1096","line","Chitose","90","f3612c26648baa3fef512d647b814458942bc1a09464ec31a3b5095ec62a7c20","Oh, a newbie!
+No wonder I didn't know ya.
+Chitose Aizawa, first year. Hi!"
+"13311/1474","line","Chitose","90","c768aa125cd6f0d822aa25a70d7cf19e473c9b862f51f8227a2262a14bbbe474","Oh, a newbie!
+No wonder I didn't know ya.
+Chitose Aizawa, second year. Hi!"
+"13311/1591","line","Player","26","5c1dc182ba72c944f9184beff1fe0ebbfb7f986ebaf5ddbf8411dc15680e9a76",": Uh, you too!"
+"13311/1626","line","Player","53","29ebb15b0f5a767c418af7b001e38ebd1311a83f8c339640d7c6f456f3a5a5fc",": (Wait a minute. Haven't
+I seen her somewhere?)"
+"13311/1688","line","Player","12","9d08f4147a58e0b894b64518763c9d8b8e71358ded128408c5e090d09d8b4444",": Uh, "
+"13311/1705","line","Player","33","52795804aac14c2935bb578d7939965401f2c303e279adc38d8e8a6f027f97c3",", haven't
+we met before?"
+"13311/1818","line","Chitose","21","06c74ac500ca29c5ada03152f60b91ca6488ecfcf670b80b28cf746de362ff81","Huh? R-Really?
+"
+"13311/1855","line","Chitose","59","f4aa00f887a59630a2c756a6a0d58b625849559e90287f4600c2543864556f78","Well, yeah... Guess it's
+possible..."
+"13311/1939","line","Player","18","b57f9c337fef685a13b41251c7e081413e4e5d77b8d72cdb6d74af6a5aafced3",": (Oh, well.)"
+"13311/1990","line","Player","57","ed323e3d93d320ccb0ab711ca209f468078febe03c6bcde16a52eabc9ac7cf16",": I've been here a few times,
+but I haven't seen you."
+"13311/2149","line","Chitose","86","a07f140d0d2a13dfd4b9e66d4287e8be3c19c20feaa40aa199857ca8bcb8c228","Ahaha! I'm the one who's
+only here on paper! I show up
+when things get busy."
+"13311/2244","line","Player","16","418b3af99903cb66bd3ac3b880ef35983f8739d13a059900fb46c7d3f7e60e0d",": (Oh, good...)"
+"13311/2318","line","Chitose","82","3ea2fdb2c15d34c23b334cddd5a9198a105757432ab6f50dc655af3ace484149","I was sneakin' a snack
+while nobody's lookin'. Want in?"
+"13311/2409","line","Player","24","68e6a78b27ee8d1ea255c523275d76527d0a74227eafe2eaa76c0f25de3c6162",": Oh, uh... Thanks."
+"13311/2460","line","Chitose","76","9af441c06843d2837ac1ff61eda69a400ed7e08d5d2f16a35fc3187c82a2f5e1","Snacks, my pick of tunes...
+Gotta love bein'
+in the broadcasting club."
+"13311/2580","line","Player","26","1693bed57498f344d6c150c3edbfd7a07e1e2155643ab35f63ad8b7cc87f65fe","...
+She's a riot.)"
+"13311/2681","line","Hotaru","11","1dee5a8cea69ca31cfb8ed8befd85a226905ffda5a45a6bb972f9c23f55d0831","Y-Yes... "
+"13311/2708 13311/2745 13311/2782 13311/2819 13311/2856","line","Hotaru","10","501c7bbd1f489a9c6dc7537b8281f1eea92995b5699c2fed5050167020063be4","Hmm..."
+"13311/2893","line","Hotaru","26","4171ee50459bcb4070533219b24e65a85946301dcaba53f51a9eb5c200f5b599","That would be lovely."
+"13311/2946","line","Hotaru","26","c3e6529e6e5c76a62aa700a7a578b3c355dcb6d165c25caff2c21f8c0536f8b4","...I hope so too."

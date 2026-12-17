@@ -1,0 +1,623 @@
+"locations","kind","speaker","bytes","source_sha256","translation"
+"1424/182","line","Player","30","882fa22b03acf64661c001b72d82a2384c78b25a42efe56e2b0477ab70d81121",": Top-tier college exam today."
+"1424/268","line","Player","30","485d9d7b0477d308633a4ab008521d0295f9617d0f67b6f7cd6ee1cdd521a9f2",": Mid-tier college exam today."
+"1424/354","line","Player","30","1a1165923a2a43a2d17867c753786197fad082ca96152b7659dabd954231dc5e",": Third-tier college exam today."
+"1424/440","line","Player","30","4af0c216878df160b0b2e2f8bf1844c83b768a978b7049beea0eb70ae20200ef",": Top firm's hiring test today."
+"1424/526","line","Player","30","9013014b8397856563936ef551c59c4dbc9c09ab72cfd9aab8f0ae5f4e1639d1",": Mid-tier firm's test today."
+"1424/612","line","Player","30","7f87d6d71941c39fd57af37aa3b54e538bc0cb5205f7d801f019d37fe2bfd2ff",": Third-tier firm's test today."
+"1424/922 1424/1444 1424/1721 1424/1963 1424/2282 1424/2386 1424/3058 1424/3272 1424/3460 1424/3646 1424/3949 1424/4172 1424/4348 1424/4602 1424/4851 1424/5126 1424/5410 1424/5674 1424/5851 1424/6338 1424/6557 1424/6764 1424/7148 1424/7261 1424/7915 1424/8144 1424/8322 1424/8498 1424/8729 1424/9079 1424/9249 1424/9538 1424/9799 1424/9983 1424/10128 1424/10385 1424/10725 1424/10905 1424/11369 1424/11572 1424/11817 1424/12213 1424/12306 1424/12973 1424/13190 1424/13362 1424/13538 1424/13781 1424/14147 1424/14320 1424/14556 1424/14762 1424/14921 1424/14996 1424/15251 1424/15499 1424/15685 1424/16141 1424/16348 1424/16731 1424/16941 1424/17725 1424/17965 1424/18244 1424/18521 1424/18869 1424/19027 1424/19278 1424/19436 1424/19597 1424/19815 1424/19994 1424/20197 1424/20376 1424/20577 1424/20756 1424/21006 1424/21174 1424/21430 1424/21598 1424/21775 1424/22233 1424/22414 1424/22796 1424/22895 1424/23566 1424/23813 1424/24048 1424/24226 1424/24511 1424/24789 1424/24982 1424/25269 1424/25425 1424/25596 1424/25827 1424/26091 1424/26395 1424/26576 1424/26770 1424/26956 1424/27372 1424/27595 1424/27854 1424/28261 1424/28350 1424/28991 1424/29301 1424/29506 1424/29696 1424/29977 1424/30283 1424/30490 1424/30805 1424/31124 1424/31366 1424/31687 1424/31991 1424/32270 1424/32423 1424/32948 1424/33149 1424/33529 1424/33639 1424/34304 1424/34518 1424/34729 1424/34938 1424/35199 1424/35339 1424/35565 1424/35705 1424/35868 1424/36316 1424/36756 1424/37196 1424/37643 1424/37982 1424/38176 1424/38596 1424/38733 1424/39112 1424/39195 1424/39840 1424/40160 1424/40356 1424/40528 1424/40801 1424/41066 1424/41271 1424/41609 1424/41819 1424/42025 1424/42282 1424/42530 1424/42718 1424/42940 1424/43248 1424/43440 1424/44122 1424/44373 1424/44569 1424/44749 1424/44951 1424/45168 1424/45396 1424/45740 1424/46324 1424/46574 1424/46700 1424/46938 1424/47064 1424/47262 1424/47388 1424/47598 1424/47791 1647/1120 1647/1259 1647/1304 1647/1370 1647/1485 1647/1532 1647/1633 1647/2613 1647/2701 1647/2786 1647/2945 1647/3052 1647/3143 1647/3267 1647/3331 1647/3404 1647/3532 1647/3711 1647/3865 1647/3966 1649/1121 1649/1260 1649/1305 1649/1371 1649/1486 1649/1533 1649/1634 1649/2369 1649/2457 1649/2542 1649/2701 1649/2808 1649/2899 1649/3023 1649/3087 1649/3160 1649/3288 1649/3467 1649/3621 1649/3722","speaker","Yukiko, Rika, Mari, Chitose, Emi, Serika, Kazumi, Hotaru, Masaki, Takuo","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"1424/940 1424/5869 1424/21793 1424/32441","line","Yukiko, Rika, Emi, Kazumi","4","3a709696f91a17f3316a3deb8bd1d2d6dbe0db445c75392eabc4a079da44c1ec","Oh, "
+"1424/1026 1424/21879","line","Yukiko, Emi","3","d1fb4dbb779b195a22156f3472af0b516fc069f38baf1726482ff126643dbb6b",".
+"
+"1424/1045","line","Yukiko","18","15106faad14bd98e0ea6e721c37629050cb475f11536714adec4cd1c8e9bba66","So you're here too!"
+"1424/1243 1424/1294 1424/6168 1424/6221 1424/11224 1424/11277 1424/16010 1424/16061 1424/22098 1424/22151 1424/27241 1424/27292 1424/32752 1424/32803 1424/38442 1424/38496","line","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"1424/1250 1424/16017 1424/27248 1424/32759","line","Player","28","40bc488f3ee846615e151d99bbe03e3970449e9190e95b7643a6e8ff327c4413",", you're
+applying to this school too?"
+"1424/1301 1424/16068 1424/27299 1424/32810","line","Player","28","a79249eacb1627f8fab8bb52d840ac9b61594da1db836035cac6a219b96ee31d",", after
+the same job?"
+"1424/1462","line","Yukiko","35","3cdc0c8dfdd956f393bc8d16a6dcf8e2415b204a337da8740890ce6774c9e6cd","Yes, I am! Hehe, same as you."
+"1424/1739","line","Yukiko","75","5743ef52d6ee29547e40ed69a344d6d18d8eb01793b6f994254fda86646d83e9","Um... Let's both get in, okay?
+Then... Hehe,
+I bet we'd have so much fun."
+"1424/1823 1424/6638","line","Player","27","2f284be84b918e0ebb411282ecffc2226de2e64fb687640b070e64d0974b2897",": Y-Yeah... I'll try."
+"1424/1981","line","Yukiko","76","c2ab0371eaeb59d7a0058e124272c9103d14248949d8cb0f286b0225ebcd4e85","Oh, right! Today's
+your birthday, isn't it?
+Here. Good luck!"
+"1424/2066 1424/6961 1424/16537 1424/33342 1424/38918","line","Player","49","2fb5cabadc2cc7315e6f85cc812d5d1989fcb9114f8d8894f3e39390cbfdd73a",": An exam charm... Thanks!
+I'll do my best."
+"1424/2300","line","Yukiko","39","650af9d37438b35141b07298fd872102a6770421bb8ea3194a2e180b99225a0c","Well, um... Good luck
+to us both."
+"1424/2404","line","Yukiko","64","98a8b26d621b7dcc032e6502f023c1424195641891fdeefefae8f36dd15a39b7","Um... Let's give it our all!
+I know we can both pass!"
+"1424/2648 1424/2790 1424/7483 1424/7625 1424/12563 1424/12705 1424/17315 1424/17457 1424/23158 1424/23300 1424/28581 1424/28723 1424/33894 1424/34036 1424/39430 1424/39572 1424/43800 1424/43942 1424/46002 1424/46144 1424/48126 1424/48268","line","Yukiko, Rika, Mari, Chitose, Emi, Serika, Kazumi, Hotaru, Player","8","fb61797fe9ccc03c0f88b3b19d9a6cbc7bc3bdcaca11432187350d301cde13d0","Exam."
+"1424/3076 1424/4366 1424/9267 1424/34322","line","Yukiko, Rika, Kazumi","18","1c41c74e167451196033f0b3cd42ba1993cf2c2ba04a1f4696eaf171eee3e1e9","Hey, how'd it go?"
+"1424/3216 1424/4506 1424/8078 1424/9407 1424/13134 1424/14478 1424/17887 1424/19759 1424/29170 1424/30669 1424/34462 1424/36154 1424/40082 1424/41513 1424/44317 1424/46480","line","Player","16","1a1845b40eebf1bf14d354cd30580bfab9fab4bb90dfa2cd1515a649a548760d",": Nailed it!"
+"1424/3290","line","Yukiko","49","19a009fca496ccf4840f7aaa33194a4adc93690331daf18aad178d7f81d5d3c6","Really? That's amazing!
+I hope we both get in."
+"1424/3348 1424/3536 1424/3724","line","Player","24","9e2ec890964d95f74146314afa9cf80157c120d1212c6e8e5af5f73f765a31d3",": Yeah, here's hoping."
+"1424/3388 1424/4739 1424/8250 1424/9652 1424/13290 1424/14668 1424/18172 1424/20125 1424/23954 1424/25524 1424/29407 1424/30955 1424/34657 1424/36578 1424/40262 1424/41725 1424/44497 1424/46828","line","Player","32","0d2f5ea396b7bbd70a4acea62edd30a0309941ea90d8dea02029b91d1f8dfd3d",": I feel pretty good about it."
+"1424/3478","line","Yukiko","49","a365c28dde03ec1cfacc934733cc70aad551026e59097e08589c2cf2b6c5b9a6","Really? That's great!
+I hope we both get in."
+"1424/3576 1424/4994 1424/8428 1424/9913 1424/13468 1424/14872 1424/18451 1424/20507 1424/24156 1424/25735 1424/29604 1424/31274 1424/34868 1424/37020 1424/40458 1424/41933 1424/44679 1424/47192","line","Player","30","198f7a95af9972fc54ab4cf08c3320fb0a5a826b897578bd619c7e42a021fd97",": I think I did okay."
+"1424/3664","line","Yukiko","51","77d5a9642a91b7b37e40c7ee3aa420ee9012446354e06e63e70896846d26e11c","I'm sure you did fine!
+I hope we both pass."
+"1424/3764 1424/5269 1424/8610 1424/10244 1424/13640 1424/15110 1424/18728 1424/20887 1424/24336 1424/25950 1424/29792 1424/31502 1424/35077 1424/37458 1424/40616 1424/42141 1424/44859 1424/47516","line","Player","42","71c8fccfb7d295084c6cfc8050dcf14a8de0bd763ca852d4be293c252ad2ace2",": Hmm...
+I don't think I did my best..."
+"1424/3967","line","Yukiko","45","c29cae60f2f2d93efafd11b6fff944b032ed988da5be56f09b418719413a3869","O-oh, I see... Well,
+I hope we both get in."
+"1424/4021 1424/40871","line","Player","14","0d5506fc81d6b905c20d9b5b1cc22c287b5a4ff58a803e3d518fee8850cba189",": (Yeah...)"
+"1424/4051 1424/5553 1424/8958 1424/10604 1424/14026 1424/15378 1424/19157 1424/21331 1424/24668 1424/26274 1424/30118 1424/31826 1424/35463 1424/37817 1424/40901 1424/42409 1424/45096 1424/47729","line","Player","22","d96c503912eb77cd30834c7023f7273a3e6149a72792b7419b4948528365d866",": I blew it..."
+"1424/4190","line","Yukiko","82","4a5301bc3e6f361e95a25798041cf143e9925e70716e554d14a63ea5a3179532","Um, well... You won't know till
+the results come out.
+Miracles can happen, you know."
+"1424/4281 1424/5795","line","Player","20","d183002eee33920d44a698e7cb075600ecaf64c43ad27a108bc2824853a99ca6",": (...Probably not.)"
+"1424/4620","line","Yukiko","72","bce657eb3ef593bea6e5455191a1093aeb054b3979554e50be64cc540ed9e820","Really? Yay! We'll be here
+together come April!
+Hee hee, I'm so happy..."
+"1424/4701 1424/4956 1424/5231 1424/9614 1424/9875 1424/10206 1424/14630 1424/14834 1424/15072 1424/41687 1424/41895 1424/42103","line","Player","22","3cfadbb8a5bff3cf16b2af0049918e6b0e5b9db9bb1cbed93bf28c7ca318dd19",": (Can't wait to find out!)"
+"1424/4869","line","Yukiko","78","b134e8b06834723ef2552953608115037dfb843c0b9c96ac203c3adb0f6f387e","Really? Yay! I bet we'll
+be here together come April!
+Hee hee, I'm so glad..."
+"1424/5144","line","Yukiko","78","eed2889b987740356cec811dfe3995240fa062b7879eac5f6dfb10c5c2272716","Really? Then... I bet we'll
+be here together come April!
+Hee hee, I'm so glad..."
+"1424/5428","line","Yukiko","74","2b12283a61ff4d5ecb1f8e1bcd187fc785a53797ee31652bf086ee269dfe5758","O-oh... Well, we don't know
+yet. I believe in you."
+"1424/5511","line","Player","26","b176599ba9f7fd3f807c1cad65ae722a898490dc6978e31a2a493916dc5ddbbe",": (Doesn't look good...)"
+"1424/5692","line","Yukiko","94","a962b9320bf39d016c9fe627e42cdf704c90b776681464d325397942b9033eb1","Oh... R-really? But you won't
+know till the results come out.
+Miracles can happen!"
+"1424/5955 1424/6876 1424/11011 1424/11923 1424/15791 1424/16460 1424/22524 1424/27064 1424/27964 1424/32376 1424/32527 1424/33261 1424/35980 1424/38845","line","Rika, Mari, Chitose, Emi, Serika, Kazumi, Hotaru","3","0f1162e5d07d6ce6f390bb67a8dbe153876af963010fb63d7b88a3e1000faf5b",",
+"
+"1424/5974","line","Rika","14","7d0be95e960edb9e0a69a0a09500d57bef60848d794e1b5237a9b678a88e1046","you're here too!"
+"1424/6175 1424/11231 1424/22105","line","Player","30","851c9befc493a47f209e2ec86fcd673d77a5026357b3e5a59e66350f5d56778f",", you're
+applying to this school too?"
+"1424/6228 1424/11284 1424/22158","line","Player","30","7be6f4f7c1459702e749b5359615cd1a9ee21c5bbdf16ed09e1a34f68f1b48bb",", after
+the same job?"
+"1424/6356","line","Rika","39","03283ef83ea7422f0046ec919f3078e1c688501f7cae9a8d41cb7ee5be1e001a","Yep, that's right! Hehe,
+just like you."
+"1424/6575","line","Rika","54","94644b02583b63a0a5a12a7b437b32de75068f98ea1fdcfe2bd38fc78d3db97e","Hey, let's both pass,
+okay? We HAVE to. Promise!"
+"1424/6782","line","Rika","12","f3f7b1a53552345b104a22e4c5fec1ec348ab5762e6b6e8b450a61d6879620d4","Oh, right, "
+"1424/6895","line","Rika","57","b78e784bf37f0f6e385f0ee1510ad79c70a3d7ae7a258f515286014a18e0a7ec","it's your birthday today, right?
+Take this and do your best!"
+"1424/7166","line","Rika","26","8aa5e6320360aa8f5b87b49a63e6f6b9b7f1d1d821e7d8beadb6f0e4ff39b3d6","Well, good luck to us!"
+"1424/7279","line","Rika","24","863670d69082868590c23214b2d951f89c0b031adf3e88a63089d643b3b43e14","Let's ace it!"
+"1424/7933","line","Rika","23","56cd288807413aef791ec07c6544fab536c006a6999bab0af56a46f95fec6425","Hey, hey! How'd it go?"
+"1424/8162","line","Rika","45","4084fc98f9167fa15b3fe08399d6b8af9f430add54c7e72446359cdfaa06cfe0","Wow, really?
+You're in for sure, then!"
+"1424/8216 1424/8394","line","Player","18","d6fe7205417a3c2c76fc32faeb2f1c4e5b3ce03ca714211328609117cbaef22e",": Y-You think so...?"
+"1424/8340","line","Rika","45","564253f5693788dddf81ae72755875e84bf380f205323fcf25130731d9219519","Oh, really? Think you got
+in, then?"
+"1424/8516","line","Rika","53","9fa7094fdff669e60221499b7e130978a05a352fba4ed9a9664da4bd45a8676c","Oh, really? Hope it works
+out okay!"
+"1424/8578 1424/13436","line","Player","16","24f11538fb1f38f15fc897ceb880830674651d07c547e636412df3b87bac0e5b",": Y-Yeah."
+"1424/8747 1424/10403","line","Rika","19","bcfc70190c56bacc9ca380a4df82cb2d662184e68b88b3b91e45701f903d14b1","Huh?
+Really...? "
+"1424/8848 1424/10504 1424/13900 1424/16837 1424/17047 1424/18076 1424/18355 1424/18632 1424/19926 1424/20308 1424/20688 1424/36466 1424/36906 1424/37346 1424/39924 1424/41355","line","Rika, Mari, Chitose, Kazumi, Hotaru","2","0e482408b344ed30ceeebe40386ccd82956b39b30d828f4723ef91a918888a16",","
+"1424/8866","addressed","Rika","31","441e8e3a896b0c648d0c55dd58682189277430047307f9547b322bde4ed39579","It'll
+be boring if you don't get in!"
+"1424/8906 1424/13974","line","Player","36","6ff27cf9ba2f241ae51844b47737ea02abde63100cb53878ac33f5ff5b10267a",": (Hey, I haven't failed yet...)"
+"1424/9097","line","Rika","55","75e139cd1cdfd72651ceb74a38d848aae75ac999643af79782c5d49255a0375c","What? Really? I wanted us
+both to get in!"
+"1424/9161 1424/10828 1424/14232 1424/15608 1424/24894 1424/26693","line","Player","41","d6e5fcbdd2e690f5ede2b8643bbc04edd4ed3cdd1b167ad10dbb7de9eb009daf",": (Ugh... Should've
+studied more...)"
+"1424/9556 1424/9817","line","Rika","49","cbea61d03ae68749be9282af0eb65bc5a8ee14980d7ec331ea08f99b6874bce5","Really? Yay! Hehe,
+another whole year together!"
+"1424/10001","line","Rika","12","c02b8110dbd9e2361860bcfd4183e1d662f2acf8f0f354cf799d9cbc7e4ac1e6","Really?"
+"1424/10146","line","Rika","51","06e16f2ec34f359bcbc9d463359c3a4f2a6d2ff9a6526f1e57ba4363b23df032","I hope so! Hehe,
+another whole year together!"
+"1424/10522","addressed","Rika","37","f53dd786f265585cd592964db51f73ccb56969a03aff1303a6a862deaf7e7092","You
+flunked? Aww... Boring."
+"1424/10568 1424/15342 1424/42373","line","Player","20","e031048276948863873bc09a5b488eaf9d408bb8971342d684c1db4a7f06ab23",": (Doesn't look good...)"
+"1424/10743","line","Rika","76","cef77cccc1015d3dc2dd882564ef2315cd48c8328dc641eedc89360f0cad1e10","What? Really?! I wanted us
+to get in together! Aww,
+that's such a letdown."
+"1424/10923","line","Mari","6","68e0955710a3e640c82c2248700a780b7e4342dd3d1fc7f00404113ebb1dc8a4","Why, "
+"1424/11030","line","Mari","14","6959bfe3be4dc2613d540ef04a34e72b3d71a369b1ad3a99b5d8e8342fd4d5d1","you're here too?"
+"1424/11387","line","Mari","45","53dc0cf5aaaff9ac43f4e94be1e137121825e4ad902645bda5e1e49b28f7f8ce","Indeed. What a coincidence,
+running into you here."
+"1424/11590","line","Mari","66","eb56dc98338331e14c57cc1b3ce3e0623686f4bc15b93c525a72af165ff8c2e4","I'd like us both to pass,
+if we can. The very thought
+spurs me on."
+"1424/11665","line","Player","31","6a9fdfa8895605ccdd5812be34119fa23c0b87ca3b57373419f3b5fd40063e45",": Y-Yeah... I'll do my best."
+"1424/11835","line","Mari","6","e0a18a4a4b051d22487169273fa762a684f1d73767c6599b9f4e83af137c5978","Um, "
+"1424/11942","line","Mari","77","5a3aefaf9296d62a5ac14038d873d74117d4eec3aa11d92a4202dc48691fb687","today is your birthday, isn't it?
+Here. I expect you to do well."
+"1424/12028","line","Player","47","04b40546ca98e721e5ecc3d4a104b007d3e02db0da7248aeda3be6cc37653ee9",": An exam charm...
+I'm touched. I'll do my best."
+"1424/12231","line","Mari","28","20c95f64d65496568dae5e2dae1797024c0b1dfb61359fe51d559aec047fba0d","Well, good luck to us both."
+"1424/12324","line","Mari","59","6abf3c2516728c420feb56d19a0ad1ec7596f76bbbcb35510b8a6e73d5f9015d","Well, let's give it our all.
+No regrets, for either of us."
+"1424/12991","line","Mari","21","c9a58cdabf0ecac1ebf09c97ecc32ad9d29c44d020d933a2fe9b8fc00175daf5","How did your exam go?"
+"1424/13208","line","Mari","43","58fa7721d14801817cbe93047924e7d8555ee5c55f6ddf1fae6e7162e27e4cc9","Oh, really?
+Then you're certain to pass."
+"1424/13260","line","Player","14","95647e3d22a2cdd5328685e4426958754d6d6c26152b0432e75fd92d1098b965",": Yeah..."
+"1424/13380","line","Mari","47","174750bc3b30335ea09cb84000a2e54cd4a80e6451aee05d297135e5bf99c4b8","Oh, really? Then I suppose
+you're sure to pass?"
+"1424/13556","line","Mari","41","f9c63a5786668d5bbb7b3d57165ca2ca4581695806d460ff655b621cd7ed45a4","Oh, really? I hope it goes
+well for you."
+"1424/13606 1424/35429","line","Player","18","22aeaa6e1a42d3b55dc21d9fd6d87f87ab1787dbaedfeb5105f774079ebb9155",": Y-Yeah..."
+"1424/13799","line","Mari","19","b685ebf4ab7aea9445cf7526e5b4cb5d165ad67c1f1860ba571f7ee11156a29c","Oh, really?
+"
+"1424/13918","line","Mari","47","33fef297668fd680c33e3945d8126164c488b56b3300eae76c4aaa2995e9c4c0","I'd be so disappointed
+if you didn't get in."
+"1424/14165","line","Mari","58","41bd52aba33eb1cac9a0907d3cd1bda408393df2892b19cce96be4519e473f20","What? Is that so...?
+I did want us both to pass."
+"1424/14338","line","Mari","18","52d3678b1f743925f2e8d1a3d009f2701ac3a83eeecc7a5bc62a9e75b46182f2","How was your exam?"
+"1424/14574","line","Mari","47","38b1566c413a8732f43da06a2d4cdead3835cd75df9ef358c8dd58598fa0d192","Splendid. Another year
+together, then, I'm sure."
+"1424/14780","line","Mari","45","e59f74dfcbcbca58c6b1c764607b1ba9719c87f7625eed99521471f4436891d2","Splendid. Another year
+together, perhaps?"
+"1424/14939","line","Mari","12","46e082b90734e7f3e7eac574feb3486b9db43848feac8818ec9603a0876be071","Is that so?"
+"1424/15014","line","Mari","49","daca8cedb58e0006b361ca0d8383ceaa508d74e4ed0c9dcdbd803d9b0d4f77ac","Good. I'm sure we'll
+be together this year, too."
+"1424/15269","line","Mari","64","920d4a75867f07da2ed6970a3ea1e1abdd0e3f01c6f789bb54048045f34d779c","Oh, I see. I'd hoped we'd
+both be here in April...
+What a pity."
+"1424/15517","line","Mari","82","3766075326ecb6f5ba3d68d6d89303be810db7360ae1213f92ebe237bf3dc074","What? Is that so?
+And I so wanted us both to pass.
+How very disappointing."
+"1424/15703","line","Chitose","6","b608abd70fd78d3fa94993690e57bd73665e2b50acb0436f6ddf6ae5e56d13e4","Hey, "
+"1424/15810","line","Chitose","18","bc7c14ef90ab785f25ef14b59d5d1a38826fa29ccf629b730c1460d026a12cd3","you're here too"
+"1424/16159","line","Chitose","76","ef3e0af6bea2bbd1cdfd12aff3754b949b6bfb0ce2391d6cd0f72b91d47b5f3d","Yeah! Small world, huh?
+Maybe it's fate or somethin'."
+"1424/16366","line","Chitose","12","33027c73c3e05bdbdba27b405d39251e07d7c926541c9b0fc1992b783ae5b478","Oh, right! "
+"1424/16479","addressed","Chitose","49","52a61c7f878f71e7b04badcf2df0582240e15255513216e3df65d380a2ad9b3d","It's your birthday, right?
+Count this as your present!"
+"1424/16749 1424/16959","line","Chitose","6","99ab624d362ba372c37ce14d28808888bb3545cf5657f5a4fcc17f9096ad4e5e","Well, "
+"1424/16855","addressed","Chitose","39","d1d70184bd3ab8ed4a126222b0304803f060c7e563ed957304581b0ee808631e","Let's give it
+all we've got!"
+"1424/17065","addressed","Chitose","70","c4f3bff768f10d5692aa22ae0c04093d1f1f995e00e24d588954ba935310cab6","Let's give it
+all we've got! And you'd
+better pass, got it?"
+"1424/17743 1424/19615","line","Chitose","22","8455f8ddbfde84d5b943120775d13c49f1de3e1e5ecde353be711c5fd1cafbce","Hey, how'd ya do?"
+"1424/17983 1424/18262 1424/18539 1424/19833 1424/20215 1424/20595","line","Chitose","8","2264f6edc6e3cd47bdac85637c058a71a00521c338236940197fab79189fd2c7","Really"
+"1424/18094 1424/18373 1424/18650","addressed","Chitose","41","e2b68805b9ab3b841fb689aad42e3b2d5b49402eb543e7205a33dd03e602b3cd","Nice work!
+Hope we both get in."
+"1424/25922","line","Player","12","27ec724bd4632e2e9928bb0664173d9e17ac8e4b1d19ce46cca50c9ef6da2974",": It sure is."
+"1424/18144 1424/18423 1424/18700 1424/29379 1424/29576 1424/29764 1424/40234 1424/40430 1424/40588","line","Player","12","27ec724bd4632e2e9928bb0664173d9e17ac8e4b1d19ce46cca50c9ef6da2974",": Me too."
+"1424/18887 1424/19296 1424/21024 1424/21448","line","Chitose","78","e37405283952de4947dfb27e6c61e8519e5ecc851c2800e53b6c2fe621443182","I-Is that right? Uh-oh.
+Hearin' you say that,
+now I'm gettin' nervous too..."
+"1424/19045 1424/19454","line","Chitose","71","acd6b24bcad226eb2f4088704e9988f47631cb4fd6eb16dad05797729fef4bb0","Bit late to start prayin' now.
+Really hope we both made
+it, though."
+"1424/19125 1424/19534","line","Player","16","26c7f92a27af2ef9c2eb786a905c03cdf9ef10120359e1d7b49e196d2538c46c",": (G-Good point...)"
+"1424/19944 1424/20326 1424/20706","addressed","Chitose","10","9dbcf3df1494bf7f848d4218a668cf741d5145e934a92d0c6749381fa728a8b6","We did it!"
+"1424/20012 1424/20394 1424/20774","line","Chitose","64","0ebf8458e40de5300c26a28dddb83cece013e25b7e7f5715579726cd1931c47a","Well, the test's over!
+Time to go have some fun.
+Let's live it up!"
+"1424/20085 1424/20467 1424/20847 1424/21291 1424/21715","line","Player","24","d17ef5ed40d66e47076b596f39e817b8a7ff6af2a553112534f2a9ad061e3760",": (She moves on fast...)"
+"1424/21192 1424/21616","line","Chitose","90","a4ee1e95ffb52849cedac50b6ab080daed954c661f95667dc53c9267d878069c","Ah, we'll worry about that
+later. Test's over! Time to go
+have some fun. Let's live it up!"
+"1424/21898","line","Emi","20","173caaa7a7dfb4ea0f36c0aeed029c3b250ff07138aa87bceeb83d5c6dcc6179","You're here too?"
+"1424/22251","line","Emi","64","f4885c0fe2888c406e2d2681613fa8be5f67d692c108d7c5581033206ff0205a","Yes, but I never imagined we'd
+be applying to the same place."
+"1424/22432","line","Emi","10","ac16fe1da62ff0951b2f1b3a544cf4b30d0828da222f0dd046a104d8f422af98","Oh, yes. "
+"1424/22543","addressed","Emi","57","c03ec67203c12d5de078a55b8ec7f308f44df9f6c3b2fc5563666aef3f25e8ca","It's your birthday, isn't it?
+Please, accept this."
+"1424/22609","line","Player","51","3f81517b095ddc41822dd37b44fea7f66e0c4af338befc9ed4d4adfe471cd599",": An exam charm... Thank you!
+I'll do my best."
+"1424/22814","line","Emi","34","bb5c07d7981982dbec674b44c607accfcc7a87183757b89821ad0ed9523aad16","Well, I wish you the best
+of luck."
+"1424/22913","line","Emi","65","ce56e0249f1316cffe4f4cc375b2d0173173ec85f36d800d059090e7a722e2b4","I wish you the best of luck.
+Let's both give it our all!"
+"1424/23584 1424/25000","line","Emi","43","7565efc11a7eba5099eeb228067f68d2ab2ae00471f640aa30cf5ad0e10fd5a7","It's over... How did you fare?"
+"1424/23749 1424/25165","line","Player","24","94eedf8290a7548f779ec340578f84284306b17a06bfac2131bd798e96494a2c",": Leave it to me! Nailed it!"
+"1424/23831","line","Emi","68","e003444057896d09708d42f029432ff5f219a0e1375d85d6c2e2344dca934d0c","I see. In that case, I'm sure
+you've passed. Congratulations."
+"1424/23908","line","Player","30","9fa0ca4219bad2bfa3a8b8a9148109976b71a4bf05e873ed3783c30646c41cba",": I sure hope you're right."
+"1424/24066","line","Emi","47","ead2d6fa7c8d717a0cb52aa82ff57cd63d7be4611d9ee3fba518fb4592aa103f","I see. Then you can await
+the results in peace."
+"1424/24122","line","Player","18","08571de03ca08c128dc9efd7011b39d763e5ec1da77e7bd58d9184f01688a33d",": Yeah, I guess."
+"1424/24244","line","Emi","45","02e3177bc6e6a5dba0989731adb5a6d1a3159b24ac4c6b19e11fb79fe9140cf3","I see. In any case,
+well done today."
+"1424/24298","line","Player","22","1819cb8967c9ffec3a37d613332cd9dda09ff3cf1a6bf149a8f53b6c8e11f723",": You too."
+"1424/24529","line","Emi","86","6113b44af15c6b6a83fbf647606074dfc5b0b8aff844441b9844ba3c7e39bdc9","That is a little worrying...
+But knowing you,
+I think you'll find a way."
+"1424/24624","line","Player","28","19928047e18d58e585b645cad22d9e6cb90b9714bc47abbe9677a731363aa238",": (Is that a compliment...?)"
+"1424/24807","line","Emi","78","04fd7dfaf6d1302e8a927382a5a92e1f73d5863bb79e7b1fb64660f7b1ce8336","Oh dear... I suppose
+all we can do now is wait
+and pray for a miracle..."
+"1424/25287","line","Emi","76","39f08043a8619d5619f16a749d522c9d21a01030f5b7360a023ed0227b212ee0","I thought as much.
+I can tell just how confident
+you are by the look on your face."
+"1424/25443","line","Emi","28","d22a96ab1db20be7e89295d38b69ec03184a11f6e29e1ba8b5751c79c96a724f","Congratulations on passing."
+"1424/25480","line","Player","28","1d44e09621fa0c9a9fbda282d726b837d0e58f40bb520a0e5693bdb01dbc6e26",": Hey, a bit early for that!"
+"1424/25614","line","Emi","72","8baa5abc0ec2dc79e33c9ede0b0c1696361f73b23e73cfffd4678c3082d8a10e","How reassuring. You've done
+all you can, and now you leave
+the rest to fate?"
+"1424/25695","line","Player","24","666a63dbf3397ca6b9361eada4fb3799bf6aeff54c0b630d2391ba5b000dc012",": Yeah, pretty much."
+"1424/25845","line","Emi","68","022916dc93cc31e635a7cde372303be964facaee83990755d5181f0525994aa1","Thank goodness...
+I think I've done well enough too.
+What a relief."
+"1424/26109","line","Emi","100","e612a5dfe9b679da0c3e97a947e14fe1f7a3fe7a665ffcec634c4d3dcc5a262d","That's a little worrying...
+Yet there's nothing we can do
+about it now... What shall we do?"
+"1424/26218","line","Player","40","15c574e4235b8bc9c9b9b139cff9003135ed4c99255550f698e2099a80db10bf",": (How am I supposed
+to know...?)"
+"1424/26413","line","Emi","57","22c27f1fc0f498230f699a1c36cc3d0a34c7625598ce05a35dcf9f18e9572c3b","Oh no... After all the work
+you've put in..."
+"1424/26594","line","Emi","90","ea3d23ba5c80cafaceefcb59ba204f46f76f68bf8e367b3385714f68caba26b3","All we can do now is pray for
+a miracle... I'll make a hundred
+trips to the shrine if I must."
+"1424/26788","line","Serika","8","3e53314c4556a1c3e27fb1f35e8654f54a2b69eaad97c496667b56b5ec12d8ff","Hey!"
+"1424/26974","line","Serika","8","2004713b7b4daa40677e47dfd8dca1a40e1280bfa094d845b3949ff07178ab4f","Huh, "
+"1424/27083","line","Serika","14","a9e8f76d5c6ec640598ae65bfb5541beb0da71611f187fa6316f91c40229bdc2","you're here too."
+"1424/27390","line","Serika","12","df4f8cc0db7700e4592163d0e6c2a5018de14976e14dfaff06d7e9f31d35938b","Yeah, kinda."
+"1424/27613","line","Serika","82","0e003c8a47e90541aa2873715a3f5c868f1709fd33020e22d52a64191a2e656f","Ha! Knowing you're taking the test
+too makes me want to try harder.
+Let's both get in."
+"1424/27704","line","Player","37","01277ed9797b5b0ef1fb51b43a8b31e24ff8459fe0f0d8af114f3bce77f1db93",": Yeah, I'm feeling
+fired up too."
+"1424/27872","line","Serika","10","1f7b4e9734086a7ee6962f7f483ff4e43a4b6f769eda6466d8eded28ba88f5b9","Oh, right, "
+"1424/27983","line","Serika","71","677ad23d65cb9aa1f67139998ce8c3d11145e741609314618bee38e051685844","it's your birthday, right?
+That's not why, but... Here."
+"1424/28063","line","Player","53","7c8a833a4e82bfe8da8d126f479bfc2b7afa1e92b56a2fdba122fd39cc1d9edd",": An exam charm! Thanks.
+I'll do my best, too."
+"1424/28279","line","Serika","24","b25a2e58cbcbf338df7895e2bb8cdae1a5fc2929cf116f9939247452c2be0eb5","Well, give it your best."
+"1424/28368","line","Serika","33","03e0ae5983494f501242ed896b251831b6f14373398f7e797e1d47e889206399","All right, let's nail this."
+"1424/29009","line","Serika","39","9059a3a36d6501782e18636a18dda6a8c672b9ab1350d76bd46e3f8b00c5d657","Hey, how'd it go?
+Think you made it?"
+"1424/29319","line","Serika","51","097e6a38129121041e9ab91a6fffeff66bf0737488909b392f4c1f83a91d0b31","Ha, really? Hope we got in.
+Both of us."
+"1424/29524","line","Serika","43","95d3912ab2dda8716bdc2f8d3773996e02343637363e655d46e23de1c177d885","Really? Hope we both got in."
+"1424/29714","line","Serika","41","becbc940d241d5e9c6ba1eea4eaf0189de107483710c643adcf49d99de198018","For real? Hope we both made it."
+"1424/29995","line","Serika","64","81280595656de8e1d04f8cdbe4e11c091533fdd649d8d1b017a7c81ec9174df1","Hey, you okay? Bit early to
+be talking like that, isn't it?"
+"1424/30068","line","Player","34","1aeda23a6f98efd461345726118da3bf434e7795270a93f991be43c0335159d7",": (I really hope I am...)"
+"1424/30301","line","Serika","84","8cab2c9d0c43221568bb3269517ee30f2190c447cb4d4ab37013ce4c670fa7d5","O-Oh... Haha... Well,
+these things happen. Let's
+leave the rest to fate, okay?"
+"1424/30394","line","Player","49","46ca415842d39d6b50975724336bef84ee5576a4b89dd188147d6b01163e7098",": (Fate, huh... Please, God,
+don't give up on me yet...)"
+"1424/30508","line","Serika","39","d68e10f7f7a11982b7e96dffae441b72120709a099dec5b2f16fa69c5f4ed183","Hey, how'd it go? Feel
+good about it?"
+"1424/30823","line","Serika","76","f74bd83cbf883022160dd2d885c4b5d9e02829f111ebb9b4eb2296929a66bf3b","Really? Ha, good. Hope
+I'll see you again in April...
+Here, I mean."
+"1424/30908","line","Player","31","031e6a8319a0b05d9f10f18a34b3c4652bac42409846d424e152bbcead3247af",": (Me too... Can't wait.)"
+"1424/31142","line","Serika","72","0c947d21e00250b47619ebceb6b538ce2db6be1a209bac45919166feadc9a63b","Ha, good to hear. Hope
+I'll see you again in April...
+Here, of course."
+"1424/31223","line","Player","35","6bd5614b477ff053407c41312569351884be9510648de675d0023514f83bc020",": (Yeah. Hope we got in...)"
+"1424/31384","line","Serika","58","f436ee137bb745812801699a86b41acc33daf1e0c722514747087c28790d1b66","You sure? Hope I'll see you
+again in April... Here, I mean."
+"1424/31451","line","Player","35","4f680f0fa24a9159e9328858c5a2b9a98646f611430df2d85ed755ff0e5cd844",": (Yeah. It'll work
+out... right?)"
+"1424/31705","line","Serika","66","08c94984d44f043be385b9c3ac45b8d7b8e347963b547f7bb8827151d625840a","Hey, no reason to give
+up yet. Let's just...
+wait for the results."
+"1424/31780","line","Player","30","17eb7ddef1e2cfb7527ddff0d8dac575433ee6740b7d784d065d84aa9b3291bb",": (True, but...)"
+"1424/32009","line","Serika","56","cc6180321e614d331cceb8bd467c3ce142ca0d560f75e1a7afbd6a48ded19f98","Hey... Nobody's said
+you failed yet, right?"
+"1424/32074","line","Player","52","fcc94286175cd1dfd05700367c3454605d9e8796222fc4ce7188e60bd31e911a",": (It's nice of her to try,
+but... this hurts.)"
+"1424/32288","line","Kazumi","6","d335447343b84f3c433381cf926c19b39f88f0f919ad5c9a61697ceb15684057","Hey, "
+"1424/32395","line","Kazumi","10","b460af97b057bd161163ee65daacfce62524a87cf7bef7499a270b9562890a2b","you're here"
+"1424/32546","line","Kazumi","26","256d2607c6083e5e60490bd2a1ed3c1e644f8be3e812c85cc38091fb1a59df83","haha, you're here..."
+"1424/32966","line","Kazumi","84","361fdc78649662ed56de20b7991b40e753aac0f88c44865cfc557257865b05c4","Yeah! Haha, no idea
+if I'll pass, but I'm going
+for it on sheer willpower!"
+"1424/33167 1424/38751","line","Kazumi, Hotaru","12","adf5b9975b88cbb5f3cb80f48e127a470fd1e932387418cc262d7a8bb206d797","Oh, right! "
+"1424/33280","addressed","Kazumi","53","c8d43e84d471240987a93915408bf43e36d8c91f133a9067721c955c43c685de","It's your birthday today!
+Here, this'll fire you up!"
+"1424/33547","line","Kazumi","45","23ee3a41b8747b2909f8130eda7e1e7e2df7942f1466166aefa3e931cbca8c8f","Let's give it our all!
+It's all about spirit!"
+"1424/33657","line","Kazumi","57","19051ff29de799edc7b3b7051fd22d59d63fa630bb4d8505f73ed4316b6b3856","W-Well, good luck.
+I-I'll do my best too."
+"1424/34536 1424/34747 1424/34956","line","Kazumi","78","07fc0a0770a1824709b72041b7281781a0a1b2f9c173b41d8fc00d823f00a031","Ooh, nice work! I'm not
+too sure about myself,
+but I hope we both make it."
+"1424/34623 1424/34834 1424/35043","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, me too."
+"1424/35217 1424/35583","line","Kazumi","82","ec9d8d44a7d6da4cb391a0920bdcdde462f8ef0b170686b3027706ee0e3ab133","Aha, not fired up enough,
+huh? Haha, honestly, me neither!"
+"1424/35357 1424/35723","line","Kazumi","63","9c4b7fdd6d9caadf45f41e7f0a5b64918e9254135e0985d48c920f49a8d32397","Whatever happens, happens.
+We did our best.
+Now it's up to fate!"
+"1424/35795","line","Player","26","e61bc8fb5bdbe6399a5989ed88bea94bb8338573cf1b22f3bf7c0658798f21fa",": (Just like that, huh...)"
+"1424/35886","line","Kazumi","12","ddacd06acee6fdbf1ecae2c3759ab1663195bc711c8bff18c2e99f3e2501d6cb","H-Hey, "
+"1424/35999","line","Kazumi","33","4886304d2e9d94a31de7a31dd6603d91bece491e3adfeec07ac9aa31834d3ecb","how'd the test go? Do well?"
+"1424/36334 1424/36774 1424/37214","line","Kazumi","8","364dc8756b4c1b2e51f6ff46ad46b0a1e8b42087aed198b4dab6fce8acf4fa25","Really"
+"1424/36344 1424/36784 1424/37224","line","Kazumi","40","7169859474594e98499025f11d337015fba61d571f6d1615db6498128af5ff5d","
+Haha, I might've blown it,
+but "
+"1424/36484 1424/36924 1424/37364","line","Kazumi","20","e57594589a215fa64848ab3fa8554032b73222d10b2c0143bded09a41f1b94e0","I hope you got in!"
+"1424/36513","line","Player","49","97808e5057f124873786453b982a5311d24687fd7b28df5562a0db720f790d6a",": O-Oh...
+(Hard to comment on that...)"
+"1424/36953","line","Player","51","56a4146a0fabe41c7fb8b5625fa73e0443265ade09ef11039f333cf7199aba93",": O-Oh...
+(How do I react to that?)"
+"1424/37393","line","Player","49","be299528462193f619da09f8df7c2d903b074c9dcc531a8329224c9ef0552a4b",": O-Oh...
+(What do I even say...?)"
+"1424/37661 1424/38000","line","Kazumi","94","9142d36fe5249f4ba20016a8226eb263c48ea1b79bf4c4f6fd5267e4cdf35a37","Oh... R-Really? I'm not
+too sure about mine either. But
+it'll work out. I'm sure it will."
+"1424/37764 1424/38103","line","Player","37","dfb44975f67caa54950940c601f05a5dda34d558ab51c2c34a01811ab879ed41",": Y-You think so...?
+(Will it...?)"
+"1424/38260","line","Hotaru","2","3420e8cfecc1fac671a6338ded49d4259808687840e47f302bb0d3c3a18531c7","."
+"1424/38449","line","Player","31","8223f6a75d58b38729cdf01239c810f0d3eac723ba19807800392e9036f907f5",", you're
+applying to this school too?"
+"1424/38503","line","Player","31","f492dd97061a54ec122606c3b451d13e053fd3867e179e21ef4b5b33fa79551e",", after
+the same job?"
+"1424/38614","line","Hotaru","6","003fcf74661e17c5deac22708dca5ceb36880722365ced02824c6488e9b35f33","Yes."
+"1424/38864","addressed","Hotaru","45","306cb4138bcaf2ff7cf45c49789ca111bc137e8df7912b619e81fee644fe7014","It's your birthday today,
+isn't it? Here... For you."
+"1424/39130","line","Hotaru","18","bc94b8afad6a578bf492ed7660a18d679ba178138ed7fabd94096d329f7b1150","See you later."
+"1424/39213","line","Hotaru","37","d043062ebfee2225be7320072cd532353f0ab007fb59be0d382b2a341240a7fe","Well... good luck to us both."
+"1424/39942","addressed","Hotaru","18","b4603b04e94cc1eeb8ec795fb318b634a363c9d3cd05e188ba2c18fb86098e24","How was
+the exam?"
+"1424/40178 1424/40374","line","Hotaru","47","3bbab6a13b72f4571b8cf85977aaf526fa089dca624c4bef88e5b5a18b9e8eea","Oh, good.
+I hope we both get in."
+"1424/40546","line","Hotaru","33","4781cc218e747412e275065d81dc1a3725b99ad34b9f698b7e5ba690e9909dcf","I see. I hope we both pass."
+"1424/40819","line","Hotaru","43","cdb1a6305a4c0254fa5a7b53c44199c7d448a22b959a270fa52f2958b84b546d","I see... Well, I hope we
+both get in."
+"1424/41084","line","Hotaru","76","dfcc5c4191cf157e8c9ade082dc732f5e05d52124c496bc17113c0413f7b9ec3","O-Oh... Please don't lose heart.
+The results aren't out yet..."
+"1424/41169","line","Player","55","98d3772ea1e1d53f67a1e4319c120b751529dc695fdd44e7fa5e0a2e363e351a",": Y-Yeah...
+(Ugh... The sympathy makes
+it hurt more...)"
+"1424/41373","addressed","Hotaru","18","29003f8abca0a8f2cc7ea728fe39b375355724baae9e31a2897bbbbea0c97894","How'd it go...?"
+"1424/41627","line","Hotaru","51","8d072d695aea9d5e3d92420c3c906975dbf2a6c1df707ca9bf1dbcef80a8aac2","Oh, I'm glad. I hope we'll
+be here together come April."
+"1424/41837","line","Hotaru","49","57e0aac99efed40fa3909a034502fc2503cc5c4dc703f781a6fd4a6890a977f3","Oh, good! I hope
+we'll both be here in April."
+"1424/42043","line","Hotaru","51","a173c103f8dc1d7a900efb043123bc1d5ada2404a554326ae13b6a3245d2986e","Oh, I'm glad... I hope we'll
+be here together in April."
+"1424/42300 1424/42548","line","Hotaru","64","96f86967facd32ebd62f7740f778740401628ad14d984c6b51176f901f8d936d","I-I see...
+I was thinking how nice
+it would be if we both got in..."
+"1424/42736","line","Hotaru","66","949625ef200f646e3a7ce399ad06272e2f560a96c4ebc35b852fea2d7b0c4c17","But we don't know yet.
+Let's not give up hope. All right?"
+"1424/42811","line","Player","22","8868aac2b33237cdc1b7bbf1bae1287833e82466f2c47c46683ef587ed98cd34",": (Ugh... It hurts...)"
+"1424/42958","line","Masaki","22","eaefd184fad6bd54ecce556966138ca392f59fdc19e0dd8cfc781a1045ea694c","Heh... Why are YOU here?"
+"1424/43124","line","Player","34","8b44fe8dfcfb8eb532932e452a103d844ca22422fd10d66eae1303a54f3282e3",": Shiratori, you're applying
+here too?"
+"1424/43174","line","Player","34","ce0802e642710a05b7cfa1156775fc6372562e2888965089bfbe4d0e06750c41",": Shiratori, after the same job?"
+"1424/43266","line","Masaki","74","87562f2b20081eae7f962d3b119d8eb84047143706de9447456a3648bc0f55ca","Heh... To deliberately choose
+the same path as me... I commend
+your nerve, if nothing else."
+"1424/43349","line","Player","51","34ad3034a61733cd29626ec2913683fff8204e7714f94f40a8e318fc894920b4",": I had no idea you were
+even taking it till just now..."
+"1424/43458","line","Masaki","88","9bcbcd064c524a45d7dad8548d77a068a191c3894021e948605a850fc82c3699","No matter. I shall judge
+your abilities with my own
+eyes. Hahahaha!"
+"1424/43575","line","Player","65","03f5a601d8377c2c317eeb8db0f200e15b2c5d8adb8242750f13c17328b4908a",": (He doesn't listen at all...
+Oh, I'd better head in too.)"
+"1424/44140","line","Masaki","55","c0fea7846bd8036bf7d0336ac57985b5583a8c34aa8400522ca17f20ae615ffb","Well, you've survived.
+How did you fare?"
+"1424/44391","line","Masaki","53","c23a637169eba2e5c609e863e4fa40e8f8b05a7e1f433280eae34f3c30134761","Heh, I see. You work
+harder than you look, it seems."
+"1424/44453","line","Player","28","1de9291dec8ba154abc30cd2b591aa787d6e8334b37f8815df4c0e9bbd47769c",": (Was that a compliment?)"
+"1424/44587 1424/44767","line","Masaki","53","26fc253c8c93cb9fb0d9494aeb435e5032b022122146236ac09cd36e0c1c00f2","Heh, I see. For me,
+of course, it was child's play."
+"1424/44649 1424/44829","line","Player","14","ca2b9b478ce8145f75a19296f8d0fdfdf50b37d62de3b57ee983ca2d15d819e8",": (Is that so...)"
+"1424/44969","line","Masaki","74","93dc727eb7b4a54dba64955fd717c08f02314d8de0f4f07cd37edab2e44c8f95","Hmph...
+So that's all you amount to.
+I'm sorely disappointed in you."
+"1424/45052 1424/45271","line","Player","28","5411acdb85122ebf78447dc6d144769bf3c5018d92c154c46a81b8763e882d2b",": (It hurts that I can't
+argue...)"
+"1424/45186","line","Masaki","76","e53862c32060984d7fd597fd22b04d0af9c2a7d46fd968f901ad19885c247e5f","Hmph...
+So that's all you amount to.
+I'm sorely disappointed in you..."
+"1424/45414","line","Takuo","58","8fb9e775f0cdf6b9f0d59603a56574967531d0be871e52037668c1d599c1a178","Hey, I thought I knew that face!
+You're applying here too?"
+"1424/45616","line","Player","34","ffd0f18cc1d2cb475cae780096a8b304a224c6039956b2edf32616959ddc755e",": Yabe, you're applying
+here too?"
+"1424/45666","line","Player","34","4bc94f921f113f96704ae4eef6a3015a559355c6e6841e4c299ef5c7d49818f5",": Yabe, you're applying
+here too?"
+"1424/45758","line","Takuo","47","71544ed67686b7fbbd9d01d50fa584f9ff6efdda3bb719c15d39d777cc83766f","Small world, huh? Well,
+good luck to us both."
+"1424/45814","line","Player","8","546cbf2bae1a2ddcf73ac5568da0a019b96ace0795c7c916a4ae77ab24a012f0",": Yeah."
+"1424/46342","line","Takuo","16","50c36e5ba4d9ef313e12328da2401ff831cccb7750e663787bb242bcda5fe925","Yo! How'd it go?"
+"1424/46592 1424/46956 1424/47280","line","Takuo","68","46613b8e0be244af5356e4c253c4c7859b7076268183b06c0071d452784b34a5","Aw, man! Just my luck.
+We might be stuck
+with each other forever..."
+"1424/46718 1424/47406","line","Takuo","51","aca80b097e7b20b1279470c09fc0720b55b589ccf50d22d4d0bddad2fce588a6","If I've gotta be stuck with
+someone, why not a cute girl?"
+"1424/46778 1424/47142 1424/47466","line","Player","34","9537a0aee50c7a4f31f1248737f1ef96588a26014a12a7213af56513ffe4c1cc",": (Is it gonna be like this
+in April too?)"
+"1424/47082","line","Takuo","51","9bc485d4af2f6f560b7be46b547c89c1840d2d8ac114c764a8b151f175839071","If I've gotta be stuck with
+someone, why not a cute girl?"
+"1424/47616 1424/47809","line","Takuo","56","501662449d1d4943aec5d87f83c72ae4caf0a06f4c0574393d45167e83021dbd","Oh, yeah? Well, you've got
+other options. Hang in there."
+"1424/47681 1424/47874","line","Player","32","937044855b331a7f79a92d202f659903c42d378ba2a5b1d0e465f7fb21f7e1ff",": (That kinda hurts...)"
+"1424/47942","line","Player","24","4458d28a82e54a23ff8d7e2aa96ec522efa07374c7567a7fff04c40bbee4cce4",": Time to give it my all!"
+"1424/48500","line","Player","29","864d7ddd0c18e7b24fbd82fc64edce3664b89071848bf07944b593b331088054",": Nailed it! Can't wait!"
+"1424/48548","line","Player","28","bef8553bd3b49ec114da0f295dc1ef86ede2bc9959ef4d46276140c5a4b442ea",": I did all I could."
+"1424/48595","line","Player","57","879ef13ab79d9d56875d75b5a8064730dc8839c14965f89473331b3616c13a8f",": I gave it my best...
+I think? Just have to wait
+for the results now..."
+"1424/48671","line","Player","69","2d608ea64da45daf7516e63ec9a6b99c6434e7ff25a74e074376928014b70dac",": Hmm... Didn't quite
+give it my all. Oh well,
+let's wait for the results."
+"1424/48767","line","Player","62","afaa38a843633090e803b2607f086917be77ceb51ec96a9b9af6932b75cea793",": Ugh... Nothing went right.
+Don't think I even need to see
+the results..."
+"1495/47","line","Player","32","fc201efea30701f04a7df66b372f3eb3b136b54eeec79a1bb478e8f865dac1bc",": College applications
+due today."
+"1495/88","line","Player","47","6371d2780f91d1c1381dcaac6da4d317923cd6d1782b55681abe7189a13ad638",": And job applications
+are due today, too."
+"1495/144","line","Player","25","3fd220a2efa68b7c19e81b3ff50bb4d79a5b06decb15f6bc4fde0828f951f3e6",": What should I do...?"
+"1495/213","choice","Menu","12","2799a2782d796c500347057460925e1c0b6e1a51097bf3f2d0f669ba482cc78d","College"
+"1495/228","choice","Menu","12","890c55c03b396b3cf72bc924ab2b4130306ee8497a2903ad0324de408a518abe","Get a job"
+"1495/243","choice","Menu","22","5196f00ac5d8016686b07e788189d7ee0b671915dd2e66d57ecf20e389dd43b4","Engineering"
+"1495/268","choice","Menu","16","b48c68e0121369890cb3fe9a77378278ab61c17cc9a478be5c135e982009b39e","Radio DJ"
+"1495/287","choice","Menu","16","f25c7f07e6a6141a7482dbda689560a0d18e6c8a3ab31156808bdcc0d40ffcbd","Acting"
+"1495/306","choice","Menu","22","ac1223bc7092a12a859c44f15af273d03c48e14ad641ff669a29fb208fe1ee64","Shadow prez"
+"1495/331","choice","Menu","20","05984c079e290c1919092f2dd808d23ecf2ed01ad9ec3de5796b8b671c48f9dc","Astronomer"
+"1495/354","choice","Menu","24","dc913c223fccf78f86d08d6c5c07d67f4fe10a82cd680303c7fa3148afc9d797","Pro baseball"
+"1495/381","choice","Menu","28","913138dab2997b828d71550d472d4227542343f0900474c4e170d6c3035909df","Pro soccer"
+"1495/412","choice","Menu","24","8d29f90c2786c5b7059dcb69a035586a3add69d3a60807a30bb43cb07ee5193f","Pro track"
+"1495/439","choice","Menu","24","67efa0d4f4781a944069893454319e0b2385733d1be0e91f9917c0fcec8bb830","Teach aikido"
+"1495/466","choice","Menu","26","b917390260dec39aae3a979b5daa800df6efaa6ac9054ff6f5a4f2f428abce49","Pro tennis"
+"1495/495","choice","Menu","22","c57f9f41017b5349772347ff31f32a9b5fe52cd80296b1ed8d1c57a3dfef3057","Florist"
+"1495/520","choice","Menu","16","37f1039b273ec7ed3bd9c9ddeb6d7ece666323b9f03c070f80da4d388dac4607","Fisherman"
+"1495/539","choice","Menu","26","cd783397267a403e65f2894acec9705a49e97fadcdf5ab7fc7c231caaef95dd3","Needlework expert"
+"1495/568","choice","Menu","18","08b58be2933834922df342e902ef5d0e83bb0f4d4d8421c59d9378be14f3113f","Novelist"
+"1495/589","choice","Menu","16","d9150069254d4972554fb8e3d21888ce2c88db53551317cd0a2f98be80a583d5","Painter"
+"1495/608","choice","Menu","24","f45b0ce42b41ad993a9f56443c0030fb20415f091e4fad56da531289758f5c60","Gaming champ"
+"1495/635","choice","Menu","18","949270875a27d806f1fdd11113331aedb65a4f93b899cbac89fdf74bf44bdb3d","Chef"
+"1495/656","choice","Menu","20","551ed83afa5121f08f3cf608e5c2860fecbcee33ce0981dab316a026cc8814f3","Archaeologist"
+"1495/679","choice","Menu","18","190913ef79c8b34e83b884fc58d3570d926d94f996f55cad1d49bdd419f732f8","Mountaineer"
+"1495/700","choice","Menu","24","89f993c3862921d2c5979952eef3871fb435096238328e10437e77235eb410a3","Pro model builder"
+"1495/727","choice","Menu","28","8ba7f1ddc4aeb47cd799d602165cf84eea185dadac2744444f41d95bf96e6060","Pet expert"
+"1495/758","choice","Menu","30","60b4d3cbbd4064b3e2d4b38e2ebf2809046a668e300d78eba8f4d1bd112efd18","Music expert"
+"1495/791","choice","Menu","36","aefa94c6a5765281b35d1a31b3e9c46cb3d8757e6b30ef3588cf91c52c52f0d5","Internet expert"
+"1495/830","choice","Menu","20","6799d1c4250f7e4e395bc13862dfa985d4aafaf422972e63da349c16e7b45873","No thanks"
+"1495/1003","choice","Menu","12","c27d0cc840635772d708ee7f4421201900dd6de508bf192cc63ea3803330b69f","Top tier"
+"1495/1018","choice","Menu","12","989291c8d378a0d19177970ae5f0fefd9474536a8094ca43b52af0d19bdbffb7","Mid tier"
+"1495/1033","choice","Menu","12","f495fe9b39add0987cb687a612a585288d567840a397a518cdbe383a0c3ef2f7","Third tier"
+"1495/1075","line","Player","30","5083dff457392d2418eaf288cb78aa05ca54b201f8c2da8a46e4d4169fcd6bf0",": I'll try for a top
+university!"
+"1495/1132","line","Player","30","681ce3967a2e14befe7d6cf8ccc52c8a45ed22a25061ef97e445583b60975607",": I'll try a mid-tier college!"
+"1495/1189","line","Player","30","bec8b3ed8fd0eca3dae1c19350859199484698e9a6a8f20e074c6041023bec47",": Third-tier college it is!"
+"1495/1246","choice","Menu","12","054dc1c2aa870a4c91242f6ec32641a57a629c18917c3c6766546930a22493ab","Top tier"
+"1495/1261","choice","Menu","12","ecd7427d493ee3359f14e01fa4366addd166d2473958bc8cd24f6fbacf27cc9d","Mid tier"
+"1495/1276","choice","Menu","12","8610b0b8f2eedb54f16857ce65d2cfd0e97156a91f494062bb6b71a950adc331","Third tier"
+"1495/1318","line","Player","38","f1ecb8d8ac8e58947c20ca97acac89d0b47414fbd71ecb9f5ba984ffa08a52dc",": All right, I'll apply
+to a top firm!"
+"1495/1383","line","Player","38","1ac4f623db0636fe78074d15c5b17fe269bd657eb1fe5ba7cbadc00140ddda59",": I'll apply to a mid-tier firm!"
+"1495/1448","line","Player","38","10fc39253b5467c5cf3b127194b2878c05a1b3d17eb59a1a8ac3ee184a84e2bc",": I'll apply to a
+third-tier firm!"
+"1495/1513","line","Player","43","f7adf9dcc466a1dfa8df36bc36f9f97f057c98dd409572e5b52c60774ec1c77c",": I'm going into research.
+I'll be a scientist!"
+"1495/1591","line","Player","29","560de3d0b2f67402550660ebd075794090c93337af742e4422fbf1c7a83e380b",": I'm going to be a DJ!"
+"1495/1655","line","Player","29","1d457714e9d8abc47b64a9b4d680c8ef254e92098e1c989044b1f5a9701fc16c",": I'm going to be an actor!"
+"1495/1719","line","Player","56","7282ac78cff28205efd83c97dac9f3b8a949838a3cde1eb0c6c1d8ffcf20d4c6",": I'll be the shadow
+president and run this
+school behind the scenes!"
+"1495/1810","line","Player","47","b83a2ecf3f1600b62ee46573cda7aa5983ab6164f6ba6583337d432b687b0598",": I'll be an astronomer
+and keep studying the stars!"
+"1495/1892","line","Player","37","5baa3377ebb58f51c4b9051bfef50ffa99e235b48443e316cd020e40d0026a4f",": I'm going to play pro
+baseball!"
+"1495/1964","line","Player","41","a8df5a40fa3c7342259c9d22036a103dbf95496b7eadaa1dedf67b9ba7edf3f5",": I'm going to play pro soccer!"
+"1495/2040","line","Player","37","465999cbe3c60cbbd69e0ad00147b23f6b8e8f5f0f3a1473f45ecf94a1ff806e",": I'm going pro in track
+and field!"
+"1495/2112","line","Player","37","982afb3597da39a54e025eb4464d0663ad1830272a28da911ea821520fc616b1",": I'll teach aikido!"
+"1495/2184","line","Player","39","fa17c6ee1e54cc6099978365a8d5188030b4780e9c3dcc15938a1564d46a5f0e",": I'm going to play pro tennis!"
+"1495/2258","line","Player","50","e76b320c3e4cf1c238a2827029f3dc2f52f575a2687496009646a426b79879bf",": I'll be a florist
+and master gardening!"
+"1495/2343","line","Player","42","86b4ef7bb677d387afdcc019cb73afe915e1b5a5ce57728029aceaca315a16a9",": I'll fish for a living
+and master my craft!"
+"1495/2420","line","Player","42","52bd63e26d603e9f45f8c6c42de789d4c358e796e9a814c49f69cd460201e69e",": I'll master the art
+of needlework!"
+"1495/2497","line","Player","48","3f7bd173afda7ed8282611367074fce14c9067fcd36a24ab5109b182d778d7b4",": I'll be a novelist
+and master the written word!"
+"1495/2580","line","Player","46","8d4d3309363c90841b7f3d3fbee64233dae4b3ac875af8b69ad266170f784bfb",": I'll be a painter
+and master my art!"
+"1495/2661","line","Player","33","1ac81277b27262890cb5521aa9946c389941cc478156d963687366f4675d784b",": I'll be a gaming champ!"
+"1495/2729","line","Player","44","3bb8e59fde1d5b7ef73e94f0ada35a0616c1ae5828bb2369a4a4546e4831ccfa",": I'll be a chef and master
+the culinary arts!"
+"1495/2808","line","Player","46","3111d8a68b9cf361df9b4f53ad687c96b8cbbf1953633c6c351a5a6f6e733363",": I'll be an archaeologist
+and master the dig!"
+"1495/2889","line","Player","44","150fc6321a27b477117916d98c13c112864fcb39b8875cfc36bde1313d814bf2",": I'll be a mountaineer
+and conquer the trails!"
+"1495/2968","line","Player","54","0d32e757bedfab6dc8f0f06cbbeef3b503a1b6b375bef6a443c3a411ab41587c",": I'll go pro and master
+the art of model building!"
+"1495/3057","line","Player","40","4ba4cdd1c2fd8f6ac33048569f75417947b5a4bcb314897830b9f2ed33752e5c",": I'll be an expert
+at raising pets!"
+"1495/3132","line","Player","34","b4b3131555b77ec813429b361b51a07f75aa511b73680e2353cb57e1453f4041",": I'll master music!"
+"1495/3201","line","Player","34","b4b3131555b77ec813429b361b51a07f75aa511b73680e2353cb57e1453f4041",": I'll master the Internet!"
+"1495/3270","line","Player","47","38bde0b6ee7afac87c90a18fc38e4d4a983af668eefc26c3a8e31fedb77f5ab1",": Eh, whatever. Life'll
+work itself out."
+"1647/424 1649/409","line","Player","42","05aa579a7c06c6ffef43e3965da35073da32bb4e672c1f49dc1be43192109548",": (So this is it. Goodbye,
+old school...)"
+"1647/480 1649/465","line","Player","59","ce1581b68b2aa934eb260423b35f9dc84134ea5c327a913471b4e5e9a16dbcac",": (Three years of high school...
+It felt so long, and yet
+so short...)"
+"1647/774 1649/759","line","Player","51","5700bfe28ec702b15355e9ea7fe7e3f6a60521d92bdceb8955d31d69511d7e23",": (Looking back, it all
+went by in a flash...)"
+"1647/1138 1649/1139","line","Takuo","69","5d20b2de835cef9216819f2adb3229f2fbabc112335530adafdf0e7c69a18e47","Whew, it's finally over.
+Hey, you heard about the party?"
+"1647/1216 1649/1217","line","Player","14","8f2fe4623148c6f7fb24a1da71cf99dcc0a05392ed6b8103fa19061184496abe",": A party?"
+"1647/1277 1649/1278","line","Masaki","18","c7355ea4be66742caffc262155797f432e9161aefddc05ec7761f5cbc337b714","Heh. I knew it..."
+"1647/1322 1649/1323","line","Takuo","39","8296ed16acfb381d5e587b9f07a749bdb4e3afc58f50ba964779fc40867e96b2","Dude, it's been on the
+bulletin board for ages!"
+"1647/1388 1649/1389","line","Takuo","57","f88d82f78a1890344163e4d4d2e9e9cbd9091cc652667f444802ff93d5fc9f35","Some of the seniors are
+throwing a farewell party
+this afternoon."
+"1647/1454 1649/1455","line","Player","22","2c633550596624d692ce05904858e933a34629dd2303f24c55ee77eacb28a8b4",": Oh, sounds fun."
+"1647/1503 1649/1504","line","Masaki","20","df25eaa9a96e29ceae6e4432e7777115a6e7806774fdf57ad68ba288830ec528","I'll be there, of course."
+"1647/1550 1649/1551","line","Takuo","43","9c780352e141c087ce4813b6e5d0cff8da6542fb76f5f49b7cea1ffc07da27d1","We've got stuff to set up.
+See you there!"
+"1647/1602 1649/1603","line","Player","22","9542f752b7300af1183913c5eb7a5f9ff78c435062d4b57a8d44ce69ccfc45c6",": Oh, okay. Got it."
+"1647/1651 1649/1652","line","Takuo","14","c52fe70123f2c84a79f4bdb91f6894f84b106961b225683536c8262c331811bf","Later!"
+"1647/1814 1649/1815","line","Player","24","bb5580183f60acb2b56c3d3f2b84df922f1a902fd200449687b6cf1c348c93cb",": (A farewell party...)"
+"1647/1943","line","Player","33","731aec4b9f0e164dd411d55684da114b9178cf2e992d8eab25c49766a9e14c20",": Huh? Something
+in my shoe locker?"
+"1647/2020","line","Player","16","b3a8f33b3e18ff14af3558721af3c942fdb27921ac7fa44efb74f6f7e23a4b4b",": Wh-What's this?!"
+"1647/2072","line","Player","53","c1df0c0ad30087980faf002dab9f823a417eddc6b2b2c051070182797c8eb48a",": (""I'll be waiting for you
+on Legend Hill this evening.""
+...Huh?)"
+"1647/2134","line","Player","26","527e68010457d8bd1e5a5a36361697f9ca7e329f48ba455c5fe081738a442994",": (Wh-Who's it from?)"
+"1647/2169","line","Player","10","5b3271adb7377d3e9fab584f03e881453a2b77776b04366d0b1d92e566793ca4",": (...)"
+"1647/2188","line","Player","49","4c4b5bcb46b4fc470e76b224c24bdeeb07f6b311bb7e126bb6cf198ac50cd528",": (W-Well... I'll head over
+after the party.)"
+"1647/2631 1649/2387","line","Takuo","51","0a0bfdee8cf3ca14efa5e3064dfd2c201bfd96030108947da503d23f6ce37f61","Yo! How'd you like our belly
+dance comedy act?"
+"1647/2719 1649/2475","line","Takuo","58","705818b655cc24501ffc061ce9aa9100130a0ac27ecc770c6e01dd118f8324cf","Two guys in one coat, belly
+dancing! Pretty funny, huh?"
+"1647/2804 1649/2560","line","Takuo","32","e1d1bec60299c0f02ac65fa1369931c9339280777e7790d1a0c136a7bd756aec","It's all in the hips."
+"1647/2963 1649/2719","line","Masaki","32","4aaa124612951c70ba352e38c90ec58df3b62787f55e0f2ccb5df5da8b824072","I-I didn't want to do it..."
+"1647/3070 1649/2826","line","Masaki","24","a47a83b3e67022edea29eddfc3f5da4143e1c16eeae70c7a1470f9bb55a9146f","I didn't want to..."
+"1647/3161 1649/2917","line","Masaki","8","e57d4644d919f5a2d226bfb280d8b9fef1a122097c982543472b2fdbc7b45478","..."
+"1647/3285 1649/3041","line","Masaki","22","723056db838d906aa3db23835f53b5747df45227a551d901f425c9121357213d","Today's the last day..."
+"1647/3349 1649/3105","line","Takuo","16","d2c720a134e4e484da0d29a2073e40aa3fe02f8dae672aaf339acf726956cd1c","Yeah. It is."
+"1647/3422 1649/3178","line","Masaki","65","8c929a7bf2371c34c84c462c05b1c78c72a85cdf812e128a4b1729654d4403a9","What a relief to know
+I'll finally be rid
+of that face of yours."
+"1647/3550 1649/3306","line","Masaki","18","75060ab6883b95cb769f42aef50530d935cad7d68900a807d83738d75b04733c","Well then. Farewell."
+"1647/3577 1649/3333","line","Player","18","b826617d796b30ca089a3bdd38fb908fa7a4796809c37e8e04a52a1b658aa9d8",": Yeah. Take care."
+"1647/3729 1649/3485","line","Takuo","86","e26879f51b90456af8b06dd120215e4044e61a379a751ba2c5d3e5dd1568f699","Don't mind him. He acts like
+that 'cause he's embarrassed.
+Cut him some slack, okay?"
+"1647/3883 1649/3639","line","Takuo","43","126b874b51dde928873d3b28fcf54db15abcbc3be7bc7f5bb3e088f2c764bd37","High school was fun, man.
+Thanks to you."
+"1647/3984 1649/3740","line","Takuo","12","5761ebe2bc2610df29514afa578b350ee62cf284d789d10ba3924886a9df59cf","See ya."
+"1647/4005 1649/3761","line","Player","18","84a986c39a0542a1524a3e2388712d66ea41850bb758b85787e733e98c8a5ae0",": Yeah. See ya."
+"1647/4058 1649/3814","line","Player","31","0b61466a9250a99b6029cc2836ba972ff53d64295a48a6c1d6855322c7bf8557",": (Graduation... and goodbyes.)"
+"1647/4346","line","Player","24","529926a6a45f15d8c9652be973029217caefda49f77b9fb586815abeb2adde01",": (Well... Time to go.)"
+"1647/4555 1649/4311","line","Player","72","ab1e8354ed185d39d19c749e1baccebfef300aab68e25effe14ddd436e9377c0",": Now that high school's
+over... even the same old
+shopping street feels lonely."
+"1647/5123","line","Player","28","7516c5336aae3d8150860018e4ad9abfc4294afc9a32ba114f5651043ddcc6f0",": The note in my locker..."
+"1647/5319","line","Player","59","41241135a8b83896c931fa00e61994f4bd70d36808644b3a1905f5fbc34d5cf4",": I still can't figure
+it out... Who wrote that letter?"
+"1647/5581","line","Player","20","c5b3bb6227dc31db72989456fb531b46416be390da4b8dd9f717bdead6d87655",": That hill..."
+"1647/6097","line","Player","49","b2431f1aa3c2f46a569eab6b0de982d84eb40a54e370cf3312106c4bf0fa325b",": They say lovers who pledge
+here are bound forever..."
+"1647/6713","line","Player","22","38417786e8ef120b31b39d1cd6c1465fbeee7abf08da76a17cc58b87da92e3ef",": In a rain of petals..."
+"1649/1910","line","Player","41","24041118de33c8932ce0ae12a9ad8fee7e650bd10e486e20385334fd8d178284",": (Yeah... Today really
+is the last day...)"
+"1649/1960","line","Player","28","d393c3362db48db11814fe833da9a2bbcd81114641b2f9ccd1737029be1a9dbb",": (Let's go out in style!)"
+"1649/4102","line","Player","24","3dd00572b6bf31c4c05b732bd72ba1d24f3200f93b84f0d8ca600a23d060648d",": (Well... Time to go home.)"
+"1649/4392","line","Player","33","f329ba400027d5ca243e8d1248aefe7ec9ea1aec2ea265be61429c91e3e13d47",": Every hello has a goodbye..."
+"1649/4434","line","Player","43","65612fe5a187b9190269460832b6ddc01fa4ebcaf2b125f90936fd9052117909",": And every beginning
+has an end..."
+"1649/4486","line","Player","76","872fb505b81fdab3d17debe84f126c799717b4a63ef52416e43d83c4bc0bbde6",": Those three years were over
+so fast. Looking back...
+am I happy with how I spent them?"
+"1649/5192","line","Player","80","89302ed45963f9229819b4907759d089f984e062281dca29d7c427f922fa0778",": I saw one thing through
+to the end... Accomplished
+something nobody else could."
+"1649/5281","line","Player","39","c79dc71cebc7795a2011485cd377c8cc0cba7353a1e2e2d6c517dcb9c2e4f52d",": That's something to be
+proud of, I guess..."
+"1649/5329","line","Player","53","4886f8372752be2dd801eb190a95f2018879cf49b7409635733c5277904be67f",": Now I just have to follow
+my own path and never look back."
+"1649/5391","line","Player","26","934da0744a033d20facd484cd5192f08ce897879e94aaba5841416576c723d53",": Well... It'll all work out."
+"1649/5426 1649/5758","line","Player","31","752be044c16584c2a4d16d4aaae76a16b59cfb9522cd12574ebd25100426e567",": Goodbye...
+to my high school days."
+"1649/5466","line","Player","14","926dab36dcacd86400e399ac650ba1b073867150f95a21d0e678dc3a297e9cfb",": Goodbye."
+"1649/5496","line","Player","51","9a7bb046fde885451bb013b9a4ec731efa7ee8167c99368c70e06f52cd9a04f7",": Maybe I could've done
+more with the time I had..."
+"1649/5556","line","Player","51","a19b26cfbcacb0af88d47b8c1d252190778ff17416cf5db4f478e2bc53591c3e",": I'm glad I graduated. Yet
+something feels unfinished..."
+"1649/5616","line","Player","32","a2e9c0420e93cd42e6cf39ee11ab872ba23c06d66bec366261a8d39f0450edaa",": Like homework I forgot
+to turn in..."
+"1649/5657","line","Player","26","7ecd4ca1de175991522fdfb6a8c19d44d30cef7dc99b97a541cd28579e3598c2",": It aches a little."
+"1649/5692","line","Player","57","593302714b8d2d4b0da152c53e2da384354feccfeee9f984f34b8a38737a4883",": Well, no use regretting it.
+Think I'll go home and play
+some games."

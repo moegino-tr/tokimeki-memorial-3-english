@@ -1,0 +1,802 @@
+"locations","kind","speaker","bytes","source_sha256","translation"
+"1082/231 1082/2649 1082/5102","line","Player","19","19e7501258b64de296dfc3c9a90857be27cf4e35384826a1f3c5a2d8618c956d",": Hello, "
+"1082/255 1082/2673 1082/5126 1082/7629 1082/10006 1082/11886 1082/14470 1082/16498","line","Player","6","012b50f14d96911c6c4a07e2828c15c6c2a48668672ef35902a2202f84dc39c7"," here."
+"1082/353 1082/431 1082/641 1082/781 1082/966 1082/1173 1082/1251 1082/1486 1082/1599 1082/1844 1082/1922 1082/2149 1082/2280 1082/2375 1082/2771 1082/2859 1082/3045 1082/3173 1082/3331 1082/3537 1082/3625 1082/3855 1082/4026 1082/4239 1082/4327 1082/4532 1082/4698 1082/4848 1082/5224 1082/5308 1082/5510 1082/5634 1082/5808 1082/6014 1082/6098 1082/6326 1082/6495 1082/6714 1082/6798 1082/7009 1082/7167 1082/7326 1082/7727 1082/7815 1082/7984 1082/8226 1082/8424 1082/8514 1082/8764 1082/8929 1082/9119 1082/9309 1082/9447 1082/9632 1082/9747 1082/10104 1082/10217 1082/10326 1082/10487 1082/10650 1082/10757 1082/10866 1082/11035 1082/11196 1082/11285 1082/11388 1082/11529 1082/11666 1082/11984 1082/12186 1082/12295 1082/12369 1082/12460 1082/12654 1082/12893 1082/13096 1082/13213 1082/13320 1082/13481 1082/13657 1082/13878 1082/13999 1082/14114 1082/14275 1082/14568 1082/14663 1082/14879 1082/15035 1082/15200 1082/15295 1082/15511 1082/15667 1082/15822 1082/15917 1082/16133 1082/16289 1082/16596 1082/16682 1082/16913 1082/17089 1082/17175 1082/17388 1082/17583 1082/17671 1082/17882 1079/548 1079/689 1079/1065 1079/1170 1079/1308 1079/1487 1079/1753 1079/1877 1079/2102 1079/2236 1079/2844 1079/2951 1079/3184 1079/3416 1079/3601 1079/3714 1079/4050 1079/4251 1079/4345 1079/4526 1079/4628 1079/5245 1079/5351 1079/5592 1079/5782 1079/5957 1079/6067 1079/6284 1079/6520 1079/6630 1079/6798 1079/6960 1079/7407 1079/7682 1079/7915 1079/8165 1079/8357 1079/8611 1079/8841 1079/8986 1079/9267 1079/9832 1079/10016 1079/10302 1079/10513 1079/10749 1079/10950 1079/11186 1079/11402 1079/12039 1079/12311 1079/12535 1079/12656 1079/12837 1079/13183 1079/13428 1079/13643 1079/13857 1079/14077 1079/14295 1079/14887 1079/15010 1079/15320 1079/15383 1079/15617 1079/15800 1079/15911 1079/16136 1079/16363 1079/16535 1079/16662 1079/16927 1079/17037 1079/17224 1079/17771 1079/17874 1079/18024 1079/18240 1079/18366 1079/18616 1079/18813 1079/18931 1079/19204 1075/255 1075/411 1075/502 1075/679 1075/1049 1075/1286 1075/1504 1075/1695 1075/1840 1075/2071 1075/2296 1075/2530 1075/2692 1075/2954 1075/3186 1075/3458 1075/3722 1075/3837 1075/4184 1075/4428 1075/4638 1075/4853 1075/5234 1075/5448 1075/5549 1075/5827 1075/6114 1075/6285 1075/6394 1075/6518 1075/6860 1075/7112 1075/7292 1075/7566 1075/7749 1075/8002 1075/8147 1075/8383 1075/8694 1075/8871 1075/9009 1075/9381 1075/9582 1075/9670 1075/9876 1075/10143 1075/10357 1075/10638 1075/10779 1075/11066 1075/11427 1075/11632 1075/11784 1075/12168 1075/12380 1075/12638 1075/12954 1075/13212 1075/13485 1075/13799 1075/14004 1075/14201 1075/14546 1075/14824 1075/14995 1075/15243 1075/15482 1075/15631 1075/15892 1075/16189 1075/16506 1075/16747 1075/16894 1075/17259 1075/17545 1075/17608 1075/17838 1075/18057 1075/18301 1075/18507 1075/18749 1075/19063 1075/19173 1075/19360 1075/19646 1075/19836 1075/19949 1075/20292 1075/20560 1075/20753 1075/21013 1075/21226 1075/21518 1075/22037 1075/22203 1075/22436 1075/22624 1075/22826 1075/22930 1075/23094 1075/23294 1075/23488 1075/23652 1075/23893 1075/24102 1075/24581 1075/24747 1075/24971 1075/25148 1075/25396 1075/25525 1075/25676 1075/25740 1075/25928 1075/26118 1075/26269 1075/26333 1075/26583 1075/26644 1075/26818","speaker","Yukiko, Rika, Mari, Chitose, Emi, Serika, Kazumi, Hotaru","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"1082/371 1082/1191 1082/1862","line","Yukiko","16","299dde118980fd6749b6abacc0c33762d43953dcf292f139470b487d63a6ac15","It's Makihara..."
+"1082/396 1082/1216 1082/1887 1082/2824 1082/3590 1082/4292 1082/5273 1082/6063 1082/6763 1082/7781 1082/8480 1082/9275 1082/14628 1082/15260 1082/15882 1082/16647 1082/17140 1079/601 1079/1223 1079/2885 1079/3642 1079/4292 1079/5284 1079/5996 1079/6559 1079/15839 1079/16574 1075/458 1075/3657 1075/6350 1075/8806 1075/11567 1075/13939 1075/16703 1075/19771 1075/22257 1075/24792","line","Player","6","5675ed77d0a1e0acd1299bb14816e69f8fd606c8331cc254d4e7721d1199a884",": Oh, "
+"1082/407 1082/1227 1082/1898 1082/2835 1082/3601 1082/4303 1082/5284 1082/6074 1082/6774 1082/10193 1082/10733 1082/11261 1082/14639 1082/15271 1082/15893 1082/16658 1082/17151 1082/17647 1079/612 1079/1234 1079/2896 1079/5295 1079/6007 1079/6570 1079/12202 1079/13346 1079/14933 1079/16585 1079/17819 1079/18311 1079/18876","line","Player","15","2b45bc27b23b7f402a14cb5df3758f834c66327744608763d211a830f4a03fcc","!
+What's up?"
+"1082/449","line","Yukiko","18","1b07303e478c07ede7226d0a52d86943a2b3b1c8261291db23cee0eb6264b60f","Um, well, "
+"1082/549 1082/889 1082/4433 1082/5414 1082/6904 1082/9229 1082/9555 1082/12088 1082/12997 1082/13763 1082/16788 1082/17755 1079/5472 1079/11058 1079/12145 1079/13289 1079/13963 1079/16034 1079/16785 1079/19015 1075/1948 1075/2800 1075/3564 1075/4292 1075/10899 1075/12746 1075/14656 1075/15349 1075/15998 1075/16612 1075/18876 1075/20398 1075/21336","line","Yukiko, Rika, Mari, Chitose, Serika, Hotaru, Emi, Kazumi","3","0f1162e5d07d6ce6f390bb67a8dbe153876af963010fb63d7b88a3e1000faf5b",",
+"
+"1082/568","line","Yukiko","22","4b4b25dec52cc990846f7af49154c0d2d83592edbd170ffcfa8481f13f2c7ebb","it's your birthday..."
+"1082/599 1082/3003 1082/5468","line","Player","33","9623bf0f5b597200cb68a890e97096a410c156d793330a50db61ce00662aabf0",": Mine? Yeah, it is..."
+"1082/659","line","Yukiko","84","dafcb7057ae74be12316d9e62c9af1a8f8bdc9e4196fc25a315042fd23f0bff1","I wanted to say it in person,
+but I was so busy today...
+Sorry it's just a call."
+"1082/752","line","Player","20","997c354081680cbecc1a0ba82d1636488ac98573a90295301270f25357bcecfb",": Don't be silly."
+"1082/799","line","Yukiko","8","071fac605874d2b568c7f8a02f093de8a85958f1311defbd0624ac8bea786c3a","Um, "
+"1082/908","line","Yukiko","20","724cfd53833964261acf122eeb52034daf1041a08205a872d3a63d301da55f49","happy birthday!"
+"1082/937 1082/3302 1082/5779","line","Player","20","5e8fd2e8a0ec29fd4eb9174e0bf48bd35268f7e07f2db53f9326b7a0f8a10cf7",": Thanks!"
+"1082/984","line","Yukiko","26","8676f48a31e39e358d40cb5d3474e05fa229b710926d70adf41eda04dad5d93c","Well then, good night."
+"1082/1026 1082/1709 1082/3392 1082/4104 1082/4926 1082/5869 1082/6579 1082/7422","line","Player","53","f48d521780baa4f840cb7242879ea1e1e240f49f6f33192abbec3cd67279f59b",": (She called just to wish me
+a happy birthday. That means a lot.)"
+"1082/1088","line","Player","69","95c5265fbc925ec3ce853889c2adf4b94bb202903f488a1621f663a507b36122",": (I thought today was a bust.
+Then she called,
+right at the last minute...)"
+"1082/1269","line","Yukiko","25","c5c5c5dd830a7a918487209824be1e43da1625afa952148c3ac9277977c0616f","""What's up?""
+"
+"1082/1376 1082/2064 1082/2943 1082/3257 1082/3742 1082/4649 1082/5740 1082/6219 1082/7128 1082/7899 1082/8134 1082/12579 1082/12783 1082/13404 1082/14198 1082/14778 1082/15410 1082/16032 1079/806 1079/1602 1079/3068 1079/3798 1079/4429 1079/6714 1079/9916 1079/10386 1079/12985 1079/15123 1075/1133 1075/4991 1075/5633 1075/6944 1075/8253 1075/13296 1075/17374 1075/18172","line","Yukiko, Rika, Mari, Chitose, Serika, Kazumi, Emi","2","0e482408b344ed30ceeebe40386ccd82956b39b30d828f4723ef91a918888a16",","
+"1082/1394","addressed","Yukiko","43","249bdbe3b68666230c4765f42bf55e654c93a89f2cee09a615e9ceb2868ba60a","It's your birthday!
+So I called to wish you well."
+"1082/1446 1082/2109 1082/8713 1082/17640 1079/8010 1079/9955 1079/10452 1079/11125 1079/12195 1079/12707 1079/13339 1079/14007 1079/14926 1079/17812 1079/18304 1079/18869","line","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"1082/1453 1082/2116","line","Player","24","88a68565d40af9e74784c92718f8ed310b98a6f3632e587921b0aea70db81b50",",
+you remembered!"
+"1082/1504","line","Yukiko","86","fcb90266d48f729b03a8e79ca0619f3e6b2f19212962b128ea0198a9944db07c","Of course I did! I wanted
+to tell you in person,
+but things got a little hectic..."
+"1082/1617","line","Yukiko","76","3a7475b3acc2918b5573c433b1da7071bfeb5e05bf9ce93edbbc4148678ddd6b","Happy birthday... Hehe.
+That's all I wanted to say.
+W-well, bye!"
+"1082/1771 1082/2535 1082/4166 1082/4988 1082/6641 1082/7484 1082/15749 1082/16371","line","Player","57","313f197a952fd45a7ccd990a280cfedb1c18142106029f19894946af82522306",": (Quite a day.
+But what a way to end it...)"
+"1082/1940","line","Yukiko","42","211fd59bbc62a7509b08933018be251f8feb3d7a6c04ca8a28432e6f16d5ddc2","Well,
+you know, "
+"1082/2082","addressed","Yukiko","18","8ce7663b1fbdc525ad04ccd1aedbd574f9c9dba95b4dddd1c3fc3723c354232a","It's
+your birthday."
+"1082/2167","line","Yukiko","104","fa97e8231e05f2a8b62649c543784e3ecec78d2076eb6da63edc7d30e55e0540","Of course I remembered, silly!
+Hehe. I'd have told you in person,
+but I got tied up. Sorry."
+"1082/2298","line","Yukiko","22","3b79392d473b094e2fa0f5e9f8dd4fc56752d35c14e021877050459bd5e45ea5","Happy birthday."
+"1082/2329","line","Player","37","35d87931a2103be5b1f4f47754afeff083b934bacc11a35c21f34ece6aaefc71",": Thank you. You made my day."
+"1082/2393","line","Yukiko","68","89e9550e9678c5fd2165fa9af9e851e465f6dcd53bb86aa6decc373ec4f875d9","Hehe... Now I'm blushing.
+S-see you tomorrow. Good night."
+"1082/2477","line","Player","49","909edd3b0a830a0432560350e6d2e49e02209be51a89d5f22a5996cbc7a151cb",": (She called just to wish me
+a happy birthday. That means a lot.)"
+"1082/2789 1082/3555 1082/4257","line","Rika","26","c15ed7b1572c716a8e660fc82d2ed7e57faeb60585adccf27ff58ef3be924262","Hello, Kawai here!"
+"1082/2961","addressed","Rika","33","98b8fc02ffc22f4bfad3d951099efc3de74c1f202dd76819d7e552615c924894","It's
+your birthday today, right?"
+"1082/3063","line","Rika","72","f8dd616e70fd6dfe81e39bfad61c785a22a316f35d8c050eaf029d52953b16c6","Sorry! I was gonna do
+something really nice
+for you and then I totally forgot!"
+"1082/3144 1082/5605","line","Player","20","3872db844c4cfe168fb082deab4bccd5c918347e7b36858c4dbbe7cd3c5a50a2",": O-Oh, I see..."
+"1082/3275","addressed","Rika","18","d35abb5bbe8d6e0b0c700754cdc03ca71636145d0a54a57cb622451b40fd8c64","Happy birthday!"
+"1082/3349","line","Rika","27","241277cf87421b2e67765598e6f2f9e47b785ca06e60018b09922dae8b5d01c4","Nighty-night! Bye!"
+"1082/3454 1082/5931 1082/15117","line","Player","67","14f322607d8b2c98e8cd02e05aca1813ae10ebc2d7ede03b377a6a7409582fd5",": (I thought today was a bust.
+Then she called
+at the last minute...)"
+"1082/3643","line","Rika","17","2c3858d5221e778da8bd1f0660ccb269f06dd9878dcd2f2844e9d9ef22ae54b0","Well, duh!
+"
+"1082/3760","addressed","Rika","37","c2257a7d77a2089425ac7b814b66cb5845b4ef2985c3259c4f01e87ad5d8fa82","It's your birthday!
+Happy birthday!"
+"1082/3806 1082/4483 1082/6277 1082/6960","line","Player","13","fa3b3781719d174d96e8ae9bba48e26f2eb5f46c4649318e79f635af6bda4cf3",": Oh, mine?
+"
+"1082/3824 1082/4501 1082/6295 1082/6978","line","Player","22","496877156ddabdab6a145ebc8dc2fd728e607cc4ce614db1aec0f7e43d5ba797",", you remembered!"
+"1082/3873","line","Rika","84","8ea79c3550cfce6a7644c81ab3a7037b6d5c7c9191ffed5b758a58c25feabda1","Of course!
+I was gonna do something special,
+but I totally forgot!"
+"1082/3966 1082/4788 1082/6435 1082/7266","line","Player","51","4567bcfb89f5e6923fde1ec82be1fe38004c650e74f7915f4a2b2431a743b849",": Oh... I see. Well, thanks.
+I'm really happy."
+"1082/4044 1082/4866","line","Rika","44","a6d3625ddbb82069283d13cb3ba8ddc54b1c8192e622360dbe6d111076e306c7","Really? Hehe. See ya
+tomorrow!"
+"1082/4345","line","Rika","6","537ca0c8a71cb6ebb9a5a9c767779eafed7c49a7e789da81837b3ab6dafab36b","Yeah, "
+"1082/4452","line","Rika","22","a8e54b57d72280944f897d74cdedf899035e7b0bcc40ac5bc43a49ea8e2406c4","it's your birthday!"
+"1082/4550","line","Rika","17","25d4a93a43fc68537af54943dab717ae2af39ef3e25ba59a4e968c751920750d","Hehe! Of course!
+"
+"1082/4667","addressed","Rika","22","96454e4c9cb71af6d2d73036c7f51d660f7ff41e53660ffcf540925e5eb367b5","Happy birthday!"
+"1082/4716","line","Rika","63","45a73c482eb5cfd938ebc2132ad73e25376001ffe3db06c70d93353bca0c08d0","I was gonna do something
+special, but I totally forgot!"
+"1082/5242 1082/6032 1082/6732","line","Mari","22","72c8e7afe64e4a6a71a47e22ba4f05bfbbf2bff54b6532383aa3954d010c1865","Hello, it's me."
+"1082/5326 1075/6303 1075/20771","line","Mari, Hotaru","6","e0a18a4a4b051d22487169273fa762a684f1d73767c6599b9f4e83af137c5978","Um, "
+"1082/5433","line","Mari","26","f3e6ef44a867a0fbbddf64d77e9c2f1c950d772d1e1f4e63c8329349b518594e","it's your birthday, isn't it?"
+"1082/5528","line","Mari","68","22e0d68aa88eb57d1faa60fe9cd4221861aff5863ead5bf4f66e88abd2982083","Forgive me. I meant
+to celebrate, but in all
+the bustle I quite forgot."
+"1082/5652","line","Mari","6","d22ac711887b31928fabc3af809003ce8edf8d3da53f433b7822ebfe81899657","Well,
+"
+"1082/5758 1082/7146","addressed","Mari","12","30e4dc3867196b5162f77bf928074be0e343c89620312c9e5c961eccbf54160a","Happy birthday!"
+"1082/5826","line","Mari","27","a19b6b78bbc0a24d8db13e805a73ec312d472bc8d8a57e0f0868bea3e9e00513","Well, good night."
+"1082/6116","line","Mari","21","bfe471ea69fb2403f5c3ac24c7adae021c9a712e2899893b386303bb00c1e573","Ah, "
+"1082/6237 1075/8271","addressed","Mari","31","63900c0b17819089e1b4529fb3bb3e17df96fc4fc595600e76d9b8a49cdfad92","It's
+your birthday. All my best!"
+"1082/6344","line","Mari","82","5cfceed3fb49ab9e7acb4560b1bfa4d43d0b8c6ad40e16d0930933b638e0a557","Naturally. I'd meant to do
+something to celebrate.
+I'm afraid I forgot."
+"1082/6513","line","Mari","50","2a7ff28be803d84c5608074ae6cf1333594521b4109753caef8ea878766aa4ba","Truly? I'm so glad...
+Good night, then."
+"1082/6816","line","Mari","6","9cde9842c2d7ff6d087e209259f09e67b6eefb01aa3c8f54e5c624c4f54a3dd6","Yes, "
+"1082/6923","line","Mari","28","4a3bc10492fa0f40939a10436ca90c9afa706cfb3a1f19fd2a905c7244d84b88","it's your birthday, isn't it?"
+"1082/7027","line","Mari","19","b789f92a984178e56ceedad67665d3f4fff92ef5b9545dfc26d24ce3741abe9b","Naturally.
+"
+"1082/7185","line","Mari","72","189b38a2e14c09718e9b10d0f256822f5ba37c7b547f984ce09b03b281c861fa","I did want to celebrate with you.
+At least I could call...
+Forgive me."
+"1082/7344","line","Mari","62","3ae87d540ac53409ef6425df665ed89a3ef14150577796af77bc162a6b23c74f","What a relief to hear
+you say so. Good night, then."
+"1082/7616 1082/11873 1082/14457 1082/16485","line","Player","8","9880be2c0ddaa76ae11e102d63b13915704a52be62d665d064ca56cad68a0c79",": Hello, "
+"1082/7745","line","Chitose","27","2b9f1882098a0d36e23f2473aaa2d8c8df6704cd0c68e1dd004ce77404021cea","Hey, you there? It's me."
+"1082/7792 1082/8491 1082/9286","line","Player","14","1a411f7c68c39548a6946e9a48e818785af54f71f4b2a8fb7620883e22b8652b","...
+What's up?"
+"1082/7917","addressed","Chitose","27","08b2a09d63fc39e01bd5b1501b72c9a1415ecccfee94e46a347e02db717f989b","It's
+your birthday, right?"
+"1082/7953","line","Player","22","5dfb8637dd996e204d18e686fba538155cff78b5e62c73f8410f476e9dae9e06",": Y-Yeah, that's right."
+"1082/8002","line","Chitose","50","c302b1464f61c344efb9184717c82efd352c0c85e39873e6260deb29a11118c5","Just called to say...
+"
+"1082/8152","addressed","Chitose","18","4612b8411260f5b90fbcdc057a850e22c3abbaeea19076db0c299aacf1c5ab07","Happy birthday!"
+"1082/8181 1075/9760","line","Player","36","8c314c819ef23b84e106b400ab463bb0c22ddd35334031a38ff792326f2041ba",": Th-Thanks...
+That means a lot."
+"1082/8244","line","Chitose","72","40686062e1c0324eb1aff55831e1d3f769c0ba6f1b7fd646a2c49487c23fd3da","Hehe. Couldn't let today
+go by without sayin' it. Night!
+See ya around."
+"1082/8325 1082/9842","line","Player","16","60ce7f285cccd6041ac2ecc492848ef20b116b4043a14db2ebaaf3aed291851c",": Yeah, night."
+"1082/8357 1082/9052 1082/9874","line","Player","51","a378b799537e886f36c37ad6629ae2614daa8220519780def41233ae937919e1",": (She called just to wish me
+a happy birthday. That means a lot.)"
+"1082/8442","line","Chitose","29","a895d501e97fcaefcbb6614ad739da4f61c882a92f307a3518d0883b541e010d","Hiya! This is Aizawa."
+"1082/8532","line","Chitose","88","ace4deeb3c92355378239dab742dc7e199f8b955c6ebacb997c18023a2409eaa","It's your birthday,
+right? So I called to say...
+Happy birthday, "
+"1082/8702 1082/12643 1082/13470 1082/13867 1082/14264 1079/4303 1079/9106 1075/339 1075/6198 1075/11511 1075/15567 1075/16125 1075/19730 1075/22121 1075/24665 1075/26771","line","Chitose, Player, Yukiko, Mari, Emi, Hotaru","2","3420e8cfecc1fac671a6338ded49d4259808687840e47f302bb0d3c3a18531c7","."
+"1082/8720","line","Player","35","470ee6d1028e11357d3135a66d7333774bcf040dc3495f8d657a5f5c254c3d1e",",
+you remembered... Thanks."
+"1082/8782","line","Chitose","82","08ade5fb9a728d06a2105eedad725793b011fed8a7f87c4411ebd9f2fbeaf198","Sorry to call so late!
+I just had to say happy birthday
+before the clock struck twelve."
+"1082/8873","line","Player","47","7bb2ae274890dc5b0a4df2496eac934d73c442bb0007d48966e2397051f9e04f",": It's fine. I'm really glad
+you called."
+"1082/8947","line","Chitose","70","2fc025e5236502da02b499c12b89548776ceaeeea21b5a7c313ccba5a0cbd74e","Hehe. Aw, now I'm all red.
+See ya around. Night!"
+"1082/9026","line","Player","10","617afb5938998ef9cf65cdc3e73775078fd22976d18e0c85e24a43ca1da8dcc5",": Night!"
+"1082/9137","line","Chitose","10","c1935650809e00e6389c6355536c9aff1c237f051c721858027e5a18ac1364b7","Hey, "
+"1082/9248","line","Chitose","18","cf0fd230c64725971e17ae0dcb2d9993a9c7b658919a075eab8348cd3aa56dd3","it's me, Aizawa."
+"1082/9327","line","Chitose","80","646c92f1ffd88c65c5d98d96f81c535148eda3e4dcc1e3bec6d188c17d94dfee","It's your birthday today,
+right? I know it's just a call,
+but I had to say it."
+"1082/9416 1079/4480","line","Player","22","bc70fb56269f520506398eb2d26c7fd7a00601e087f21108218cc5b0e465dba3",": You remembered."
+"1082/9465","line","Chitose","6","fe701ca4d94b2fd3b48eafcbf7fddc179d33ff65b1f629284b2966483b816dcc","Hehe! "
+"1082/9574","addressed","Chitose","47","029e6f9911be1a335fb6ca3ea7531658004de5ae7b2159cf463224c1a8e7e58d","Happy eighteenth!
+Happy birthday!"
+"1082/9650","line","Chitose","38","3769af23c2bc2d34aacb2a69c63c2702b863c486a72a00186f3c41f0f05ed935","...I kinda wanted to say
+it in person."
+"1082/9697","line","Player","41","669b69890a1ff6a641403e78110ea385b3f75dd3b011fb66f613fb09fd95c003",": No, this is great.
+Thanks for calling."
+"1082/9765","line","Chitose","68","9a4fa075675569c58e502bd10ceda521d690e22cc805cea357d596834e468f95","Next time I see ya,
+we'll celebrate for real.
+See ya then. Night!"
+"1082/9982","line","Player","19","bb47e107084cbfd1bfd0db25dc68c3c9ece50f610c49a0ac4b839ad1cbec3cf2",": Hello, "
+"1082/10122","line","Emi","49","1dc4a3d4461d4bedf90053dac694c439c30e51129c841a5d59b619337db10701","Hello. I'm sorry to call so late.
+It's Tachibana..."
+"1082/10180 1082/10720 1082/11248","line","Player","8","8c7604a8fe75384a0f946bbcb717dba7ef5c8e5d1e7a603a0dd36377a87d91e8",": Oh, "
+"1082/10235","line","Emi","39","983799bffb57b5e2ef7ea8bbd2748ccca8b43b70fa640d4c0e951eab58acbc5d","Today is your birthday,
+isn't it?"
+"1082/10283 1082/10823 1082/11345","line","Player","34","7064f6300602c1733e1eb0f30737f9dc257037b747fc45dcecd74ccdcfba07fa",": Yeah, it is."
+"1082/10344","line","Emi","74","da9806098a5ce1c9c7a48f8c8c74da9caa9f8857707536f85dd9760771dfd484","I couldn't do anything for you,
+but I wanted to at least say...
+Happy birthday."
+"1082/10427 1082/10975","line","Player","51","f81721e045594d08381ee2b92144716c711f02f15f1d2879def85db040d702fd",": I'm just happy
+you remembered. Thank you."
+"1082/10505","line","Emi","56","cdd8cce1e7c9b572ebcfbf3e45629c37e2e5c80220d56bdc285e13e921fa088b","Oh, no. I'm sorry to have
+called so late. Good night..."
+"1082/10577 1082/11123 1082/11741","line","Player","57","4ed297df5f94e1a8a088dfd3789fa31b7f9ecc2a811f4363ee2020a7a644a905",": (She called just to wish
+me a happy birthday... Wow.)"
+"1082/10668","line","Emi","43","89b246ae2c33440d6f5cba7b2d5946f480c52fd55e4275e12642186ae80c331e","Hello. Sorry to call so late.
+It's Tachibana..."
+"1082/10775","line","Emi","39","7122cbd12983713bbcc194e5484c206f2dd95f7bed574d383246238b1ed8b02a","Today... is your birthday,
+isn't it?"
+"1082/10884","line","Emi","82","19d6b5ad23f1ecfb1a57bce25c52ee0cfbbb3c6ab6e1bae47a87cd940260187d","I'm sorry I couldn't do
+anything for you. I at least
+wanted to say... Happy birthday."
+"1082/11053","line","Emi","54","f368c95360f0e125652bf9a19213d12c1c552996eeca7ce9f69114ce39bddb3a","Oh, no. Sorry to have
+called so late. Good night..."
+"1082/11214","line","Emi","25","0e0b475244da6e24bd12898396e397097b911a617657040bd70aa7922daeed9c","Oh... It's me. Tachibana."
+"1082/11303","line","Emi","33","a8dd78b01a89e188fc6bb1f5c7271b962c0e374efc95ecef76b778c3b13ca186","It's your birthday today."
+"1082/11406","line","Emi","66","ea7c63f8eaddccfd728872dc3344e347dd8e36fc0f79808da0d33b4eb4333603","I'm so sorry.
+On such an important day,
+I couldn't do a thing for you..."
+"1082/11481","line","Player","39","b3732954f1f1b84e683ea7a094bba8c2ba27dc933047f9655334008006c0ec87",": It's okay.
+You don't have to fuss."
+"1082/11547","line","Emi","69","ea13da36b8ccf69a9ee49ab85cb5be7f50811f1ed0d620070c7c1ba72bd9ce34","I wanted you to hear
+it from me, at least...
+Happy birthday."
+"1082/11625","line","Player","32","0192ae3db058c1ff25c1fe2b28223b64d85648a4ec730f183bb9d5c7b84a6083",": Thank you. You made my day."
+"1082/11684","line","Emi","41","0d047de0ebdc7a3a1476ce00f0a1d8654657ec302be343e8dad282f3c42947bb","I really am sorry. Until
+next time..."
+"1082/12002 1082/12911","line","Serika","2","73170355cd1bc70b8cacb33a972fbdbafc98b9db122d8c9176dba98bfd6c8d09","Oh"
+"1082/12107 1082/13016","addressed","Serika","22","34b758a86c54d895fa4a3089f0541efecbb20b1105bfba5b5cbe84ad984cdda6","It's me, Shinjo..."
+"1082/12138 1082/13047","line","Player","8","4ecb6aa5377843511ddef9de856a0af66f9932401607dbcb0ac15320eb0a51ed",": Oh, "
+"1082/12151","line","Player","26","efb71f6796ef2ca707e85fe95dc360129529e290a54711f7230c5292600a91e3","?
+Why the sudden call?"
+"1082/12204","line","Serika","45","46782a0d3e12b57993c6e5a2603803429f6d69d2f59b2fc60245a1acda619338","Huh? Oh, it's your birthday
+today, right?"
+"1082/12258","line","Player","28","989d1afdbf8e85861770185948f9dfe92d1b619875d62a6228b944192ea707c6",": Huh? Yeah... it is..."
+"1082/12313","line","Serika","47","99da4c51ce8072015f83fc394fa143ba2db44a9413613f34b0ad150a4186d2b3","Right. So, I just wanted
+to... wish you a good one."
+"1082/12387","line","Serika","64","e42b2f39532aeb94b56072b3e54b5f60ea2fa7ab9eb9a9ba567034aa36010efb","I wanted to tell you in person...
+Just got kinda embarrassed."
+"1082/12478","line","Serika","19","6ed939a92ae12f96edfb30e7954bf43e8c2a8e56d6778c01e861474116b675df","So... sorry.
+"
+"1082/12597 1079/13003","addressed","Serika","18","7c57868bf41f27d012b8053866f10863a0b8310885ef31f837a471511d6b6081","Happy birthday."
+"1082/12624 1082/14245","line","Player","14","55fb22c6e9dd8e15bdf000fe56fb5210b91c6c9ed5552f960977e4f6cdd51356",": Thanks... "
+"1082/12672","line","Serika","29","997045bba562acb0edd0e3ff65c657211b0f2ec41eb4ebe8cda3b94f5ede3530","Ha! Finally said it.
+"
+"1082/12801","addressed","Serika","8","14bfad2431c92d96f6832bbeb01f708ef70cb1e9f49eb70fa7ea3d17d39f735d","See ya."
+"1082/12825 1082/13589 1082/14348","line","Player","52","f7edf9a5f8bfa43f82df5bbfe527bbd786d6b07ba654e52bd161de0e338c5a09",": (She called just to wish me
+a happy birthday. That means a lot.)"
+"1082/13060","line","Player","27","aa12e8d729a8af29b8bcc7bc1255b493e3de38a69fae21facfb6a45e195c4e91","?
+Why the sudden call?"
+"1082/13114","line","Serika","90","cc5c5316c361126397e56275199c83f61765029f84df1e2a37ea2bca5cecaf81","What do you mean, sudden?
+It's your birthday. I just...
+wanted to wish you a good one."
+"1082/13231","line","Serika","80","5e16868d8dc34a7a158196ef7042f03ecaa27202775b3e7c888e6cdd43746541","I know I should've said
+it to your face... but I kinda
+got embarrassed. Sorry."
+"1082/13422 1082/14216","addressed","Serika","20","09ae0685c59e1429c24ad52ed6cca542381b7a1f9e20d02150bcd99d1aa3ff5e","Happy...
+birthday."
+"1082/13451 1075/26752","line","Player","14","d27542a2d16a72190a22afc4db70f4133542d53cc9ee37d27e1163d5b9dab007",": Thanks, "
+"1082/13499","line","Serika","74","d2f226b15866fbbf0c74a74b09e6d4ac5400ca4e0569b30ae330f0bf8756846a","Ha, that didn't sound
+like me, huh? But I got
+it out. See ya."
+"1082/13675","line","Serika","6","54193b4c82ce37ac17d7962eec582b312aa7e0a3eb7d235d4667c4be4bc456c7","Hey, "
+"1082/13782","line","Serika","34","ae25987cc6939ac3f794c4b644be4cda9f7c461359db58c8ed85905d19012f6e","it's Shinjo... Got a minute?"
+"1082/13825","line","Player","37","6b5670240e7291612b6469d283ee46241ac65bb6d9994b20d064bb988fdbc9d1",": Sure. Didn't expect you,
+"
+"1082/13896","line","Serika","94","78414422f2730e5f01a68978e821a720b947468bee43ed35d867029d1d4e2149","What do you mean, why?
+It's your birthday. I wanted to...
+wish you a good one."
+"1082/14017","line","Serika","88","9a40e27200710820dcfdc8ec719e25ae61d5fb5532cc6d5e2394d5212723679e","I should've told
+you in person, but... ha!
+I got all embarrassed. Sorry."
+"1082/14293","line","Serika","39","15746625c36377f3b133dad17cf68a39e738db008a65c264573c6c74c7942a27","Ha! Finally got it out.
+See ya."
+"1082/14586 1082/15218 1082/15840","line","Kazumi","33","8974c75109fc43aef95b6769da664716818471a0860568bfa993f37386a94531","Hey, how's it going?
+It's Watarai!"
+"1082/14681 1082/15313 1082/15935 1075/17277 1075/18075","line","Kazumi","15","0557d545f2c52a8a94a92d810318d3df111b1fe3302b21ad5f5c51943b4fd2d2","O-Oh, hey...
+"
+"1082/14796 1082/15428 1082/16050","addressed","Kazumi","41","ba88345e779d4d528a368d819ece6d643f653d5b83e408c09297de27f3c1dde7","It's your birthday,
+right? Happy birthday."
+"1082/14846 1082/15478 1082/16100","line","Player","24","d60fbdb960366ea302966cb51b4e419649f2ba15d02a882decc80920593f643b",": Y-Yeah, thanks."
+"1082/14897 1082/15529 1082/16151","line","Kazumi","82","6d939ae5edfb946efbdc9880424b0bfb8ed0e4ef3a55031d0a8ceb197913e6e2","Sorry all I could do was call.
+I really wanted
+to celebrate with you."
+"1082/14988 1082/15620 1082/16242","line","Player","38","ad5c4b1d5d7125b9f9471112e0b35970f6e567ed8e963cd521457bc7644a47dc",": Hey, I'm happy just
+to hear from you."
+"1082/15053 1082/15685 1082/16307 1075/5845","line","Kazumi, Rika","6","fa7bb60a4e24e7f29ee1e9479754a0ee8681b5b18937f1e423f51f4b159ef57d","Really"
+"1082/15061","line","Kazumi","40","c6a6c8a28bd62168a7f5f360dee5f17d65fabeec49b193bea6c1a1620b6bf85f","
+Haha, good! Well, see you!"
+"1082/15693 1082/16315","line","Kazumi","40","b0b81288a4d378acdeddd008e17088edb7d01106ab12b4bbac1244fabc36ce5d","
+Haha, good! Well, see you!"
+"1082/16614 1082/17107","line","Hotaru","24","5eb3142c5f9b8dd8c2c844e1e91a91df5906f61513434ca860f19ddc67fe2515","Hello. It's Izumi."
+"1082/16700","line","Hotaru","6","659e106f916de047e297d197e3976fb31408cb7d2b76ea80144362ca53fdb390","Well, "
+"1082/16807","line","Hotaru","61","e4118539418aae28934aec312f044c67f2afd13a1c35612411809ef31ae5690e","it's your birthday. I called
+to wish you a happy one."
+"1082/16877 1079/2323","line","Player","27","f41e66a8e69ea455ac87da9358fdba78a5bdaccd3a2184d127f0c20912d49857",": Thanks. That means a lot."
+"1082/16931","line","Hotaru","35","a6e3ff65785dd2dd4afcb06fdf69ccc260104d823f0b771c9e950ef5e1ff5ee8","...I'm glad.
+See you at school."
+"1082/16982 1082/17476 1082/17965 1079/3463 1079/4097 1079/5842 1079/6393 1079/13047 1079/13703 1079/15664 1079/18080 1079/18675 1079/19274 1075/4702 1075/5298 1075/5900 1075/7416 1075/7873 1075/8480 1075/9979 1075/10482 1075/11220 1075/12471 1075/13045 1075/13591 1075/15127 1075/15755 1075/16305 1075/17885 1075/18571 1075/19424 1075/20616 1075/21089 1075/21605 1075/22712 1075/23182 1075/23740 1075/24190 1075/25290 1075/25824 1075/26417 1075/26902","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
+"1082/16989 1082/17483 1082/17972","line","Player","84","3f29a0536c2d846bf937ed3f795733de083a77789888eba7fd234ea11c5c5222"," remembered.
+She even called me at home...
+It's been a good birthday.)"
+"1082/17259 1079/18450 1075/20859","line","Hotaru","5","f66acdfd94fc95d0706a439bb83a69f60d5b51d813315121dce09daa753e110f","...
+"
+"1082/17280","line","Hotaru","57","e67198b5af995962cced09fd030c0db4d19357fd586cacaff9df89d0e847cd01","It's your birthday. I called
+to wish you a happy one."
+"1082/17346","line","Player","33","5336a889393593345de8f23995ea9a21d8641522e7740747a62450358853105b",": Thank you. You made my day."
+"1082/17406","line","Hotaru","54","cf013fcef4fe3ce1ed493ec4a43ad50ffe424d1bcb6ec175dbc4aab88edfd52a","I'm glad that made
+you happy... See you at school."
+"1082/17601","line","Hotaru","30","393939a1d41dd6e6e240811d4b9762a8543fbca3868f6bd7f62e2dff46165892","Oh... Hello. It's Izumi."
+"1082/17774","addressed","Hotaru","51","3c759c743b5e2cd648ba5394223b4d567fc80d361546a765725c7826d32c327c","Happy birthday. That's what
+I wanted to tell you."
+"1082/17834","line","Player","39","a340608b9e983a1bac97b029f39016b0d436cdf07da69206394447d2e25695a1",": Thank you.
+That means a lot."
+"1082/17900","line","Hotaru","49","20368860656c1ce0b9a19a1b8ceaca6a110b8565fe997231ff83b8b9f0697567","I'm glad I worked up
+the nerve to call... See you."
+"1082/18093","line","Player","74","36eeb7369f2e2e91e1161696412e9088b9b4e0c2c3f1228e60e23e379b76e551",": Come to think of it,
+today's my birthday...
+Did nobody notice?"
+"1082/18176","line","Player","18","2d56cdc630640be75b8778364cb5ca0160d4ec3c108a18f6204813fbc2694b87",": ...Time for bed."
+"1082/18354 1082/20267 1082/20282 1082/20297","line","Sound","6","5da8ff810397be5cb51db6d62f26d4257cb18b6eda20194b29c48e3575e14357","Click."
+"1082/19883 1082/20106 1082/20142","line","Sound","16","c894eec486b75ff289405f734c606207f5f4831209e5fcc9cfa38ff25c30ec8f","Rrrring..."
+"1079/230","line","Player","10","319dbf0fd68dc1af16ebe829d063b3275b3cafc2002104eb36ddd83bf8a9c154",": Coming!"
+"1079/566 1079/1188","line","Yukiko","26","3e5462315d92ea3ac86f82bf3f614380baf290de8ca10940722429cfa3a1b685","Hi! Sorry to drop in like this."
+"1079/707","line","Yukiko","17","68fad47f7203a5eea523dad821b480d1254f3dcd861dd2e1239babbe9afc2636","Um, well... "
+"1079/824","addressed","Yukiko","57","0e43e2dd95d3584cd5f2b9f127b6e8e37e4f2a79b8a597c6f04fc4194ad0bdca","It's
+your birthday today, right?
+Can I give you something?"
+"1079/890","line","Player","56","184426c560480240a38e75b4bd31db60c824e0b4f57c854707eefe0a393da5a2",": Oh! You brought me
+a birthday present? Thanks!"
+"1079/1083","line","Yukiko","18","bc198f4ff5ed57cef4b72ea0385a7274dbd34d539ede0434fed6538e4b98f029","Hehe... I'm glad!"
+"1079/1326","line","Yukiko","65","f9b3e896e43b89766be1c8db62c66a09c9dfb44a51d0d61b5d83043a2a7648c8","Hehe... I got you a present.
+Is that okay?"
+"1079/1400","line","Player","20","ef5fe2f1256527a7dfbbc680b9a224fa288f6fe3bd14dfb17e886dd22690e668",": A present? For me?"
+"1079/1505","line","Yukiko","15","06d9e2a1e0b5699820979636b8b804ec6b7e4e6cb703d413f1fa4333a1966cd1","Of course! "
+"1079/1620","addressed","Yukiko","16","ce6fe6ae59d91bab21bae1ff4daf1bcb3eac12404bfcc296025a1350c5e48a50","It's
+your birthday!"
+"1079/1662","line","Player","29","17d71bce453f455ca20efa746f371bb1724e86d9048d0587df26b8f61e4ae959",": Thanks. I'll treasure it."
+"1079/1771","line","Yukiko","24","9e0aa9f82efdcc1df91f418c21a08e1b91e45166fdb8bcc69bf4f6690c2873f0","Thank you... I'm glad."
+"1079/1895","line","Yukiko","41","3f4041d96eaf084693bc5ec62bf3c9b89210b0babb2985b8048fe3f9d1495c29","Hi! Hehe... Happy birthday!"
+"1079/1945","line","Player","55","d31d57775c4e65d475ecb83be5a57e682825c445c1c99185a436558cd9f44a47",": Oh, right. Today is my...
+Is that why you came over?"
+"1079/2120","line","Yukiko","76","4217f00306557ee3258d63936cc5bb35e6afda124db66192bcdeeae18434ce87","Of course!
+How could I ever... you know,
+forget your birthday? Hehe."
+"1079/2254","line","Yukiko","43","2cbc472eed7b222393c29693ca0191274d928eb7cd707b57b4dd702d6427a391","Here, it's for you.
+I hope... you like it."
+"1079/2359","line","Player","51","7660e009d22e4bf286c3c962e1e7237c4bb35a4838b1755c52df44ebdb3ec243",": (She came all this way
+just to give me this... Wow.)"
+"1079/2548 1079/4949 1079/7225 1079/9538 1079/11721 1079/14591 1079/17475","line","Player","10","c525a549817b7b0cd6743bc6606dc21cc9607358b01c160f3f6155f1afa93c3e",": Coming!"
+"1079/2862 1079/3619 1079/4269","line","Rika","14","42ad0a85ff1adbe97118ebffb6843384c58600c0505e74ccd2c864ad7bbcc204","Hiii!"
+"1079/2969","line","Rika","17","6ab3316adfe4d29b0d29623cdea015e95b77217dd4516f39c4bd310df43be9a2","Yeah, um...
+"
+"1079/3086","addressed","Rika","18","7dc0a1cea1498f50905efc256548a8ee86cccb4a1010f0cbde71e46919241763","It's your birthday!"
+"1079/3113","line","Player","31","534a75cb8b575a46c3016ef76f800dc876d0201764be08d54a942b765ad545e5",": Huh? Me? Yeah, it is..."
+"1079/3202","line","Rika","45","85cf17fdb2c9dbe1c377f5df37e9df34fe7becd000aaa16c474e90e567ee3c03","So I brought you a present!
+Here you go!"
+"1079/3256 1079/5684","line","Player","8","ba74c7e605842613526447cad7b481f46fbb1fe07aa1947f3a0690af867b83ff",": Really"
+"1079/3266 1079/5694","line","Player","31","0bee203113728ae3497edb2c4d390d5a88d1ebab8b8727b64ea0a22d3e0786f6","
+You made my day! Thanks!"
+"1079/3434 1079/4068 1075/4656 1075/5252","line","Rika","20","328c5f74a46844ce87d38e68aec0dae9cae890c829680a4b3cec0b0c5a2c8198","
+Hehe! Yay!"
+"1079/3470","line","Player","74","7e8c9b6a3084d61d9c2d3bcc5c2a6d1c85c8d6ac9cda0c26aac2fbc7607af512"," remembered.
+She came all the way here...
+That made my day.)"
+"1079/3653","line","Player","21","0f334ad25cced0a643979c8aaedc57decfac0f4a2c8118b0100baa92c6387b93","!
+What brings you here?"
+"1079/3816","addressed","Rika","57","08978ccfc10ac68d7a170a2787ac2c5e26c33fb0a6f0a1c4414e42864d7d7540","It's
+your birthday! So I brought
+you a present."
+"1079/3882 1079/6178 1079/13554 1075/7660","line","Player","49","c0e08de8857a25032e0f445463566538d65de3f1986f9df60a88caffba38f501",": What? For me...? Thanks!
+That means a lot."
+"1079/4104 1079/13710","line","Player","90","9c03e04e963dff594d82b02e23f87e9c506063a2c0908a6e8081f1f6b86f50cb"," remembered
+again this year. And she came
+all this way... Wow.)"
+"1079/4447","addressed","Rika","24","c67987b7e3bfc8296d036293b01c641e76aaf86930972e34463c31965e7e2cae","It's
+your birthday, right?"
+"1079/4544","line","Rika","39","bc0b221cebe2ec1a1a8b77e3e9e485f6ffd2cf4a8472e0e4d4b93c17cec080fc","Of course I remembered!
+What'd you think?"
+"1079/4646","line","Rika","43","38180355095fe2533b4b5184dc1d31707d7ee3f2bf43d6368036f47b07efc2c9","So here's a present.
+Happy birthday!"
+"1079/4717 1079/15505 1075/3070 1075/5122 1075/5693 1075/8311 1075/17726 1075/23017 1075/23575 1075/24003 1075/25604 1075/26197","line","Player","32","6d2a8979d24e62b1f0a3e70504df41d03c6d38b1b94607823da14e335c9a7d03",": Thanks, that means a lot."
+"1079/4758","line","Player","53","46827e9892d373b0e2015144aad340cdf6a34ac371e959f1dd7aff3acb2f9ce5",": (She came all this way
+for me... I'm on cloud nine.)"
+"1079/5263 1079/5975 1079/6538","line","Mari, Emi","12","e08acea496d73258a3e9703b81f21e54aabf249b640d9b5d2cdf78b2de165ebc","Hello."
+"1079/9934","addressed","Mari, Emi","12","e08acea496d73258a3e9703b81f21e54aabf249b640d9b5d2cdf78b2de165ebc","Hello."
+"1079/5369","line","Mari","21","96acfdc7df012205683668c950e2879be9546de307ddd6ddfc1e26a5b7798363","Well... You see, "
+"1079/5491","line","Mari","20","cb6ea39778211a6a6a97aa29f6b3f4ed47616d637f0c20f2fcb8902adb01ef93","it's your birthday."
+"1079/5520","line","Player","27","1341f5dd1b0e7ff1fa78520383efb5b23c024195e3cc07419f6bca253d568fc7",": What? Yeah, it is..."
+"1079/5610","line","Mari","65","99315b77f68960c573b9add237717da9b43ab914ae763acbf4dae18ba3854879","I brought you a present.
+Would you do me the honor
+of accepting it?"
+"1079/5800","line","Mari","33","ff5ec7898b00f204f61eb6de1d3b66f7557a6b5e8c81727e19990947bf4b2323","I'm glad I got to see
+that smile."
+"1079/5849","line","Player","72","1212238529a01834c4c8dea063addb9c17f5aa482a7b733b6ad9d4d32765e431"," remembered.
+She came all the way to my
+house... Wow.)"
+"1079/6085","line","Mari","27","9d47b971a4556affa69138d838dc51b264169667e46402415227da356d761b03","It's your birthday today.
+"
+"1079/6128 1079/6816","line","Mari","41","5f02a9b491a610205b77120a158e25e44a704b3df64cbb3da7caa180dba4a2d2","Here, a little something.
+Happy birthday!"
+"1079/6302 1075/7310 1075/7767","line","Mari","13","c5a12938747918263387e5ccc071ed9a5ca730695f2b4e1ae226d24216073043","I'm glad.
+"
+"1079/6331 1075/8401","line","Mari","53","6238d7741d5db8547c7c6218361e2f10c77e087a2b2895e4ad0e42cd107bee0f","Seeing you so happy brings
+me such joy, too."
+"1079/6400","line","Player","84","0de8e5637d13ba33252c3c8f24c7f3e42e7418079818fdf8be8affa591b728c2"," remembered
+my birthday. She came all the
+way to my house... Wow.)"
+"1079/6732","addressed","Mari","26","6fd632f6be8af3677f42e02e68347611a2918b5585f690ef16a708d838f6bac5","It's
+your birthday today.
+"
+"1079/6883","line","Player","37","6a8bfef783f335e53181a51166db3371ba3aa32ebf751a4dfa63918e4fc1ad94",": Thanks.
+You really remembered."
+"1079/6978","line","Mari","43","a827238cadb08703d25bb932e42697df30db5829985d0c2b72738834581f51d7","Of course I did.
+How could I possibly forget?"
+"1079/7030","line","Player","57","df5fc0666bc5212f1a635e393efa754c9169e04c2e20329d11c0b2f0060e6017",": (She brings me something
+every year... I'm so lucky.)"
+"1079/7425","line","Chitose","65","5caae51357570251b55082c3aa8d98933f98fc2f247400f70dbb3de8174da22d","Oh, good! You're home!
+I was startin' to wonder
+what I'd do if you weren't."
+"1079/7499","line","Player","10","228f6c437b2d99dd2a29cbc36d5673d5460161e7fdbf637d32636ff75f6d1a54",": Huh? "
+"1079/7514 1075/469 1075/11578 1075/13950 1075/16714 1075/19782 1075/22268","line","Player","14","24ec219425fe9ede7f0acf657d62bcb029b3730b02b23d004768c5d1538a8ad7",",
+what's up?"
+"1079/7700","line","Chitose","63","f2be0798c3ceae7ef9676ebfd5266caa0ff221fa38562810ae9d36c7360be739","It's your birthday today,
+right? Well, I brought ya
+a present."
+"1079/7772 1075/9452","line","Player","28","8646f0074c75ee2f022b35350b05813012cd33e9ecc7dcb5538dd69083cdc472",": Oh...
+Now that you mention it..."
+"1079/7933 1075/9600","line","Chitose","51","6cb8467e597bb041ceca0f1d86eaee3a8806c44a30ec8b46c3e1619812a3ccc9","Hahaha! You forgot your own
+birthday? Hopeless!"
+"1079/8017","line","Player","68","8d41bcf0f4a1a3530d4d33ccfdd17de1902cc02985b30f4cde5eb69a8cbb8d67",", you remembered
+my birthday... Thanks.
+That means a lot."
+"1079/8183 1075/9894","line","Chitose","59","c687601b9e6a8659e03351c17280da18f980236ad70c801655bf4a9a21d3b7b9","Hehe. Aw, don't look so touched.
+You're makin' me blush."
+"1079/8251","line","Player","49","8f2efdf20c552e27e7626d0d51e0d3120afbedce1d547287cde1f240f7ef8831",": (She came all this way
+just to bring me this... Wow.)"
+"1079/8375 1079/8859","line","Chitose","63","a55b885a8d6b55c207685982179d642aa121451a320f0625fcc4c973109b1cc0","It's your birthday,
+so I got ya a little somethin'."
+"1079/8447","line","Player","84","90914c9da72d3e0963b297393f307c721a3db042ed049b2e29d57a33c8b4e6c7",": R-Really? You remembered
+again this year... Thanks.
+You made my day."
+"1079/8629 1075/10375","line","Chitose","55","05df65eff13a73f431a1868bfe8439304a35ddd63b8a9c7a8312c510052e6821","Hehe. Now when my birthday
+comes around, it's your turn!"
+"1079/8710","line","Player","74","5f2459fe2929be6d19f1e182a4267161ea5e8ff2d1ce920d7f341bfc8250a5ff",": (She's got it figured
+out... Still, she came
+all this way. I owe her.)"
+"1079/8931 1075/10746","line","Player","14","d7c697f31c485a827aa903c3f56ea9c2117e31975e963b66e7a4fc07fd08072c",": ...For me?"
+"1079/9004","line","Chitose","18","5a4ffe4ae467611e6149e831e21e065161b1fbb59df864c9858b2645cd382df7","Happy birthday!"
+"1079/9134","line","Player","53","3121634dd208dd7746a36ca62587e4996c7059523601ed682c5f1ffae6b9d0d5",": Thanks for bringing
+it over... I'm really happy."
+"1079/9285","line","Chitose","59","efadfcea6ab939b368dcb29cee36aeb60b6f74adccf4e709023eef12ffae191f","Hehe! Birthdays oughta
+be celebrated on the day, right?"
+"1079/9353","line","Player","47","26a8491535f5a4127150544ad5fe8b6a114d73863ceea33ef2ab27cd2cb4e318",": (She came all this way...
+Just for me!)"
+"1079/9962 1079/10459 1079/11132 1075/8817 1075/24803","line","Player","14","24ec219425fe9ede7f0acf657d62bcb029b3730b02b23d004768c5d1538a8ad7",", what's up?"
+"1079/10034 1075/12186","line","Emi","86","fc7477570abc76d168cec0dd6b147d588a8151a93728a73ddd7050a5644610bb","Um... If I'm not mistaken,
+today is your birthday. It's
+only a small gift, but please..."
+"1079/10129 1075/12281","line","Player","37","c8f972c5581a2f6acd494a312a531d92cec1d4700426b14a7faae94671740127",": Is that a present? Thanks!"
+"1079/10192","line","Player","53","a937ee29f71b600039ffb7f8e398bc51ad334f30b7dc96d622458f9a2816630e",": (She came all the way
+to my house for this... Wow.)"
+"1079/10404","addressed","Emi","39","acde17c697bc9938bdc7ce6eab42bdec24b0e692798f1c06c442844e3c65bd91","Hello. I'm sorry
+to intrude on your day off."
+"1079/10531","line","Emi","104","994e3613195dd4f96bbaa341aaacf3ed59a85e06aca6d1372c31baf71bbb7313","Well... Today's your birthday,
+isn't it? I've brought a little
+gift. Would you accept it?"
+"1079/10644","line","Player","26","9301168a1fa6e8de7a2114ce56b32ebde6a52ef55f69d18849ec09276f92d5ac",": Thanks! You made my day!"
+"1079/10767 1075/12398 1075/12972","line","Emi","47","151445a2be255934d0b3dc519666a3caa9521910187fa49feb9f758582dbfdfe","I'm so glad... Seeing
+you happy makes me happy."
+"1079/10823","line","Player","70","3b39a5dff3eee93ba59a74be300cfabefb47d8e1e1c9a208d8d76e7d54e925cb",": (She came all this way
+to bring me a birthday
+present... Wow.)"
+"1079/10968","line","Emi","4","babe97432ec5a7af1c6441412af7d7c44a1598ddedab2a263ab862e02222c829","Oh"
+"1079/11049 1075/12737","line","Emi","4","f85d32489db8f6596bd126960fc5f0abbda4363fd27de4c7433e7a1a981399f0","... "
+"1079/11077","addressed","Emi","39","acde17c697bc9938bdc7ce6eab42bdec24b0e692798f1c06c442844e3c65bd91","Hello. I'm sorry to intrude
+on your day off."
+"1079/11204","line","Emi","100","33ce0c3ddd9a0d8e3c6be0b130b01ccb0d5481f1133fb631c2a91298b0d75b6a","Happy birthday.
+It's only a small gift,
+but I hope you'll accept it."
+"1079/11330","line","Player","32","cd3062f2a6b26b9c298c1eef005318def1f8eaa5bc369d1538911438fd85093f",": Thanks! I'm really happy!"
+"1079/11420 1075/13503","line","Emi","62","296f5353a9e6bd0005f45d0b4e1a7a9bcc22fe549ca2790eec396b2d21512a35","I'm so glad...
+Nothing could make me happier
+than seeing you smile."
+"1079/11491","line","Player","92","004bbdbdfe4aff4303ba703e7d60c1134a53cd7c46738a675b8e0e55484ea933",": (She came all this way to bring
+me a birthday present...
+I've got to thank her properly.)"
+"1079/12057 1079/13201 1079/13875","line","Serika","6","a3e9e832220c5b34fc4b89f85bf4b642ca6d0422ac73020a7c2966c56969495b","Hey, "
+"1079/12164 1079/13308","line","Serika","22","20fe71fa5906811a441b51a95f535dc512d6072ab3abffd7f7e9c5a87aa09a58","sorry to just show up."
+"1079/12329","line","Serika","54","394ba19634c468b70d49142104be577f7d3f333d78a74b581355beac849deb54","Huh? Well... It's
+your birthday today, isn't it?"
+"1079/12392","line","Player","41","114c22a99f139a7fb948c25071eef0ef5be1d9879ef7622d6da6289dcafb7650",": What, my birthday?
+Yeah, it is..."
+"1079/12553","line","Serika","58","f69f7f6dca337582e444cf995e7d57e690bcbc2bf972d81adc8006fe6c5ba4e1","Right. So I, uh...
+wanted to give you this.
+It's a present."
+"1079/12674","line","Serika","24","e7d68c1f799d62ed472d49876e7ebbc6a58e813206b923572a9a076d5ac26825","...Will you take it?"
+"1079/12714","line","Player","56","c6e8cf0bf2ec13fb1f85eb8fbef32f7223eeddcb77d47d9d23bb89fab69e2c81","... Of course
+I will! Why wouldn't I? Thanks!"
+"1079/12855","line","Serika","48","be283e8c3dcf31a24d990023311df1783eaeb52db32c99851e5d523f7bb9e4b0","Hey, no need
+to thank me. Anyway...
+"
+"1079/13054 1079/15671","line","Player","72","838d1363a380f08fd3d262b05c627e96220db620e8e4d16f6ac24f4375345e24"," remembered.
+She even brought it to my house.
+Lucky me...)"
+"1079/13446","line","Serika","82","241e304c4d71c3c5ba7b8de3d79394a618964bb076261ec9f93c03c309d5c499","Oh, well, see... Today's
+your birthday, right?
+So... here. I got you something."
+"1079/13661","line","Serika","33","f45ae006d176d86fd4ae3d279e347d22320c04f6d213aa583c6c3fa5d5428ad2","Hey, no big deal.
+It's nothing."
+"1079/13982","line","Serika","16","4cb16b5c1dcb204e4cdecbb12302a21251e69df06e02a2d9871bee3928ca49d0","got a minute?"
+"1079/14014","line","Player","23","5fab87da55c9496fcbf5b8eaaa5d4d10b9ffb04038d70a8778cfcb5f3a697dc4","!
+What's up?"
+"1079/14095","line","Serika","78","9985bfef96539b39e7bf8132ac39019f2a5ac0229782d8b5ebd0ce992245b8d4","What do you mean, what's
+up? It's your birthday.
+Here, I got you something."
+"1079/14199","line","Player","56","06d55437b202c8692eaf731cdc29f744216ccbda0337e65b4bc3b147bc1f8435",": Oh, thanks. I'm really
+glad you remembered..."
+"1079/14313","line","Serika","78","1d9ded7fd2642d8192b877748e964606fe19c5bb8896d927431a880df7b03ecb","Hey, come on. Of course I did.
+You think I'd ever forget
+your birthday?"
+"1079/14400","line","Player","53","d30f7bb57a6342bd9e62343bf36f140e53d8f6a71239cd307f8cfa5f96e2ec31",": (She came all this way
+to bring me this... Wow.)"
+"1079/14905 1079/15818 1079/16553","line","Kazumi","12","76dd2afec5f6c55d77f724a69647561f675f39acb76193cb423f60ec1eb8dda5","Hey there!"
+"1079/15028","line","Kazumi","13","75075c667f1b91fe5b0c8f773da6cc8ebe3292b0c4b0fdcfd65c1688a15581a3","Oh, hey, "
+"1079/15141","addressed","Kazumi","27","d139033708de6e08a7f529a0373a7bd5eb5f4f866306db9cd4fcc9be66663b8e","It's
+your birthday, right?"
+"1079/15177 1075/17437","line","Player","28","55f78eecc6381154a6e230ef2b5265f4f58ad603b253b37b067387231fcdd8ed",": Oh, right! So it is."
+"1079/15338 1075/17563","line","Kazumi","26","6fc2ff7e123f9f9a12ecae413a5548d5010bba7ca75d915eca599c763e11a36f","Ha! Knew you'd forget."
+"1079/15401","line","Kazumi","78","3ec1bdd031a434c5e044b6cbf77a42c451237ad53e66280041aaaa59513f9350","So I figured I'd bring
+your present right to your door.
+Here! Happy birthday."
+"1079/15635 1079/17242 1075/17856 1075/18525 1075/19378","line","Kazumi","20","be9f26eabcf376beda475307d9a6218ae53b7b8dd03f7b8d1c7302e73947d506","Haha, great!"
+"1079/15850","line","Player","15","eddb20ebc56f75ceccaac67554e3b5b0c85050180377d25227785b30db5c2069","!
+What's up?"
+"1079/15929","line","Kazumi","23","81f59da78c6f69331c0f378431a0b3bcf7f79560eb7eebfb7c65dcb99ce7297d","Well, see, "
+"1079/16053","line","Kazumi","16","6e0fbb58f549db89425fb9a40e63107be5b4aed6cef584713714cb82f8c04060","it's your birthday!"
+"1079/16154 1075/18319","line","Kazumi","62","8182adc16251309d621e639c9f60f1f9039fae485145bee19b87905301d455cb","So, um... here's a present.
+Will you take it?"
+"1079/16242","line","Player","41","5953ee93628e8804684248382861c43fd305536a0129a6280e71e9b50ae27cd6",": Oh, you remembered...
+Thanks."
+"1079/16381","line","Kazumi","37","a88c4ffd218d48b45afe5e5e5f645c6c209d7530999252f5203e54d77fad6a24","Haha! Of course I did!
+How could I forget?"
+"1079/16427","line","Player","51","5567f28cdb3364e76f9dcf4d8411df4bee5e5eb97b00cae4f674c6575512c8aa",": (She came all this way
+just to bring me this... Wow.)"
+"1079/16680","line","Kazumi","23","5283e7f5e10bfa7b441024e519c1db63d4833e8960704b221160dcfd7c96d29a","Y-Yeah.
+It's, um... "
+"1079/16804 1075/18895","addressed","Kazumi","18","07d8b4f8e248405e14f5d0e6d72dc7e470de7502a242d5d911609c8973d74c96","Your birthday, right?"
+"1079/16831","line","Player","16","da4f3c73d4c3c6bddb883eecf13825474aa54955804fc892d69320feae773742",": Yeah, why?"
+"1079/16945 1075/19081","line","Kazumi","73","6d5c9ba4da82015dcddfec645389c72b67c04cdde42b622f75e050534f4e9230","Ha! You remembered this year!
+And as a reward,
+you get a present!"
+"1079/17055 1075/19191","line","Kazumi","43","d575718bfa6fefeb297c8fb2f7fdf5767b6061896f9d77c9c974838f455e0f8e","...Kidding.
+Um, would you take it?"
+"1079/17107 1075/18390 1075/19243","line","Player","37","b9b9fbe89db8fb27920c9750bf28253c82ff39cfc5d13e718868f5d534f85534",": Of course! Thanks,
+you made my day."
+"1079/17288","line","Player","49","4f6ce25b731dc31db25eed592021c6a2f9da5479f895954ee2e0b4bc78e7c028",": (She brought it over
+again this year... Wow.)"
+"1079/17789","line","Hotaru","14","94ba65d7b8af8962c247ca047ade16a2b408b45c87274f5726c455db51236d06","...Hello."
+"1079/17892","line","Hotaru","49","27640185f15b190e4a250dccdd4cc4194f596dd75ac90b3fee3be5b71527b95f","It's your birthday today,
+right? Will you take this?"
+"1079/17950 1079/18525 1079/19096 1075/20491 1075/20944 1075/21427","line","Player","29","ac32c2a8bca05d56979372cb339524b60c28f11fc4699c24889bc120503c154c",": Of course. Thanks!"
+"1079/18042 1075/20578","line","Hotaru","12","4e38b7bc167a9b32aa6ff13d312b4ffb74f1d1e8cdf171a92198d6d9d647782a","...I'm glad."
+"1079/18087 1079/18682 1079/19281","line","Player","74","2a056aad7d1339f6c74e033ec23bd6c06ed8298d697c8016607b60a48a845e38"," remembered.
+She came all the way here...
+I'm so happy.)"
+"1079/18258","line","Hotaru","37","e0da69ac43766f7bc3fee5b31ebbbaae2a53922a9a22bede0507ae6937e86115","...Um, hello.
+Do you have a minute?"
+"1079/18471 1075/20880","line","Hotaru","45","963ffd48d86896f56e5d8db2c9a1b4cd3f28d129e38ed5429b3f27d8dceb3abb","It's your birthday, right?
+Will you take this?"
+"1079/18634 1075/21031","line","Hotaru","32","e415ff5d30602ac058fa837e91cf1420e855eac126e9d4debc70bfd773501b84","...I'm glad you took it."
+"1079/18831","line","Hotaru","29","11f7762146fd358fd74dae4963e04adb53c24a63639ead0c77da9040cb24e506","Hi. ...Got a minute?"
+"1079/19034 1075/21355","addressed","Hotaru","53","e20291b9b26a9b743406f5208820c41c6c20b19e7116970e05597f498b577982","Happy birthday. Will you take
+this present?"
+"1079/19222 1075/21536","line","Hotaru","43","3fb61fa3b13b24424d34a18b9fef8a8d7585e09d6b508f34a3ef56d5e6bf2f5d","...I'm glad. It means
+a lot that you took it."
+"1075/429","line","Yukiko","20","0ac3b12c06b3f54547a478bd217852715d90fdde9f25880f0f9410e4dacf9ee0","Got a minute...?"
+"1075/520","line","Yukiko","54","75cbde208aa06b236d278b1c38554acff7570782f8a7908b14702ac44538571b","Um... I thought maybe
+we could walk home together.
+What do you think?"
+"1075/583 1075/19893","line","Player","16","265c06009c038637290cb80c87b4a6791181345651a358500700d1044915ded1",": Yeah, okay."
+"1075/697","line","Yukiko","41","330f221e2e4632413c5d8127fbf1336802eba6606132907ed221c21c0bd7971b","Hehe... I'm glad. Let's go!"
+"1075/1151","addressed","Yukiko","23","90bc132ef7c2dc212ea6957f93078f6f8e594bf5e7ed3f01d2dbb7cacc88bc2a","Um... today's
+"
+"1075/1190","line","Yukiko","18","aa687b22edbbc28dce2a9b1516b197aab5840b75d34bfb9ebb4d3e653338881f","your birthday, right?"
+"1075/1227","line","Player","18","c346223a75062cb666a991456edf30adc7fbe7cf3fda0ba935ab0b5348509919",": Yeah, it is."
+"1075/1304","line","Yukiko","74","e62247998129a1df7fa4711067846fda104bde9607d1641167784dbaa7df4a6b","You see, I brought
+you a present today.
+Would you take it...?"
+"1075/1387 1075/4517 1075/7209","line","Player","8","eb3637ae0cedcb3dc166da26fff58ee283d39031c09ca1037fd34cae4df34b95",": Really"
+"1075/1397","line","Player","27","93c3df1db5251820a7607204e9bc728c24b948d083edaf76a5d1fbab90a50668","
+Thanks. I'll treasure it."
+"1075/1522","line","Yukiko","20","5fa5e71e72850ca0531543b0c91d2181e41d98d512411bdc813596f5d4240a0e","Hehe. I'm happy."
+"1075/1568","line","Player","57","81e82c7b496ee69509abe6a71dd025d59663c8d7b8d2a7416275c3de1abfb12d",": (She went and got me
+a present... That feels good.)"
+"1075/1713","line","Yukiko","45","385a6bba06ced0b7321ce84b5f65b74c03b734398dba57ab38d0b88e0e1f621f","Um, the thing is, I brought
+you a present today."
+"1075/1777","line","Player","18","2e3ae6b3bc0d52254539c8879692da31e991a4fcadd19ef91baa9dc17678c79e",": Huh? For me...?"
+"1075/1858 1075/2710","line","Yukiko","8","61ef3bb8e8161c7215a8c529faaae5fd08f3914093fb75647294328e2e0b6f32","Well, "
+"1075/1967 1075/2819","line","Yukiko","24","d9d3f780f66bf66d1af35346adfc6027ac922d6c2cd504eb5224841ec7aa2cd0","it's your birthday!"
+"1075/2000","line","Player","30","0c975682b53ea22c1d511d9a23f3573561909c496dd67ad219b7a638bc709848",": Oh... You remembered."
+"1075/2089 1075/2972","line","Yukiko","72","d0482d66317d14a60306b3f0ab71a909f01a10d36122401fe436b61a409d83cc","Happy birthday. I hope you
+like the present I picked out..."
+"1075/2187","line","Player","29","6d6355609fe89d069acdbd9557d4fe1eef627e77c50fb1dee5b0e10bb042b549",": Thanks. I'll treasure it."
+"1075/2314","line","Yukiko","34","97d845e916114c91722ae50b480de8098ac2a76e3604f2fc73571953231153ea","I'll hold you to that,
+you know. Hehe."
+"1075/2357 1075/3256","line","Player","47","b4ab154a35ee6de899f51dcf8d56fe3494abccd159f3e09083a36400c27145ab",": (She went to all that trouble...
+Wow.)"
+"1075/2548","line","Yukiko","49","e7d034b095e3ca7cf5039822a5b50685c311a95b044d69f6a6cda6e7b3017b66","Hehe. Look, I remembered
+to bring your present!"
+"1075/2606","line","Player","14","64fc4c61921ae1758062e81ffbc8c4905af244c6fe0df0d050cd23611d2ad748",": A present?"
+"1075/2852","line","Player","11","a039e6a6343ff5839892fa0c445b4fbe1a4facc32eb520a5da2b9a8f0e30aad4",": Oh,
+"
+"1075/2868","line","Player","24","93d6876974b0529d6dba4806f3b4252a345688b17db3c2772cc45dd773fda976",", you remembered..."
+"1075/3204","line","Yukiko","43","4bd4a3ebc11bddf9d72838f6667b5949def9e63410688e851a15ef09336720bf","Oh! Um, er... Hehe.
+Now I'm blushing..."
+"1075/3476 1075/16524 1075/20310","line","Rika, Kazumi, Hotaru","6","1ca5b3af12cb5b0683a5e07d56e7cc4087bd97ea28a3ccc308d91a1f4b58cd3a","Hey, "
+"1075/3583","line","Rika","20","ae82d306c6906cd4d7713cb86ab7214dd1f3e55a044fe28059246c5c18d0e217","wait for me!"
+"1075/3612 1075/6209 1075/8761 1075/11522 1075/13894 1075/16658","line","Player","6","651ce06d12a91937718efb34496d43f353bf79dd84c44bb9249147604f148330",": Hm?"
+"1075/3668 1075/6361","line","Player","14","0d8fd35e0d39898f6f800e50f506983d1dbb3b7561eba8adcfefb13ab99db87e","!
+What's up?"
+"1075/3740","line","Rika","28","7369a86c3bc697184c11bb430d149969004f1359baf590e42c0cd0af8811707a","Hey, let's walk home
+together!"
+"1075/3777 1075/6453 1075/8949 1075/11702 1075/16794","line","Player","20","f7aff2a3178475d367a140d42608a9b7f852eb7b498e2c4ca92136259e55669c",": Oh, yeah. Sure."
+"1075/3855","line","Rika","18","aee578758588ea9dc67e15c2636c7b616a9c956eb4e69ed7b3a59a00d10383b2","Yay! All right!"
+"1075/4202","line","Rika","8","0f7991805e4d643a00f5a6bfaa1829e7182b27d45462a62c9a285c1e9c1edcda","Hey, "
+"1075/4311","line","Rika","24","5f32ee5aa0805fbbf00ee933bd14536adfc37f31ed9fe849a9208eccefb47a1f","it's your birthday, right?"
+"1075/4354 1075/7034","line","Player","33","333ee4ea7e4723eb9dd3b8300511d3e5c1f52f64a6b19211c360a7fcf7cab978",": Oh, mine? Yeah, it is."
+"1075/4446","line","Rika","62","d48de4330667bf5e8ba779ef29ed1e468aad6b534664af0e87a7f8c3407b9138","Um, so, you see, I brought
+you a present. Here you go!"
+"1075/4527","line","Player","31","0d26f36920e61978a503b033118b160f39ada992fdd2fa1af304abd378021db6","
+Thanks! You made my day."
+"1075/4709 1075/5305 1075/5907 1075/7423 1075/9986 1075/17892","line","Player","52","a6ec8a421f955a09dd2fbe845437f5b9dcf2c6cf07b63cdce579b2e3549a8bf4"," remembered
+my birthday. That feels good.)"
+"1075/4871","line","Rika","38","d8d72d305ebd072753552a01fb9d7976c3115afe50f9b90e229a1036b5448d47","Um, well... Here's your present!
+"
+"1075/5009","addressed","Rika","26","d33d4c5ebacf1b89f303305d9a153ae978067ca21e2db57026d56437e6f85a2d","It's your birthday,
+right?"
+"1075/5054","line","Player","59","c39af877fc62bf360e2e7f574be57a09af8b31079da24ba39dcab821a07a93b2",": Huh? For me...? (Oh yeah.
+It's my birthday today.)"
+"1075/5466","line","Rika","33","6414e78c8a81e722f5667e4bd95513eccf6216d95f1bebaaa3f47084e71817ad","Here you go.
+A birthday present!"
+"1075/5518 1075/8090","line","Player","12","7cca63ffe5da35978797a443c3111535c8a0540139c643c116ee341862934c31",": For me?"
+"1075/5651","addressed","Rika","33","fcfee5d2233ee30361fe8624f3a49ba58e3db06e6125404a6e8e5b5f4bdeb002","It's
+your birthday, right?
+Happy birthday!"
+"1075/5853","line","Rika","21","79f4736fef5eeb26369c703600f5f3cbd10eb6cf4eaab295e75d08765679b1fc","
+Hehe! Yay!"
+"1075/6325","line","Mari","16","fcbe83a771b1a91d808e97989ebf64bfea1154574253a0fa611f2c31c5169e55","wait, please."
+"1075/6412","line","Mari","32","e67821740d5ed7275deab48d570835d54b4678a1d11f6be0ea7586757fb17bba","Shall we walk home together?"
+"1075/6536","line","Mari","12","ea737cd201a94ef7a526783d7c303df4b6f65bd90e8f4360e1fb0561a6ba8f40","I'm glad.
+"
+"1075/6962","addressed","Mari","17","c38ccfcf64a5cddc6cc452889b0badcb717bda53dbe510e9b86e02ebdeeea24e","Well... today
+"
+"1075/6995","line","Mari","20","17af580f5f31bd6e16a991bca68656e7ad5427e3883e1bf4bb080553f43dc52e","is your birthday."
+"1075/7130","line","Mari","70","e91cb2eab987f6b3c54bd3fe3de5745d5e03d9ed4ed564613b3fe00b1b634a19","Well, I've picked out a present
+for you. Would you do me
+the honor of taking it?"
+"1075/7219","line","Player","33","b106747139d57390dd21fcc1d1afb4fac1a34013fdc65a3eda1967d061b5a2e3","
+Thanks! You made my day."
+"1075/7339 1075/7796","line","Mari","51","8be5d62d9af59a0ca2cb63410bc21de81f9a69bcb89a4c470e8dafc4170204a5","Seeing you so pleased makes
+me happy, too."
+"1075/7584","line","Mari","57","d6f76133544027ff8b784e15b912e8318a44df1ca172819abfbf714e3e2e53a1","For this occasion, I've
+picked out a present for you."
+"1075/7880 1075/8487","line","Player","52","f51d005946daf150736da693f53907fccfbac04e7e857da61a6b5e5cba37d802"," remembered
+my birthday... Wow.)"
+"1075/8020","line","Mari","51","cd41f26293ac91f63a19a345442d52b30c93fad83898cee982d8d52a52d23c17","Um... This is my birthday
+present to you."
+"1075/8165","line","Mari","6","69299b3f9611afe58a96a2865cf04555d4439ddf011fb3a1f1d3afd19bb3b4ab","Well, "
+"1075/8712","line","Chitose","4","3a709696f91a17f3316a3deb8bd1d2d6dbe0db445c75392eabc4a079da44c1ec","Hey, "
+"1075/8732","line","Chitose","20","c3f8904937e49527486d4447bf6d0c6926c796126db271652fe8ac0b4978fc8e","wait up a sec."
+"1075/8889","line","Chitose","51","0ae5cc1a5e658aa726f1e0b4c8fa4bdb43deead7cc30ab7894a636543216e45f","I've been waitin' for ya.
+Walk me home today?"
+"1075/9027","line","Chitose","8","fb9a2347feb819851d4bad33c43c71809b840dac5cffe7ae246b16a00d900062","Score!"
+"1075/9037","line","Chitose","33","650a3ace0c67dc5320744a5336e4ffce8bfa00db7b1754630905075332c6ffa7","
+Worth the wait after all!"
+"1075/9399","line","Chitose","34","d5f50eda28b6582fbd02178fc37b93abc0cc076d91a692aa529a1d30624a06ad","...Hey, it's your birthday,
+right?"
+"1075/9688","line","Chitose","63","ae66ceef96f1bb477d643865b15c64ad07ba24d08b8a094ca6a593044e683722","I've been waitin' here all
+this time to give ya a present."
+"1075/10161","line","Chitose","71","a3fdcc94f587e158a6e322d9e366c72ba66abaee7a64d0c3257c415c04c53ea1","...Hehe. It's your birthday,
+right? So I got ya a little
+somethin'."
+"1075/10251","line","Player","47","eadd56bfea53d851f206cc979b035072e5c83b634db8b7d81e7a312b6711ce11",": R-Really? ...Thanks.
+That means a lot."
+"1075/10489","line","Player","58","e21ca932c733509941e104a42abbb5df8d301708a292c134e0472bd4481668db"," remembered
+my birthday again. I'm so happy.)"
+"1075/10656","line","Chitose","71","b25f2a8a5e13558dd1b5c78250d0ea17f645281cf552deae30e4c22ce9476a84","It's your birthday!
+So I brought ya a present
+again this year."
+"1075/10797","line","Chitose","20","b4fe7780f2acaef0bce9e5bd699b84575f7795777da4512d4a14d2bb4f3fecbc","Happy birthday, "
+"1075/10918","line","Chitose","28","1f9dd8f960f249483736b31a645530b19859111b393e17f425e0d27277f6ca4d","happy eighteenth!"
+"1075/10955","line","Player","30","47fc3707d13a6aaebfabf519a1e368842004cc4722fd0fb6415217803577059c",": Thanks, as always... Wow."
+"1075/11084","line","Chitose","84","e022816fb2d958452482f5f4c9ab991206e4334869eef4b3249e4c5fcbb9de82","Hehe. Gotta come up
+with somethin' new each year.
+You know how hard that is?"
+"1075/11227","line","Player","45","5eea167f0539c9369e4f791e67f66d9f4319598857a40e910392b1d9d3e6d770"," remembers
+my birthday every year...)"
+"1075/11650","line","Emi","43","3ff622844f4510c8e92414341518b55322951dc99565524e6748af65fad9de6b","Um, would you like to walk
+home together?"
+"1075/11802","line","Emi","35","f91434862f3637a4d5fd2aea526f3dd93fb61fc48aeb9bba1e4d70ac55428f36","I'm glad.
+Shall we go, then?"
+"1075/12478","line","Player","47","c6645695d862213ca6f8f25de5926312a8d8f7a860db57f119a2d029b6788b7a"," remembered
+my birthday. I'm so happy.)"
+"1075/12656","line","Emi","4","ef465261f5df009e8a91597272c54f73ee11c8b9c32de52eaa035d6753c403bd","Um"
+"1075/12765","addressed","Emi","59","14dbafdfbed9f13838edf732ee8f2da309381ac06da3c79f82398c7519fbec42","It's your birthday, isn't it?
+Would you accept this?"
+"1075/12843","line","Player","49","41fe556d9a921b5f16aeea223bbb3347c2065fa2b3aec4399768fae89c97032d",": Is that a present?
+Thank you! You made my day!"
+"1075/13052","line","Player","47","8c2ea2720c7e3eb092a6bb56401b2f5eae64aab490e18581ec01cd51fa498573"," didn't forget
+my birthday. I'm so happy.)"
+"1075/13314","addressed","Emi","64","fd801f7d7ee9d747d6d6ce0d419abc18bbb8fa813ce474cb305a6f8ac946f2cb","Happy birthday.
+I hope you'll accept this."
+"1075/13397","line","Player","26","61894a0ada81f8bc31ffeba441280f8477ab9d796144c2b510e9ae554c1b08c6",": Thank you. I'm so happy."
+"1075/13598","line","Player","46","adcb6a0a998e9cdd4f80fcb6dd9fe209dd435ff2690e1f2a02bab96d4ea3292a"," remembered
+my birthday... I'm so happy.)"
+"1075/13883","line","Serika","2","51825c32bf188d6f7e7aca4c6d8608a9a7298c2b0d02cf8c262e96e8580b9533","!"
+"1075/14022","line","Serika","82","2b0fc57204237f712acf245a08804b1d24d0f4c1b943b7d756fba1396ea0f527","Oh, it's no big deal.
+Just thought, you know... maybe
+we could walk home for once."
+"1075/14113","line","Player","26","10215f6050a2ba513679b551bd2aee0c97e5ab0d7e16bc63ccf2d8797448870e",": Sure, I'd love to."
+"1075/14219","line","Serika","37","e82d2dce3278835649a2e763ce2f1ea89916c3f26ecf498ebb9c243e29f9f8ba","Settled. Let's go!"
+"1075/14564","line","Serika","10","bed1f09a2ff27a741a5f0777a9d1319eaab1e8465f25b0fd4cd9962ae3183260","H-Hey, "
+"1075/14675","line","Serika","65","8908ee34d7f72c97df79716ac903b8c484dbfae0233bc98ce6b53119e2d1a07d","it's your birthday today,
+right? This... is a present."
+"1075/14759","line","Player","20","79042c765a9b9671385ce6adc1fadb5758e8a54cee423afa46292b6c3cb9e154",": Huh? This is for me?"
+"1075/14842","line","Serika","31","42969abfe9507c750c88e50957f7537ba825fd5eb6ad1604e15a0731e9a1672f","Yeah. Will you... take it?"
+"1075/14882","line","Player","51","0b63ed20492922d14f5c3c51b12d869b1aaf44d2b6e74cd0a8548d934fa61c77",": O-Of course! Thanks,
+you made my day."
+"1075/15013","line","Serika","88","04db1f8086e6a3269bb5ba7f4f5aa2863dc279aaafad840f2fc093e39f778325","No need to thank me.
+I'm the happy one here.
+Thanks for taking it."
+"1075/15134 1075/15762 1075/16312 1075/20623 1075/21096 1075/21612","line","Player","39","c3368256ef52eefffb118ad58d91f9514e270e9c74e140b4136a2d0551914919"," remembered.
+I'm so happy...)"
+"1075/15261","line","Serika","6","28265addd2ab4267363c39e24d6e9d00000972ac580ad4a9fe9e88e6ead79ea7","Look, "
+"1075/15368","line","Serika","59","555d958f010bcad0e26a843f6ad334b67a7d74f50ad19c58be6399ec11e7f03f","today's your birthday, right?
+So here's a present..."
+"1075/15500","line","Serika","24","1e9888d5a7b38da9f14782fc767ac7e37b0b8588983f3606faae0e254e6a9a71","Will you... take it?"
+"1075/15533","line","Player","29","4ba2ccf36387464b0e1b02329712324bbaafb79756aa50974a48e223a3044b0a",": Of course.
+Thanks, "
+"1075/15649","line","Serika","80","b2eada193341139fc582183fbee55568d91227745d24292c02b1cf4607b0c9d0","Hey, don't thank me.
+I'm the happy one here,
+seeing you light up like that."
+"1075/15910","line","Serika","6","98880ecbe3d8d32c9a01eeb9f2469070f9bbc7f123d849988737948f57b181cc","Hey, "
+"1075/16017","line","Serika","53","146ade4ace7dd44a139f5d4468233d5163f178ce9dfd3b694093b3d57eff2763","it's your birthday, right?
+I got you something."
+"1075/16089","line","Player","31","76ccaa6d8c2e8d29daeb9ac81ab8d8a39f180261502965e623cb1b8ed494fdbc",": Really? For me?
+Thanks, "
+"1075/16207","line","Serika","72","5f8e6976ed915ce64771fb2ba997ff999bbeca99867f2338090d25a456442e6b","Don't thank me. Seeing you
+that happy makes me happy, too."
+"1075/16631","line","Kazumi","18","a59cf859ca74e05e87f51ef629f67871f142a372518bfd0bdfa26b054062d03c","hold up a sec!"
+"1075/16765","line","Kazumi","20","dad4e7030f066c7fee8f9458c1dd03c2aeb1e012503956b527be8f90e089d8f0","Let's walk home!"
+"1075/16912","line","Kazumi","35","b7c86ebecbada95a79e273012da910cebc5a554127e735147d48393066315ad7","Haha, great! Let's go!"
+"1075/17392 1075/18190","addressed","Kazumi","26","84060558d1f3ea157e9fe1ce44f47dbe7c5a695002eb66b089840240c8f04a58","It's
+your birthday, right?"
+"1075/17626","line","Kazumi","74","3eac24e5cdb2434d79b2ad6a0cabf9d39a726c37c944c9494abf2f5bdf895a4d","You bet I got you a present.
+Here! Happy birthday!"
+"1075/18235","line","Player","47","cfec56f47dad5667bcc4ea996d7bbe1fccbffbf7f3b558f6fc0ad46ab90d0380",": Yeah, it is... (Wait,
+could this be...?)"
+"1075/18578","line","Player","58","d97e043ca9f1a903c7ca49d065b0e1ca832fe8d221343d22b80da0f22e42f39c"," remembered
+my birthday again. I'm so happy.)"
+"1075/18767","line","Kazumi","27","84535c0f2eb1b420e396efc0f56915bdd33576f994a3218f82ba5c5a0cbb617b","Oh, by the way,
+it's, um... "
+"1075/18932","line","Player","51","6a63b9e48a5ff1a693c87810804cf9a335b0c37c1a80195df540e2998c05aaee",": Yeah, it is... (Huh?
+Could this be...?)"
+"1075/19431","line","Player","60","8030efe815e74d6a263c0c41d36cf09a939bcbf8d2efee7534bf7bcf087d31c2"," remembered
+my birthday. That feels good.)"
+"1075/19854","line","Hotaru","30","51388c184d5fc56eb0fd2cc4dd96acb04c508d3c57a44025d17f0f4e8997fe4a","...Want to walk home
+together?"
+"1075/19967","line","Hotaru","14","f0e2da67fc532f750bddb96ba843e9f5e64d285095059ea6d9a3854da4a58d2e","Thank you..."
+"1075/20417","line","Hotaru","55","0e4b28ebf868daff201a869892a59e5a5e318aa44f2b2103b2126e6e1292d036","it's your birthday today,
+right? Will you take this?"
+"1075/21244","line","Hotaru","8","c2ad04068049f896fee18d629ea064792844a4f84b09b65dfb71f2e48ae8a1a6","U-Um"
+"1075/22221","line","Yukiko","27","fcc56b5e0506e3de9aae85659d9a197fcae63c2e96b50dbb757ad8871c870bc8","Oh, um, got a minute?"
+"1075/22454","line","Yukiko","47","0bd10325aeeeb439288e677bf372e0e37beb040d02a9e96221565a51cdc18f94","It's your birthday today.
+I brought you something."
+"1075/22510","line","Player","35","8b65985774516e50451a1f49c1cde05e231fdcf41b48090d939471d75f4467ca",": For me? Thanks.
+I'll treasure it."
+"1075/22642 1075/23112 1075/23670 1075/24120","line","Yukiko","14","8ac38813fba511cfafdfc63433b7333e93ef01c5427abcf8ee36fa551d145ebd","See you!"
+"1075/22665 1075/23135 1075/23693 1075/24143 1075/25243 1075/25777 1075/26370 1075/26855","line","Player","18","0e0d232642798aacfeac0be707a31a227939aa196fef357aef0e079979a10daf",": Yeah, bye."
+"1075/22719","line","Player","60","22260ddec811a7f268472b2a992c675d5bf496398bae52d128a9909a8d5360e2"," knew when
+my birthday was... That's
+kind of nice.)"
+"1075/22844","line","Yukiko","28","116286d5acb827e14b4f7081bb65f6d08ee2b201ed627c32641423d5b5ae507d","It's your birthday,
+isn't it?"
+"1075/22881 1075/25455","line","Player","30","d9d99af4f3b3efdd02b2f2ca6d22b641b1b950008f54334405427b0f969f1062",": Mine? Oh, yeah... It is."
+"1075/22948 1075/23506","line","Yukiko","43","04f6aa616c3c4dfca8f62a6c04797ebd5073634c48183a4d84d37da1567b31df","I brought you a present.
+Here! Happy birthday."
+"1075/23189","line","Player","58","ec439dd0c008b586fb1a6cd14e08b47fce1e9dacfb3648961417eadf8f1c6b66"," remembered
+my birthday... That's kind
+of nice.)"
+"1075/23312","line","Yukiko","24","4cfb0cc219d648953ed607495b4cb0a1d4438dbd7cbb9fefa6b3ddc615183d98","Know what today is?"
+"1075/23345 1075/25985","line","Player","20","ac2e9a1f16eff5a47b61783cb3967a0b73f2eafbf06fdd0deedfb606c0029915",": ...Huh? Let's see..."
+"1075/23374 1075/26014","choice","Menu","16","7aefc972827c87f527e76b792958de71f51cd180b58a30ac98b922fcabdb8258","My birthday!"
+"1075/23393 1075/26033","choice","Menu","20","d5d2a9745e15025469c470aea4505948159edb308738ff2766e90f1680cc8491","Burnable trash day?"
+"1075/23416 1075/26056","choice","Menu","32","79746fdb7ec0ba3331fab04b01a5662ebc4304e0b5ded858386bb4ef7c5873cd","A revolution somewhere?"
+"1075/23747 1075/24197 1075/25831 1075/26424 1075/26909","line","Player","50","369a81492a9fad5899a4da6426988d989cb1c28c15d42e7781945837162d2bcc"," remembered
+my birthday... I'm happy.)"
+"1075/23911","line","Yukiko","66","aa2f9492c8eb90a5da2fc2396d96b9632dc3d4172ab63ebad0e1ffb7c60a19f4","Oh, come on! It's your birthday.
+I brought you a present.
+Happy birthday!"
+"1075/24765","line","Chitose","18","64ea394caa9d24713a9c465105020167cda1fab87209defc98bd76c6bf0dd9c4","Got a sec?"
+"1075/24989","line","Chitose","49","d6ae346133c29bdbc3120b2dc9d7ba6e6702495417ac262705f4ee2108fd9c3e","It's your birthday, right?
+I brought ya something!"
+"1075/25047","line","Player","39","e147c498c0ac7d51d511ac805472e375e30fbe28a5f5c83430d5d724590b4cd2",": For me? Thanks!
+You made my day."
+"1075/25166","line","Chitose","68","0022ec4dd2425c8373b8da2eae1fceaca8cfc87ae2dfa250d2c272306bac5dbb","Course I did!
+It's a present from me, after all.
+Enjoy! See ya!"
+"1075/25297","line","Player","52","1cec89ed25414351e933a4ab86f11b0f2f01e106cd44aef11766738ba8bb98ee"," knew when
+my birthday was... I'm so happy.)"
+"1075/25414","line","Chitose","32","344f275e0a10e3c7c06db80e6294d87673ff9f69ea721658395892ceae12f7a5","Your birthday's today,
+right?"
+"1075/25543 1075/26136","line","Chitose","35","c25dbfafb7377cf7889b6b032b0db5afb351adf8825f06c4f64ef5ec3bf1ae49","Got ya a present.
+Happy birthday!"
+"1075/25694 1075/26287","line","Chitose","37","a6a89e41dea12b40ca7b271f3b0037d9d16d044914e6c28f60df84db56ae7df0","Of course! I'm expectin'
+one back!"
+"1075/25758 1075/26351 1075/26836","line","Chitose","10","0a361d831d45ef87d6d379a970a089e03dc53716db054fb73ff8d2a90f45f069","See ya!"
+"1075/25946","line","Chitose","30","07276426f8eb5215266f2eb73387606309950a7bc76063850d2a0184a424161d","Hey, know what today is?"
+"1075/26601","line","Chitose","24","669c461c175b80ee0f13e637ef8f97774e50838bf65858e58acb93300958a59a","Haha! What're you on about?"
+"1075/26662","line","Chitose","64","ac0fef01d36489446f0b0fb3a45904467fe0595d8524ba736389d76770258b50","It's your birthday!
+So I brought ya a present.
+Happy birthday!"
+"1082/9548 1082/12081 1082/12990 1075/21329","line","Chitose, Serika, Hotaru","2","2600e793a148cc2f0df4d5702f6719493c629f0bfa929fc02719804a9c8d8855","..."
+"1079/19450 1075/27040","notice","Item","12","0c3aeba1116f963ef531b9c28e671cbd282a05f4da482970afd0f0dc491d68b6"," found"
+"1079/19498 1075/27088","notice","Item","10","5baaff90f28777a665d49b9942ac15fcb6d41ae4fdc50661d81df6f3f0958f7a"," used"
+"1079/19551 1075/27141","notice","Item","16","0235475982aede3bf7cda9b060a13fcf5afcbd6d895771d12407191903959129"," gifted"

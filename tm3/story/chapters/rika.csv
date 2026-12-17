@@ -1,0 +1,1238 @@
+"locations","kind","speaker","bytes","source_sha256","translation"
+"755/65","line","Player","34","b1a282c19f27ffb933bc80e006dcb49434735c79aa606310969865f8ef7f0491",": It's April Fools' Day..."
+"755/108","line","Player","24","5f2f30887c36b5a45d0385a3b0d89c0b176087ea916d2dff6a729998f5f6a6fb",": Hey, isn't
+that "
+"755/137","line","Player","45","41d070efb99e23de173c7b3a5db048f86d9ffea1b2d9a9b2d3f26110c75f5e6c","? Let's
+play a little trick on her."
+"755/356","choice","Menu","14","2ef580b40369be5a094425519487a92f568dfccae6b5112f55ed9030581dedb1","Say hi"
+"755/373","choice","Menu","16","d2994472c5787c6dfd03b81c975a7a93af2f2f908bd3e8305930f3bfac2353a7","Leave her be"
+"755/454","line","Player","10","32cb09abcc183682edc67fba8354953842b5aa46041bf7cf8ba315dc1caee6de",": Hey, "
+"755/469 755/2135 824/722 824/790 825/1923 833/434","line","Player","2","3420e8cfecc1fac671a6338ded49d4259808687840e47f302bb0d3c3a18531c7","."
+"755/577 755/968 755/1009 755/1317 755/1401 755/2243 755/2674 755/2784 755/3068 755/3425 755/3535 755/3642 785/382 785/972 785/1298 785/1479 785/1734 816/207 816/411 816/590 816/743 816/954 816/1215 816/1493 816/1666 817/208 817/392 817/576 817/940 817/1052 817/1164 817/1603 817/1957 817/2341 817/2579 818/208 818/392 818/576 818/930 818/1129 818/1478 818/1778 818/2223 818/2451 823/318 824/421 825/407 825/572 825/643 825/922 825/1180 825/1531 825/1740 826/352 826/626 826/855 827/446 827/812 827/1466 827/1894 827/2444 827/4437 832/89 832/183 832/363 832/415 832/541 832/719 832/825 832/966 832/1146 832/1335 832/1399 833/372 833/476 833/1182 833/1324 833/1528 833/1704 833/2167 833/2314 833/2539 833/3040 833/3295 833/3428 833/3641 833/3913 833/4039 833/4160 833/4470 833/4710 833/5134 833/5320 833/5385 833/5513 833/5727 833/5816 1033/382 1033/559 1033/900 1033/1115 1033/1326 1033/1629 1033/2025 1033/2146 1033/2268 1033/2373 1033/2507 1034/242 1034/708 1034/852 1034/1186 1034/1413 1034/1631 1034/1881 1034/2259 1034/2380 1034/2502 1034/2607 1034/2741 1035/297 1035/662 1035/776 1035/1170 1035/1472 1035/1610 1035/1940 1036/252 1036/602 1036/716 1036/1420 1036/1720 1036/1879 1036/2209 1037/279 1037/574 1037/848 1037/1298 1037/1669 1037/2127 1038/234 1038/529 1038/803 1038/1088 1038/1539 1038/1891 1038/2163 1038/2614 1039/279 1039/580 1039/835 1039/1262 1039/1610 1039/2045 1040/234 1040/533 1040/813 1040/1075 1040/1510 1040/1866 1040/2136 1040/2571 1041/277 1041/586 1041/860 1041/1216 1041/1559 1041/1904 1041/2407 1042/234 1042/543 1042/819 1042/1091 1042/1447 1042/1859 1042/2204 1042/2484 1042/2977 1043/171 1043/385 1043/620 1043/829 1043/1062 1043/1346 1043/1912 1043/2566 1043/2671 1043/2853 1043/3055 1043/3435 1043/4124 1043/4190 1044/363 1044/587 1044/740 1044/920 1044/1083 1044/1450 1044/1652 1044/1822 1044/2285 1044/2565 1044/2716 1044/3173 1044/3492 1044/3704 1044/4208 1044/4570 1044/4709 1044/4878 1044/5293 1044/5443 1044/5900 1044/6104 1044/6281 1044/6544 1044/6799 1044/7204 1044/7527 1044/7604 1044/7797 1044/7949 1044/8060 1044/8167 1044/8276 1044/8391 1044/8500 1044/9061 1044/9394 1044/9606 1044/9890 1044/10194 1044/10263 1044/10503 1044/10669 1044/10767 1044/10834 1044/10925 1044/11414 1044/11866 1044/12312 1044/12804 1044/13278 1044/13750 1044/14055 1044/14208 1044/14433 1044/14766 1044/15069 1044/15388 1044/15730 1044/16022 1044/16292 1044/16788 1044/16920 1044/17170 1047/287 1047/533 1047/686 1047/880 1047/1160 1047/1218 1047/1712 1047/2055 1047/2235 1047/2876 1047/3001 1047/4403 1047/4563 1047/4651 1047/4904 1047/5028 1047/5253 1047/5491 1047/5607 1047/5897 1047/6051 1049/267 1049/489 1049/595 1049/861 1049/1099 1049/1415 1049/1656 1049/1954 1049/2750 1049/2898 1049/3185 1049/3474 1049/3681 1049/3759 1049/4378 1049/4660 1049/4850 1049/4905 1049/5600 1049/5670 1049/5744 1049/6046 1049/6187 1049/6473 1049/6596 1049/6987 1049/7087 1049/7217 1049/7432 1049/7560 1049/7763 1049/8339 1049/8554 1049/8704 1049/8793 1049/8943 1049/9177 1049/9305 1049/9483 1049/9931 1049/10042 1049/10145 1049/10304 1049/10491 1049/10696 1052/256 1052/612 1052/791 1052/932 1052/1139 1052/1461 1052/1712 1052/2025 1052/2978 1052/3165 1052/3404 1052/3607 1052/3795 1052/3925 1052/4520 1052/4652 1052/4937 1052/5393 1052/5618 1052/6268 1052/6455 1052/6694 1054/919 1054/1317 1054/1631 1054/1764 1054/1987 1055/949 1055/1360 1055/1557 1055/1710 1055/1878 1055/1975 1056/336 1056/563 1056/872 1056/1109 1056/1248 1056/1415 1056/1645 1056/2434 1056/2782 1056/3043 1056/3165 1056/3290 1056/3495 1056/3617 1056/3721 1056/3825 1057/130 1057/222 1057/416 1057/500 1057/642 1057/749 1057/792 1057/1236 1057/1515 1057/1935 1057/2291 1057/2514 1057/2701 1057/3242 1057/3655 1057/3931 1057/4171 1057/4355 1057/4832 1057/4903 1057/5019 1057/6448 1057/6864 1057/6916 1057/9741 1057/9813 1057/10024 1057/10096 1057/10147 1057/10190 1060/62 1062/245 1062/298 1062/636 1062/786 1062/920 1062/1155 1062/1275 1062/1485 1062/1673 1062/1815 1062/2225 1062/2403 1062/2533 1062/2604 1062/2869 1062/3054 1062/3233 1063/234 1063/557 1063/733 1063/907 1063/1137 1063/1252 1063/1435 1063/1662 1063/1822 1063/2088 1063/2273 1063/2452","speaker","Rika, Guest, Mari, Chitose, Yukiko, Serika, Emi, Hotaru, Kazumi, Masaki, Takuo","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"755/595 755/2261 816/225 817/226 818/226 1043/189","line","Rika","4","3a709696f91a17f3316a3deb8bd1d2d6dbe0db445c75392eabc4a079da44c1ec","Oh, "
+"755/681 755/2347 816/311 816/698 816/849 817/312 817/500 817/682 817/1274 817/2691 818/312 818/500 818/682 818/2567 826/462 832/1076 1033/1741 1034/1993 1035/407 1036/362 1037/389 1038/344 1039/389 1040/344 1041/387 1042/344 1043/275 1044/475 1044/1534 1044/2369 1044/3287 1044/6012 1047/397 1049/377 1052/366 1054/1423 1057/1342","line","Rika, Mari, Yukiko, Chitose, Serika, Kazumi","3","0f1162e5d07d6ce6f390bb67a8dbe153876af963010fb63d7b88a3e1000faf5b",",
+"
+"755/700 755/2366","line","Rika","12","0fe83ba666f023aff1def50771be94643a2f10df97558b5b4a62b3f1036d70e8","what's up?"
+"755/756 755/1905 755/2422 785/500 823/123 1035/1090 1036/1336 1043/321 1044/5238 1044/7850 1049/4950 1056/1493 1060/146","line","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"755/763 755/2429","line","Player","88","656be79f3568efd5065d425da79ef20c2eff44ee11e591f031daf44fc9044434","! There you are.
+The Heartbreak Rangers are doing
+a show in that empty lot today!"
+"755/860","line","Player","36","c34e32a95ce05c7e01c991f0a611c81454ae727b2291dbeeeeee0a539826d91f",": The Great Heartbreak Bot, too!"
+"755/986 755/2692","line","Rika","12","57462718d9210e7aa4121a9be0ac1d0a587b16a548b2ab617368604af8b19046","For real"
+"755/1027","line","Rika","22","aaee6f1caeecf33ab6896f3486b50c3f643ca78d78767a59a0de06a785f66e14","Gotta go! Gotta see!"
+"755/1091","line","Player","45","5ab3e0ce9d08b10b93f2aa2c1e8a46fcc161901e8694214abd132272be7fd42a",": (There she goes.
+That was easy...)"
+"755/1286","line","Player","14","de8de1882a97e47b779143115e7ee3043c88f15a1914895ba3e391138aaf5134",": What the...?"
+"755/1304","line","Guest","6","1ca19dd8beabc58b6668b8e9273623f918c93e6382bd6fc150fba588a2e47881","Guy"
+"755/1335","line","Guest","57","849da4df7c1251f272b277559910c5cc7064dd1336ab9240f38428f0c34b9235","Help! A giant robot's
+going berserk in that empty lot!"
+"755/1419","line","Rika","27","ccbb2a5f62bade63683e50a8840c579b364bcaa09261e4f01d20a3493d27d247","Booo! You tricked
+me, "
+"755/1528 755/3812 785/1586 825/518 825/1644 827/896 827/1550 827/1978 827/2528 827/4521 1033/1457 1034/1762 1044/4333 1044/6628 1044/9509 1044/9721 1044/16405","line","Rika, Emi, Kazumi, Yukiko","2","0e482408b344ed30ceeebe40386ccd82956b39b30d828f4723ef91a918888a16",","
+"755/1546","addressed","Rika","51","5e45786d8163d7425f0d5adf57487f27a85e4e31ce5dbc80431791b6e76a6d5a","Liar! And
+I went and brought a REAL robot!"
+"755/1606","line","Player","12","ff5e3b74e4b4d225c4b654c22af9e97799a87d987bedd23c8cef4234b1eafb6f",": Wh-What?!"
+"755/1620","line","Player","3","c7cf7f823fc79f2408b19e6bf5d957be3b7a57e3d88e5ee3052d99b2a31cd956","
+("
+"755/1628","line","Player","22","f8af50ed7c24953ffad03527dd26cb07b33572a37624869a607d71cf8ac559c6","... Now what?)"
+"755/1716","line","Player","73","7d81f97f46636b75755dff235ba43b9e99ba1558c9cf9392a8b171ecaff4a0f7",": Even on April Fools' Day,
+that'd be going too far."
+"755/1845","line","Player","51","d058f3060f98398babd201d6f0114bc56c6a42baed0643f34b8dc9dfc20dbd5b",": Wait...
+Last year was a disaster."
+"755/1912","line","Player","52","8130a1095efedb335b6389883f52357730bbb30957e4bc83cbf21f7b78308d09","'s a risky
+one to prank. Should I?"
+"755/1973","choice","Menu","18","8f8c45bf369b2fea7fcd9e95b63c9a74ae889d337a98a532ce25d5cbb5a11c28","Try again"
+"755/1994","choice","Menu","22","7b8e6fe90bef8ed4ea14a4769e7e7faa1197695586696767fe6dbc8fd895b31e","Let it go"
+"755/2081","line","Player","49","e70571dacba65d12b08ebe04e906d3928b7035baa8bcfc504e43e4da15e28e12",": (She won't fall for it
+twice.) Hey, "
+"755/2526","line","Player","49","04c6156960d1558cc707c8ca0cebcb08f458ea4b6da75e9914a2daf1467d3523",": Of course the Great
+Heartbreak Bot's on display!"
+"755/2802","line","Rika","65","ff2431602985aae4ccb80843d6bf7f4c135a1f9537b3b2032777ed74b97aab33","But you lied last year!
+I was sooo embarrassed!"
+"755/2876","line","Player","41","694bd883cf1f2d4112124ec5754b44fbcf060801cf77bd69830b8f430bd5ce95",": Sorry! Really! It's true
+this time."
+"755/2926","line","Player","49","6c6b1851947aa537c1572655af95460bb38e44225b7c9b3aeeafb8e6edc1056c",": They're giving out tickets.
+Better hurry!"
+"755/3086","line","Rika","14","c3bcfb566938527f85d8ca5d3f0fcd04eb4ec9e9175e3f96201049afffb8a405","What, really"
+"755/3102","line","Rika","13","20d35e7940a03454b40f83cd78ed5d120bf433863e45ca34578c7ed9d2704dae","
+Gotta fly!"
+"755/3157","line","Player","53","b6cc27b50dbd312617c5612ef0116ef2184952ad8ba83261bd7792790e624d41",": (There she goes...
+Fell for it again.)"
+"755/3219","line","Player","16","60e876f6a4fdfd3eae43787a74fbefe6d5608e62344521021f0e49df7139899b",": (So that means...)"
+"755/3408 755/3518","line","Guest","10","ca0c49909f8be7b0a5518688973648ef68dd6d3adef78f5c8444b8d63b59f30d","PA"
+"755/3443","line","Guest","73","3dfbb716940b1e3f2e2cde76e4c2c2df4ffdff8fce78b115cfd5bb8dc629f412","A horde of strange robots
+is advancing on downtown
+from the bay..."
+"755/3553","line","Guest","49","c024edf4d428f422e2db978518cf75c67cb17450b651d4d0d4ed3190226a8b64","Residents, please stay
+calm and evacuate the area!"
+"755/3611","line","Player","20","8676d04240d8b01a62d1c7da126d4cecc27980344acba0430797e39c9226d78e",": W-What was that"
+"755/3660","line","Rika","70","d5a8baeb848bf5b80446d104f550c9dc417a6e1738eac83908ab1219191b0439","You tricked me AGAIN! And I
+brought the whole production run!
+"
+"755/3830","addressed","Rika","12","080bfaf49d0b9b0e5104106d88cac0081af3e8c6f10884d4dac9d30bf24267ed","You meanie!"
+"755/3851","line","Player","20","8f84dfb7cc8266ff9090fc0d89ac90f70b349381c3720573045758fcb906a1bd",": Aaaaaah..."
+"755/3910","line","Player","10","a7017adca906b21b50237c992a376258b9965762bfaf40eb192ee056974b20ff",": Huh...?"
+"755/3973","line","Player","10","6cac666d8827fc754ad3c031c4937220e66ea81ddab956ddc69f0c13b2d75519",": (No more "
+"755/3988","line","Player","27","722a5f65eccc2a944ea3fca350157ec522af61c66db447ead8f77b7178db2cd2","
+pranks. Ever.)"
+"755/4081","line","Player","57","a2dc0184508b63cf8e1304e65d42028ee6a981d2bbf492d72a4cdea3c9e02be5",": For the sake of this town...
+I'd better leave it alone."
+"785/98","line","Player","26","40792cf173c05d6d7f078bed066de5d337dd280f847440d8d120bca6399ea8a2",": (Huh? Someone here?)"
+"785/266","line","Player","12","b41d8a1a3a942ab778b0990e1f85db83b7b3042ee5214a331994d762f3af2df1",": Oh, it's "
+"785/283","line","Player","35","a8136b96185691bae3e7c3f3fe2abe543b0c989a682edb90ec525872be26a9fa",".
+What are you doing up so late?"
+"785/400","line","Rika","34","584c4e44d1c5f324bb5487364e92ef48cda5bdcd49026655f86e871a7c8b9886","Ooh, a test subject!
+Hee hee..."
+"785/453","line","Player","8","437f538b82872bd6ca9d0234ed96b9217dfaf9384ae0aa9b4ef5d4c60cb35a3a",": Huh?"
+"785/507 1036/992 1036/1180 1043/4279 1044/2241","line","Player","4","7ce9aa1d52c8f2e59338ae69ac727c283e2b45e9e57d63f7ab6d73dd97335dcc","...?"
+"785/526","line","Player","12","9f013f7d92ac121b57b91f45f94d8400ef52562a244a3217091abc81f939b779",": Whoa!"
+"785/990","line","Rika","32","473fcb58d9b5ecfd04c5b7b8358863f323d730a9d07b119db67e23c01508300b","Hee hee...
+What should I modify first?"
+"785/1033","line","Player","30","6958052f9ee61142edd895ae31e6fe17f16b6ae729b25cba62458b468e55217c",": W-Wait! Hold it!"
+"785/1316","line","Rika","24","c431432d55e2bf50a6875b03cb091ed754a3796d86141a59f38114a65a693419","Mmm... Mumble..."
+"785/1497","line","Rika","7","caee0b568da735f2c6d2a829cf11602524f74b9993325b44324d426476ce695a","Huh? "
+"785/1604","addressed","Rika","12","7f823afc6eee26916e2d90dd887cabecc7a409c8df7f55cb152fd1e860f7c605","What's up?"
+"785/1625","line","Player","24","b357bb14b9d841d0c581f27aabb535d2412f366158693f20060918bd68c45abb",": What's up...?!"
+"785/1752","line","Rika","64","17fb7408a3d1edb41911ed02b0bf37fe63045d911f98add203d11c978d726efe","Yaaawn... I was gonna
+run experiments all night,
+but I'm going to bed."
+"785/1845","line","Player","67","db60073990d4cf6b3060b81ef022c03e9c844cf6521b741639e829efbcb97525",": Were you sleepwalking...?
+(What a nightmare...)"
+"816/330 817/331 818/331","line","Rika","14","7d0be95e960edb9e0a69a0a09500d57bef60848d794e1b5237a9b678a88e1046","you're here too!"
+"816/353","line","Player","18","d263a622886a9f9f4d335c244503f89eed258d06cdcac508714ffd98adf33401",": Oh, yeah..."
+"816/429","line","Rika","37","1018f7f200e34e0e176fd590202e972ce3a5a51022adf3191f338cfbc16f3b44","Well, I'm with my friends. Bye."
+"816/475","line","Player","22","5d1dc2e6025e7788464061d5c339cb7f0a47614f8387536684ef0c06820d1720",": I see. Later."
+"816/526","line","Player","20","c149d8abfe528de9fe59afe543d5016db63eb9b1351245f506799e5b62440484",": (That was cold...)"
+"816/608 817/410 818/410","line","Rika","8","880c430f020ccee24f4a529c1ad3aec4c68ff3aa9ce2488cd9d8d1f5cc9c38d0","Whoa, "
+"816/717 817/519 818/519","line","Rika","10","05eb46151a0d1044b036e294f69388e55f7b2a473d67156afb45195a1688a868","small world!"
+"816/761 817/594 818/594","line","Rika","6","51fd032288051ec3fabc7af71e3d90a3250315fb5a19226974c6c7112ae05e71","Hey, "
+"816/868 817/701 818/701","line","Rika","39","43f844d90c21249bbc4e619921e0b8620f7535263d0775d87fa1b9f4941fc1f7","you're here too! Hee hee,
+lucky me."
+"816/916","line","Player","6","f3126463d2b9c9b924c216c6b58bb5f3f798062fef7dba1ae14292d7b0d45c9a",": Hi, "
+"816/927","line","Player","18","e40a360673d68c40f314a5ad90d957660ff9c0f2cc678454b03da0738511c80c",". Shopping?"
+"816/972","line","Rika","76","615f5729fb67e1bd9c65596cee08af21ac994dda8e3395354c1383568f59e64f","Yep! I heard they got in this
+really great gyro sensor.
+For airplanes!"
+"816/1057","line","Player","18","0c1c5eeecdf6dc3f7d9a8d01b2fb6a94da7004a03282756643c342fe7760d1f2",": O-Oh, yeah?"
+"816/1233","line","Rika","92","c25bfa737a547c5730525cdf2b2b0d36d2ff0c25839b2cce4c7bd50cc3c06b1b","Hee hee! Now I can give
+my robot's attitude control
+system a HUGE upgrade!"
+"816/1426","line","Player","20","769a59bb4206f53a8d0a2defb6ae5655b1fe572d340948575dd49d57e72ea290",": Oh... That's nice."
+"816/1511","line","Rika","84","b90bb09c4c79b12c79c9d28b6431833511860669eb33f0e21d74ed58b3110d8f","By my calculations, it'll be
+about 60 percent more agile!
+I'll show you when it's done!"
+"816/1604","line","Player","22","b710cd06b421970bef31904fcc62667e1748f1685d7e1fe7c96f826c08da09b6",": Yeah, thanks..."
+"816/1684","line","Rika","14","04ca5fcae0f2e8eef7d0219df9bc1388d091460bb734d6b85b2740d38188d020","Byeee!"
+"816/1707 817/2729 818/2605","line","Player","20","ef136b2bedc8e32ff6aad5998d41f87028348655e2cbc7ec1c5baeb8d710dea7",": Okay. See you..."
+"817/749 818/749","line","Player","9","98d0cb98d2a03d18c7c58b38bbaf60da8b248985c47274d8cdeaac0de6d671d1",": "
+"817/763 818/763","line","Player","2","d086e2064b64633c817d316eb86dd8af120b841142ee53362ed731a4dca104d2",","
+"817/770 818/770","line","Player","12","f2eedbc51df708368ed957f2a4529f777735a53fcdaa18cfa389905ead9f8d8c","!"
+"817/958 817/1070","line","Mari","20","95cf11a73df0f6b89873c60fafac63833e9881595d88b56d6dc6802fe14766ed","Fancy meeting you."
+"817/987 817/1099","line","Player","18","2557daea1e8d38cae6f7d50bb8f0a5d5bc8098f20a5bb666fc1980a68e2819fd",": You two together?"
+"817/1182","line","Mari","10","487c633e0b678158f4eee2dd653bdf9bdb7b642f0691fed91e576b3cd2c7a228","Oh, "
+"817/1293","line","Mari","20","e65ed7c18d0b861823f7814af7ace7e54bc511320b1fd051e2e662b36f61d17c","you're here too."
+"817/1322","line","Player","41","dd8def09e63ad051831a78189292b8f4ec24ae07c762a0978b0242ae5289313b",": Yeah, sort of.
+You two together?"
+"817/1621","line","Rika","100","7bb5baf36fee405edf743cf5782b995143a3fda7ce5006b1ecb297154d93e8f5","Yep! We're going out together!
+I love Mari.
+She actually listens when I talk!"
+"817/1730","line","Player","18","a28b92e9443460d419be2d56fcae6a2aee89fa57677901271c8c2572ef83cee4",": R-Really?"
+"817/1975","line","Mari","106","06db2f58f3ca21b96e75827bef76b6c5d79b2195a0b9a6cb52f7abc5c4cd6e7a","Of course. Rika's conversation
+is full of wit and insight.
+I do like people of taste."
+"817/2090 1047/5996 1062/3169 1063/2388","line","Player","14","9d8fa9e09e8acb6e8d30b9c9c0b641dd533620b35ac85c0a90c3507a907c1646",": Oh... Okay."
+"817/2113","line","Player","20","218a07131a9f3dd4605665849b97e72ba3ade2c33188fcc4814a292fde1805d9",": (I don't get it...)"
+"817/2359","line","Mari","34","e5cffff3ad8c07f4026adda6c62526842573326ff233f84d8d8580f7a097a6d7","Shall we be going, then?"
+"817/2597","line","Rika","12","98e160a0897f6d7bf0607c2f44311268448415bce61bb99fde6f92c1c1e84bd7","Yep! "
+"817/2710 818/2586","addressed","Rika","10","82b7fee26339fdf027ae9ca4fce5268241a4d9941f07ad0e83e6c77f84b82d38","Bye-bye!"
+"817/2841","line","Player","79","a32e46fc1259603819258454edbe689e6247388a56352d9fffacca4f355b405b",": (What do those two talk
+about? Part of me wants to know.
+Part of me really doesn't...)"
+"818/948","line","Chitose","78","fd095ac4c7ce5ea5dfe3a1f1661cb5e6270bd75db52ef0650613fbdf012a706b","All alone on your day off?
+Boy, it must be rough
+bein' so popular."
+"818/1035","line","Player","47","5c5e6295d81171d54a0ca98b12159abe6afc30948d522677b652466a36c9cf0a",": Oh, shut up!
+You two here together?"
+"818/1147","line","Chitose","37","57627d62fab0b35d23138035bf91f341e10fed498cdc6e50c0eb96462e5fa642","H-Hey. What're you doin' here?"
+"818/1193","line","Player","45","76da54ecabecbb76ae293b0615ab52541ad829e8a5728771a259b875567285a3",": Just out. You two together?"
+"818/1496","line","Rika","64","722ca393ef9f1bbedc43788a8c4dc13b6f804256135794c5cf1f542868d80167","Yep! We're gonna hang out!
+We're hitting the arcade today."
+"818/1796","line","Chitose","60","8e03c42dbe26f3cedcc0cafd907295c508758640b4ec500f36e5dcb29d9ec0af","Yep! It's a riot goin' to
+the arcade with Rika."
+"818/1983","line","Player","18","22aeaa6e1a42d3b55dc21d9fd6d87f87ab1787dbaedfeb5105f774079ebb9155",": I guess..."
+"818/2017","line","Player","20","56d97d84de8b7f3237b89566c4a7e7857559f4ea9c8f901e2bcce0e3ee560b7c",": Oh, I see."
+"818/2241","line","Chitose","24","48e2acd965bc41f58f285b7a5be29cb05682992a8af4001134ac439781a0216f","Well, we'd better get goin'."
+"818/2469","line","Rika","16","178ae24fad0ae9af70b57779d2822f90da88a2e240d670ddcbe9b6d526fca7d4","Okay! "
+"823/47","line","Player","16","7e900bfad637e2899b76d27ead0b3c39dfb5cee2b7674c03d5a9781a81ef5abc",": (Time to go.)"
+"823/72","line","Player","25","ae74a4fdd6af68586bf7dfa7917ba88aa3795673581f98badcd60494a6055ae7",": (Is that "
+"823/102","line","Player","12","bbd13b16c820d056e6d282a972e5ef90a92a078bafc4f863e4badfbaf67280ec","?)"
+"823/130","line","Player","2","51825c32bf188d6f7e7aca4c6d8608a9a7298c2b0d02cf8c262e96e8580b9533","!"
+"823/336","line","Rika","49","5116fe0a34460bfb14858eac8f618f14349420b803b481416d23f358e330eb5d","I don't like that name much.
+Cut it out, okay?"
+"823/414","line","Player","34","c0e8fda60ad05763dc2d49e1b5082f49460b3fca9d7250dfaf221dfba318c96b",": (What...? What's wrong?)"
+"824/78","line","Player","14","01c2afca0991e8072ec1bec16affe59b14cb9f5e51787898112f9b6c1f99945d",": What the...?"
+"824/439","line","Rika","6","9e2c80ae79fbdf4ac9a10774c110a6da8f4966512cb76260cbc6830e70a2c755","Oh!"
+"824/709","line","Player","8","37cd77f99aeee8c876bff0727e02d4ad595f1ed4c2c17d24f0d9f40eac9b6938",": Hey, "
+"824/738 1049/7894","line","Rika, Player","8","a88ad4c509034e7e3bb59160705d7cdd38b4ad78e1780cfe01c24679afa74464",": ..."
+"824/775","line","Player","10","cb12eca6613aecddd0d1b5794c23aa70e79c9f982f7ac7a0c466d98b0906b011",": Oh! "
+"824/801","line","Player","20","0ae24e2797fc96cde63b74ec676e180b81629ec9363f690dfd10711a46a134e2",": (Did I hurt "
+"824/826","line","Player","31","8c0a02e44276bc1478ab9e8db242ad2844025b9ef6a917443a75a54494acc453","
+without realizing it?)"
+"825/174","line","Player","30","603b2ba3334a865de3666482a971492b567548c531db0a82e98ede02d6e26f11",": (Who is it this early?)"
+"825/425","line","Rika","11","eb2ef1181ee508e33e2eb80e5293b57837d4d91b1641d858295be43968834f04","Hee hee!
+"
+"825/536","addressed","Rika","10","1270b4f24f4309c242a8a2e87eced7fe055ada9ba7f7df42dc4def7144ddfa0c","Morning!"
+"825/590","line","Rika","10","88bae1905e217db952b01ba475bfac82df309f6f53ade920cc7222350aea3100","Morning!"
+"825/609 826/287 833/423 1044/521 1044/1184 1044/1416 1044/3120 1044/3958 1049/437 1049/1728 1054/978 1062/2799 1063/2018","line","Player","6","5675ed77d0a1e0acd1299bb14816e69f8fd606c8331cc254d4e7721d1199a884",": Oh, "
+"825/620 826/298 833/5500 1031/640 1044/1427 1049/1739 1056/1500 1057/3983 1060/153","line","Player, Rika","4","0652435a4f76e2089277f9956312dd70cb0540a87828e0cdb72c7cc4516826ab","..."
+"825/661","line","Rika","32","eb025b14f56080025a9f6c628e5af1989e326c1321fe5d371848cb73a1158ec0","Hey, hey!
+Walk to school with me!"
+"825/702","choice","Menu","18","e9d00fa616cffc3d9ca24869be2cbbe923f0c970581a03a0e8c543a3be84098b","Walk together"
+"825/723","choice","Menu","28","773445bbd23e162540d6a0a1e9d8618e6c4197dff3724668b3960a2dd7a7e573","Still sleepy..."
+"825/777","line","Player","42","03ff7737592d4c0994fe4ead6d1cd95d59d4de98ded334282bc19f1710ab0e60",": Wait here.
+I'll get ready right away."
+"825/940","line","Rika","70","68966872609d41f7c618e3662b346554493ae28d36c56ef7739e8d377f11ec04","OK, hurry! I'll come
+get you tomorrow too.
+And the day after that!"
+"825/1198","line","Rika","21","a3c823854a91037dc8b051decb2dd824c90fe7fb9ed480232be49701622ba0df","Hee hee! I'm glad! "
+"825/1235","line","Rika","12","70644f5880f1df92bbb04744d184b94a81d504a2c41246c8908b3817f1b93f14","Thanks!"
+"825/1256","line","Player","12","87e26b715b23262cf8218b49005403f3e646e80acabf50a115b0ccb09cc3d9b0",": (And so "
+"825/1273","line","Player","18","453275269729bebe49772faa536e4ca6e71a17e3df7548cd3273dfa91aa51b41","
+and I walked
+to school.)"
+"825/1549","line","Rika","13","ffdd7b15a422f3245df375e567d41fc6d10e91a2c683d83f196b067ddb8b4b3d","Awww, "
+"825/1662","addressed","Rika","8","583e6625e9b20ed185b0be1d80d5ad811f893afb3e1cbeb5a4e14fa28b81b9d5","Dummy!"
+"825/1758","line","Rika","54","6532b1e8f886d7e1fcc02ce25f35e0db3a0cc08d5830a9edb506467833176cf7","Booo. I came all this way
+to get you! No fun."
+"825/1910","line","Player","8","55bfa30395f6f922219d280d4ec4c2aedaa0e14d2c1fcdc07e77f3d1250dfd16",": Oh, "
+"825/1934","line","Player","59","2cee25bbab5abf2ff51fd92a56820239fdae14ed837f91b530afb523384b0054",": (Was that mean? Oh well.
+Back to bed...)"
+"826/47","line","Player","25","e1684d7859bd2e532c9f7609db6b63102c8b6b423aa4845b880bd0d3cd158ed7",": (Just my luck...)"
+"826/93","line","Player","25","1761a332e02c3929e509302c6a239fedcdd071aa79d9a30c74779a7f58c19652",": Yeah...? (Who is it?)"
+"826/370 1035/315 1036/270 1037/297 1038/252 1039/297 1040/252 1041/295 1042/252 1047/305 1049/285 1052/274","line","Rika","10","46e6c890b71001221f81d69f51854219c02dd7cd65a190f6c082451a0a556314","Hey, hey! "
+"826/481","addressed","Rika","18","85f077b496f1c32d43692084f96269765b4f8f51480ed5b87680a53576a51fa9","You left early"
+"826/501","line","Rika","9","48a55b81f00bb76a105630f1d6121cb2f7d2874a29f5a1391be3b5f9138ab725","
+You OK?"
+"826/519","line","Player","20","3376f8d58c85b3e87424179ba2b65b6bf1cc4587a25abf57fc9e1923735e7dd1",": Hanging in there."
+"826/644","line","Rika","110","3eef98b9d2b73a0b178e3419ead8bfd96e8bccc80ccbff821a806b0bf765e32a","If you feel sick, tell me!
+I'll give you an overhaul! I've
+got some new materials to try!"
+"826/773","line","Player","37","1235a86139a4b99595268155f970758a0ac3aabe8ceabdceb5c7cc3fe954199e",": Thanks... I'm fine now."
+"826/873","line","Rika","52","54e2385f69499e58bfda193607fbe0dfa3cb8d769ad8b1ff34c9881d1f830c17","Really? OK, then. See ya!"
+"826/1040","line","Player","76","f035b944b25880a7bd970c4007f22de1e3c02a5f8b0f3d2ef4586ed9c2939126",": (She came all this way for me...
+I'm touched.
+Also a little scared for my life.)"
+"827/464","line","Rika","53","14267bd2554372de4345758b2c73cb31acdd9c61152784e7e901c682dad8d4d7","Huh. I don't get it,
+but it sounds amazing!"
+"827/914","addressed","Rika","33","3fc375df9c57f5beafbc0f4736153a03b2ebbbc9e5934cae4611dadb8a577e74","You're
+in top form!"
+"827/1568 827/1996 827/2546 827/4539","addressed","Rika","31","0adc3c7e34a6119529220c69a40241647bdfd63ce45a0f79eb6946c63990f1f1","You're
+on a roll!"
+"827/4579","line","Player","20","5e8fd2e8a0ec29fd4eb9174e0bf48bd35268f7e07f2db53f9326b7a0f8a10cf7",": Thanks!"
+"827/4608","line","Player","28","0bd88072ed5c2c8233086a5e8d2afde7e3aec1ea8cfaa8133aa95054367f2a62",": (I'm glad she said that.)"
+"832/54 1057/103","line","Player","18","af5be2fa5829f0277eb5269716a894f320da902ce771987ad23c2adf6f80839f",": Hello?"
+"832/107","line","Rika","28","57970fa9d65a9dd342379aa03b96a3b81a9c11db3e13ba4fb029ab08612ab1f7","Hello? Kawai here..."
+"832/144","line","Player","8","8c7604a8fe75384a0f946bbcb717dba7ef5c8e5d1e7a603a0dd36377a87d91e8",": Oh, "
+"832/157 1057/196","line","Player","17","e5d849cd40cde1ad54f8ee9dc472ccea1a32b480345e70c75f8ba4b48af1788a","...
+What's up?"
+"832/201","line","Rika","68","1bdaf01b95160494b0fd8444ed0b300df51460a8ec2d9dd7c4f40b5ea27c9b8b","Um, got plans tomorrow?
+Wanna come over to my house?"
+"832/278","line","Player","8","d0bcbd216b7cf19656e92c137200570612432ca768c9d17e7f471a8e6bc9a563",": Your place, "
+"832/291","line","Player","6","a7b8cbbee4a577a6b4ea805034ff104c325e07d6784a92c7e5921314b937d34c","?"
+"832/381","line","Rika","18","d933bfa1bd7f4da4d9d71397011a560380eb28bbbe3abbb7cc65b3c56fc469d3","Say yes?"
+"832/433","line","Rika","66","4b057a4dd3d820816dd7e53e53b1a8135e81b6b80f5ecb348fd2575f7decafa8","Yep. Hee hee...
+You've never been to my house
+before, have you?"
+"832/508","line","Player","24","97b0e4890e7a4c92e585e3fd522690dacfa5516d40948f37fd04eb5fc0f58e23",": Come to think of it..."
+"832/559","line","Rika","67","3cec36a78b68b531c886275b1b40a0de7b3b9de43570bab3a8f3b53a137e614f","You're coming, right? I mean,
+tomorrow's Christmas Eve!"
+"832/635","choice","Menu","22","4b8331b2267dd51a1394e1cbd803cdded596d4c134da6e41fdd562009b17a8d1","Of course!"
+"832/660 1041/503","choice","Menu","22","cf0a99eb2c620299f73576cec4c24d2caae78a0fea72b219a7e1e9878a605482","Sorry, I'm busy."
+"832/737","line","Rika","33","b9a05a013f3797b812b43dd83f94f7dd111a9e798d127e76218ec5160d743356","Yay! Time to get ready!"
+"832/779","line","Player","37","137f16cd7196be6e09496844b700e48dbb684eed47ae52b7e5c89be6b0759a25",": Get ready? (Uh-oh...)"
+"832/843","line","Rika","57","5e108f425dc58184df79dd52fc7c2ba8c1d90d754b0bbef9ae71ebed6a897191","For my special guest!
+I'll get everything juuuust right!"
+"832/984","line","Rika","10","022ab43bd909ddf659787a42af45e2807b7262601f0fa9fb43787353f1c918c6","Well, "
+"832/1095","line","Rika","35","799d78f47834281229e2623aa0090590783972e9cac6d71fc4350ef9ef2d28c2","I'll be waiting! Nighty-night!"
+"832/1164","line","Rika","76","4ba60c324748a0850d9675511700981e7a9836ded0e7a3c65e3704aff6384502","Then let's meet
+at the station tomorrow.
+I'll be waiting! Nighty-night!"
+"832/1249 833/5878","line","Player","18","389ee69e0eb2f3c38e87db3a56f315823cca74d126b73c4616c160ddad213c15",": Yeah. Night."
+"832/1283","line","Player","22","64ba7d19bedff7a74b0215970696a07c58b6a607aaf3a35606baf270d24dd9a3",": (I can't wait...)"
+"832/1353","line","Rika","37","704c689e6eca722da89f44f7a3199e9cb95e16df8628ca940d1a1b9d61b5f1a8","Oh, really...? No fun."
+"832/1417","line","Rika","46","7a973632217ea8f04349b313cb81516ecd1c86d35e205e8a291cba43d6cb390d","Booo. Fine, then. Bye.
+Good night."
+"832/1479","line","Player","28","f7f1eb0198d6af599780a0a066c93b8cdbcad2fba912e56ad101e3af25c41d68",": (Did I hurt her feelings?)"
+"832/1645 832/3558 832/3573 832/3588 1057/11160 1057/13073 1057/13088 1057/13103","line","Sound","6","5da8ff810397be5cb51db6d62f26d4257cb18b6eda20194b29c48e3575e14357","Click"
+"832/3174 832/3397 832/3433 1057/12689 1057/12912 1057/12948","line","Sound","16","c894eec486b75ff289405f734c606207f5f4831209e5fcc9cfa38ff25c30ec8f","Rrrring..."
+"833/47","line","Player","16","c664107b4e957911f9d38f77ad3423f7d9650d6bb3df813d2a6fe38b2e0b5050",": (Time to meet "
+"833/68","line","Player","38","969f360fb8567e190dbb59e05320b2d61fcbf4378a45a7e44e1cb20eed3523b8",".
+I'd better get going.)"
+"833/390","line","Rika","24","ab0be161abaa73b0d1562ed68f5fe1d05a3bd4adea9230533e0780c0e6be4c96","Yay! You're here!"
+"833/494","line","Rika","37","0c9b6b356dea76874a052b21a80d09e938d4fa8f8efb2f8678f0e931f3f2bdce","Hurry, hurry! Come on in!"
+"833/540 833/1604","line","Player","20","c29f1652cee12a7c0c38045bc554933673f1114e259ad4880c35ae470e3b6524",": Excuse me!"
+"833/817","line","Player","61","40e5464a7e99404486f97fcaac352024e5a4123f66490932f85c6d70c327e00b",": (Same room... but something
+about it feels different
+this time.)"
+"833/887","line","Player","36","5b81632233779ef0edba090f1562069e6cea063218ea07b2f0c92b824f8a43fd",": (Must be Christmas...)"
+"833/949","line","Player","36","6f019d9d6ccd74932a319072d925ed24649b536f593376850c13c7d38ba7186e",": (We're meeting
+at the station.)"
+"833/1091","line","Player","10","d3e30e7478cef6b194158a2b9a461aa7fde576d1e7dc07d61e3cef31f575b57d",": (Where's "
+"833/1106","line","Player","6","ce52914c13628e9aa4f9897d2a97bd2ace9b15e0f3ed9493dabaa4fa1858c9c1","...?)"
+"833/1200","line","Rika","41","e4e120c2c3f2b19de58048f2f3b8c977b42ba7361d7053fdc2e013bab8dc2dc4","Hi! Did I keep you
+waiting long?"
+"833/1250","line","Player","34","3df73cf38c83ccbc8c60bd9d5401a4c74a8cb029d15465722ddc4c1866ef1ca6",": No, I just got here too."
+"833/1342","line","Rika","54","f972ba316e59ac2e464dd9a3d9dc62f2475b1100f3ef724445cfa5818ed20f3a","Great! Perfect timing!
+Let's go!"
+"833/1546","line","Rika","49","62ae16a51c7128ce4ea77683b403ffb953d0e72ba34be3e9cc9eeeec7bae9e74","Here's my house! Come on in.
+Don't be shy."
+"833/1722","line","Rika","47","e2b91ad2c172ad6d3e4b61ca7646ded64ec567491972e1221b3aa757d0989e88","Hee hee... You make it sound
+so formal. I'm blushing."
+"833/2036 1049/1999 1049/2965 1055/2216 1055/2243 1056/4075 1056/4102 1057/9869 1057/10909","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
+"833/2043","line","Player","62","e7d1dd5094b62816cdd3e7143951618a9f70648831d746c015f69beda5e3e40c","'s room...
+My first time in here.
+I'm a little nervous.)"
+"833/2185","line","Rika","53","599fd51054b199936a8b1be4d6148e852d42c5124df68f2602e186569140bcd7","Aww, don't look around
+so much..."
+"833/2258","line","Player","16","a9bf2c7a5408e3c12a521c31f7c274d045c780949b22c5f5a0f99e177f055357",": S-Sorry..."
+"833/2332","line","Rika","63","74d576725839c845819edebf0ea49f10b68e4abd1659d4ce961315898e3b88fd","Oh! Remember I said I'd get
+everything ready? Well, I did."
+"833/2404","line","Player","55","f9b5aac8a3ae072671ba5fb6fbaed30bd2b9bc408485de1e90154559a8c51058",": Oh, right. You mentioned
+getting ready on the phone..."
+"833/2557","line","Rika","18","9f67ebf997b2d3a42d8d4427bc02a7e40d3a5bdb51bbc1f7fd88191cdc32da7a","Hee hee... This way!"
+"833/2623 833/5587 1035/897","line","Player","6","628e5c43464beb55889ad93da671770530d0cc9ba0435e84f51aee69e77240b9",": ...?"
+"833/3058","line","Rika","51","b94ca0269609327133406ae7e647d64c02406d51429cafd672092eabefbd6559","Look! I baked this cake
+all by myself."
+"833/3118","line","Player","16","d9d5ba33f9e856848ee0f86bf20918f814b7e7f5ea6af2a576464d51d6217a36",": What? Really"
+"833/3313","line","Rika","84","3790708010cfa4d4f54ae950b7774f1a565d834ff2a23be8afcb01fca69c5cf5","Hee hee! First time I've made
+a cake without any machines.
+It was sooo much work!"
+"833/3446","line","Rika","86","43fd5e168f3865e413ddf2a096c7d9bc8e996373bfc3fb7a4d14717e509da55f","But it came out pretty,
+right? The kitchen's white
+with flour. I tried really hard."
+"833/3659","line","Rika","45","7a2d2631392c5fbadd6095bf7704dd99eb8fc3b299bf40c79d81625f3e3a2aa4","...It's our Christmas
+together, after all."
+"833/3713","line","Player","41","c351729ef90037b40fcb76c98181c421366318a03bf5134b046d8abf31d22331",": Oh... (She did that for me?)"
+"833/3931","line","Rika","55","ac0e06d7ec9102ff2f8e8dacdb67e025d709c0a4977cacdc915a462ba9a0a0fe","I've always loved Christmas..."
+"833/4057","line","Rika","94","bd54d06661093854bce474040f404736b5320ca4b89b8fca2e2a90fa42a81d84","Dad and Mom are hardly ever
+home, but at Christmas they'd
+always be there to celebrate."
+"833/4178","line","Rika","98","b8800b432a6f6765b64e6c19ed2ac2b20fc57d2a59efb78dec1cc7cc037a955b","There'd be tons of presents and
+a big feast, and the whole room
+all pretty with decorations..."
+"833/4488","line","Rika","42","9a2026c29a7bff2ba2e2d5d55538045a1731bab5b5485eb914bb0328af00aee5","But I kinda like this too,
+for a change."
+"833/4583","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah. Me too."
+"833/4728","line","Rika","26","f0815296de42e19e5983eb757475ac4296a2b26a7a5cc002d289560f32a587bb","Christmas for just
+the two of us"
+"833/5152","line","Rika","49","52d4338e8a4f6a71a2c90b3de504a31fdc5dac91d0c91a8078750bc251f913f0","I had sooo much fun today!
+Thanks for coming."
+"833/5210","line","Player","32","3c8028dd7f7bc85b2aab2abbd94f66130b0243eb9306e7fd3c7fa66a4023d45f",": I had a great time too."
+"833/5338 1049/4868 1057/3949","line","Rika","6","e6fcbcd1e3361f26e75622f385d22f244db4bcc39fe874d1c36af79bbaa5de9d","..."
+"833/5403","line","Rika","15","dc40cfafbfcb90ffc106c78300b894b483413b971a919b2d917e1192be803f54","Um... "
+"833/5531","line","Rika","47","5404d74259d2742d0a6ea4f41b66b97a5e50ebfc0cd4d52cae55c7c8b8b0b8d4","Stay with me, okay? Always..."
+"833/5745","line","Rika","29","2f7a0e3b4b7d71841dab9af4e503f40a0ffe4851a5a2398d630aa4e17dcbd5a9","N-Nope! Nothing"
+"833/5834","line","Rika","35","df30ede17853e4085e9aafcc4388b3bb4a24950a00ccf4efc11e27595d71d8d3","Well, good night!"
+"1029/578","line","Player","46","0c07fb591942a18b6ec6feabe221a146b5fb32937192d6ae3451e7525d7f7928",": (Behind the shoe lockers...
+Is that "
+"1029/629","line","Player","4","f026204eba0adce83956d42f91cf3feb14266aeab70b6d9f9737dfee569940a6","?)"
+"1029/642 1029/716 1036/973 1036/1161 1044/7700 1049/10580","line","Player","14","07f8c812431be7faf96e3dadda5f3ccbbf44a546d7c2c43d1a2196f6770243e4",": Um... "
+"1029/672","line","Player","35","a763743643afeb00a892dd406c7fd55ccfb2689cdf93b9089aaf446c8500f02f",": (Someone's behind the shoe
+lockers...)"
+"1029/891","line","Player","37","36513802f8afdac6753384d400b2015f8f67650f36d40746e7972fe9ca90d58e",": Huh...? What was that?"
+"1030/587","line","Player","24","11b11d9774442fb8562d8208854665523339eaa0bd31fa5c86c9bc9ea2ad7472",": (I can feel eyes on me...)"
+"1030/698","line","Player","23","fbc415d44740daeb4aae2618fef40f1faca06a640669bbc733d1863847b34b1f",": (Oh! By the gate!
+It's "
+"1030/726","line","Player","6","13449c7f3ebecf786a07d4717016ee0cd4a618eafcb7553fce965edec56ec01f","...)"
+"1030/741","line","Player","15","33c6fbbb640d9f4bb188cc190c336444ece4e1eacce5a9a5cd9c24468192ceec",": Hey, uh, "
+"1030/761","line","Player","4","67c74f7f72e24b73f52875667e82171db36be8e936fac55161be1af11f61f1e4","?"
+"1030/781","line","Player","43","039402e91f8730c1569a22c5cf88644126b8fc25c8c9f67eca4339af9db46400",": (Oh! By the gate...
+It's that girl again.)"
+"1030/833","line","Player","14","bb8b445f421dbf62646d2f0e1551f9d8f606028f891846ce54dea56dd6ffe5d4",": Hey, uh, "
+"1030/990","line","Player","24","806a8ac5127b7d8d327a9a2d486234a7374c059437da8d9d50e78125e53ebb1e",": What's going on?"
+"1031/580","line","Player","23","c6242dc621eda997ecd0b07b95cee02d5abb6a5a804cca0174a313f6bf793289",": (End of the hall...
+It's "
+"1031/608","line","Player","4","384fe4d49525d1c1e19fed66f8f0471cbfd69869627acef0f0de9172080bd5dc",".)"
+"1031/621","line","Player","14","80ae94a6289692a87a19a4eea374508d369aa94aef35af377fd57485f987d1f1",": Hey, "
+"1031/660","line","Player","41","eced616b6f8ace64a686e45ba7b4d8839c1cd3494fd414c5f6b44e01c480d7be",": (There's that girl
+at the end of the hall.)"
+"1031/710","line","Player","16","3f91d45f14601f9e1f875cac981ddc8ba6da55e35533615426a3b48daf12a13a",": H-Hey now..."
+"1031/869","line","Player","14","b4f94fd82f9828a7407438dc4f971712bac169318788a8c24c1f3e75a51e3b9d",": Again..."
+"1031/892","line","Player","45","346edb00e6fef00cbc56a4ff3a17341084cf3245d8d858930911cf31a403291b",": (Seriously, what's going on?)"
+"1032/151","line","Player","32","6b87524f99549b1cc8682dd2e36f88d82d8963081abba664d733072ca8005fee",": (There it is again.
+That stare...)"
+"1032/600","line","Player","20","1a2d3d063df7f13d78c471afe3c2be820384fa777e0051a78b53a32dee16ec84",": (Staring again...)"
+"1032/629","line","Player","22","1ad6cd4938a625958a87018da13fbc4656e519046b2e96e2b5afd22c663a7f92",": Hey, hang on..."
+"1032/872","line","Player","8","3dcf61605f8f75fc05fd46aca158487ccee15b9ef78b422916ca19f524eb2d30",": Oh, "
+"1032/885","line","Player","39","f348347efb45b717444b6461c92e2db5410f5381969c4caed0da5539fe0c15c6"," again.
+What does she want?"
+"1032/940","line","Player","47","71d66a292dbe988efbd4fdf50bff51133667f580831046d09f7abfb63d72bda5",": Again? What does she want?"
+"1033/208 1034/383","line","Player","19","2266e2206d079cfb1b5b4f517c0ccb29d886de35277e0e950814e72a376cda3c",": Whoa! What the..."
+"1033/400","line","Rika","27","ced2e29fea54f42b5c1978b1a7e2b62885a28fb1a50c82088b1d37292871be18","Oopsie! Uh-oh."
+"1033/441","line","Player","56","3bcbe7e616ed0ded523725eb731809912cb2a4768131be893a464c4710d64bf1",": Hey, you're... (Isn't she
+the one who's been watching me?)"
+"1033/577","line","Rika","68","ef7361da598bb4c3e52ddd33a933e88254ba722992d92bb3414f1d4206e1b7cd","Aww, you spotted me.
+You're not supposed to let
+the subject spot you!"
+"1033/654","line","Player","45","dd5a6be7490365b46a912349f637b6b17c7a8781d3323229fde9e3a0d8421e6f",": Subject...? You mean me?"
+"1033/918","line","Rika","76","58376006cf970a7999b18365fa456d5b877a2ae408b87ef6b576cdf60180e707","Yep! You're fascinating.
+I've been studying your behavior
+all this time!"
+"1033/1003","line","Player","68","bb25dbf4f5782932b83bc2fae5b1f701ac900768bfd7a161faf378b594fae677",": Fascinating...?
+(Am I even human to her?)"
+"1033/1080 1034/1378","line","Player","16","bbd50406046a6236ed5b4f507a1208b2676d5cade41d20e1e46adf5ce378ad13",": Um, who are you?"
+"1033/1133","line","Rika","45","0d1ff6e253c9f31b9e9bb5651f2512b7e50a4856d826f2736caa50a19c146b43","Oh, me? Rika Kawai!
+I'm in the science club."
+"1033/1344 1034/1649","line","Rika","31","1f8f1527a0cb0be88027150c1fd3d6c8a6fe47478d71c69bbf58f1f12bc5e072","We're in the same class too!
+"
+"1033/1475 1034/1780","addressed","Rika","43","2fb5432c9cae48467fe178f2dc2a2f8975f9b470ec1b875211f93c7325d81bdb","Bet you never
+even noticed. Hee hee!"
+"1033/1545","line","Player","10","3c215c49d975997152d90a3d4fbf5e6ab8c88918a5d21a04d3813c5115a869c8",": Science"
+"1033/1557","line","Player","32","1eb1e7528adccfc57151219507cf569130cfbd86f5b3bb1611d065beded2ff54","
+I see. (That explains a lot.)"
+"1033/1647 1034/1899","line","Rika","12","b09f440330b8fcd7a95d9aef526e6c5284d813ed664d7c9b5d6f805bea54ba1b","So, "
+"1033/1760 1034/2012","line","Rika","55","3213a711d225cc569ebcffc1b1d7b7a4a6dd98de309f498e5c0065eabef49255","how about giant robots?
+Super electromagnetic railguns?"
+"1033/1824 1034/2076","choice","Menu","18","1ef66c8a4d61abd16b6e0356c7983d5e5aa8b116a064198c688c55852295f8f1","Love 'em!"
+"1033/1845","choice","Menu","42","fbe16042456f665e63f440efebab11344b6eb614b216dc90e1dc7df07bca388a","Don't know much."
+"1033/1890 1034/2124","choice","Menu","34","ae335ae408c270360178fd7f57d43b1ded6441ca2a81436c67b80bb1f2c739f7","Not my thing."
+"1033/2043 1034/2277","line","Rika","56","4b9214ea8403b6ebf42014b56a7a46bad860ee4e4a555bbcfbcf921905243316","Hee hee! Knew it!
+We're gonna get along great!"
+"1033/2164 1034/2398","line","Rika","57","9ce41b1332e96bb0037585d3819733bac6970070c69364789d83c5398d987ac2","Aww, don't be modest.
+I know you're interested!"
+"1033/2286 1034/2520","line","Rika","32","aa3930e31371ce8f0f5a6301f201c5b08f1878b6fbd0dceccd834ec4471decb5","Oh, you can't hide it from me!"
+"1033/2391","line","Rika","45","7ab457de4e953b1e79f41c9a4714c9192ff0eaee4b96c0adf589b33b6ffc7edb","I've done my research,
+you know!"
+"1033/2455 1034/2689","line","Player","12","5d9dc655825199d239840b5f8f2319205e7d852b2d1f19dd8640c0120908a630",": ...Sigh."
+"1033/2525 1034/2759 1035/1628 1036/1897 1062/3251 1063/2470","line","Rika","20","a4f5a5ac7f4bf6bf9915b1be3ba91fd038c35f1b1c9bbc086208b8ed83d3980d","See ya!"
+"1033/2580","line","Player","32","ac4df5b8750e4ce1df033669896af4fa1e4235bae493015f0837bf86335c36ff",": What was THAT about?"
+"1033/2621","line","Player","10","b08fd551d690f87174a3012e5f6bc5ecec3c0bb0fd56f51558494169bad16c16",": ...Oh."
+"1033/2640","line","Player","24","69047cc3d90ea5f6a93405ae758b4b04eddb4b0de1050a7e500e032252c0d28c",": (She dodged that...)"
+"1034/260","line","Rika","31","2642c2c936d31beea30efd35ad0cd77547438566de76ec66fea28b924eee5b06","Aaaah! Look out!"
+"1034/300","line","Player","10","5ce8af1fa1f10516ba52afa2290ddce84bf1187ca417d945e9c4b78e85a75d5e",": ...Huh?"
+"1034/726","line","Rika","27","060c25679d03ed19dbe1934244c952067b4de09d7fb817670fdfc150ab120ef6","Hee hee! I did it again."
+"1034/762","line","Player","45","058f394665b6630a0cc144ca00e23732a3e6ef9de8e4224214daea2bfe5ee96d",": Wait...
+Was that explosion YOU?"
+"1034/870","line","Rika","82","4d839331f93f61184597b95a6afebcbae7faf4092c1892b2f34b8d139ba19097","Yep! I've been building
+a new actuator in secret
+and the power unit went haywire!"
+"1034/961","line","Player","12","197a0c33d94286c427ffb2237ad068d6d713e7b291c53e62b3cd4a7f7691a996",": Haywire"
+"1034/1204","line","Rika","96","53554e32a3302ef674089a4d7e3991a101ab4c57bb3490e7b718128d3e10a4fc","You walked away from that blast
+without a scratch! You've got
+talent! I knew I was right."
+"1034/1309","line","Player","19","d168e22e6b1fb89aa1fb6b6da7cbfc35274de2228ad65fc3433eaa8e5080e668",": Huh? Me"
+"1034/1330","line","Player","39","6edd36d42261d2895bdddca8c686013ced6f4e2aa8b8220836ac457b565d8405","
+(I think she's got the wrong
+idea...)"
+"1034/1431","line","Rika","52","4a7c4066ceab57e36b2373a6a0188dfe0be8b62a9a55d7ffe26d02065fc1d2b2","Me? Rika Kawai! Obviously
+I'm in the science club."
+"1034/2097","choice","Menu","24","d02dc2c1ec458d786ea56b9325a0cff62439a368c424957dd7ed6637c7365012","Not sure."
+"1034/2625","line","Rika","45","60aabe5ec10c32bedbd48d1512b425b6fafa9333a1339c4ceb366300c8c2ed10","I know all about you!"
+"1034/2896","line","Player","69","3abbd6f58764f420c39023e5a8438033e2ec8a230113e18b71b4ff331445f778",": Who WAS that?
+And how did I miss a girl
+that weird in my own class?"
+"1034/2981","line","Player","28","58b620bb4076369b95befee7a2506df497549953410a477a1f065fd57253a4f2",": What's with that girl?"
+"1035/191 1037/173 1039/173","line","Player","36","40f4b60f998b96ab84a69e3d691b774cd34cdd305a9aa54207c5db9ef909a035",": (OK! Time for club practice.)"
+"1035/426 1036/381 1037/408 1038/363 1039/408 1040/363 1041/406 1042/363","addressed","Rika","20","e5299a9e3f6ba2639e5d47cdb8ead693bd5338b22901299d23f46ddeb981529b","Got a minute?"
+"1035/466 1037/468 1038/423 1039/472 1040/425","choice","Menu","20","6f9e39091a46a36e692009e2915e652a910593ae522076d6ec1ac99baefcf033","Yeah, sure."
+"1035/489 1036/429 1037/491 1038/446 1042/460 1043/501 1049/737 1052/489 1057/368","choice","Menu","22","3d6c25eb9e87cc11a58caed2bfa8a3831615265c199b26b6006b0b62478bdad6","Sorry, I'm busy."
+"1035/680 1036/620","line","Rika","12","c9ff3317dd174b1d00097150092d6a7b3b096077f13154c15f8f73272f619561","Oh, really"
+"1035/694 1036/634","line","Rika","42","f5dce31f358f6ddb2606b174bc56d2953951b875b606a3e9575bb3a1a545609e","
+Yay! Hee hee, I'm so happy!"
+"1035/794","line","Rika","26","5f840af6fc1843be9dd65d6f4fa829eafe17e5bfb088c1856de7edbc6a7ee774","OK, stand reeeal still."
+"1035/947 1036/1201","line","Player","10","5e71508156530d7195c1517113db109fa7551fb009b9758115bb6437ace19899",": ...???"
+"1035/991 1036/1245","line","Player","24","d67bb37ccf2f06acd907c9358b0b1ce9280cb1ee17b5a0a8b0b5adf3d5be27a9",": Yeeeeowch!"
+"1035/1097","line","Player","17","532b9e438f1a66d610ca26903a77a657a56ef11f7e99209c5b8e468f34abfaf4","...
+What WAS that"
+"1035/1188 1036/1438","line","Rika","70","12b30a1bc1e4f11f57b6aae3652c821d56f27ad0d6180d91e360a98c5d49f745","Hee hee, I measured
+your electrical resistance!
+Feel a little tingle?"
+"1035/1267","line","Player","38","a7f02bcfb71e58d0d46c0cc102a0bd1aa04347bb63b3d1062830229f14c0dd82",": A LITTLE tingle?!"
+"1035/1490 1036/1738","line","Rika","80","ecc9678f3a9a05c0b8b911b27416f0925dfaece5c5f45ad3fc5cb367e6ca5235","Sorryyy! Great numbers,
+though! I knew I picked
+the right guy!"
+"1035/1683 1036/1952","line","Player","34","1feacfe52488d886c8cb6b2a8c4b6930797b98d0f4699995d4eec00844267520",": (What's she up to?)"
+"1035/1958 1036/2227","line","Rika","44","c1c6e168a4e9981aaf968c3c13ae61ea1d63b653996d0215ec3bc277786e40a4","Aww, really? Booo. Forget it."
+"1035/2031 1036/2300","line","Player","26","c2f12544d12d4c13d2566bda3e2572aaab609f44274d678038fba4ebddacf459",": (Was that mean?)"
+"1036/410","choice","Menu","16","1d87a87215491246d08aaf93b01f006ea093b7355f5608338c59e7282a7e6d73","Sure."
+"1036/734","line","Rika","30","e1ed952b8103d08f53f59a1e421ce034441a2850aa1253dfa3c968ed7453a54e","Then c'mere a sec!"
+"1036/793","line","Player","20","5873d7f3c62603163369dea87074716e001f6394bd0ebe6b171b70169db22044",": Huh? OK..."
+"1036/1005","line","Player","30","d13d671d5b7b606050924564abb9d06299ca0af8242adf7afd9343af8b897d15",": (She came in here, right?)"
+"1036/1051","line","Player","10","45033704b63bfa453e60b0b459f1685b2c7e6960c15a029b0f3426061a5a07a4",": (Oh, "
+"1036/1066","line","Player","67","c147299866d6699312c72c61adbd9b6dde6e64560ef4f1f31f3b78ec501714ad","'s
+in the science club...
+So what's she planning to do?)"
+"1036/1343","line","Player","21","93505d25448b4496431ed2924666d2fb9d821c3ef98b1c884318b43bddb55355","...
+What WAS that"
+"1036/1517","line","Player","36","374fcf5240f92b386dc9a1a3827125147bd50f5a19b53364a517568a7d56a83a",": A LITTLE tingle?!"
+"1036/1827","line","Player","12","0b5adebb28b905e2f345648d8b35033a5bbc89f706af5be2271900f4bf7f136a",": R-Really?"
+"1037/437","choice","Menu","28","c59d4e2a488d3f36736ad9db7be86a0560baeda81e1621e6e249af37b8f8fd11","Yeah, but why?"
+"1037/592 1038/547","line","Rika","62","3a39dfde700b608f1a381c0129b6b2492a96dd7c5a6c7a8b021547f34f9a0206","Pleeease? Just a little bit
+of your time. Pretty please?"
+"1037/663 1038/618","choice","Menu","22","58e93332b4287bb068982b405e98b5d2ef8fe9df25f8e259b7793fc5e1a81964","Oh, all right."
+"1037/688 1038/643 1039/675 1040/653 1041/700 1042/659","choice","Menu","22","fbf75de5722d1dc00d8c3383e4328511a45e3e7adec11f2a6818f790f0743bb5","I'll pass."
+"1037/866","line","Rika","45","2b75df96390a878650943cdcf2d3c4740b4dd9e481807f7dd8712b4c040e730e","Yay! Let me measure
+your brain waves!"
+"1037/920 1037/1749 1038/1161 1038/2236","line","Player","12","580dae3db8d479a6cf1bb835aa0ce1d3f21cb5f7f98374bbbc7cc71e8cee93b7",": Brainwaves"
+"1037/1031 1037/1860 1038/1272 1038/2347","line","Player","29","56e15d106d7dc5be13bc8350dc29502749c6bc35246ac6fea0bc02acb0daf503",": (So many readings!
+"
+"1037/1065 1037/1894 1038/1306 1038/2381","line","Player","28","a00aded3b2cfdef9a5de39a2c427ee8272dda2325586af626940755f0c57b65d",", what's the big
+idea?)"
+"1037/1316 1037/2145 1038/2632","line","Rika","56","c79e7a9b320cd265aa2c27861f905d0fc706ca2f9a79df209017ce5850b0dd04","Aww, really? Booo. Fine,
+then. Bye."
+"1037/1401","line","Player","66","ba6234c59c31062edd1dbfe621565b62eac762140113cd2c1ce7c4065f5aeabf",": (She looked so disappointed.
+Maybe I should've gone
+along with it.)"
+"1037/1476","line","Player","41","ec369858b928ccc3b8eb1a5ef61e1068e351d55b0e8a5f3304f65239ce06eecc",": (Oh, well. Who knows
+what she might've done?)"
+"1037/1687","line","Rika","53","6667eecec79b64f13896809209ed59ae55eaab0b7c4cff08e4fd73da48547fe7","Hee hee! Yay! Let me measure
+your brain waves!"
+"1037/2230 1038/1638 1038/2717 1039/1357 1039/2136 1040/1613 1040/2662 1041/1676 1041/2502 1042/1976 1042/3072","line","Player","76","3f27719bb005448e8961686634c3803f5246d12772e5aef3989e592277666b3e",": (She looked so disappointed.
+I should've gone along
+with it...)"
+"1037/2315 1038/1723 1038/2802 1039/1442 1039/2221 1040/1698 1040/2747","line","Player","16","49b143727465345781aba89ceedb0bc80c9dd1c42ceaa5f04c5e58f544581f6d",": (Oh, well.)"
+"1038/392","choice","Menu","28","a3b09dd9dceed46aa160590b4022adce069e1a43362e6c5ffd677508f1ffdaa7","I do, but..."
+"1038/821 1040/831 1042/837","line","Rika","41","2e7029d6d0c6415973265cb8ddc2287647fa1fdbb12eba71ba500f85032b5d41","Yay! OK, come over here!"
+"1038/954","line","Player","49","e717bf7f2256199573283b95187213314a5633d524d015130bb2393612f27c6e",": (What's she going to do?
+I'm a little nervous...)"
+"1038/1106 1038/2181","line","Rika","36","81b061d570fef7918dbcc47fe448c83da5857fe8145149f4e146f7e994232307","Let me measure
+your brain waves!"
+"1038/1557","line","Rika","52","58e2e520e264434d0522c826e2d555f47d4fd9d88906330d2b83c279e5f9f224","Aww, why? Booo. Fine,
+then. Bye."
+"1038/1909","line","Rika","51","1f96b590b8231f1e2eab57b3b900d5d3d1aaa6ce259b6e91f4ee71640fc30ebc","Hee hee! Yay! C'mere a sec."
+"1038/2052","line","Player","26","b21deebe9f3d34aa370985c420522fe949e3dd4d0851923b2e3613d6d90ce207",": (I'm a little nervous...)"
+"1039/437","choice","Menu","32","24339eeaf0887c0d2fcb2cfe8ea819e3e068bbc0cfd3b9d10b477ccccc6e2f56","I guess..."
+"1039/495 1040/448","choice","Menu","24","3edd0e58b1121dc7868e3260178ee610c51cd9623901b54069d3a3f69a6ad3be","Sorry, busy."
+"1039/598","line","Rika","39","dcb95d018673082d628c22952ef33ec803814795fa3193b93a08e145b5376dfe","Come on! It'll only
+take a sec!"
+"1039/646 1040/624","choice","Menu","26","693b32aa5a8fa9eb91e136405a817f242cd72c21bfd5c4b03bc14f97fb3678c3","OK, what for?"
+"1039/853","line","Rika","50","120de54cd241bb13ec1a6c456be26952f1614ba19e009385c6204749f39ba51f","Yay! OK, do some stretches
+right there!"
+"1039/912 1039/1695 1040/1151 1040/2212","line","Player","12","2e5f86c99d9045e6ac530a809ad75e0c158cdf68278222b346c2c8cf1feaa76a",": Stretches"
+"1039/1023 1039/1806","line","Player","34","86caa1f88bc833c11fc7ac272aa107a4c96311d0b155072a6090ef4a58938894",": (I still don't get it.)"
+"1039/1280","line","Rika","48","19a9b143ce5a79087f0597f00b9fbeddd0439847eb67ed731b225ff6d0cb1035","Aww, really? Booo. See ya."
+"1039/1628","line","Rika","58","9895ab00aa72484fb2bcfc4e64aff106057ff521906cffbf8a05f409b54e1b88","Hee hee! Yay! OK, do
+some stretches right there!"
+"1039/2063 1040/2589","line","Rika","44","54bac890d513bec7b5957d73d4fb0f91f57f90a59b3831ff026ee3f168f9cf89","Aww, really? Booo.
+What a letdown."
+"1040/392","choice","Menu","30","505709364ff09c84b5c0b5ffb8073a342bb23ea31f460cf5e374800f73a7d70f","Well, I do..."
+"1040/551","line","Rika","64","59726b91eaca4d97878b92402a601ad6ed935ceb75e7b800cdd4a1ca2758a7d4","Come on! Just keep me company
+for a bit. It'll be quick!"
+"1040/964 1040/2025","line","Player","26","b16820cd176e10310c3e112a6f749122f3b0bc2fbb31c454f2e3afee51c1806d",": (What's she gonna do?)"
+"1040/1093 1040/2154","line","Rika","39","40ab796c29f3bdcdb8b59f6f99fb75731361e3f02a634f630c7d5969489b62c4","Do some stretches right there!"
+"1040/1262 1040/2323","line","Player","43","68f434df721fdbcc8dc9b0c20782bdb0f79075a14910c71afe86a3e2f08cc872",": (Hmm... I still don't get it.)"
+"1040/1528","line","Rika","56","5d0ca7ba83024468c933976482bbb97ce799857e011502ff0addf1c0613b4a1e","Aww, really? Booo!
+You're no fun."
+"1040/1884 1042/2222","line","Rika","49","49dc96b5bfc858f140c6908ce87e32409b262de8df0b4bec3e7d29e1950955b8","Hee hee! Yay! C'mere a sec."
+"1041/173","line","Player","34","07adec7c186ba54d48b5bf140bf17a367c9d2cc0c538a268ee7f02d90b5dbb5b",": (OK! Let's give practice
+our all!)"
+"1041/435 1042/392","choice","Menu","36","17b65fe5b81330ee4e8471f3b4ada8b7fd04c5f573f6b682be73d8d11b3ee203","I've got time, but..."
+"1041/474 1042/431","choice","Menu","26","b7eb43f0b111df9f6252e6b11c64ca39812b63cb45ebbad222ba569a67ba3fab","Plenty of time!"
+"1041/604 1042/561","line","Rika","60","9bd7871bc49a0735f1b882ce2a2b63b72f08ac3d0fd582d8f897af88abd3e501","Pleeease? Just help me out
+a tiny bit! It'll be quick!"
+"1041/673","choice","Menu","24","ea471d69694ed6bf15a998e554876a195ff08cd49ac756ae0bc5b77db50fab79","OK, but why?"
+"1041/878","line","Rika","70","7dcff0749db76b4c230d30754b3d3dab0dad262c1ec9ef8599f4896df9712525","Yay! OK, take a whiff
+of the stuff in that flask!"
+"1041/957 1041/2009 1042/1186 1042/2579","line","Player","29","f5b9fc6eb55cfbeee96adeaeb75a0ee4fd7e7af012d09e65511b258124822521",": Huh? (What the...?)"
+"1041/1107","line","Player","34","3d30373c416ef698a825363f998dc5c15029e2a1bb0f8ad6f5bd2d842b31da22",": Is there a point to this?"
+"1041/1234 1042/1465","line","Rika","29","95b3dc24eb14438e954f82b293dfba32b87cb1315b73e78cc2affeab275c82aa","Hee hee! It's a se-cret!"
+"1041/1298","line","Player","34","773be8d83a41a65d1ab86600a085c1f6590951c2b589e839a3324b583ab72109",": (I haven't got a clue.)"
+"1041/1577 1042/1877","line","Rika","70","1242ba7b47dddebf1c2e6ac0f496b7a9b36ebcccd0979a6649649f10fbb6aee7","Aww, really? Booo.
+I just wanted to run
+a teeny little test..."
+"1041/1922","line","Rika","78","8e673d0b203d4fa2ceba4b126a8c67009f27a8bef6872aa68125416a4bfacafa","Hee hee! Yay! Take a whiff
+of the stuff in that flask!"
+"1041/2135 1042/2705","line","Player","67","554281ff2a6b4e287244f5cd3088b0d7755f5a83c73002607f441328ad33e118",": (What was the point
+of that, anyway? Beats me...)"
+"1041/2425 1042/2995","line","Rika","48","48f4f5c1807f2380bf578591399a2aa943adb5965de7f0f819202a0ae9f02049","Aww, really? Booo!
+What a letdown."
+"1042/630","choice","Menu","26","240c1c8a1452c7f9abacd78520cd2a7486a4f541b52da7c1d6e012937be6171a","OK, what's up?"
+"1042/970 1042/2363","line","Player","36","ea14397f50c9208b6b9ccd1bed0e20e178273d73a76a2b5b7a8aa7b804d116d4",": (What's this all about?)"
+"1042/1109 1042/2502","line","Rika","58","db7f93272c52b6a4294b6604aa7c48f04f823be5496e36527ba8db80cedb6998","OK, take a whiff of the
+stuff in that flask!"
+"1042/1336","line","Player","36","05f1e8e7722fb54c1c955532898d0086300972becc720551305fd933b6f696a7",": Hey, is there a point to this?"
+"1042/1591","line","Player","63","6089f8005cd3e11a1082f588dee6253151cb39ff1c4dc5c7ebfacf174141a01f",": (What was the point
+of all that? Beats me...)"
+"1043/294","line","Rika","18","d96a35a9ada8166b886d15c3b54fb6ff71cff57e304917b572c5b87ce7370017","I found you!"
+"1043/328","line","Player","12","e04163f945c2dca4077cd518b2e426fe621dc63bae92e5acdb97c6861c8738bc",", need me?"
+"1043/403","line","Rika","11","1c048da1bd5c8c46183a86d91aa3b546de69f0a5f9133dd23679ae19fde8c8c9","Hey, hey! "
+"1043/430","line","Rika","41","8a5c3020221826a14b25cb95cd62b70a03561da9483e1d2b8694bf61f8cee0cc","Come with me! I've
+got something cool to show you"
+"1043/482 1049/718 1052/447 1057/349","choice","Menu","16","3ca7c7b0325387bb53a65ca6be4c0b7ad15a967d8070ad66992ed76d9554c461","Sure!"
+"1043/638 1043/1080","line","Rika","41","5c2b3d6323226b08a157ddae7edf87a8eee29a6d7bc5540c7bdfc8fbefee78cd","Hee hee! Yay! Follow me!"
+"1043/847","line","Rika","54","d908e0c1fceb3c19b823745fbf9287c690a5e876bb74e3aaf05e32fc9157ac98","Pleeease? It'll just
+take a second. Pretty please?"
+"1043/910","line","Player","18","2d91e2db287f573fef65e4ed329b94ae78d97c78d3cab442e3ca3f974df7ff44",": Oh, all right."
+"1043/1243","line","Player","28","72e21d4f6b17ec02a9636a06ce0d9daa7831dbd8adbe4153a01dbb4d941e3e25",": So, what did you want
+to show me?"
+"1043/1364","line","Rika","30","75846838a9a5b5913c03996e90a7146ae932430d38929b8687e17e257aeaf8e1","Hee hee! Wait right here..."
+"1043/1930","line","Rika","27","e9f0b5a7ffbfc403bf6402f3b20cbeb6fbf6d1b4a761f6d25cec2bfabd6cf60b","Ta-da! Isn't it amazing?"
+"1043/1966","line","Player","29","3693e8d6b6eed88b66119543ca970ef558edc42bd0215eaa472e90efed4b5b25",": (Wh-What is that"
+"1043/1997 1044/2957 1044/6411 1044/6927","line","Player","2","4f4b3db09de98c3abc5b671e116f867a6020f9d18adc8bcaa20aaa6e0d0d880a",")"
+"1043/2584","line","Rika","47","950a9305a6fbec42de40e3a7cd8628924f6a1e4775a21b165ebaa4dfa54d32f0","Hee hee! Cool, huh?
+It's my very first prototype!"
+"1043/2689","line","Rika","100","eb4d98e77402e88706ce5fe79a7d4862e67d5039359c4c70e45966b500c2c45d","It's got 260,000 electrostatic
+microactuators all over!
+It can move exactly like a human!"
+"1043/2871","line","Rika","112","29a05277a6f7babee99c3cb4d38f0239f502cca7ebe45168b20df539d29af9c6","It copies the original's
+behavior and reactions perfectly.
+Took forever to program! Hee hee."
+"1043/2992","line","Player","18","a9f85efb5027336fc9be2d05612d8a548a47bddc27fe95d2ab73936511aba795",": The original...?"
+"1043/3073","line","Rika","84","acad6394aa1f7c7bd60c6d42babc7800cc1597b3043557bb14380ae261406e6b","Yep! Can I recreate someone's
+personality by copying their
+behavior? That's the experiment!"
+"1043/3166","line","Player","49","733bcf353c8ddd2f6c9142d8c2e7657db26f81b43e87fea6194e56586f11e46b",": Someone's personality...?
+(What does she mean?)"
+"1043/3453","line","Rika","8","f8accb5745c394b5dc228d2a14272c4fa45299de335bba2ba920da79c395bd77","...Huh?"
+"1043/4142","line","Rika","32","89f934a316ee6bcd847da6306fc0925f27a5783cb816cdf4098ad070ae6d8a7c","Hee hee... These things happen"
+"1043/4208","line","Rika","18","9736e92af5a303c8d62b22fbe7c5ea16ff2d500a9bf18b49f75acbb7936788c7","W-Well, bye!"
+"1043/4261","line","Player","13","ec81e8c7844fe5e21c28a61ed2b2f16c95251e61838d55160b38d0caa5907b98",": Hey! "
+"1043/4378","line","Player","28","d22fd5e3dfbab06f24b960107e414fb6565124c362394d36c03d1d0543b78ba7",": What was THAT?"
+"1044/381","line","Yukiko","12","476bff659cd52cadbfe9ea125c44ab513e2cff06446f79a7d050a12d9834bd2f","Um, "
+"1044/494","line","Yukiko","18","2274f2ef3d3e024b9571e826e7110c61eeaaf0cf477a3e810c13b41e529c75ef","got a minute?"
+"1044/532","line","Player","15","2b45bc27b23b7f402a14cb5df3758f834c66327744608763d211a830f4a03fcc","!
+What's up?"
+"1044/605","line","Yukiko","51","11ba52e8c626f548b1b8bef81990970d48f48c527687c8feaac982d8b7cf92e3","I... I don't think
+you should do things like that."
+"1044/665","line","Player","8","e506cb3592ba9415024ca4c522e0ed81d9420e11d76b7546d6cf91d6b427bbe9",": Huh?"
+"1044/758","line","Yukiko","84","789bfaeed842ecfb1d9974a0ab96deff34e696e795eb5530d5134cf4c31d50aa","I-It's not because it's
+you or anything. It's just...
+I don't know what to do."
+"1044/851","line","Player","35","a4f6dde4101dbc4a50181bbd3f6a003a22f42d926b4e6786326328d0b3fc8ada",": Hang on.
+What are we talking about?"
+"1044/938","line","Yukiko","92","130cbef04706a74315e1887a5ce90fc484c776fe8a657c8acd6fc65e4d96ead8","No, it's fine. It didn't
+bother me at all. Just...
+be more careful next time, okay?"
+"1044/1039","line","Player","35","62b9ec453a2ae10c9174886218bd2571243e4cebc6e07ef4c3ce8b18b6dfcc2a",": But...
+what are you talking about?"
+"1044/1101","line","Yukiko","27","b81686a03638cb08513c0ab3030b99de43899ba2a65e588fb46c074a0e7a5e7a","W-Well... Bye."
+"1044/1195","line","Player","60","dce95cf9a328ded7b8fe4aaeb10c5f633e2d2580c9a45fcd162f44d8582ed5f8","... (She's
+gone. What was that about?)"
+"1044/1553","addressed","Chitose","25","481df0719421588bebabbaaa3b4795854b3639f878493db91510d44c62f0b61f","That was WAY outta line!"
+"1044/1587","line","Player","20","d77601a8f4828e358dd8f0fb44f21eb3987898e8479a839814e87b843a116cc8",": Huh? What was?"
+"1044/1670","line","Chitose","90","c92ef1540382b100bcd3e68deac2fd5a57a6b5f2b49dffc7ddf72709c0682bff","Quit playin' dumb! I can
+take a joke as well as anyone,
+but that was too much!"
+"1044/1840","line","Chitose","43","3bc4b3a4a64011e70f2888d89e83dd59fa2d14ce564ded294b0c6a7eb452d61d","Do that again and you're dead!
+Got it?"
+"1044/1994","line","Player","10","7933ae2c5bb1628f234a126c38ecd3cad06e97a144eff88063c3efa2528fe8ee",": Hey, "
+"1044/2009","line","Player","7","54f5bd9e336e0ddc5d44c24ac52d730a074dd308053dd87c9cc283658fa6f958","...
+("
+"1044/2021","line","Player","8","e95c1aac4687bb0298881bd74d53d2f280028c2145e5a059aecd35f3f6bc9696",", now "
+"1044/2034","line","Player","37","a156dbf5936bedf136c3ecc5e66f9333c665c2537612a62497ff44a6495c4489","...
+What's going on?!)"
+"1044/2232 1044/5870 1044/6493 1044/10348 1057/3974","line","Player","4","2c4bab713737e185c14a73aff5dfab06197fcb0e0e396cf99577f141009c7ccf",": ... "
+"1044/2388","line","Mari","39","0b2dd367213a8de7e80ad6eed24ea99e38332c7b2929ddf536777b560b641c20","I expected better of you."
+"1044/2436","line","Player","10","f75e477ef70659671b91904337ba29d7fa3927f18a6f3d8ea602d3d280792cc3",": What"
+"1044/2448","line","Player","50","020a45454bd3426355155666a3d0ef624ba8138251ebe93b318cf015cc67707a","
+Wait a minute! What did I do?"
+"1044/2583","line","Mari","71","478dd7d8ff10ab73f957a0ea862605649e9c297768d6ecf119ae09cd2d36d1ef","I-I couldn't possibly
+say it aloud! So crude...
+so humiliating!"
+"1044/2734","line","Mari","49","920e8b6dc961a9f404a70e5fa512751b846a8c0d4072fc967eaceb4e8a62d39b","I never want to see
+your face again!"
+"1044/2894","line","Player","61","0284351b55a0f2eec5a35282e6a5bb29f74927e7e5a8963df8e093561d1c10ae",": W-Wait a second! (What
+did I DO"
+"1044/3191","line","Serika","14","ceaf6ad0d22fb952110769b252330ae53e502c8e66c615e72da0ddcd83aa91e8","Didn't see
+that coming, "
+"1044/3306","line","Serika","32","4faf53181299a4320b533001b3b0c37a4f895513fbd9f4aebc48e51d7cf3eaec","you're bolder than I thought."
+"1044/3510","line","Serika","59","ce1ed2df65d6051a32b7fff8928dce2db65ebe7489d3a9954a3ca90dd84042cc","Maybe pick someone else
+to pull that stunt on."
+"1044/3722","line","Serika","88","24f8c8005a8aa2f66a0cdfdd88bf010e26aed4003120759b96377796cb43e161","Listen. Watch who you pull
+that stunt on. It's no joke."
+"1044/3819","line","Player","28","168e5d6a5773427ffc4690e8ce9ef9c7c2ad5183fb5ce0d4ba768fb3117c2596",": Hold on a second..."
+"1044/3969","line","Player","27","22a948a164c25e40868706dd3b318d951fe29a2004b7408d4d3591b18b093f0f","...
+(What the heck?)"
+"1044/4121","line","Player","14","17441078417857647042f6225bb25773ea93c94a9ca3edd550a6d93a8be2f00e",": Don't tell me...
+"
+"1044/4140","line","Player","6","a5eca890c312e1fca9640414722f796e058e1990ac62e8595db7c5efffef2109"," too?"
+"1044/4226","line","Emi","25","d3f8382b7d4f3b066cf050dacbf39e9abc9a69dc70a1858e6fd99dfa55372c36","I was quite surprised.
+"
+"1044/4351","addressed","Emi","24","c482a92a3077d1514ccf3977e078f582dfa7a8ecbf66db2d28be23f6abc7cf37","You have such
+energy!"
+"1044/4588","line","Emi","74","30922a9a3eaac820f18609e7818491496ad9b72805f945a6fc3d414f8e845c11","I expect great things
+from you at practice.
+I'm sure you'll do wonderfully."
+"1044/4727","line","Emi","72","6a65b9c6ba7cb12d0475169d75a169d6fe8e5984ce1e4303d2fbb7b7631578c5","Have you considered
+joining our aikido club?
+I'm sure you'd do very well."
+"1044/4808","line","Player","30","53059efb2ae573c12d83c9f792623c42d2bcb3b18795dc07af9632c33ad9841f",": Uh... I don't know..."
+"1044/4896","line","Emi","20","419679ef7a54f56140f1f58f83e9fab3bcc219422c0c6a4e72990e42b112a59f","If you'll excuse me."
+"1044/5027","line","Player","74","97fb3aef085b832e6d5806e7ec1ac5c55dc6142e6460bb2a78c581cd7c9fbfc2",": Uh, wait... (Great
+things at practice...?
+What on earth happened?)"
+"1044/5245","line","Player","6","dba76eda12ec0757398bfd2ef2e598f519ab1fd318e950600bd4652135386057"," too..."
+"1044/5311","line","Hotaru","57","76118db48e8f3779586183e3500b04d8a8cb240f3a82d54c47b1870410608a58","Listen... I really think
+you should stop doing that."
+"1044/5377","line","Player","26","8b92f922f0e54d0d91f9a4067a4b340a485e971600defb342be0730ca20ba4af",": Stop doing what?"
+"1044/5461","line","Hotaru","35","02204e0f2c10cfa83afc425404f4cd4cf3367d819b46eeb05e58cc4a33626dcc","Anyway... You've been warned."
+"1044/5607","line","Player","34","0540c9e8672927e8ea2f56a06056c9ad07112ec372e286aa37f02f125c25e202",": Seriously, what do they mean?"
+"1044/5918","line","Kazumi","12","ddacd06acee6fdbf1ecae2c3759ab1663195bc711c8bff18c2e99f3e2501d6cb","H-Hey, "
+"1044/6031","line","Kazumi","28","dc752c19dfd3f8eda5a562d64bc7df80c9ad602b022871df3f030492f2a2d775","I can't handle that..."
+"1044/6122","line","Kazumi","92","bebc4b88c4cee8949756ca9e52f152959bb4a465d18c55ad4d7e5ebe2bec56c7","No, I didn't hate it or anything.
+It's just... I mean...
+Look, I can't handle it!"
+"1044/6223 1044/6735","line","Player","24","9254950a09778303f3b791c3e923897f185ff7c927e7cdc858212b736917715a",": Um, look, I..."
+"1044/6299","line","Kazumi","28","b801e28c88e3e359abe2e530500f5d60fc9bf1e87962bf2fae9f2f40ff870fca","That's all I came to say."
+"1044/6356 1044/6872","line","Player","21","07767cf5a94216ef7dc03c8c9d8c1e188b7dcacbae4f2fdb3d1eafd2aaf70007",": Hey, wait...
+(Even "
+"1044/6382 1044/6898","line","Player","27","a52d2cec8699dfd36338693dc7ddb9cc2a3e5ca214860ad6b2b78ed6ffcf0ff3","...
+What's going on"
+"1044/6646","addressed","Kazumi","80","d19f0db60b6aa6102bed36cb705e016e256171b0ff39f4d8732da56a369a8c84","That wasn't
+funny! I really thought better
+of you."
+"1044/6817","line","Kazumi","26","3af57a797e37fc378c7e8cee993dd8af94fcf2bab5f5d12a67a2616bd1a61916","Again and we're through!"
+"1044/7222","line","Masaki","102","914c2cfe66e7ee242cf8d7d6d2afd9b95bde871815373d0c9c01dffeb6eda182","Heh. Who knew you had it in you?
+Such reflexes! Such speed!
+Even I must admit defeat."
+"1044/7333","line","Player","25","56cfe6119d9a680f8180eef5852daf39fe89946ade184abd3eeef2815916ab0d",": Huh? What's this about?"
+"1044/7545","line","Masaki","43","96619d9ef8e5592c4a9b1f0e87ce5f6a74de09b93b4b78fb4a989d3ffa11b6af","It's not too late.
+Join our club!"
+"1044/7622","line","Masaki","69","e45b46c175df3ca2fffa226c7d4d15f10daa673006e78773625eb70ecb5d91fa","I won't yield my place
+in the starting lineup.
+We'll settle this someday."
+"1044/7743","line","Player","45","e98f0e5a0d627d3092319f48d90001dab5dd49b328182ccdf3f543f6e71abb80",": (Even Shiratori...?
+What's going on?)"
+"1044/7815","line","Yukiko","26","0b3c3838d662bcd18fca825b54fb7b838bf771e125a0c96eb624655185b9768b","Aaaaaaah!"
+"1044/7859","line","Player","15","4aa8b8ebd0ec70f152a862957b6d3d9eb2c8d70aa9264f8b2ccb67ea15028272","
+What happened"
+"1044/7967","line","Mari","18","7916f07e4559612a9a59a598964b70c8ab75632fe2c31188137c7f9871c84976","What was that"
+"1044/8078","line","Serika","16","c478f03c6ba7dc5bfcd7cbe60dadff3a139434c44f7137c062fa56201ce8e940","A scream!"
+"1044/8185","line","Chitose","18","5a32475eda32a15ea4d95c41b5dc21c6085b4996fcbdd92a592149ae91ab3b10","Yukko, you OK"
+"1044/8294","line","Emi","24","638a486e2af7d81f26ef353e6ce46895ebad8ca651efeab347e500e25be52db5","What a commotion."
+"1044/8409","line","Hotaru","16","8727342ebba1699005f8b5f683df9bee82a26e99e40a5dc1706c00f25c04792e","What happened"
+"1044/8518","line","Kazumi","16","36b737d6f175e4bf71ad306cc02a1e9f5cbb12c734fa6d2dbc4b16abcab4989e","What's up"
+"1044/8663","line","Player","14","6d4cf81c0d95adafb2c4bac89216e89ea753f207f8fd8ed24f816d65ed210893",": What the"
+"1044/9079","line","Yukiko","53","c0f040fa712cb8ad918a93975c1ce32f8f73defcfd0976cee935b1c9b238a1f6","Oh no... I told you I can't...
+Why would you do that?"
+"1044/9412","line","Yukiko","15","e4dd8993c44d45edd2622c1a7eba6ea36de1fb4cdaf1f6739cdbf1ed8dd9d661","No way! "
+"1044/9527","addressed","Yukiko","20","fb5c2b3ac8d6b4e121cea8b2ee0d56ea72bb95fa62a50175398c6615cb9ca70e","There
+are two of you..."
+"1044/9624","line","Yukiko","15","1b343870faab09c3ff5099c2bcc2e7f128d9d08bd5b8c869263aef5239f51a69","Wait, "
+"1044/9739","addressed","Yukiko","12","fa47a7fdd66533aa4ff6569b8f2b2e32596ecfe54ed93764d465ff3680ef6205","You're
+twins"
+"1044/9762","line","Player","20","aa887e44181529c34122b1fd0550d048f69ca17dfb313101759e999a6fcc8195",": Oh, come on..."
+"1044/9908","line","Yukiko","35","cd90956f9e6fbedc11e7a4bae085555f376d095ade76e0cc4a7c70f5d1976848","B-But you look exactly alike..."
+"1044/9952","line","Player","47","f31f17da26461da11923ee2976ec4653e6d0c5c16a103dd39cd6a0fe8a9b3adb",": No we DON'T!
+I don't have a face like that!"
+"1044/10212","line","Rika","20","890c2dc11c35916c7807f341bb1d4d2fc1b2f8d84904618573f44da375762c2c","Huh? What's going on?"
+"1044/10281","line","Yukiko","14","32ab026c3340dea53c2664995ffb9af2753c2890885fa831c8864912dca8dda5","...Rika."
+"1044/10357","line","Player","35","7ff869494a1e88054f6af686abe45fcb8d6be1816ef51467902e9392e3f8d862",". Wait,
+was that...?"
+"1044/10521","line","Rika","41","f8dd324e63cfeb2a94ff98283bf04a021ed5b6f03ffe956851b1c0c7e2ef0e2d","Hey, have you seen
+Prototype Two?"
+"1044/10687","line","Yukiko","39","89cc0367aa8d88a2ab8eb7053eab42fa986226396ddf86642356322cb533cf99","Prototype...? Wait,
+you mean..."
+"1044/10785","line","Rika","40","a0f5e181a1fba1ac0a6d76f7ef36744130ac5f575e4a410d706ace9af847358e","Yep! I built
+a personality replica!"
+"1044/10852","line","Rika","49","0b11f67ecc5b332bce06dce23a18d7121b5ec1f90f7a6bc5d248740cebc49ea6","He acts and thinks exactly
+like the original!"
+"1044/10943","line","Yukiko","43","2bc87a067133ab8aa800a528dca116c51eed81464b7c716a9803fb28f2f4476c","Oh... So that's why they
+look so alike."
+"1044/11432","line","Mari","28","f8cd3d63e7b3cbcc534f081171b434d5d9d98ba0f8868ae82e1b4de72003d817","Why, he's the spitting image!"
+"1044/11884","line","Serika","22","d71e76c90958b5b8dae0950456b8452840b936a7a3ae20c102fe693780a5f7df","Like a mirror."
+"1044/12330","line","Chitose","26","9fbccc33cf2f16ed475c2af9300f956a94fedf3fddc6d8af9ebbcae14d15e228","Dead ringers!"
+"1044/12822","line","Emi","28","afaeaa55d704ac7e789a063a2fe1376eaca419f83b939ccc28a3399d53503059","Even the way they move."
+"1044/13296","line","Hotaru","26","b583a8eeed3fb8eb044f59115f3d81501e7f709b68f83e3d80666b432d184400","You aren't really twins,
+are you?"
+"1044/13768","line","Kazumi","24","b1a9bb19f7001f1581c9e618e33e0918029542e44335c61c4a406d0a30e7e8ab","They're identical!"
+"1044/14073","line","Rika","65","b7265f1a53337683cb05169e09d724a0f122fff0d2190f624ff70adfc448d687","No they're not! I made
+sure you could tell 'em apart!"
+"1044/14147","line","Player","20","f8eb00028fbccd95d0567f66f19b4d9c0de4ed5fc38936920be40ea5dee3bb13",": Yeah, that's right!"
+"1044/14226","line","Rika","61","64fb23d9ac1dbc674d7c0d6cb4910666009f9fc4eff2f5c16480e8ec7276473f","Look close. His eyes have one
+more wrinkle than the original!"
+"1044/14301","line","Player","47","6bff7236251f2f2f7dc6e6b74ad0a6f4686be52de2fb39dadfc450da5a45e6f4",": Hold on! That's the ONLY
+difference?!"
+"1044/14451","line","Yukiko","59","0149f37b6a2839f16a3b04c80d8125541c5ac22a3ae9390f8918cbca382d0c4a","Oh, that's all? You gave
+me such a scare!"
+"1044/14784","line","Mari","51","6e5d7ec76c209bdd5af7e1f1e154d73be4671d183a6d86f5735a3e322610be1f","Just what I'd expect
+from Rika. Exquisite work."
+"1044/15087","line","Serika","45","9fc76c0437f0760bf981ea31927ec8b44ccb84eeafc29e072cd61dfe9441c761","That it? Give me a break."
+"1044/15406","line","Chitose","92","24ae6dbb447b934cd4cab18e27573dab99bc10fcabebe795959ca81f5b034ed4","What a boring explanation.
+Just when things were gettin'
+good, too!"
+"1044/15748","line","Emi","40","9b28d66b925269bd6c6114f82d7d115f93f83b4f003b43aa9c177859bdefc4bc","Your reputation does
+count for something."
+"1044/16040","line","Hotaru","18","4f8ae04a004cc52f5253e42c1bcc12680644a1823488a01717c497bccd761917","So that's it..."
+"1044/16310","line","Kazumi","13","2204d662ac71bc2fb944e932a3f5729a11258c63316728898d74fd8f8892dccf","That's
+good, "
+"1044/16423","addressed","Kazumi","14","6224cad181b961c73a3af554c7e0d902c0c1bb7ac33ecfb0476c6c058270ec6e","You're clear!"
+"1044/16477","line","Player","43","d8e57845b0d6b157d97c3e73e6b0a834b96547ece6c98afb994f5a12d8db13e8",": Hey, wait...
+(And they're gone.)"
+"1044/16806","line","Rika","45","3d5bf4d008a0666d967191e8070ac3076ddd685379e0eabb33b378f2c8430cd0","Hee hee. Guess I confused
+you. Sorry"
+"1044/16938","line","Rika","78","5a1afcc46a3c0b307a1de64627b09544794e1e1118310956aa5c22226abc158b","Still a prototype! I'll keep
+improving it and adding features!"
+"1044/17025","line","Player","18","53590371a16959ce6054cd84931bc2df992e8646d11a638e6e851b60d46cf50f",": Uh, hey..."
+"1044/17188","line","Rika","51","1a357d0199e6fef1b5602a21fcec55214d2168e58d40d3ba0b22662af3346cb6","Let's go, Prototype Two.
+Time for a big upgrade"
+"1044/17250","line","Player","47","5602556b4f0b93296a4ba5e01a6be33b4f44e6ca0af7d4c0128eda73f5eea931",": Hey, hey, HEY!
+I'M THE REAL ONE!"
+"1044/17387","line","Player","56","6735a624e86476ca7759bc47179c3aac17ad40e4b7e722f1deeda6337c53606e",": (What a day. Everyone
+got the wrong idea...)"
+"1044/17452","line","Player","18","37ac6bb4688a5d4ebe140a4b6787d750e223cb59e80049cf64a0a12fe337d89f",": (Why would "
+"1044/17475","line","Player","43","3a90026f1f47727402ca234070d51be24b92f4b8ef23ec10c8ac8a0d824fc7e9","
+build a thing like that,
+anyway?)"
+"1047/195","line","Player","22","5669786a531282034e08c380ba7040702ebf617a6830d45973d71d328ed22c58",": (Might as well head home.)"
+"1047/416","addressed","Rika","14","f4d5c4b5b7c31134b70a5a8475e0949eae2be6508b5d8818a46d2da84e03ec58","Got a minute?"
+"1047/439","line","Player","14","69f6402d9054f4ac3bbcf36d7498cb4e7e8782de92f834bcea417ad70c5171eb",": What is it?"
+"1047/551","line","Rika","63","24d25c4e8bea5ec6fdb9f1a2c751d08b9e5326750e68c2f16043e0d55ae76544","Hee hee! Wanna come over? I've
+got something neat to show you."
+"1047/623","line","Player","23","782b23affad55a63c3554baaf6d4ea48c44c07bbc5a1d3c4b0d7b2b8bb2cedba",": Something neat? What?"
+"1047/704","line","Rika","43","ae2d8137ad733fa18552df8817fc4e15e641384e845375fd8747fae1acc035ef","Come and find out! Please?"
+"1047/756","choice","Menu","16","59a700c120b6e746906d9e45dabfde456e0cee8ab67c070d25373aef5cbe787c","Sure, OK."
+"1047/775","choice","Menu","24","4e756fa5b25c05112be427b1ca18a65ac60b5ac1727d2fb162f4e8599704874a","I'm busy now."
+"1047/898","line","Rika","25","669a8128548d690f1ed0f00eb06c1d5c5b74b20a11ed2d93bffe41c7e426f447","Yay! Let's go!"
+"1047/1178","line","Rika","21","f320f99bee04d50ed5da5ad3f4a025c47cd0cb75a5aa9c54b78e4fb4e1dee361","Boo! No fun."
+"1047/1236","line","Rika","18","665105247ba226183f6e8ff45d84a54b3413a9cd8f54c1eec0a8baf663e6cc12","See you..."
+"1047/1730","line","Rika","18","516156c17bb8b8edc1a9a840e03d0a75d2c854b8d11d32473d94e57331246e6c","Come on in!"
+"1047/1757","line","Player","8","54aede81764cfe6a12ba9f1b4845d81e24a16da2812a8ce4bb7dc0d13c441055",": Yeah."
+"1047/1880","line","Player","84","9ca269d00910a7fd940e961a955e7e4fdd5a5445ec4cf102ff98266a466e2fc5",": (Wow. Her room's as wild
+as ever. Hard to believe
+it's a girl's room...)"
+"1047/2073","line","Rika","47","95cfa06126fcbc2682f0fc18e83f57b1bf102c3180a1b49478316d8e24c8c2c7","Hey, is this your first
+time here?"
+"1047/2129","line","Player","26","d2466b7623b629c7bcff072a81cadee47e22595770663f02f6fb647b2984cb77",": Oh, right, it is."
+"1047/2253","line","Rika","30","943eb4ff8ec4125eaf2f2575d62dfbec1c91ef5c040f8bec3b78766c1838307a","Hee hee. I'm kinda shy now."
+"1047/2398","line","Player","27","feac64a3d9cb71ff621f15832f61b1538d0f6da3cafa1a69bbdd5618f90f06eb",": (This place is...
+well, "
+"1047/2430","line","Player","18","a695317b1db4959bbab63311e3a045b517f4c008a307c05179007d102913752d"," all over.)"
+"1047/2894","line","Rika","12","a30029ea1dded5c73c32858dd1ee8d3b99a3b080b0803fa9d4e459e2ad53a4b0","I'm back!"
+"1047/2915","line","Player","30","460d7149316ab67c7e75b8c2e605197c8551d275bd174b6cbde55cddbfb9c504",": So... this neat thing?"
+"1047/3019","line","Rika","39","0513859632e1dd16c714f3826703e165af0c38a5c4f4697accd43df5eeefad2f","Ta-da! Get ready for a shock!"
+"1047/3984","line","Player","18","12b88c96045fc2f28475527582fa26a2f2ffd0434657ffd20a17d618dc52130a",": This is..."
+"1047/4011","choice","Menu","20","2f9a325c4f995babb2e2181b68bb449d3ed2a58dd0b698a6f87bfcf3cfb2c64b","A robot dog?"
+"1047/4034","choice","Menu","18","762b2509c5e86e1999bc68ac0f77e71a9111cb86b6b8e0e64a2476d8d188b58b","Another weapon?"
+"1047/4055","choice","Menu","18","7ed7cdcbf8178c630862dc912f967a7bb707b183b9c0be703cef2ab5d5681bf0","A vehicle?"
+"1047/4421","line","Rika","51","c617cebbc239197bbb7aae3eb6fce9766c13eb9c0c14d48c87df8191ab1b293c","I knew you'd get it!
+Hee hee, I'm so happy."
+"1047/4581","line","Rika","30","b7aa7c2f0ff692067428e495bff8b1fa2efd75261bc9116d1a11cd4f0ccaef47","Eww, no! Nothing like that!"
+"1047/4669","line","Rika","51","6e7cfc08094a1760e9ee853cbd3682694f908651a359cd9ae18dc29cad7eb6f9","It's a robot dog I'm building!
+His name's Frictor."
+"1047/4729","line","Player","16","1201ad83c5726fb78155f00d29bb3da063df23e48aed02145b34b13a494fbd86",": Frictor...?"
+"1047/4754","choice","Menu","20","1d9f3acecd7f3d69c95679448906b3c4cccc72e1c91dcdd2922131b5bbec5bb2","Odd name."
+"1047/4777","choice","Menu","16","8967ec664de1baf338cc6530fcfc6716dab3acca922ead69e80685b153136a32","Nice name!"
+"1047/4922","line","Rika","49","c1e3fa0f5670ce2e7c898275d1d4d2f7fb52f9bddc3492c5e27d329bd962f923","Hmm, really?
+I think it's a good name."
+"1047/5046","line","Rika","33","f815ef9ab659e7556bd58ffce0e9928a1bd6a55b6476c62404f421a0d845ba2c","Right? Isn't it cute?"
+"1047/5088","line","Player","40","a0717e8c4fbb083f2fa7fb08aa448213f9f7f18492aafc1fe3c32baae53004bc",": But why are you making
+a thing like that?"
+"1047/5271","line","Rika","23","285991080670d331908abd5105982f3574cff17798162bd5d8ce83405f84936b","Huh...? Why...?"
+"1047/5388","line","Player","8","d2e9eea8785adc16b29cf4859ac1ec6143e46ecb98c82aa14cf1e289b4472cca",": Hey, "
+"1047/5401","line","Player","50","38c6b357d483b26f9f82fdf24650073f8b45f3cc3b0dd0b10896d7311741eb1f",",
+I thought you didn't like
+animals. Why a dog?"
+"1047/5509","line","Rika","16","a7ba0f7e587e944945185a71370e0613fe951a66be462b518b7413b91cc0afb2","Uh, well..."
+"1047/5534","line","Player","8","364c4a22b0a54c3f827d0a1757da53a9473641bdb9ed9eadc429d9540525cdca",": ...?"
+"1047/5625","line","Rika","53","0ce6f865db59bfaea8373e063633d102827cf0347c258f1f5cb62fd7eb849c3a","Oh, um, I still have
+an experiment to run."
+"1047/5687","choice","Menu","26","f1c8e95f9911b857c550902e95dc031388e4b0c7b5bfc4b57d26ce127fd54e6f","Want some help?"
+"1047/5716","choice","Menu","22","83ffdfb578dd4aa2f848a1adb2e292648cb922b7a77efb2a92d52a264fce7da8","I'll go, then."
+"1047/5915","line","Rika","70","c3f70c079e465346caf234b6f8138a6f19bfc6bcc7c669d6439a0d31cb8d8261","Oh, I'm fine today.
+I've got some thinking to do.
+Help me next time, okay"
+"1047/6069","line","Rika","35","bc5be748e1ccca4d277d61b2c9b1c439c40d61acc4ac77f73d211aa8673a045f","Oh, OK. See ya."
+"1047/6173","line","Player","12","7fc371b46c34d98e34dc3cbc657d23788db7a5780f87b4ed6a03a0fe02219a91",": (Huh... "
+"1047/6190","line","Player","20","f8f8c7898dcfb2e2a9efb73abbd843bfb156eeea83bb79b7b483bdc8a1262bd5","
+seemed off.)"
+"1047/6318","line","Player","45","a04a42cd3cf1c4c8a2b706667b48a2088f057b6efdf2875db6bc0046817ff999",": (A robot dog... Is it
+because "
+"1047/6368","line","Player","45","33c0a03d6ab9c2263161129d87aff86e2b7e6109d973498a25f0301613c16a3d","'s afraid
+of animals?)"
+"1047/6429","line","Player","68","8ea8ed6559eb88eb1ded159bdbd466825735371750cf24794db1c07bf0225be4",": (Why would she build
+a robot dog, anyway?)"
+"1049/396","addressed","Rika","32","6b2c93f5dfffcfcb1635a5f6de9d70ae726c8bf104aae18c3bee65b59df3c4f0","Got a little time for me?"
+"1049/448","line","Player","22","e7590963851fe120da66926b96ba8d7457469bdfcb9dfbd90e75687529d662a0",", what's
+this all about?"
+"1049/507","line","Rika","43","7716be9eff39d800d9a18198c328bd58400307998d2920545f3ea43218bc0b41","I'm almost done
+building Frictor!"
+"1049/613","line","Rika","96","05411b1724d8c0517125a9409e60c4ea064fc7d821a5da9ee9f3a1e60e2c58f2","There's just a little left.
+I want to get most of it done
+today. Will you help me?"
+"1049/879 1052/630 1052/950","line","Rika","39","d6b55eb8d8094c10f3134e25906f136347fd985197abf4f37218eb25a779f867","Yay! Hurry, hurry, let's go!"
+"1049/1117","line","Rika","47","70d4ad27fc1e0dd2f876299cb310c49cc6f83e1f5f7b7e70b26f44d030136b8c","Please?
+I really want your help!"
+"1049/1173 1057/579","choice","Menu","18","80897ce1daae3736f9cbf66dbb73b43a94b3769d87a6f32520a7c45d2bf0ec2b","Oh, fine."
+"1049/1194 1052/1240","choice","Menu","26","fe3f0126fc0421054d1a6c4ac64fab880f77dd1fb5bc4f557ba38f171544ecbb","I said I'm busy!"
+"1049/1433 1052/1479","line","Rika","39","339a969e7a322226ca0bea946dcf74155c9434945ec068f30013c66f716fb253","Yay! Hurry, hurry! Let's go!"
+"1049/1674 1052/1730","line","Rika","25","2086ae769a816e07cd076633ee87928201bf1102ccc8fa5b174d6a123f60d86d","Booo. Forget it!"
+"1049/1972 1052/2043","line","Rika","18","cb9fb937f7a8afbdbe140ce232777fd7c58a6947471c0a8b6b3cbbe9ab87ee76","C'mon, hurry!"
+"1049/2006","line","Player","28","33ef8d2d3e633066052478b1cf523d865677e381feccae90ed36fd95d13e453b"," can't wait,
+huh?)"
+"1049/2684","line","Player","26","dcf88c971aefd5def123c59f6c926236685b5bb36144cd9649bc80755c947820",": So, how's it going?"
+"1049/2768","line","Rika","86","63aa781c4d6bad0628168e24a5b54548e2e65cf590870a7daad4fceb7c5100d1","Hardware and drivers?
+Perfect! The AI's the only
+thing left to finish."
+"1049/2863","line","Player","16","fd6097bf058dbcc56c909752439b82d140697d5e157511904579d2597df4a4f3",": Just the AI?"
+"1049/2916","line","Rika","40","2b9db4b01b863f7e3a8e46c2aed24cb4b20bc4b75f072269617799ef85760e6d","Yep! Making him move
+is a cinch."
+"1049/2972","line","Player","22","96300ab106804db22e9cc570b1285b1d477ecc4c7b58ce8f6e39cb0859b58557"," would
+say that.)"
+"1049/3203","line","Rika","67","432e33a0edb083b839a849b96a7763f58bf1ec8ca4da9d71b996fab7bb676d80","...But moving isn't enough.
+There's more to Frictor
+than that..."
+"1049/3492","line","Rika","26","4456ce7a410f365579d93bafa089123ef5ad997d6d4f441f022d60dcfb9872d4","Oh! Nope, nothing."
+"1049/3699","line","Rika","51","fc62e20f1c1b28a68de9b962b2146b5c3b8172637477e659fbab4c12b149092b","Anyway, can you help
+with the programming?"
+"1049/3777","line","Rika","104","cbb1c696ca28b5f0fc6221c6c6b4cd8b93fe89ebad72c4d1523e6156b9a6fd6a","Sort the dictionary data on
+the spare terminal by instance.
+Just feed it into the tool!"
+"1049/3910","line","Player","45","360fd539d0bb6f4cd8ce3663441c7402679324f9ef7c217cccfccaa7c3839ebb",": (I'm here anyway.
+Might as well help.)"
+"1049/4049","line","Player","20","421801023f69e388ae0710e54f7c0aefd2b726d71980d7bfdb5178a728fad614",": (Is this it...?)"
+"1049/4240","line","Player","12","92d2ba7632b3611071ee54fd25dbc67ca9295603f8a04afdbd9149342176e17e",": (Huh...?)"
+"1049/4261","choice","Menu","44","d3dae6c4dd268bba1086f3515e79bfbe2d395c5d72f1caaee5954ddc5b3335d9","Is this research data?"
+"1049/4308","choice","Menu","44","51a00f9e6752c2de29a8b7d9eabd48a3f6378f2ddc7ad7d253dca730865f9b61","You based him on a dog?"
+"1049/4396","line","Rika","22","4ab61197b05bd4a3af3fb17e2f969ce25ea431bf5211bd8e84d67652144b1999","Ahh! Not that!"
+"1049/4678","line","Rika","41","eac93e9f8682584a9273717a41ab3f54aa2600e1e76fe0cae6434931a7d3e632","D-Don't look!
+That's Frictor's..."
+"1049/4728","line","Player","8","1ea5f5e820ff3f73f66e7d53d9c8115457b3b61f6956623c64437bb347542025",": Huh?"
+"1049/4923","line","Rika","8","e57d4644d919f5a2d226bfb280d8b9fef1a122097c982543472b2fdbc7b45478","..."
+"1049/4957","line","Player","21","1f3a2c3f2a18fff90214f8de6e8036e37ccc4efae868fd0a5819bd7df89a3763",". That
+picture..."
+"1049/4987","choice","Menu","32","6893e1ff9b5f55dea1090384bc28a655d66a3d8bf2fa96093f46472f68100c0e","Is it about Frictor?"
+"1049/5022","choice","Menu","40","43e23d73ec266e3ba200ac1b8fa6d7b63be86e86a32aae1966a314fc88afb065","Is that Frictor too?"
+"1049/5618","line","Rika","8","25cfc7ca2b6bc62a5e8cfb9de08da0b35ea10c314914d11fea743d31f4021e55","Yeah..."
+"1049/5688","line","Rika","47","51c03b23ad55b7c327a203f8611a09c6912792392644d5c5804f3735b94bcb9c","That's... That's what
+Frictor used to look like."
+"1049/5762","line","Rika","53","0b99d6589ab83cc1a444a70a68b95263b8cfe6b2a9b1b5c4d165c00bb207a8ef","I have to get Frictor back..."
+"1049/5824","line","Player","39","6a8ade1720d4cfc11c58e049558635b24a7e4db4d2cc9e774be420b5912f0fa6",": Huh? Get him back...?"
+"1049/6064","line","Rika","114","2e79de35a36c387e0df882edc71dd16cbaff87444de342d98dacb48a9f4a4087","I was always alone when I
+was little. Mom and Dad were so
+busy they hardly ever came home."
+"1049/6205","line","Rika","86","55f182e628b3bc52c2319b7333ab5c7367fe7c1c6efe032a07fee06e57057a86","Then one Christmas,
+when I was five, Dad
+brought Frictor home for me."
+"1049/6491","line","Rika","96","ef1b5a05a1c1b4c7c8bcaa500b787661158782c0d1bc53dce783f7a4a3f75eb2","He was white and so big,
+with the softest fur...
+I loved hugging him."
+"1049/6614","line","Rika","102","f670479d176368725c7e794590b7060fb9b72ff886d8125d09fc27aac8134671","I did everything with Frictor.
+Bathtime, mealtime, bedtime...
+Always, always together."
+"1049/7005","line","Rika","51","f2bc3b635e6d02b4db16d06a85503ad21a4c82b6987a817b2e002cdda73bb3c4","Then one day...
+he caught a cold."
+"1049/7105","line","Rika","59","5b5aa83768488103055c9ac51347cb4617bc9722e4ed176b1251f92e63f64802","He had no energy... I just
+wanted him to get better..."
+"1049/7235","line","Rika","96","c524eaa80a290f595dc0096c3ac8ecb7f2cbde0f7e072a8354cf5ddab371c50f","I used the syringe from my bug
+kit to give him a shot of Dad's
+energy drink. Then suddenly..."
+"1049/7340","choice","Menu","13","bd53de25328e67af5f0508375c6e261f9d20ce50a117c9edf32f3680e80bdb31","@..."
+"1049/7356","choice","Menu","28","180c7824051a64e8285bbf4a6d3e3417541672b76cabf50047ce4cd81649761e","It's OK. I get it."
+"1049/7450","line","Rika","86","a7159d2ff8e4b052ed4e139302f5aa7db0faa3e81634223aa53828e70a5e51fb","I still remember it so clearly.
+He'd been so warm...
+Then he got colder and colder..."
+"1049/7578","line","Rika","104","462ea88bc29c6667ccfb09fa20ede59bec18262a5dc467fee455adee5065d692","It was like his batteries
+had run out. I wanted to fix him.
+I felt all over his cold body..."
+"1049/7781","line","Rika","104","3a571bddd51ab99ac6a0d6836133845e691880bfe44f54289a2be6361605163b","Of course there were no screws.
+Dad said Frictor wasn't a machine.
+He was a living thing."
+"1049/8017","line","Player","19","17036fb688fb0cad75bded8e429f2e7a391f5088456c0e8999f8e4978ef85aa7",": (That's why "
+"1049/8041","line","Player","37","ec099af8ed078d548aeaf60f0061ceff6a968f581650d9c5c10fc37b94682b73","
+hates touching animals...)"
+"1049/8087","line","Player","63","6490fce2a19c848fe3a2688e7cf4c1901bb9e70ef53173bf66adedc48d453a7c",": (She blames herself
+for Frictor's death...)"
+"1049/8166","line","Player","38","9471166308a605a3da3d2e5edaac7593762e6a1497fd43958e62a01ba94a4c55",": (So that's what happened...)"
+"1049/8357","line","Rika","80","c7e104fe5d1a02757053d5d7e1d6adf52121af70096d8263098a2d4c3258b233","So... I decided to bring
+Frictor back. This time,
+in a body that could never die."
+"1049/8446","line","Player","4","b53b62aafdee92b0e388b67caa37646ed83ebe383369671d35ac5b32d5f82822",": ("
+"1049/8455","line","Player","10","c3e1592e72e76cc5ca2177e41f09f689d5c3ded755be8138070c57441d4cd60a"," all over.)"
+"1049/8572","line","Rika","86","fac330fb9f69ea46ba09a60d797adb5dd374b16f5d45bc0ff8da89f7e8cc3ca2","I got the body just right.
+But... it still wasn't Frictor."
+"1049/8722","line","Rika","26","cc0cdf5c42a41fa84c1d3c1ef7071b6fcbe0503f26e9f657b58b1b766fb0d40f","Something was missing."
+"1049/8811","line","Rika","63","2f89368d6680d6cca85f87f84d30342fbf4e68c15b7d599769b6acb97135998d","And until I can give him
+that something, I can't
+bring Frictor back."
+"1049/8961","line","Rika","61","bab46ad496002f06a723f2cac463d511d9955ffbd0f6fb0343ebf4522898807e","I only figured out what
+it was the other day."
+"1049/9195","line","Rika","65","a388a700d357a706820b055dab99e8dd1195cfa9b2156687151af9cf75f30aa0","Every memory I have of him.
+Every video Dad recorded."
+"1049/9323","line","Rika","90","00c578c5d67fceb0224ca3e48ed15033b3c780999170a8aaad1d6f46a0695fd5","I'll sort and analyze
+it all, model his behavior...
+and bring Frictor back to life!"
+"1049/9422","line","Player","18","e10ebbc3df7295101c939c674a89d4790a14e481ebf8db0427b33973958faa81",": Can you do that?"
+"1049/9501","line","Rika","58","ba37a77bea17260d09abcfa3ceacad8eb219a137322a71fe2ac168a7aa97ad78","Sure! I've already run
+an experiment to prove it!"
+"1049/9568","line","Player","10","27ce4239a78d6a4b4543e74d6f47932aa6bf1d97a1dc017b355ff55acc3d19ef",": A test?"
+"1049/9699","choice","Menu","42","5c47d35d03726089737d9361ba69ee21492bbbb1828ba865efc0c510f603b4cc","Then that fake me..."
+"1049/9744","choice","Menu","48","0a6f6335f8a891be2e73068e0e9931c81d7074a2fc1a7e508980708dcd6da441","You copied my mind?"
+"1049/9825","line","Player","61","05e2fc271f24c6ee76b0d3dfaa69fef3e1726eefa08401735927a41b5821a2f0",": Wait... All those things
+you did to me...?"
+"1049/9949","line","Rika","74","690e3edc027fd3dc465bfd21e5ef3900fef65031575366de25ca14f40b5da753","Yep! I wanted to see how much
+of your personality I could copy
+just by watching you."
+"1049/10060","line","Rika","45","e329bc9d0a123b740c24d71ee8b392d4ef02aa5e960978206c64b7c505bf3427","I had to try a simple
+example first..."
+"1049/10114","line","Player","22","ce4872f7fcbf543d76129e3bd1d0d890bc910fb488264aa12121534b196dcc2f",": Simple...?"
+"1049/10163","line","Rika","92","fc8241ae418b542e45fd7c8a7521d5d893e3fb3ca2b2d31495b18fa5c84fc95c","Ideally, I'd have the original
+right there so I could take lots
+of samples under all conditions."
+"1049/10264","line","Player","16","80decdec2b0784461158de7ab74c64f508cce86a1cf81fddc9f0dde6e1e6fa43",": Me?"
+"1049/10322","line","Rika","4","029da807f111739d24470be86c9d22b1a4f4bdec63af2187c553fd172c3cc3c8","Yep"
+"1049/10509","line","Rika","47","6001d6dc87ecee3ee5ae26a50502f068a02fb2ee857393935d4933a27d3fedb0","Well, that wasn't the ONLY
+reason..."
+"1049/10714","line","Rika","33","45b41ccf17ad687a2de743d228b7376ca5eb7cac2502090b759a1636c05ee59c","Hee hee! Thanks for your help"
+"1049/10824","line","Player","33","10f4f839ffa2ece746f2d43c214e0f54bd0c83c289fbe4e9a9ed7969e11b5a05",": (I'm simpler than a dog...?
+Ouch.)"
+"1052/385","addressed","Rika","53","dd4c30667d4763446837b4934e4399869ddf52e4400ff94b3ac26f62a5c91d1b","Come with me! I wanna show
+you something cool!"
+"1052/466","choice","Menu","20","6e4a635f134ff573430f74f677402e92c88682a0378685d0a84b05884dc5504d","What's that?"
+"1052/809","line","Rika","41","89f444b7a7c96e943372156fc2d7795d1e98339b99829e59b6020e1e55060f65","Hee hee! Secret! Come and see."
+"1052/859","line","Player","28","2398d069c664f3def37953a76a22c07dfbf9de9862b24277558a89bc54c43c82",": Oh, fine. Let's go."
+"1052/1157","line","Rika","43","eb203bf736ab50711232e59960bf1e6320f53558198ae242832320ce29761410","Pleeease?
+I really want you to see!"
+"1052/1209","choice","Menu","28","db4a2dfa7e243f2821c6130d37b9defdf45e9262c67bbf0dc6116f5545051e7d","All right..."
+"1052/2070","line","Player","22","74e3ada6fa8282aa90ed094ff42a9db95323fee19598332e23f7707e72af6b72",": OK, I'm coming."
+"1052/2742","choice","Menu","24","0a014f7d6a8712d4d024059cf123c5cb4c4f5993473ac7938560be6b770a37ce","So, what is it?"
+"1052/2769","choice","Menu","42","3f31d136f5b963b32c67c7388622819871fbfe8e2dc2b5bd3c7e3d6bfcf14d3f","Frictor's done?"
+"1052/2996","line","Rika","55","b6075e00e57443ef74c739e6107457a22f600a9b9e8493129f07d623f2a9d020","Aww, can't you guess?
+Frictor! It's Frictor!"
+"1052/3060","line","Player","18","6d93a79beb2cf95912cb339851b52e7bc0f642b15ed73328ca61cc58d38cd21f",": Ah, I see."
+"1052/3183","line","Rika","41","c0bce6f8e5d13e5ca36d00923aa60c8d225095233233b2a9230bb33bb09828fb","Oh, you guessed! Hee hee..."
+"1052/3233","direct","Menu","35","868fd5d406d863ad3889435a8a6538ababed8350993dcca809fa781c62253b45","You look so happy!"
+"1052/3271","choice","Menu","36","d344add8f3e159fc4fbc7ce635789ae876d35487bf70a16309ff6d1c331afd76","You put me to work!"
+"1052/3422","line","Rika","28","ce6d2a3225728797564bfa033a79688e87323f060b6f4eaf84d2629ff4c0249b","Hee hee! That obvious?"
+"1052/3625","line","Rika","64","2be621a1a0dd5bf455d8fe1db34f003b8037a0bec17cddb09bc673ed264ef5b7","Oh, did I? But see?
+All that hard work paid off!"
+"1052/3698","line","Player","38","2b9dcc9ced91ff3ab646d70a40a97fd2e25ceae7177b0e85a44ba923fe744c00",": (For her, maybe...)"
+"1052/3813","line","Rika","67","18ed158ba3784c298192d8b8dbbfc063847f419d319a245a89fddc8fe6c00c1c","Hee hee, I finally finished
+the code late last night!"
+"1052/3943","line","Rika","86","840bff77a73df13d091d1ba29d449683e0c793e364e3194867072db2473e04de","I decided to start him
+up after school. I've been
+bouncing off the walls all day!"
+"1052/4038","line","Player","16","0abda4215e0b18f0fddc7787880d836bb3c21b4fbef26c6068f7a9d56116d4bf",": I see..."
+"1052/4538","line","Rika","59","bf90e6b14f13e20f4aa6d5450c6e97df37f8eed967e09a694ee2e1274327c955","And now, the historic
+first step... Entering
+startup command..."
+"1052/4670","line","Rika","22","e9bc2e9639adc64a2db6e1839d68b387236b029c884196d033282e88ee75f522","Frictor, stand!"
+"1052/4831","line","Player","12","0c7c6b91ec3bf7f52feb4426d7c4018f88a8782765dfa9c518b8033d4f507a34",": Whoa!"
+"1052/4955","line","Rika","42","3b0c995a52298bf5828fab9b49ba16179af636719eb8d6d94eee2abe189a3a46","Yay! He's up, he's up!
+Startup successful!"
+"1052/5411","line","Rika","55","9a612642fa30f84d3e9d6c3cd82344235234af3c3372b9153b356c905fb2ef72","OK, let's see...
+What should I have him do first?"
+"1052/5475","line","Player","92","8a65658ec8e6b78fcf9021cfcb139c259a936e859984641816d42a0d73890432",": (Uh-oh. Please don't say
+she's going to fire missiles or
+rev the engine full blast...)"
+"1052/5636","line","Rika","31","f9aa247cb6a2a6bd01c6f636bb5b2db65f501fd0a6c4c008146bbbed73a7ba3d","OK... Frictor, shake!"
+"1052/5676","line","Player","20","14f426b6ae5cb1297b30e049050f29d6b3eecdd6c6f8255fb413520a8dffab60",": (That's normal...)"
+"1052/6286","line","Rika","70","0d6c99c5d375df1e952ebaeec6ec25f95954be179a7841d652220b60db7e8492","Huh? Why? Why?! Aww,
+c'mon, Frictor! Do it properly!"
+"1052/6473","line","Rika","52","17b0f8c859a09fbabbdfdeb36da33a1c2fcbaafbae93d7d5d75cb6267abeb5de","Booo! What's wrong,
+Frictor? Do as I say!"
+"1052/6534","line","Player","25","6f64c0cce4ab274211baea38ee358006659d4a1533864e78777782129d16389b",": (Looks like a bust.
+"
+"1052/6564","line","Player","43","ab7e17048a08fcc5262abe2978dd6bf628784c393a55a873b10308e44fea9089"," was so sensible
+for once...)"
+"1052/6616","line","Player","69","a6af57bed49623dd589ab8f1270eeaf22ee4b9178d82f77f602547b7ccb15bb1",": (Maybe you can't recreate
+a heart with a program...)"
+"1052/6712","line","Rika","10","b18cf237483f226ab466c60dc2259bd5a7867fc48c51a8da9cd6f24d5dbd1ad6","Booo!"
+"1054/937 1055/1378","line","Rika","32","fc65489f1abd203cb27cfc7c97e213430b29fc97e5dc378ea87daec74df0eb2b","I said I don't like it!"
+"1054/989","line","Player","14","0d8fd35e0d39898f6f800e50f506983d1dbb3b7561eba8adcfefb13ab99db87e","!
+What's up?"
+"1054/1335","line","Rika","6","c2c76e4a607c0cfed5a77a58af8cd202978fd4e38002dad98de78c0d7275176f","Hey, "
+"1054/1442","line","Rika","47","117fbbcf13e4d1425e3c800f21cc89c8c39de9a3062e84fe3f7c2be97a658db0","do something! He won't leave
+me alone!"
+"1054/1498","direct","Menu","33","f1630083b734dede428cf2fb4afd18944fc4eecf45967600962d563138711c78","Looks like he likes you."
+"1054/1534","choice","Menu","40","c227ff1c0ba758b9ac085c240dfc63d34e76c91894d685fec8244cb1afcf142a","Maybe he smells food?"
+"1054/1649","line","Rika","68","40fc092c724f7482267ac9ec75d4a30c98c2d5fdd827eea31e76b69a387fb541","But... I don't want that...
+I... I don't!"
+"1054/1782","line","Rika","34","f9a1d5d67291b00606847f518dce65dfd30f77708e0a89c61e24aa9ea7f0c820","I don't have any snacks today!"
+"1054/2005","line","Rika","52","23828fa34037291546d7699f0bae8f9d2fce83c18a0ac5f4051c2f1862f7c85e","Aww, stop it! Go away!
+Just go!"
+"1054/2099","line","Player","39","abbf813338f3716ba1cb4558b151cbe8282facfa30f77dd90adc6eecb89eb20c",": H-Hey... (There she goes...)"
+"1054/2254","line","Player","12","0c235f6122106a2af7c0109716c073a8dc519f932d2bd20dcd9abcc56e170fa4",": (I guess "
+"1054/2271","line","Player","31","7d7e60d00940226df261e9b8d6843b917e20b56cd8218a4dec8eb80f8176a6c4","
+can't handle real dogs...)"
+"1054/2318","line","Player","10","bae5ef5952902df7043d8054ab5c1fede85daf8819d7148a70cd04beac3bef50",": (Oh, "
+"1054/2333","line","Player","27","a4d88515b9f2ec31bf33ea1d8c4712140cc597c628b0bf43e8f555795266bd0c","'s
+scared of animals...)"
+"1055/967","line","Rika","31","174651debe6b234be208fd43c9ca27aacae902006a8faaf51a8a4729a603c31e","Stop it already! Go away!"
+"1055/1007","line","Player","29","86949984ca3138ec1cdd7092c45bc78b5f50889f2a2b40d552b26ae990eda636",": That dog... (The one
+that jumped on "
+"1055/1041","line","Player","25","6c4b248ff5c7a9ff7a0910c14933fbaa554fd166f0d1055af63b10f396a5a826","
+last time...)"
+"1055/1442","direct","Menu","29","a3ce01313567ca2472e87f0d252e10a25fb1662471792bed2adf4bc96a03c751","He likes you."
+"1055/1474","choice","Menu","26","b4a8643642c34da13f730d52076fa5873c615208d2412456263464c64ce6b4f9","Cute puppy!"
+"1055/1575","line","Rika","72","0f1e1a84405f493f0140848b2f5020bf8bb3ba16f6c757b4499a1e31dcbd1613","B-But even if he does...
+I... I don't like it."
+"1055/1728 1055/1993","line","Rika","54","84f5f53c3080571daaf89f400a0e3e532a76de4b6c8e9ca96bae3a77977f9443","I hate this... I hate
+it when..."
+"1055/1896","line","Rika","60","8ecc53bceca8bfd4af143d858dbfe5c3b865f9f4b2b1cf2a8c57dc155a63247a","He is, but... But I...
+I don't like it."
+"1055/2223 1056/4082 1062/1788 1063/1795","line","Player","4","2c6f9224cf8a4e8be15217c4d2077aae3fe29f8e011785d1bca1863b1decd36d","...)"
+"1055/2250","line","Player","33","f3c05cfcf35095696e0881dd22681af49282e7d5076d6aa2903ac585b38ce48f","...
+Poor little guy...)"
+"1056/354","line","Rika","84","9850472a07a15aa35b01a11380bba449120d17c3cc243dccfcf15be9aefecc32","I've had it! That dog's been
+following me everywhere lately."
+"1056/581","line","Rika","66","9a70c92c0278993f22306fb6624b23b127144334686c6d5ff3e34a0a9b21dd72","And Frictor STILL won't do
+a thing I say! This is the worst."
+"1056/656","choice","Menu","36","96104a48e760f2730d8df1ea1942ca04df6302318c50d2839d6015440b03cee0","Maybe it can't be done."
+"1056/695","choice","Menu","32","5d5bff258214057ab1fe92bf79212e6ed786063b90fb20959d877a62be649e24","Forget the past?"
+"1056/890","line","Rika","66","0d5a4e24bbb386440bd602d6bf510029ef813fc89ebe2da95767007bb0bcb0ed","Can't do what? Recreate
+Frictor's personality"
+"1056/967 1056/1312","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"1056/1127","line","Rika","90","9e053f23cceccd04b09e8bcdda2ece90aa7714a0c3b549c02680eb0895da6a38","That's not true...
+I did everything right!
+The theory's sound!"
+"1056/1266","line","Rika","35","30c01924d31c7681fbd94ce768df70673aa110e3c9c1b21c188de4b4f2c164c1","The past...? You mean Frictor"
+"1056/1433","line","Rika","51","3ea1491e4d38fcf372fb9d6cf72a6ba419c01eae22b205b5a9ce7a259b569f3c","I can't...
+How could I ever forget?"
+"1056/1663","line","Rika","18","f38789391e745cfb03b7a827ccafd2111619fa5b1126ad332d48574a5f1b0860","Here he comes..."
+"1056/2452","line","Rika","8","10970d2a72fbb1661d7f502fc1fd389ec42b507793d8bcd10d2c48a107c42be0","Oh, you."
+"1056/2800","line","Rika","26","cfa9093baf594766d0912eecd5ebf263648f387fcbb002a4619037e73e8b7a56","Please, do something."
+"1056/2835","direct","Menu","25","09307db8fade06273e953925d6e0a8af4824a1b6345a4ee45449b31c59d74bba","He wants a cuddle."
+"1056/2863","choice","Menu","24","c70429886cf04d2b5300da743bf9cd56f48c4518b445c77865b0e43ce292829b","Chase him off?"
+"1056/3061","line","Rika","37","73aaccce4cdb7d366ba3f780fa7e9181b3ca708db87b43087efd8c1ab34c8494","B-But that's...
+I don't want that!"
+"1056/3183","line","Rika","76","c32d9a69ee18840d98abe13d4490294e3b8609ec6a21d7e992e98d04e25a600e","Because... because
+last time, Frictor...
+He went cold in my arms..."
+"1056/3308","line","Rika","36","06071ead1a9172997a6c03b76c9ba2a62ebd1baa6fbb32de7136fad6dbbcdc70","B-But that's...
+I don't want that!
+"
+"1056/3513 1056/3843","line","Rika","61","b2182d9a359f08d516e18281e939dbf5ecabd096846a5dc28f4713977995217c","He just keeps coming back!
+I told him to go away!"
+"1056/3635","line","Rika","53","332b4648b7e5247ebf7c230a8a6588120d3fe6dfe54007855a6071dcb9c4b5fe","I never want to go through
+that again..."
+"1056/3739","line","Rika","55","db5efaf1a537b735339c23d77e378265c733f231c6f868862c1b95abe8ef698d","Frictor... He went cold
+in my arms..."
+"1056/4109","line","Player","72","7aa43a34461e5fe997d541a60f262fc1583ae98549185f4229149ca067a76c6c",", why hate
+him so much? He's such a tiny,
+cute puppy...)"
+"1057/148","line","Rika","26","63fc7856ebffede345cc7fcf27fe1d30781565cb39277b00595450edcc4f56c2","Hello, it's Kawai..."
+"1057/183","line","Player","8","4ecb6aa5377843511ddef9de856a0af66f9932401607dbcb0ac15320eb0a51ed",": Oh, "
+"1057/240","line","Rika","100","2f9c668102602fa8731227437482c01a6713fa9f58400bc776de39050d81eada","I'm taking Frictor to the park
+now. I was wondering...
+could you come with me?"
+"1057/434 1057/660","line","Rika","43","7293d4235d6fba06d9d36d17e926ce44ae43ee6bded0d9d5cb9dfa3bf3a94f5b","OK! I'll wait at
+Riverside Park!"
+"1057/518","line","Rika","52","6f188b53ddca758c1c413057449d4388327dd30ab8fc3b4d8728b4413838c3aa","Aw, c'mon!
+Just for a little bit?"
+"1057/600","choice","Menu","16","749a220387de0df67d5b5e0a26d976fb0666315e9827da32e7299ccb43a455ec","Still no."
+"1057/719","line","Player","14","ad86c1298cd9dd86e5e810d38ca839db2d988a5c73a7ee78d8d3ebed4c6e0f0d",": (Good grief...)"
+"1057/767","line","Rika","16","0c31b054ad3d2ba31b258e933a79957328c82035e4daade655fc1cab9936710f","You really can't?"
+"1057/810","line","Rika","26","7689f5316648122598f68ba8f2e8d76f6754947b8f9001f9656bcb76e16cd09c","...OK. Another time."
+"1057/888","line","Player","37","645a41d4c87f8e3da0afc45ef4d89c2923808fa27c88d6a5a2218c33b0baabca",": (Riverside Park. Better go.)"
+"1057/1254","line","Rika","6","653d720179afa7e5665f07ce286790ae3ab3570bae211f25e594a0989b597546","Oh, "
+"1057/1361","line","Rika","29","c18097c37791e3fb2696806853c5e821724e03c49b046e57ccfb2f53583d0e3b","I've been waiting! I'm so
+glad you're here."
+"1057/1399","line","Player","16","964232190469da10359622bbcba2bb3f3cc61073756c7315905d73feca022cd8",": Something up?"
+"1057/1533","line","Rika","20","f02d0a20bba22aa8684a0e373c120c5a7a957331dc0b956c39c83fdca8c50194","Just look at him!"
+"1057/1953","line","Rika","74","ca5f9729102c20c194b094140b0758f1af0aaa091656b3f1d1e1c2689756b221","I've been trying and trying,
+and he just won't do
+what I tell him."
+"1057/2309","line","Rika","82","68d973746d413f99ea7b385209a258b11d94d12cc26bf8183dcba061f4a6a860","Why? It shouldn't be like this.
+In theory,
+everything should work!"
+"1057/2400","choice","Menu","28","8b19f1a924715a23c4b6b20b0f8f88f96213b4e0bb538287960d4d95dd3bea93","Take a break?"
+"1057/2431","choice","Menu","26","1c0ee0fa1c8dfcf8ee96a133fd9f7593aadadf510010b8fa1dabe5c516e449ab","One more try!"
+"1057/2532","line","Rika","59","a9f7f11f9e079733e6c31159955e31f19957a8ed3ab8b147c996ea205287e7ba","I'm not giving up yet!
+I'll try one more command!"
+"1057/2719","line","Rika","18","314faed2445e7e70e33577f7624f7758a9f7f7a70c5b348fa6f1f53d08b46752","OK, I will."
+"1057/3260","line","Rika","6","e5fb16bcabec98ec0d46e587a49b36ce0648d734b69890e31a8e5d0016e94982","Shake!"
+"1057/3673","line","Rika","29","2bba70d7e56f3d6b78581f52ef68c8633e84f28316234c667fa21a1ac1eaf7a8","Ugh. Why won't it work?"
+"1057/3711","choice","Menu","22","e0a40d6df31c0b703f0ed3f234db08a89c79713a68e97006c0146d65b55f9b7c","That's tough..."
+"1057/3736","choice","Menu","44","4109a756baa013ed9b4a2108530da6219e4a3c581a8f4f0b56c209a8ee011c46","Maybe it's all wrong?"
+"1057/4189","line","Rika","41","574b598bbba2cafc4f0723b1539f73ced186c574f00846324916b68cb8927789","N-No, it isn't! It can't be..."
+"1057/4373","line","Rika","8","26f878be15f2a18bf9e67e3af181e7efbf6a059d5c8b508fdc3fa470f859a2f8","Eek!"
+"1057/4850","line","Rika","37","dbca7d4fb87e377a875e00e25620678f1e6134f27115cfb0cf3cd11d72625a05","Oh, no... Why now?"
+"1057/4921","line","Rika","37","72a9439cfd9f5ce840cf521b757569317a11652e778a8129e39ede311ded0652","I don't want you here.
+Go away."
+"1057/5037","line","Rika","29","cf23e1a27362c8d0d5c3ec0af8fe6e2aaf4840de747f2debd36071bc2ec51710","I said go AWAY!"
+"1057/6466","line","Rika","14","aefcbf2ab894f7233245e6737ce7093eabadd12df522b0d717054a1b64132cc4","Aaaah!"
+"1057/6882","line","Rika","18","9c2e31f6a0335e3b15cc7079b57dfd54d063807a29bc3b1b1c2d0f9510908c58","F-Frictor!"
+"1057/6934","line","Rika","18","5fd4bfd9dee882e7ca30489e85a92dca6236c2edbba1f569e082b346c11e183a","Save him!"
+"1057/9759","line","Rika","33","011db6b2ba541901b5c23695dbbc281478519f263f4096211899e01251f9178d","Oh, thank goodness...
+You're safe..."
+"1057/9831","line","Rika","29","ebd4c576f9b9f27b31cdf25bcbea516c340f28854d970a26a36213019b6bd5a5","I'm so... so glad..."
+"1057/9876","line","Player","19","5686ea5c740150b92191f436d3aae10de4b6d8a31e07dbe799c6bf6ae02bb74b","'s
+holding a pup"
+"1057/9897","line","Player","41","49dc65f85220354f2a8470d40038e5809e52cc7d3e0f157857ab2aaf2b60cc15","
+She was scared to pet animals...)"
+"1057/10042","line","Rika","45","36b436f55152b389cd637ab86349fb3386259e6b636b966c4f7436f5f33c8dd8","Oh... So that's it, Frictor..."
+"1057/10114","line","Rika","24","573f3191cf39bd35e12a8e130c2205b5ef74ce72100e0a333f99236748ca6d58","You did it for me..."
+"1057/10165","line","Rika","16","a1b047e5bff486dfc2b8b813f216ec0ad5d8f1ad68c3afd9b4c038b911113d2e","...Thank you..."
+"1057/10208","line","Rika","16","936162a9a1d20f91bc861fbbcc830ace89b6bddba73bdab898d84b750c0be18f","Thank you..."
+"1057/10830","line","Player","70","878895b9eff3b8444d4d5622db07cf1abb726996c0c60d05c76155c2e2ebcaf4",": (Frictor...
+Was he refusing to obey
+on purpose this whole time?)"
+"1057/10916","line","Player","44","fe95714e849480911133744e61a80fe65d3ea3af23b6f1ccca0de255957eb674"," could
+finally forget him that way...)"
+"1060/80","line","Rika","37","2c8d68b6efbc723b37082323ee58e47ec2f7b6b138c75ee5962979a32109baac","Not today. I'm busy..."
+"1060/166","line","Player","94","738b562919621b6ac873ba5bc2e388c5725aa808eeb8a5bdc4270df3ed4197ac",": (She looked so worried...
+Is building Frictor
+getting to her?)"
+"1062/263","line","Rika","26","961216b17ed6365feafca75e117bf85e4ef4db46f3ac87730461a4e80c83f4cc","Wow! Amazing, Shiratori-kun!"
+"1062/316","line","Masaki","53","a9c18957843436b43a2543a44b091ccde7518550d3bd734a257c522055c59d83","Heh. If I've made you happy,
+my dear Rika, I'm delighted."
+"1062/378 1063/299","line","Player","20","75c44fa0647a10c71e0546eefd3ef7ad9cab815ed52c470e7ca415c640979b31",": (Huh? That voice...)"
+"1062/654","line","Masaki","39","cdf104b5ccae634ac6ae9450d47acf191911042de3f85b7edd8fbd32319b1fd9","Oh, it's you. At leisure
+as usual, I see."
+"1062/724","line","Player","22","945ba10a19cf1ef7985c49b0b91cb01b2dffa8c4c21474c35ba4285f0cf38c59",": What are you talking about?"
+"1062/804","line","Rika","70","ab2df6d03d56778add28b25e8c9d1637f0e480ed1f614624c4ebdf913e427b9a","Shiratori's telling me how
+athletic he is! It's amazing!"
+"1062/938","line","Masaki","72","d6575b6a0543504df4794fef3c432cd0a9e8796802f7da6fbbd734e9034848cf","Heh. I hate to boast.
+A natural at every sport.
+Handsome too. Perfect."
+"1062/1019","line","Player","51","0ec9b3e01d4262adba43c4b686f4a8b9b278e6a695c89f62bb58d9eccc6e91e3",": (The nerve... Who says
+that about himself?)"
+"1062/1173","line","Rika","73","ef2d8ee738b4a077ce305405c026872fff38e064623f5453a1e5c13647cdd5ca","Tell me more about practice!
+How much heat
+do you generate per day?"
+"1062/1293","line","Masaki","106","e6dedd146e728157adeaa7b79f97ea4f9b19fe3bb53ffab6b71d1d69f3a391df","Heh. I'm not sure I follow,
+but I, Masaki Shiratori, would
+give up everything for you!"
+"1062/1503 1063/1453","line","Rika","68","937e24fb420ef7233bf11cbeb24960329eaad11c93f5e0d07e7bd697638d5b5b","Yay! Then I've got a favor
+to ask. Come with me!"
+"1062/1691","line","Masaki","35","d844e5e2f093b5171e5c976393c3d2d05f1c2c36db667f03838c0291b719f64e","Well, there you have it.
+Farewell!"
+"1062/1755 1063/1762","line","Player","28","55b2d79a960794d6c840b9bc0431ea3cfc69d5cf796baa6a9deecc1a5f4e6c42",": (That looked like fun
+for "
+"1062/1833","line","Masaki","18","318cf802e0e305b5556c6c0d556aa3eb64d98bb83c178c7c6415ed9c4d31b663","Aaaaah!"
+"1062/1874","line","Player","44","e56a572c6bba333cfde5ee01650b089b6c495453765536b7dd7735b39fc8d76a",": Huh...? That was Shiratori...
+Oh, no..."
+"1062/2243","line","Masaki","65","2baf7f6714860f436b08986cbef88031ded23c052371d42f8be1d4887995454b","Heh. Such ardor... The price
+one pays for being popular."
+"1062/2317","line","Player","41","31ef810bb3c24282c0d06485c5fb330737dd53828225216fca89fcbac186d74e",": I don't think so...
+Are you OK?"
+"1062/2421","line","Masaki","53","22df9ef923dc5d61839bbc906b8855540b2c39299467087b78206690bf0b25bc","Ha ha ha! It's nothing. Some
+of us train harder than others."
+"1062/2483","line","Player","10","ee2e29b8eeaa113179c2dc856491aa69e7e3fa7db2833d41a96a9f3f99934700",": I see..."
+"1062/2551","line","Masaki","24","9c4ec366eeaaf6c8d6cc56d110e791c2fe5392ad5d19db63f980ad55d6d09adb","Well, do excuse me."
+"1062/2622","line","Masaki","16","cae8c20857c7627882c52508f8e8486b2bab2c9d447a831643f7b0db01825dd5","Ha ha ha..."
+"1062/2677","line","Player","33","3396cc52b91c940cd96b4208100ac64955817ced0de078bb076da5f376d1f21c",": Oh, he fainted. (Knew it.)"
+"1062/2810 1063/2029","line","Player","19","6f5f5c037b13fb9ab0e965ee0579995422dcc53048ff2585a5c16a2020fe8f7b","...
+What was that?"
+"1062/2887","line","Rika","66","43b9f7a2c24774a2958af49dba061e6c4f3ad34547b13a32ad42fed1c25109d1","Oh, Shiratori helped me
+collect some preliminary data!"
+"1062/2962 1063/2181","line","Player","20","c71517db9cd5988033e47ffe0095865c131af6cdde9f04cd30b9c3d3a4379191",": Data...?"
+"1062/3072 1063/2291","line","Rika","88","c4946e6e3ae05a2acd8d6376a8ef4a6a13eaf25cc2c9af8d4ee3a9c1241d4d7f","Hmm. Couldn't get very good
+data, though. Some people
+just aren't cut out for this."
+"1062/3300","line","Player","70","db46649c39b3c7765fa5ce7e71e4ac7e77e89f82aeba695b6dd9d9228657245c",": (What did she DO to Shiratori?
+I almost feel sorry for him...)"
+"1063/252","line","Takuo","38","b4a30e91d391680144aba909913afc317c0a4ae250c9fafe652ed5c89d365298","Heh heh! That's basic stuff!"
+"1063/575","line","Takuo","33","b9a83f3a9d0b0f8530a8b0d99d5108c2d4a64fa3800b5f7805213c7d630c75de","Oh, hey, man. Got time to kill?"
+"1063/639","line","Player","8","a93b763c402a1262dd47f997af119b66ff8cafc9162b0bba102a06d55336371f",": Hey, "
+"1063/652","line","Player","41","c1d260c353b7579bd614d2972e2b2c447259b5498d8ce2494ab8cf7a5d382765",", you're
+here too! What's up?"
+"1063/751","line","Rika","94","9f889832b908b00f80f432136ca5e3cf7deef275fd845c727852b2f955944335","Yabe knows sooo
+much about giant robots!
+From anime, manga, you name it!"
+"1063/925","line","Takuo","41","9c6626494cbe3e1e8b52d9efc7791cc6bb190a97c32be9c3cb615435dd0180e2","Heh heh. I'm kind of an expert."
+"1063/975","line","Player","34","4fb4b133501efed2550c3907be0650d9de1144955b052eef687110f48100c8b4",": (Can't argue with that...)"
+"1063/1155","line","Rika","51","f1e38084e230b343a6f1de4cdedc1fbdbafc2269b9eef4356ef7877d2ab84886","Tell me more about those US
+military robots!"
+"1063/1270","line","Takuo","84","566ecfce319085f20396c9876d164da81a307095d36def4d5e490172a361d53c","Sure! Leave it to me!
+I'd do aaanything for you, Rika!"
+"1063/1680","line","Takuo","53","2e516e5961b2a1e41680f91d108477198f9d419755e906ce0a5c321e03fa8f04","Well, you heard her.
+Sorry, man! Heh heh..."
+"1063/1840","line","Takuo","22","557dfdaa5497982e3004dbfa6051a694ed4ba61ab43fa23593ba053f19436679","Gyaaaaah!"
+"1063/1885","line","Player","44","be4d81b09dc1c134b24070e81eebf17dd07158b2aba6d3f99e103d8c94b7fead",": Huh...? That was Yabe...
+Oh, no..."
+"1063/2106","line","Rika","66","9568541a66f5baae0748745034f60719cfb39533bfb2651a90493ab8257a7687","Oh, Yabe helped me collect
+some preliminary data!"
+"1063/2525","line","Player","70","6d0cd275d09fa3c1d741f747e8923e121d61b5f1c5d446a88dec8e3649d433fa",": (What did she DO to Yabe?
+I almost feel sorry for him...)"

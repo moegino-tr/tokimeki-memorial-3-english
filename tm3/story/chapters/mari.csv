@@ -1,0 +1,1447 @@
+"locations","kind","speaker","bytes","source_sha256","translation"
+"2167/65","line","Player","34","b1a282c19f27ffb933bc80e006dcb49434735c79aa606310969865f8ef7f0491",": April Fools' Day, huh..."
+"2167/108","line","Player","8","0ec87d45d558e3761690e499f71d16cb4217fbdb11dd1f3b010345d33066d659",": Hm? "
+"2167/121","line","Player","49","c5338ae19f693c04a95088f11ffc39d69ed6e27821244ac42a61dfcfda9fe675","... Maybe
+I'll play a little trick on her."
+"2167/344 2400/110","choice","Menu","14","2ef580b40369be5a094425519487a92f568dfccae6b5112f55ed9030581dedb1","Say hi"
+"2167/361","choice","Menu","16","d2994472c5787c6dfd03b81c975a7a93af2f2f908bd3e8305930f3bfac2353a7","Leave her be"
+"2167/403 2167/2080","line","Player","10","32cb09abcc183682edc67fba8354953842b5aa46041bf7cf8ba315dc1caee6de",": Hey, "
+"2167/418 2167/2095 2190/174 2221/720 2221/788 2222/1377 2409/2832 2413/259 2416/2807 2433/328","line","Player, Mari","2","3420e8cfecc1fac671a6338ded49d4259808687840e47f302bb0d3c3a18531c7","."
+"2167/526 2167/926 2167/1030 2167/1262 2167/1509 2167/1735 2167/2203 2167/2582 2167/2757 2167/2957 2167/3035 2190/90 2190/215 2190/474 2190/867 2190/965 2190/1273 2190/1512 2190/1594 2190/1830 2190/2071 2190/2191 2190/2486 2190/2685 2190/3059 2190/3263 2190/3518 2190/3713 2190/3905 2190/4044 2190/4289 2190/4438 2216/269 2216/376 2216/560 2216/738 2216/991 2216/1212 2216/1376 2220/318 2221/421 2222/207 2222/408 2222/600 2222/885 2222/1166 2223/332 2223/462 2223/595 2223/826 2224/446 2224/812 2224/1410 2224/1759 2224/2280 2224/4316 2226/89 2226/168 2226/292 2226/421 2226/558 2226/610 2226/711 2226/972 2226/1065 2227/326 2227/456 2227/621 2227/959 2227/1101 2227/1193 2227/1284 2227/1377 2227/1482 2227/1573 2227/1712 2227/1957 2227/2143 2227/2269 2227/2861 2227/2990 2227/3509 2227/3566 2227/3733 2227/3852 2227/3958 2227/4263 2227/4368 2227/4562 2227/4768 2227/5320 2227/5479 2227/5683 2227/5763 2227/5858 2227/6195 2227/6290 2397/194 2397/559 2397/673 2397/854 2397/1010 2397/1205 2398/371 2398/520 2398/642 2398/830 2398/1119 2398/1235 2398/1418 2398/1592 2398/1787 2399/47 2399/194 2399/327 2399/518 2399/728 2399/1083 2399/1225 2399/1375 2399/1545 2399/1716 2399/1913 2400/414 2400/682 2400/780 2400/1081 2400/1230 2400/1569 2400/1713 2400/1865 2400/1983 2401/93 2401/156 2401/549 2401/732 2401/930 2401/1021 2401/1185 2401/1376 2401/1499 2402/53 2402/116 2402/533 2402/707 2402/905 2402/996 2402/1160 2402/1363 2402/1612 2403/677 2403/859 2403/1401 2403/1727 2403/2093 2403/2229 2403/2613 2404/677 2404/859 2404/1401 2404/1662 2404/1891 2404/2040 2404/2252 2404/2394 2404/2567 2405/246 2405/351 2405/432 2406/246 2406/411 2406/488 2406/605 2406/720 2406/808 2406/865 2406/1025 2406/1202 2406/1317 2406/1459 2406/1573 2406/1714 2406/1773 2406/1880 2406/1964 2406/2142 2406/2251 2406/2364 2406/2480 2406/2631 2406/2697 2406/2849 2406/2917 2406/3259 2406/3324 2406/3392 2406/3545 2406/3627 2406/3829 2406/3905 2406/4083 2406/4210 2406/4397 2406/4469 2407/103 2407/380 2407/462 2407/640 2407/799 2407/973 2407/1409 2407/1597 2407/1768 2407/1956 2407/2139 2407/2242 2407/2565 2407/2643 2408/57 2408/132 2408/297 2408/357 2408/457 2408/584 2408/686 2408/768 2408/861 2408/1007 2408/1301 2408/1407 2408/1444 2408/1510 2408/1677 2408/1836 2408/1908 2408/2090 2408/2377 2408/2460 2408/2571 2408/2606 2408/2702 2409/127 2409/417 2409/526 2409/648 2409/882 2409/1045 2409/1172 2409/1300 2409/1466 2409/1609 2409/1733 2409/2051 2409/2110 2409/2221 2409/2407 2409/2563 2409/2725 2409/2879 2409/3170 2409/3300 2409/3335 2410/254 2410/346 2410/530 2410/695 2410/801 2410/928 2410/1103 2410/1250 2410/1437 2410/1775 2410/1905 2410/1992 2410/2105 2410/2280 2410/2441 2410/2539 2410/2710 2410/2819 2410/2973 2410/3238 2410/3341 2410/3400 2411/57 2411/361 2411/593 2411/809 2411/975 2411/1137 2411/1210 2411/1362 2411/1532 2411/1668 2411/1928 2411/1967 2411/2095 2411/2274 2411/2417 2411/2641 2411/2779 2411/2934 2411/3136 2411/3218 2412/97 2412/328 2412/401 2412/466 2412/562 2412/760 2412/881 2412/1010 2412/1412 2412/1529 2412/1736 2412/1970 2412/2107 2412/2163 2412/2368 2412/2490 2412/2562 2412/2698 2412/2854 2412/3060 2412/3193 2412/3347 2412/3570 2412/3629 2413/153 2413/344 2413/604 2413/895 2413/1231 2413/1364 2413/1455 2413/1552 2413/1665 2413/1787 2413/1871 2413/2006 2413/2125 2413/2230 2413/2362 2413/2552 2413/2647 2413/2843 2413/2970 2413/3133 2413/3184 2413/3325 2413/3474 2414/205 2414/325 2414/570 2414/703 2414/986 2414/1189 2414/1336 2414/1462 2414/1586 2414/1771 2415/205 2415/330 2415/542 2415/675 2415/1024 2415/1368 2415/1542 2415/1757 2415/2016 2415/2192 2416/108 2416/252 2416/731 2416/884 2416/1281 2416/1411 2416/1697 2416/1941 2416/2225 2416/2330 2416/2464 2416/2571 2416/2710 2417/121 2417/256 2417/443 2418/166 2418/381 2418/472 2418/586 2418/693 2418/851 2419/87 2419/335 2419/591 2419/769 2419/905 2420/213 2420/546 2420/698 2420/805 2420/977 2420/1102 2420/1219 2420/1372 2421/92 2421/209 2421/335 2421/415 2421/876 2421/948 2421/1048 2421/1122 2421/1246 2421/1331 2421/1422 2421/1465 2421/1547 2421/1702 2421/1754 2421/1943 2421/2042 2421/2149 2421/2190 2421/2352 2421/2511 2421/2560 2421/2695 2422/852 2422/978 2422/1123 2422/1214 2422/1333 2422/1401 2422/1636 2422/1737 2422/1956 2422/2323 2423/852 2423/978 2423/1123 2423/1214 2423/1333 2423/1401 2423/1636 2423/1737 2423/1808 2423/1950 2424/857 2424/987 2424/1150 2424/1374 2424/1457 2424/1575 2424/1693 2424/1819 2424/2040 2424/2407 2425/857 2425/987 2425/1150 2425/1364 2425/1484 2425/1610 2425/1678 2425/1842 2426/656 2426/786 2426/949 2426/1197 2426/1280 2426/1396 2426/1514 2426/1640 2426/1861 2426/2228 2427/656 2427/786 2427/949 2427/1182 2427/1302 2427/1428 2427/1496 2427/1638 2428/75 2428/156 2428/236 2428/385 2428/491 2428/600 2428/730 2428/794 2428/884 2429/360 2429/708 2429/1090 2429/1217 2429/1355 2429/1539 2429/1687 2429/1846 2429/1981 2429/2077 2429/2206 2429/2312 2429/2453 2430/360 2430/710 2430/1114 2430/1243 2430/1388 2430/1580 2430/1747 2430/1883 2430/2039 2430/2208 2430/2339 2430/2437 2430/2522 2431/396 2431/710 2431/1034 2431/1276 2431/1431 2431/1642 2431/1921 2431/2076 2432/396 2432/716 2432/1032 2432/1282 2432/1437 2432/1648 2432/1927 2432/2082 2433/220 2433/412 2433/594 2433/665 2433/801 2433/927 2433/1373 2433/1561 2433/1954 2433/2123 2433/2296 2433/2607 2433/2830 2433/2950 2433/3108 2433/3274 2434/163 2434/290 2434/482 2434/615 2435/163 2435/290 2435/482 2435/615","speaker","Mari, Takuo, Guest, Masaki","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"2167/544 2167/2221 2216/578 2224/830 2224/1428 2224/2298 2224/4334 2397/212 2400/432 2411/611 2420/231 2431/414 2432/414","line","Mari","6","68e0955710a3e640c82c2248700a780b7e4342dd3d1fc7f00404113ebb1dc8a4","Why, "
+"2167/632 2167/2309 2222/291 2226/817 2400/520 2401/1137 2402/1112 2403/1509 2404/1509 2409/756 2411/699 2420/319 2429/470 2430/470 2431/502 2432/502","line","Mari","3","0f1162e5d07d6ce6f390bb67a8dbe153876af963010fb63d7b88a3e1000faf5b",",
+"
+"2167/651","line","Mari","25","19e9ed39cdfcb9ee7cb6ac02c340def48ca51dfa03a8fc170bd3c7105a5b17cd","what a surprise. What is it?"
+"2167/720","line","Player","63","60a7d969d6dbc9ce3133b92477ba1afba25418abda7c75722237ddc39c27b7d7",": Yeah. I figured I'd better
+tell you. You'd want to know."
+"2167/944 2167/2600","line","Mari","22","3b57d8dcabea25652d72c4f0ab9fea4a026e541c8e3d5dfc9323155de3070beb","Oh? And what might that be?"
+"2167/975","line","Player","26","0991fd595d015914a26371ace3a72f4f2a33119ef614d35322327d55473caa18",": ...There's a bug on your back."
+"2167/1048","line","Mari","35","7e62067621e380e22a98f09158baf88e33c6e5640ab7373273969cf43a26f40e","AAAH! G-Get it off me!"
+"2167/1092","line","Player","65","31a3e04f50303bf02b401b2e24236996147ac9cbbf703b4d089386eb848c196e",": (Ha! She fell for it. Boy,
+did that give her a scare...)"
+"2167/1280","line","Mari","26","36de9f7af36d311bb15ca0dc77fd275f1049759b7bf60de25ab97784f80ff22b","There's nothing there,
+is there?"
+"2167/1315","line","Player","10","c50e0c9d77bdb7e654615994fad20ddcaaae1a277010816edcf92007751c48df",": Hey, "
+"2167/1330","line","Player","27","87cc77de3a886fa3ac85b4f683c43f730f5c6c3a603130f6e79611066f129b4e",", what
+day is it?"
+"2167/1527","line","Mari","88","233fe4a5b6b7bf9a79409c794c527ba2b63e9409ce0f01ca3310824069152b6f","It IS April Fools' Day.
+To think I, of all people,
+should fall for a lie of YOURS..."
+"2167/1753","line","Mari","28","7117eb6aca889ead246c0b530854e1f117c21522440a56b413c060996cedf286","Your face is joke enough."
+"2167/1790","line","Player","8","684344caef1dc4d7d281e046dfd14a0cb68210f217c6211705e39b343e25583f",": (Wow, "
+"2167/1803","line","Player","49","20527c216885f08ec5d783810d3a8850ef20ec89470523ed2e079ece78801880"," fell
+for that? That was almost
+too easy.)"
+"2167/1927 2167/3268","line","Player","28","48c41efe2f88477b4222bcd17a57b40afad5f0cc870751b4a3a74bf50ed93e1d",": No, I won't lie."
+"2167/2011","choice","Menu","18","8f8c45bf369b2fea7fcd9e95b63c9a74ae889d337a98a532ce25d5cbb5a11c28","Try again"
+"2167/2032","choice","Menu","22","7b8e6fe90bef8ed4ea14a4769e7e7faa1197695586696767fe6dbc8fd895b31e","Let it go"
+"2167/2328","line","Mari","16","4a13c78c2d56e5925646a863a9f8ba017ceff60e8c0c8915dd9f99ef79b6d30b","what is it?"
+"2167/2388","line","Player","51","173accfb7940ef1b3c81c100eff6ba9e1d864a3280acc29dc0c724b30b3d4b45",": Well, I thought you'd
+want to know..."
+"2167/2631","line","Player","28","fa5a214d9e33de08735d885c5591a98f405324ed72d964dad8e5429955087367",": ...You've got a spider
+on your back."
+"2167/2775","line","Mari","29","210ada212bea218768733445d4d64eb08ad6aa976a7ba1770fe11682c643d8bd","I know this one. You're lying."
+"2167/2813 2398/734","line","Player","12","1e06f30cb43c4e9872fbc157d52ce5539fba9b70046d043f6d444c0172d602bf",": ..."
+"2167/2975","line","Mari","31","ede57a3a3f9cf4f84601b63e1f01d2d01a5bdd1311929075bfb1edfe0946ad37","Y-You don't mean it's... true?"
+"2167/3053","line","Mari","29","2ea70a3f6a9da31f2095f268b9183fb5c6e799c67cf75355d07a0d3ba4521680","AAAAH! A SPIDER"
+"2167/3108 2222/372 2223/267 2403/559 2404/559 2407/222 2409/188 2421/175","line","Player","6","5675ed77d0a1e0acd1299bb14816e69f8fd606c8331cc254d4e7721d1199a884",": Oh, "
+"2167/3119","line","Player","21","b6bf63fdede32d663b7cec629dde9c3af72e6f5fc28f8b7814b51068ed24f32c","!
+...She's gone."
+"2167/3149","line","Player","35","390c0627662cc2e8e0b82015442c98378951a5529faa13d91b96f54ec3ebc14d",": (Didn't she fall for it
+last year, too? "
+"2167/3189","line","Player","24","08e6a5bc3beabe1f9b7b1516476aa60fd02ff7a39bdd728ca6a848ba1501e2b4","
+is so gullible...)"
+"2190/233","line","Mari","84","d01147c0f99a9772d4f5034a44fe8c2223a89b82b7a420d05fe944f9615f72ee","We're partners for tonight's
+test of courage. We have to walk
+to the school and back."
+"2190/326","line","Player","35","49284b55e7973485bc9a749e6a611ebcbbebe52598e4d5d0d8917892c639fbb8",": R-Right. Glad it's you!
+(Isn't "
+"2190/366","line","Player","20","96b50faafee6e54f8f232564dd1accbe777e31055e3bc8aaffb9b952f18e0746"," scared?)"
+"2190/492","line","Mari","84","0373acea5a9d5cda0314690967e5b9d067930a833c908498cb8f59d9cd71fc36","I'm not at all keen on going
+into the school at night.
+Let's be quick about it."
+"2190/585","line","Player","29","eb57b4388147988a5a1cbaccbd4b8032333c18fc0f5978e73126cb74c8372961",": R-Right... Shall we?"
+"2190/885","line","Mari","71","0f7560383c20afdfa5e3b647649d2dd074c05f644699b1c2913fb0333b17cde5","They say the piano
+in this music room plays
+all by itself at midnight."
+"2190/983","line","Mari","61","3f8e32d8e3aae6db5fd235ab5b5fec6dcbe69a4cfe1bb298a39871009aeaf2ea","Of course, there's no truth
+to such a ridiculous story."
+"2190/1053","line","Player","18","75495aa81bfed1ea5f76b876b349f3d0989eb5675ba8b577cdc5126650be6b9a",": Y-Yeah."
+"2190/1291","line","Mari","35","a11a3ed083acd64c629bd4d6cf27e29fe98c5fdbecc348c5911c1ddba435c233","Who would believe
+such nonsense?"
+"2190/1335","direct","Menu","37","0d395e0718da919bf440c6eae50e18a8d455fa6696a4763cdb28b77f41e672e5","A ghost behind you!"
+"2190/1375","choice","Menu","32","7eac00bbbd0313af32ab82c4809f0d5c955f5e050448050ca69aac62b96a55de","Did you hear that@"
+"2190/1530","line","Mari","55","77996894d9fd88482b3922be5b6ca7ffbe9ca46201b9fbeae28017af01413f46","Wh-What are you saying?
+You needn't bother trying
+to frighten me."
+"2190/1612","line","Mari","74","96e1854b53ab4324d09ef067ee4256f3206f802cb9337e4b7820d8b138f23312","Come along. I want to get back
+to the lodge and have a rest."
+"2190/1695","line","Player","14","4b3ed56f1dc32c8f2cb42bf27cc67dad9a8bb3b9945e251628b75091ce566b6d",": Yes, ma'am..."
+"2190/1848","line","Mari","76","f7d474277491ad0afc5b9e19f854328a149e9e93c4e2fd7f0c67be0ce5ee2305","As I thought. A complete
+waste of time. I'm retiring
+to my room. Good night."
+"2190/1933","line","Player","16","1771373a7ead3ae5edc4174942fde0be8ea9806f2b4608395f48d94128b8425e",": Night..."
+"2190/2089","line","Mari","39","dcaf3fefcfbd39a22082dcfa9a08c21ca87cd489546c67a61ab5d63171f0fd7e","Who would believe
+such nonsense...?"
+"2190/2209 2190/3731 2400/1248 2410/272","line","Mari","10","0a0a39a23d968038b6135eb7825a35667f28ef942d728f4925e6018672732e6b","......"
+"2190/2228","line","Player","43","aca04ee164918db7ba1f9d657d5af09cd6f437e810f863203ff16a52413746dd",": ... (I-I hear a piano...)"
+"2190/2504","line","Mari","57","fd043992643920ce5a65a186278b6e4bdcccd41ea4d19ebd422856ab51c0776b","I-It must be a prank!
+Go and see who it is at once!"
+"2190/2570","line","Player","31","069e2ac8d8a4c05b17ee835a13674725e66cbecef77238ea10b820f396b35a1a",": O-Okay! I'll go check."
+"2190/2703","line","Mari","70","96963d85512948dc2f4f57a727482a5b20f6dfeee4a6c670024aaf4d989b09d6","W-Wait! I can't very well
+rely on you alone. I'll come too."
+"2190/3077","line","Mari","65","70c10972a5064407be62685c5580c86bbead8b20da52eb2e4dc5e6622c75d660","Oh, for heaven's sake.
+Just a radio. Who left it on?"
+"2190/3151","line","Player","28","0299130ba01521b7a892668858cbaecd37b59342d432c3e84f159ac2cb253ed0",": Oh... That's all it was."
+"2190/3281","line","Mari","68","1d1de004f2b6fed575b32b4dcb6a355b724be47a0260998d881cec644b84f8d4","Unless... did someone
+leave it on deliberately?
+The very nerve!"
+"2190/3536","line","Mari","78","cbd3b0db551fe7e27fc36241f77377e114a072bb0b5dc7f59300aa4ae680fe15","Did they really think
+that would frighten us?
+How tiresome. Let's go."
+"2190/3623","line","Player","37","9371470ef9f4d27b0c3b8f93113257d5f8d124d8d84b906298f6b7d073afb27c",": Yeah... Some joke, huh?"
+"2190/3750","line","Player","16","50831787a1e1a5c66d35412cac5a3b93d6bd4d2f906a46303022cd3b354c69e1",": But, "
+"2190/3771","line","Player","50","469df3a0ace690118dabbf5caf39086ba31c0afadb76ab649687016a96d71ca6",",
+you turned it off, didn't you?
+D-Don't tell me..."
+"2190/3923","line","Mari","66","aa84536670f815eb221d4e486145bd5445b69c354e892395c45e5ec936c5e019","Y-You're imagining things.
+I hear absolutely nothing.
+Let's hurry home."
+"2190/3998","line","Player","37","e0680f60acaa901f3d92de955dbf119d1a9108451a0555e47f6eb0303bfda433",": ...B-But I can hear it!"
+"2190/4062","line","Mari","18","07758d417daf5e552444c4f923c5d199f32e2efa4c74ff726ac214b6af37158b","I said, let's GO!"
+"2190/4114","line","Player","20","112075679439f7ba7ee9837f891cad20600557e55769cffb20884d6798ae49c9",": Hey... Wait up!"
+"2190/4307","line","Mari","80","8a356351d2ca29dce5b02e1f3cf9bf216f8452aba9055d71d22f45bd037c8145","What an ordeal.
+And all your fault! As I said,
+a complete waste of time."
+"2190/4396","line","Player","33","3f4d2e53a04bff3dc47dced26aeb6c5710f78d17b14b840e313ff8421cd3971f",": ... (MY fault?)"
+"2190/4456","line","Mari","43","08f28ec7245975d734230476cf4c152837739635d5a0cdbad06ffdfcfe9bd31f","I'm retiring to my room.
+Good night."
+"2190/4508","line","Player","55","d8761b0cbd33638815e5ea9d291cebbc281b667d88c12043e9fa6bacafc9bc7d",": Night...
+(What WAS that piano music?)"
+"2216/191 2216/701 2405/283 2406/287","line","Player","8","4ecb6aa5377843511ddef9de856a0af66f9932401607dbcb0ac15320eb0a51ed",": Oh, "
+"2216/204","line","Player","25","90aaf86c8fdd2f7e3e229505ddc18acb5f09727f6684d92c6c58cbdd5d0a552b","!
+Small world. What's up?"
+"2216/287","line","Mari","30","51e65cb6ec10847b62683f12e26738653b3c07698694d738fbb0737589fbf7dc","Must I tell you?"
+"2216/326","line","Player","10","ee2e29b8eeaa113179c2dc856491aa69e7e3fa7db2833d41a96a9f3f99934700",": I see..."
+"2216/394","line","Mari","39","f54ffacd175a8e3ae67949f0d71c336883cd70cec372bbc4fbef0587769db1c7","Do try to be less familiar.
+"
+"2216/449 2401/1517","line","Mari","10","34460d3626c8cbb790b81a7c97e880e2fa8ce9bc241a1588dc65ff9d13fe7317","Excuse me."
+"2216/488","line","Player","28","07f9f5364f21615ceb6bba78ec51df81b264dc77e01f7f33a77befb43a07bc42",": (Caught her in a bad mood...?)"
+"2216/666 2397/300 2415/1108 2416/1803 2419/171 2421/2294","line","Mari","2","0e482408b344ed30ceeebe40386ccd82956b39b30d828f4723ef91a918888a16",","
+"2216/684","addressed","Mari","8","4a03f2b93b0e3c24471be373e4e3597f5aa7a2fc63257f50be267011e7514c6a","Small world!"
+"2216/714 2433/352","line","Player","15","34b80831075b08b545d9b4c4409e33e77e51753122cafd28bcb3ca8d54203654","!
+What's up?"
+"2216/756","line","Mari","39","bf188a035c8e66193ecb91d2f87576b18853243b185a2c825ac69d84f1f03197","I'm looking for a suitable
+spot to sketch."
+"2216/804","line","Player","10","f287a1185b307bb2eafe2af515927f673e8efc7d6df2fe2fc8e7bf8a1b387377",": Oh..."
+"2216/823","choice","Menu","28","b9df1ce321f24b918f46baa5c72370e212aa2f1498d464652a8bb7aa93915b20","Art homework?"
+"2216/854","choice","Menu","42","8c6001056dcad5176fd0c4fa1588b547a50bf9bcb6c5390a5626efb8686b61f8","Honing your eye for art?"
+"2216/1009","line","Mari","118","2633d7a420cc22bf1ffaf3ae72863a7e68d09f83b086a7d2c93b90064f7eee4b","Not exactly... Shall we say
+that my abundance of talent is
+simply crying out for an outlet?"
+"2216/1230","line","Mari","118","5d309f37421a9ca6e8e8ca7605a2558c641b6421a3a82cfd723c05b33c38813b","Nothing quite so grand... Shall
+we say my abundance of talent
+is crying out for an outlet?"
+"2216/1357 2397/1155 2398/1737 2399/1863","line","Player","10","098e2eaf4031c72206ddbe2c8b8cb0f1096b7ddc61caa028cf988cb35e3372c9",": Huh."
+"2216/1394","line","Mari","22","e0b291d387cb3c2bed6942d2cc6e8004bba748e722a885035dfb9892c9d9513d","If you'll excuse me."
+"2216/1425","line","Player","18","a377d010c7e097d443ebcd8de8112f6a4398e0c0740c4ce3b327926c37b925f4",": Okay, see you."
+"2220/47","line","Player","16","7e900bfad637e2899b76d27ead0b3c39dfb5cee2b7674c03d5a9781a81ef5abc",": (Time to go.)"
+"2220/72","line","Player","25","ae74a4fdd6af68586bf7dfa7917ba88aa3795673581f98badcd60494a6055ae7",": (Is that "
+"2220/102","line","Player","12","bbd13b16c820d056e6d282a972e5ef90a92a078bafc4f863e4badfbaf67280ec","?)"
+"2220/123 2227/284 2401/644 2402/619 2406/3014 2412/1567 2413/2469 2428/126","line","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"2220/130 2400/230","line","Player","2","51825c32bf188d6f7e7aca4c6d8608a9a7298c2b0d02cf8c262e96e8580b9533","!"
+"2220/336","line","Mari","64","5976a6309416287a1cbd49a0df6fbfa9a5b89c4a37d268944b04587f14e2acc3","What do you mean by that?
+Do stop taking such liberties
+with me. Good day."
+"2220/429","line","Player","34","c0e8fda60ad05763dc2d49e1b5082f49460b3fca9d7250dfaf221dfba318c96b",": (Wh-What did I do...?)"
+"2221/78","line","Player","14","01c2afca0991e8072ec1bec16affe59b14cb9f5e51787898112f9b6c1f99945d",": Wh-What?"
+"2221/439","line","Mari","4","e36cf06d44bf490fe0a6a012a7909095d72cb910148b996407505116c2de8ced","...!"
+"2221/707 2412/216 2413/270","line","Player","8","37cd77f99aeee8c876bff0727e02d4ad595f1ed4c2c17d24f0d9f40eac9b6938",": Hey, "
+"2221/736 2406/776","line","Mari, Player","8","a88ad4c509034e7e3bb59160705d7cdd38b4ad78e1780cfe01c24679afa74464",": ..."
+"2221/773","line","Player","10","cb12eca6613aecddd0d1b5794c23aa70e79c9f982f7ac7a0c466d98b0906b011",": ...Oh, "
+"2221/799","line","Player","20","0ae24e2797fc96cde63b74ec676e180b81629ec9363f690dfd10711a46a134e2",": (Did I hurt "
+"2221/824","line","Player","31","8c0a02e44276bc1478ab9e8db242ad2844025b9ef6a917443a75a54494acc453","
+without realizing it?)"
+"2222/59","line","Player","30","603b2ba3334a865de3666482a971492b567548c531db0a82e98ede02d6e26f11",": (Who could it be this early?)"
+"2222/310","addressed","Mari","37","12e3cce71915c8edae5d2eaf0ab65dad5650a3c937e6c40f98da4ecfe1c66a4f","Good morning. Are you ready?"
+"2222/383","line","Player","16","e5760fdb28459946041c5fac706221dbf0518e179a501ede60e8eaa97fe1ddb2","...
+G-Good morning."
+"2222/426","line","Mari","20","e78ce37a6b9828ab0d874bd44c43c983bb87f873ea47f37f91a8c1a8c0025acb","Walk to school with me?"
+"2222/455","choice","Menu","18","e9d00fa616cffc3d9ca24869be2cbbe923f0c970581a03a0e8c543a3be84098b","Walk together"
+"2222/476","choice","Menu","28","773445bbd23e162540d6a0a1e9d8618e6c4197dff3724668b3960a2dd7a7e573","Sorry, too sleepy..."
+"2222/540","line","Player","51","98de2ea5b7fbbc1e7e84ab2e5e174f902e339b561792d356ae6c70a6fdf498ae",": Sorry, give me a minute.
+I'll get ready right now!"
+"2222/618","line","Mari","51","ccf1bf8d26c5a281e3691444bc9c2e5c1e9856e3a6f6774305e38753ad5ca7cb","Making me wait like this...
+Have you no manners?"
+"2222/903","line","Mari","78","641521416ed7dfeb635b744a952eae0144fc28df563f986491f34b257037de9c","Very well. For the time
+being, I'll come and fetch
+you so you won't be late."
+"2222/990","line","Player","12","87e26b715b23262cf8218b49005403f3e646e80acabf50a115b0ccb09cc3d9b0",": (And so "
+"2222/1007","line","Player","18","453275269729bebe49772faa536e4ca6e71a17e3df7548cd3273dfa91aa51b41","
+and I walked
+to school.)"
+"2222/1184","line","Mari","82","5ba2d017630623f4ee6e76ebaa4faed760b6579cde39742fb0317be7e92607e7","Who do you think you are?
+I was worried about you...
+You'll be late. I'm going ahead."
+"2222/1364","line","Player","8","55bfa30395f6f922219d280d4ec4c2aedaa0e14d2c1fcdc07e77f3d1250dfd16",": Oh, "
+"2222/1388","line","Player","59","2cee25bbab5abf2ff51fd92a56820239fdae14ed837f91b530afb523384b0054",": (Was that mean of me?
+Oh well... Back to bed.)"
+"2223/47","line","Player","25","e1684d7859bd2e532c9f7609db6b63102c8b6b423aa4845b880bd0d3cd158ed7",": (Ugh... Just my luck.)"
+"2223/93","line","Player","25","1761a332e02c3929e509302c6a239fedcdd071aa79d9a30c74779a7f58c19652",": Yeees? (Who is it?)"
+"2223/278 2226/155 2405/296 2406/300 2406/3021 2407/209 2412/203 2413/2476","line","Player, Mari","4","0652435a4f76e2089277f9956312dd70cb0540a87828e0cdb72c7cc4516826ab","..."
+"2223/350","line","Mari","43","34c80bcd3641caeae1d09fdbd278da925db903466b17be3651b5adfb5d7cc26d","I heard you went home ill.
+Are you all right?"
+"2223/402","line","Player","20","3376f8d58c85b3e87424179ba2b65b6bf1cc4587a25abf57fc9e1923735e7dd1",": Hanging in there."
+"2223/480","line","Mari","43","094941ae39feea42f5d5977165c4c5c283a57facbc126677d8ffebebeff862c7","If you're unwell, do tell me."
+"2223/613","line","Mari","72","bf39f60982b6f3751dcb419fc6dd064622bc0b0ff77751894c639a36d8a5adb1","I'll introduce you to my doctor.
+He's quite celebrated,
+you know."
+"2223/694","line","Player","43","2af4b7d28af0065fe364b00d22a9b2631bf6326bca6a2e96899e95a80af14741",": Oh, thanks...
+But I'm fine now."
+"2223/844","line","Mari","68","1036955de38e9054c62b6cd8b6a74787f27697997f7129923367ad25692d92ac","You're sure? What a relief.
+Well, I'll see you at school."
+"2223/1027","line","Player","70","3e68b3e4b8cfec3f6955dff6155bf97f453f52dc55462e5fb618c1846111e0b8",": (A bit much, maybe,
+but... She came all this way
+for me. Wow.)"
+"2224/464","line","Mari","7","a3f7e5e57aaf9566a459a83cc25646651326cff2d66ca535d90e94264ee50d2f","Why, "
+"2224/487","line","Mari","30","044497c22a1cc309f7b36d6223c2d350601e6cdcc9773aa8ecf6d410c020d020","you've quite an eye
+for prose."
+"2224/852","line","Mari","39","c457df4fc8dca1ba733a53db7335794d30a70fdb54e9611d4d3dad7ffc289ad0","such dedication!
+How admirable."
+"2224/1450 2224/2320 2224/4356","line","Mari","14","bf45adb566ac7d6ddfc031cb8aa85fd37f5d35bfe58c5ad6a9bd0b6818276c01","how splendid!"
+"2224/1777","line","Mari","46","55b0da8c755da04493ce1dfb2a335ce8d795dbd1f61bd0f9dd03b38e19ab3cb2","Your eye for art has improved.
+"
+"2224/1839","line","Mari","24","f36eec98117daf971d6fdb35ef112af96602694867a2752423f4c0ed78a0d7ae","You've worked hard."
+"2224/4379 2414/1058","line","Player","20","5e8fd2e8a0ec29fd4eb9174e0bf48bd35268f7e07f2db53f9326b7a0f8a10cf7",": Thanks!"
+"2224/4408","line","Player","28","0bd88072ed5c2c8233086a5e8d2afde7e3aec1ea8cfaa8133aa95054367f2a62",": (I'm glad she said that.)"
+"2226/54","line","Player","18","af5be2fa5829f0277eb5269716a894f320da902ce771987ad23c2adf6f80839f",": Hello?"
+"2226/107","line","Mari","26","a306011c34caec45021522acf0907cc4db0a582d7373c63821d7ef1fcdc7ef78","Hello, it's Oda..."
+"2226/142 2227/401 2397/121","line","Player","8","8c7604a8fe75384a0f946bbcb717dba7ef5c8e5d1e7a603a0dd36377a87d91e8",": Oh, "
+"2226/186","line","Mari","43","27bded71101b07835a944560cea06b2a858b2eef83f104bed4407aad169984a0","Forgive me for calling
+out of the blue."
+"2226/238","line","Player","45","f00a6f19d02bd4b5123a424e05aea10364fbc6bc1de26ccc2ab01d6f5d9b5734",": No need to apologize.
+What's up?"
+"2226/310","line","Mari","102","c5546af883a4bd2ad4bd34e82a5a234135b6e5de877ea0fc811a7ef0155f54c7","Well... Tomorrow is Christmas Eve.
+There's somewhere I'd very
+much like you to come with me."
+"2226/439","line","Mari","26","be77bfe3b166ea7ff582c38a823bb3ddf67bc85abfeb570330f566c83600410d","Would you be free tomorrow?"
+"2226/474","choice","Menu","22","4b8331b2267dd51a1394e1cbd803cdded596d4c134da6e41fdd562009b17a8d1","Of course!"
+"2226/499","choice","Menu","22","cf0a99eb2c620299f73576cec4c24d2caae78a0fea72b219a7e1e9878a605482","Sorry, I'm busy."
+"2226/576","line","Mari","25","3220aa1dd94ba1f40f41e52decaa56a59f46999633b13507f048deb1c554a2af","Really? Oh, good."
+"2226/628","line","Mari","49","b5dd870ff36599af40de66fa8e340f372586fea93459056723a027539c587185","Shall we meet at the entrance
+to Hilltop Park?"
+"2226/686 2227/3097","line","Player","16","265c06009c038637290cb80c87b4a6791181345651a358500700d1044915ded1",": Yeah, okay."
+"2226/729","line","Mari","6","5f2c6cdecd477a3e76e3660d5e7751474e4e0d1227463b93dee11c55d05f45e2","Well, "
+"2226/836","line","Mari","43","b05d2332c2216171a7fb081620140fc60a0881690e92aa6956d58942d1483fdb","I'll be waiting for you tomorrow.
+Good night."
+"2226/888","line","Player","16","9a634372dfdc5b5b397dfe9b199d1d8e3865bf3d34a1dc350a899eec78355c41",": Yeah. Night."
+"2226/920","line","Player","22","64ba7d19bedff7a74b0215970696a07c58b6a607aaf3a35606baf270d24dd9a3",": (I can't wait...)"
+"2226/990","line","Mari","16","f1b1cd9710d77f6c6d4c034db9863a3dd3b02d372c75b3b44597a39f417817a1","Is that so...?"
+"2226/1015","line","Player","41","5d693429b25b4c970baa64a309fbd6dd5f766cab3f17f33209bc9b3db94dda63",": I'm sorry. You went to all
+the trouble of calling..."
+"2226/1083","line","Mari","62","68f81f92f0664fbd1a5a62db79c9d391f40b889013f90336ea0c02e9c23f4a1f","...Never mind.
+It can't be helped.
+Forgive me for disturbing you."
+"2226/1161","line","Player","28","f7f1eb0198d6af599780a0a066c93b8cdbcad2fba912e56ad101e3af25c41d68",": (Did I hurt her feelings?)"
+"2226/1327 2226/3240 2226/3255 2226/3270 2421/3001 2421/4914 2421/4929 2421/4944 2428/1243 2428/3156 2428/3171 2428/3186","line","Sound","6","5da8ff810397be5cb51db6d62f26d4257cb18b6eda20194b29c48e3575e14357","Click"
+"2226/2856 2226/3079 2226/3115 2421/4530 2421/4753 2421/4789 2428/2772 2428/2995 2428/3031","line","Sound","16","c894eec486b75ff289405f734c606207f5f4831209e5fcc9cfa38ff25c30ec8f","Rrrring..."
+"2227/68","line","Player","16","c664107b4e957911f9d38f77ad3423f7d9650d6bb3df813d2a6fe38b2e0b5050",": (Time to meet "
+"2227/89","line","Player","38","6dd8ebb4374be329a618402671edf7f40cc51d892a250e03a65b2284c782c880",".
+I'd better get going.)"
+"2227/136","line","Player","42","62109c5745772af4d1a385a8e3867ff5861dedaabfcc4859b569b470629c94a4",": (Hilltop Park, right?)"
+"2227/291","line","Player","26","3104bbaf32437c5f26aaf11c91ae417feb3a997b99d7d3a7413ee559aaad0a36","... Isn't
+she here yet?"
+"2227/344","line","Mari","18","10515299da38d251ce7e2e056618306e5b15db9fac69b2d965ef1bad37509494","Merry Christmas!"
+"2227/414","line","Player","23","a68779e49802044bfea19db7b60bee3f87f959edfd12264e2a8c00ff37871c40","...
+Merry Christmas."
+"2227/474","line","Mari","61","2f62eecd2ba1da7f51810cc3944cb40799a6b71938d3118acba6533637d50917","It's so cold... I'm sorry to
+have kept you waiting out here."
+"2227/544","line","Player","32","8d2c6ee29d1ea065d8267d74ea33e7f38e2d0a08e15c6f533c069f95b05db19a",": I just got here myself."
+"2227/639","line","Mari","35","4f32f3a391e5b5f2dd4abca213d49adae9b6f233708697159f82dc4813d854a9","I'm glad. Shall we go?"
+"2227/703","line","Player","49","2be24ce25a83326cc4c5b0b72acec7cf26df5f928f0bb3077dd6b5c41bdad295",": Oh, wait! (Where are
+we going?)"
+"2227/977","line","Mari","42","81e2852ef3290e061339bfd5fff5d0c1a5f66ca2357ecf0c152c96e80bbf0dbc","I come here every Christmas..."
+"2227/1028 2397/1307 2400/2208 2401/582 2406/4615 2413/3585 2421/2801 2422/587 2423/587 2423/2038 2425/1941 2427/1737","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
+"2227/1035","line","Player","47","8e8ed46468ad901cb69945e44f644730cbde3a72b59ffb0cab499aa3ed05f290"," wanted
+to bring me to a church?)"
+"2227/1119","line","Mari","65","1a13ba6a3ae7d6d7daf956a1f0357ebbf04fcca8a113a37ac719ed321146fdf0","There's nothing like spending
+Christmas quietly in a church..."
+"2227/1211","line","Mari","28","7ed6a73e4456bdc2ed04a1e367c4977aa965ff48de8c753eefa6cd0df7113fbe","It clears the heart somehow."
+"2227/1253","line","Player","12","27ec724bd4632e2e9928bb0664173d9e17ac8e4b1d19ce46cca50c9ef6da2974",": It does."
+"2227/1302","line","Mari","66","9b2556dc3d25ef680e9eae1c1a2104a6aa73b6ad450a976fd0761ff5f840ad98","When I was little, my nanny
+often brought me here..."
+"2227/1395","line","Mari","78","7747c3b8c794a940191d2415fe30ff0dc6a5ead481c385c95cb462a91af60e27","Surrounded by candlelight
+like this, I'd feel
+so much at peace..."
+"2227/1500","line","Mari","49","29ec177229225863b6965de0ec84c90785bed5650eb53d97682c65ab2998c3a7","Suddenly I'd be quite
+certain God was real."
+"2227/1591","line","Mari","76","ac982941a2fca81da5e4d4d709078818856d83c77c48b19b2f56c8e4914c0bb6","That He was always there,
+watching over us with such love..."
+"2227/1730","line","Mari","72","31c9116c789113d79507425e955ed3766474b7522f3f30baf8beac32a4797aee","I can still feel it...
+Though I so rarely come
+to places like this anymore."
+"2227/1975","line","Mari","55","9e8626098970a03a0437c93207622bce4595b4c49afcf1df6643ec398a341fe4","Forgive me. Have I bored you?"
+"2227/2039","line","Player","20","997c354081680cbecc1a0ba82d1636488ac98573a90295301270f25357bcecfb",": Of course not."
+"2227/2161","line","Mari","68","39c2403271e354ee1e046546c555f281742a77245f15ec33b5127dfb1a9db63f","I'm glad... I thought you,
+of all people, would understand."
+"2227/2287","line","Mari","53","2dad0890eaa3d4fcaf3bc3cbf141ac30dd3bbd107510c7bce79c963fb32ecd19","Since we're here, shall
+we say a prayer?"
+"2227/2349 2227/6366 2406/3518 2406/4549 2412/535 2413/674 2413/3542","line","Player","8","54aede81764cfe6a12ba9f1b4845d81e24a16da2812a8ce4bb7dc0d13c441055",": Sure."
+"2227/2879","line","Mari","49","c667523ee72a28a46a14c93a8a6f632c676e91b53a719e64d618739c421ae952","Thank you for today. Um...
+Do you still have a little time?"
+"2227/3008","line","Mari","80","c0fe92e3af107b722713d9a99ebc099e589b4a5e4ef470f861daa63ed8bb0070","If you wouldn't mind...
+would you walk with me a little
+farther? To Marine Bridge?"
+"2227/3527","line","Mari","30","4c64e756bf6370226b93c7707e6a8636392b6116e770272af52a5e68df3c6bd8","Christmas is quite
+mysterious..."
+"2227/3584","line","Mari","51","ccd7a2423b94bdb32e6d35da8c5fe8a67389f79eff1f8ae5236e2dabc9f5c0d3","Even a view I know by heart
+takes on a different air..."
+"2227/3751","line","Mari","65","926e20a6206f71910809f6a14d9c4190c6482233201fa95b6396d885612f2d58","Doesn't this feel rather
+like a scene from a film?"
+"2227/3825","line","Player","8","b242f7d150c22c4c0a8ecadb1859a00c84faec0e61be9ed89600b361afc6fb20",": Yeah?"
+"2227/3870","line","Mari","43","62335324c257451cd030ac20552b216d50b3da08f24579983c79937659757276","Yes... Two lovers on a holy
+night, whispering..."
+"2227/3976","line","Mari","63","dad896b1b857fc885ce280d569086ab800701f1116af09cc8707e1609fdd40ca","Snow drifts down from heaven,
+as if to give them
+its blessing..."
+"2227/4048","choice","Menu","26","7021415c1458ea569971b7b8f908bdc439ec50570a49b1fefde5485b6fbab687","It's not snowing now."
+"2227/4077","choice","Menu","38","3aa8aedc9b2e934ae77142ce0e2e1c07a9d7a2ac3a153564621ef1fa38f248e5","A white Christmas..."
+"2227/4118","choice","Menu","16","d6adcd261548bf1b6fc079925be4aa857cb1caef560bae64ef0b7067f2f60dce","L-Lovers?"
+"2227/4281","line","Mari","47","721c7fe1972685d681f621466ea6a22b4e288f34fbd010f61555482b795128de","Oh, you horrid boy.
+Must you tease me at every turn?"
+"2227/4386","line","Mari","86","d9ec5f0c71fc9114ec63a2d5f6ace91e4b8db576d5d6c1b02a23c3b5096746ba","But perhaps you're right.
+Scenes like that rarely
+come along in real life."
+"2227/4481 2408/1583 2413/1977","line","Player","10","394428d65ecc6de114a51fcb70c0f4821b2791e3fa794962f4e8429c6a3ddc27",": Yeah..."
+"2227/4580","line","Mari","45","846f4a3d6940fcdd8d2ffcb832e67b6d2f0715914906879eed6d7213934633de","Yes, indeed. Wouldn't
+it be lovely...?"
+"2227/4786","line","Mari","76","12aa6eaca8354210432558325fe845da06de60fc251a9274e088ddfeea28ebef","I-I meant nothing by it!
+It's just a scene in a film
+I saw once."
+"2227/4871","line","Player","20","3872db844c4cfe168fb082deab4bccd5c918347e7b36858c4dbbe7cd3c5a50a2",": O-Oh, I see..."
+"2227/5338 2408/1319 2410/364","line","Mari","4","f85d32489db8f6596bd126960fc5f0abbda4363fd27de4c7433e7a1a981399f0","..."
+"2227/5497","line","Mari","16","bcbb9206e688066a96f3f49cff4c4a06775fa3230f44742b128c94bccbf90580","Oh... Snow."
+"2227/5522","line","Player","12","aee133229a83128b26bc2012fce4db9b860180e8af9633487f289a7c758c7352",": It is..."
+"2227/5701","line","Mari","53","c79b0c1e21aac2aac9a67822225290af514226ba318648a852771b1e6a6b7f33","It's like a dream... A Christmas
+gift from God, perhaps?"
+"2227/5781","line","Mari","49","4abaf0f8f32669d3a5e16f7c899b4b96dcb6bd7eac20e539aaa30ffb25e9e1f0","He must have heard
+my prayer..."
+"2227/5839","line","Player","10","ced408829348f2bc74fea154ac0fc37aa931d6668b46f70c8ddad78eb88793d8",": Prayer?"
+"2227/5876","line","Mari","59","d6540c250a8f4bd5adca584124253d49ec85ae864ed86dd6fa7e346bc3aaf2c2","...For a lovely Christmas
+with someone very dear to me..."
+"2227/5944 2401/1002 2402/977","line","Player","10","1a68c834a3f648fe3fcae401f782f63cbc7af05d0bea08a7f357187e9ea29885",": Huh...? "
+"2227/6213","line","Mari","37","9740189f5b22ca95b9ec2396e32b92b12bdbedc124158168efb4514dc16d65f2","Oh, nothing. Never mind."
+"2227/6308","line","Mari","49","8aa4a4a8174b00d9897886693816535de42d0e15ab9e65398733034bdfbe2906","Thank you so much for today...
+I had a wonderful time."
+"2397/134","line","Player","10","43cc3b2d2e08b70d1184506ee156caa682151d87f3216e25dbb7ceea44b675ba","! Going?"
+"2397/318","addressed","Mari","64","5976a6309416287a1cbd49a0df6fbfa9a5b89c4a37d268944b04587f14e2acc3","What do
+you mean by that? Do stop taking
+such liberties with me. Good day."
+"2397/411","line","Player","43","81dd39c5d8c64b321a27f7e8d190e665ae950fc06e0fd82d6a80b393f06df8c4",": (Wh-Why?
+All I did was say hi...)"
+"2397/577 2398/1137","line","Takuo","37","f206959a20305dd2db9a67491124dd8a5d2a36503c1d2c79377599dfbfd6c7ab","Hey, I saw that.
+She sure let you have it."
+"2397/623 2413/1533","line","Player","10","a73803dcf7e01371c72d4d2925818966f42dfc3fe47850516826b126a8b5017a",": Huh...?"
+"2397/691 2398/1253","line","Takuo","86","8f1531d727ba68e85c46bfd4eee2c839d2354b96590ab985f8d8ba7d99f592b8","Mari's a knockout,
+but what a temper! She tore
+into me the first time, too."
+"2397/786","line","Player","28","782c24e45ffb6aa5d3d7bfbf8b9e276bcfcb9ed83bc2da50e5d5925637248942",": You know her well, Yabe?"
+"2397/872 2398/1436","line","Takuo","98","e99fcb02dfec70506f4d39b27c235ba68dd1448ce56fad4d1cd33c514317b90d","Huh? Mari Oda from Drama?
+She's famous! Mom's a movie star,
+Dad's a director. Born rich."
+"2397/1028 2398/1610","line","Takuo","118","1b84e6b8cde1f6ce3d18ad03932246e21b5ab7ef1322c2ef1218a500cdb4fb0d","Word is, she'll be an actress
+too. But if she's serious, why go
+to an ordinary school like ours?"
+"2397/1223 2398/1805 2399/1931","line","Takuo","49","f4cf5b131b85da418497ca72954f19c7570cd28df5f61c806b67c72944d8a2d9","Well, gotta go.
+I'm meeting a girl."
+"2397/1314","line","Player","47","f2f3dd5b788861ecbc7f2f23088c8941a88fa2102236aeb497c8e3872a21fe5d"," is famous?
+I had no idea...)"
+"2398/389","line","Mari","63","1b64460a1913e1eb8f087c74613c8e38c219ab1a730f05ac8dc93413f3644533","Why, are you drawing?
+If one can call that a drawing."
+"2398/461","line","Player","14","18736acd3e8f30786c229060eff6210fa7183da960cc38f09f6fafbef5556dfd",": Huh...?"
+"2398/538","line","Mari","64","29f80b4e67675dfd35cb7b865f6be0b755b26cf70cd1c95c5cdf4d327364a847","Dreadful. No expression
+at all, and your perspective
+is all wrong."
+"2398/660","line","Mari","65","ef098171ca164e259c97c604ec18d842ffc7b1b260999dee2f69975eca558d10","A kindergartner's scribble.
+Why waste perfectly good paper?"
+"2398/848","line","Mari","28","197ebcf2e7778c579b8ce868bd0b75348cc95448d45a2b75b24128e43142fd66","I feel a headache coming on.
+Good day."
+"2398/911","line","Player","80","a52365e713efc3ee7a67f9a1218188943f6b9d41d2bd43f98620ad8d17d057e1",": (Who WAS that girl?
+She ripped my work to shreds
+and just walked off...)"
+"2398/1065 2399/1029","line","Player","14","47e9eee26c0fffdf9a492e1afd4791ced9dc6036536c403aa15fa4a5442e62fa",": Oh, Yabe!"
+"2398/1183 2399/1173","line","Player","12","89b07114ed341d8338fdb991695a54349a44b08bd0e3c13c8327e5731e18b904",": Huh...?"
+"2398/1348","line","Player","30","9a5ccfef5f99eac19c7eeb046626060e4d2beffd5b3fc073752dd5d4480710db",": Yabe, you know her?"
+"2398/1889 2399/2015","line","Player","45","63dc6cf938d375f33f897b93e80926f6c00f79614e553c09f0545c7d935d0e92",": (She's that famous?
+I had no idea...)"
+"2399/65","line","Mari","14","d54cca181204a072e6b4adcb63c950c371b93e83f997a052fe403b67d02cccaf","You there!"
+"2399/212","line","Mari","41","2db3230e70f219db268e0a53c0a59a49142938156b863104029022f28d261385","Yes, you. Is that what
+you call rehearsing?"
+"2399/262","line","Player","20","7496c76a7af4fe88b0ff48901e4b81ad3f4f56c76ac0627aee4d663db7a7b64a",": Huh? You mean me?"
+"2399/345","line","Mari","65","efbfbb84d77f11d5c83b98eebe8fb20373591a4446bb6ddf631763b6c9e4fdcc","Who else? What exactly
+do you think acting is?"
+"2399/419","line","Player","37","f7030690dcaed475840a1fba4c20e24ee2febdf6eeab3201c04c2ee647eda2b0",": ... (Where'd THAT come from?)"
+"2399/536","line","Mari","108","01f2123017457fb6afa6166b51735528ce4de8093bcad19b0e168b5b7c133c78","If you can't even manage the
+warm-up from The Medicine Seller,
+how do you expect to move anyone?"
+"2399/746","line","Mari","35","81e0ec5e30ac2fd407ac5bb28b017fa0a3aeab42ddb966d739b09c91af2b28d5","You're quite hopeless.
+Good day."
+"2399/896","line","Player","59","3b0f9c4ffaabe9d0c13788b7e2e4813b6d0ea9451e5a6730614e407361913671",": She really laid into me...
+Who IS she?"
+"2399/1101","line","Takuo","63","c06ddd895d7b0dd83608da4522974ca3114d4599afcc25909abc8eaab68b40e8","Hey... I happened to see that.
+She sure let you have it, huh?"
+"2399/1243","line","Takuo","53","9be57d9e6cfca65d264e16c7892fd99d2764c838f12dd6458f2a2542b5ca5d9e","Gorgeous, isn't she?
+But boy, has Mari got a temper."
+"2399/1305","line","Player","30","dbfdc0b709b445925b40e4b800192f8c1dafb2f4207cacd03fbca00f1a8df8a6",": Know her well, Yabe?"
+"2399/1393","line","Takuo","94","7cd192dbf27e671e1af27392750c58368339005bc9eb92e3df216e4284c3b2ea","Huh? Mari Oda from Drama?
+She's famous! Mom's a movie star,
+Dad's a director. Born rich."
+"2399/1563","line","Takuo","88","535437c3bd978715ba038d6b3c497e0d32de2b085fda306fbfc7237cdfa56ffc","Even I know that, and I'm
+in Astronomy! You're in her own
+club! What kind of fraud are you?"
+"2399/1660","line","Player","16","473c83cbad0ca9ea89e086e46d0c178a228213fca2f2e4dbbc9c5f8ff7a488c0",": (Excuse me!)"
+"2399/1734","line","Takuo","120","8724c9e9e5211de5a821264cfc971def028a6a2e46ee1af5ce1990fe6170da71","Word is, she'll be an actress
+too. But if she's serious, why go
+to an ordinary school like ours?"
+"2400/47","line","Player","24","5d2508a6796224c8897ec60f1bfbf78a419f4a82f4f79fc96afb5f59a0a763a0",": Time to head home..."
+"2400/80","line","Player","6","519c676d701b856a03882eb0f970df2fbc9287eb147c5167b9483de79ef1bb4c",": (Oh, "
+"2400/91","line","Player","10","ee91db45217ffac9fc1e039e2aba73d96a0d4aa2eef086b409e5790adcab189b","!)"
+"2400/127","choice","Menu","16","1841ebd6c808afc1ed521bcfa162b534a6eca6337090fc6c6b632df12199a2cd","Go home"
+"2400/213","line","Player","12","2c096e1f763928264eea441e463c053788014eb4dc055703a02a02700e0d6a6d",": Hey! "
+"2400/539","line","Mari","57","fc4d9e5b2caf7d0b1eaada165bc817f5b8fbde27bff835876b9792f16a9a72ca","what do you want? Kindly stop
+addressing me so familiarly."
+"2400/605","line","Player","37","2f4be9e08b9b3e916a94cb6bb5fb6eac0da7e096058af3f34cb662adea494a59",": Huh? B-But I just..."
+"2400/700","line","Mari","61","9dd7a2fed49e0dfbf9ffc98050c77347e424a8d7f56ab15f6841ee0cd01097fb","I suppose you've come to gawk
+at me, just like all the rest."
+"2400/798","line","Mari","116","f5eb2cd1651c1121de7067721dd579f0f6bbb7059e83a86d8d98ac6d95ed3171","I detest it. All that fawning
+and flattery, simply
+because my parents are famous!"
+"2400/923","choice","Menu","22","413a6c5ad02192b79727a482dbfe0c76220056e329c686cac7b1f80db084543b","Wh-What...?"
+"2400/948","choice","Menu","36","c2f1b80c811abde001d5bbfc4499d2912cfdcb89a6a24edb998027f8b50ee2ae","That's not why..."
+"2400/1099","line","Mari","14","ff804032098d01f89625e787a1eff18b2fe16bcbec569fe58d965285ae1eee5b","What...?"
+"2400/1122","line","Player","79","e693d1a37c6f5c94ad2cfd7fb85f0599e42cfac5d4a49c9c71ad358e2db92bae",": I just wanted to say hi.
+And, uh, see if you wanted
+to walk home together."
+"2400/1267","choice","Menu","48","1ad3b0e62f94adfaa0080adcc63ba67ef9969213f83623a7eab283ac55dd033e","Your folks are famous?"
+"2400/1318","choice","Menu","36","ae0714eebfc80b98b345f85444618ab619a10c8051bf3901bdd85c0674ff2725","I barely know you..."
+"2400/1380","line","Player","24","a057da283ab4c9eae5539bbdbe018533b775b7bb41c402f549e358f0041c4739",": Guess I've got a lot
+to learn."
+"2400/1587","line","Mari","81","96dd2c33476cc90c38659ddf2c678d35fdf6d44b6c936568980a7e08e667dc91","Well, that can't be helped.
+In view of your eagerness
+to learn, I'll forgive you."
+"2400/1731","line","Mari","49","2c413776182a783ea25bf7b6c558d242398b76493e21bd5baa6408a5403945b8","You may accompany me.
+Do carry my bag, won't you?"
+"2400/1883","line","Mari","55","df8dde2bb5c0ffece33d1aa042cfdeda29b003e595067eca10e405d0e44ceab8","To think you know so little...
+Dear me."
+"2400/2001","line","Mari","74","998f121684ae5d7e36e851b3b3bc4f2e4efccfceb8a583b580ab74723eb61bdf","I forgive you.
+Follow me a while and learn.
+You can start by carrying my bag."
+"2400/2084","line","Player","55","b45ffdcf8339ea97d5b17670b444c56754ae4adb8c278fb30abf4be82e422cf3",": O-Of course. My pleasure...
+(Am I her servant?)"
+"2400/2215","line","Player","33","bbc6248f245c757906731c95a972ea309f88818362a5a17e6730de5284122dd2"," let me
+walk her home. Lucky me...?)"
+"2400/2275","line","Player","51","4f8a9e4976cb76e1975d0f7f259f7d7ff4126b1e9218d44c4808c36fa7c7e975",": (Oh well. Best to keep
+out of it. I'll head home.)"
+"2401/80 2401/143 2402/40 2402/103","line","Guest","6","864e5e1f0b9d10790bfe488eaaa526b3e243476b72430c2f1c91d6f1506104ff","???"
+"2401/116 2402/76","line","Mari","8","1a9e0238ac5a2fbb56c83a9dee4bc2c86aa14803da987a33517d2aa77a1c5e50","...Ngh..."
+"2401/133 2402/93","line","Player","8","1ebfa133ac7eb29fb9523cf309a7f10409fd39dc6e355e9b4760e402312d32cb",": Hm?"
+"2401/179 2402/139","line","Mari","18","4bcc8a28f41a8818a876b4012c97f95dc3141eb9c1f4281b764d04b0c8e430a3","...Hh... hic..."
+"2401/206 2402/166","line","Player","47","4df626824572410bdf8a8cd43eb891c01c003e8159140e9376ed743ef4090cf9",": I hear someone crying...
+Is something wrong?"
+"2401/262 2402/222","choice","Menu","20","b91820686c80423d99cac63c89a268ba1504a2c1ac00bd3a5a2875d67c8e951e","Go see"
+"2401/285 2402/245","choice","Menu","16","0aedfffad5bf4cedc37bddf5ec381e223198b5811dba4e143a6a7e2385033495","Leave it"
+"2401/567 2402/551 2405/369 2406/429 2406/506 2406/4101 2409/544 2410/1923 2411/379 2412/419 2412/1547 2413/3343","line","Mari","6","e6fcbcd1e3361f26e75622f385d22f244db4bcc39fe874d1c36af79bbaa5de9d","..."
+"2401/589","line","Player","18","34a96bd50c6de95e5e7d9eb43cf2d783c5c454bdc4c5be707c368ebf440363c7","'s...
+crying"
+"2401/609 2402/584","line","Player","2","4f4b3db09de98c3abc5b671e116f867a6020f9d18adc8bcaa20aaa6e0d0d880a",")"
+"2401/651 2402/626","line","Player","37","226794d1aaec09fe87acffd61973a2d488039b16289a5abb23e68c26974eb477",", a-are you all
+right? Did something happen?"
+"2401/750 2402/725","line","Mari","20","1008d4d0ec36181e4fa6a1895b2397e83d7151309461dcd4aa34338538cf93f2","...Hic... Sniff..."
+"2401/779 2402/754","line","Player","12","c58882ab957374c1ad5076b191dc9dfb2648a014b1f5f18b78ac9f0c39fcf546",": Um... "
+"2401/796 2402/771","line","Player","37","4f8b5a61dc259f984ba39d88e1e9574a0aa40dceba8420f9c9e34dd3024139e0","...?
+(Oh boy, what do I do now?)"
+"2401/948 2402/923","line","Mari","45","52960024f3916eaf3fd20db32cd509dd5cc02c9a64c0a31e673d424952e16793","Forgive me, but would
+you mind being quiet?"
+"2401/1039 2402/1014","line","Mari","16","a7c38569fa816ffd8e2986febe2012fd9d7e5f2c416b14e22a811fc74b3a0b0a","Can't you see, "
+"2401/1156 2402/1131","line","Mari","20","20e0182f45467feefa59171925088976c0186c4e20f58cb25587acc2ebf0f441","I'm rehearsing?"
+"2401/1203 2402/1178","line","Mari","41","b1df36f6f1cd692ff3c7a421f104eab09098656d06d2119936cb5dab2ec674d4","I do wish you wouldn't
+interrupt me on a whim."
+"2401/1258","line","Player","39","3f26e6b3eb567f5927308e506f5e760a5598e3009a7c832c2a938fdf64e63cc7",": S-Sorry... I had no idea."
+"2401/1394","line","Mari","65","3e56027a532f5ae536de6b3a0343c5998a1509a1652e07dd5b3e4cb5bdfc8203","My performance was rather
+too perfect. I suppose
+I can't blame you."
+"2401/1644","line","Player","28","b22bb8f6df6396d6fd6761f4fa472e284b083ec420abf1adaf799a4aa615938f",": (Wow. Now THAT'S acting...)"
+"2401/1688 2403/2478 2428/981","line","Player","10","c57e9040b31fbc496682e19e07245f9394e25177535d1b1dc3aa9ee11bfbe11e",": (Oh, right. "
+"2401/1703","line","Player","23","a3fb02b4ec71cf06c13017593ac71e9f2d3fc76e8bc6ae37377a4411cdc022f6","
+is in Drama.)"
+"2401/1772 2402/1739","line","Player","51","ef1e0a2f60d2681d2a18a27f3ac87b80ff829ba53eb4562111922be228bdc487",": (I'd better leave it.
+I shouldn't pry.)"
+"2402/566","line","Player","16","f0e375637c8c899a4c9f1bd76bf9e92247f1f0f82f2c6be7c6a2a90b50633b9b",": (C-Crying"
+"2402/1233","line","Player","37","264e243a1ec83266f6f21f366e9d09b05a34bd756abe3d844aa0e49739668ec7",": S-Sorry! I didn't realize."
+"2402/1381","line","Mari","106","05c2806eb5ca1652bb51979cd11878eda85629ea81ea9ca52a7bf8a86a71cdd2","Even allowing for my flawless
+performance, I'd expect a fellow
+actor to know the difference."
+"2402/1518","line","Player","30","11b640206c08cfd6112ad1acee4e7fa9154dbab4d8d1084b623e8acf9513dd8b",": (E-Easier said than done...)"
+"2402/1630","line","Mari","56","dfb177b100a38a3fca96d8ec32535c1dbeaf3113ec985127926ed4eb6eb04465","I can't concentrate here.
+I'll go elsewhere. Good day."
+"2403/570 2404/570","line","Player","33","211bb28e2324d708fcc7d9f4a6ea749768aa1e6425b65ccc3a7b25e715c097b6","!
+(Something's off...)"
+"2403/695 2404/695","line","Mari","90","42ffe6e42cebee3e5ead5dfa25d9270dc4e6b47a37edf1d6d069ee5488ee6b90","From the moment I met you,
+I couldn't put you out of my mind.
+You even haunt my dreams..."
+"2403/877 2404/877","line","Mari","88","64e56cdf13950871a90eb760ff45060529aa7bd8da17806d8701f7efd95cab3d","Even now, the very thought of
+you sets my heart aching. Do you
+understand what I feel for you?"
+"2403/974 2404/974","line","Player","49","e8b8f2acb59b33b0b12ff27ede80db40ffeb316f58267b9dccaf413ab6cf3e43",": (Th-This is... Did I come
+at a bad time?)"
+"2403/1419 2404/1419","line","Mari","8","d08b51d809cb0918319a7414542e5e14a000dc812066612e97d2f7736b1fef69","Oh, "
+"2403/1528 2404/1528","line","Mari","30","8a7f5c8b461e05d40e9e12bd9dc0616e8ef6d5b1cba12fdf86302544afa83fc9","what are you doing here?"
+"2403/1567 2404/1567","line","Player","22","67e8d37779694c950a7eaed84c729e730361de5aefd71202fc92667de92bd96c",": Oh, uh... Nothing."
+"2403/1745 2404/1680","line","Mari","45","547d81187f1001f01b0127cde78d31d8a0ecc3d84b594f36d363f071298fefc8","Did you... happen
+to overhear my declaration?"
+"2403/1799 2404/1734","choice","Menu","30","694a233971cb2d7f68141cf623ff6548101afd431f5bf9c50c5bcabc07e174cc","I wasn't listening!"
+"2403/1832","choice","Menu","24","7c2d5e6898f2d5507c8f51701e723e0728165f03d6a413df3ddfd271aa5ccca2","...I won't tell."
+"2403/2111","line","Mari","53","e36690b3576b954ffcf9334123cf30feb6187178ab712a059979f3198067ad71","Oh, never mind. I was only
+rehearsing."
+"2403/2173","line","Player","37","f335fbb7a4249d266dfd5efef676fa639865f1ad0023d13f06941b314adfe51e",": Huh...? Oh, that's all?"
+"2403/2247","line","Mari","59","a3ecbad5cb0d167ecfa8d60fdfe795bb96e81645dc3dc1e529f19b2758d59967","An understandable mistake.
+My acting IS flawless."
+"2403/2315","line","Player","16","5e66eb73fcb4671f7c471d76879bc51a6630e7de0348fc7b0157eac686926eae",": Uh... Yeah."
+"2403/2428","line","Player","34","278ff296bdc14ffdd4aea1cb147bedf7fe44446ff3245f811b3699da110dc9ee",": (I almost took
+her seriously.)"
+"2403/2493","line","Player","56","b79916907cc6bfa67f8dffe2e93d11dfa81cdf192056b56886e42a8580e1c709","
+is in Drama. I almost took
+her seriously.)"
+"2403/2631 2404/2585","line","Mari","24","0fa969b936168822d681bfcc79a1877931ef311814689d73a4ede94ee381d056","Now, if you'll excuse me."
+"2404/1767","choice","Menu","28","037dd1eca426c04168e422ba4fcacb6cdbfb127bd8fa3bd4e7ced2042822641f","...I-I won't tell."
+"2404/1909","line","Mari","70","f45e170f03eabd963d7c381e8b754148b45e5fb0710d8ba99d1478a3472c8749","Oh? You needn't concern
+yourself. They were lines
+from a play."
+"2404/1988","line","Player","12","583810121fcb6438be6e6f923191d96378b13e20c12075556eef944c890d68df",": What...?"
+"2404/2058","line","Mari","53","82edcf515cecd900cbbb298a026d600f17d05248154201c5ffe38006b0fcd1c4","I was rehearsing alone.
+Did I surprise you?"
+"2404/2120","line","Player","70","fa5ef15cdeb3a884b327274f74f5086411528f1af9f606203e971d8ab6cc95b9",": Did you ever! I could've
+sworn you were talking
+to someone right there..."
+"2404/2270","line","Mari","82","eeb48718c92af997496edd802c608a70b86aca0b5dc9e4b0b30940108ce78fd3","Really? I'm delighted.
+Though I feel I'm still
+some way from perfection."
+"2404/2361","line","Player","14","9d8fa9e09e8acb6e8d30b9c9c0b641dd533620b35ac85c0a90c3507a907c1646",": Oh... Okay."
+"2404/2412","line","Mari","74","4b41da02800b1890ea07f63d1cdc43f344dbfc21e500056aded0e83d1f75c3f5","You'd best learn to do as
+much yourself, and soon, if you
+hope to play the world stage."
+"2404/2495","line","Player","27","d0f79b1a06706ac58e297798d4cfb228f1b0bdc4c8ec9714b48d64ca16b6c16b",": R-Right. I'll try..."
+"2405/264","line","Mari","10","6e89ba7160519e2f2bcef754762e84d021864fa8a28e49d5af33785051aafc3d","Oh..."
+"2405/384","line","Player","14","eb43511ddb0b525138ef35bd593de45d41aeafd425ab9869927f6674870a9f81",": What are you doing?"
+"2405/450","line","Mari","43","df4db346827d36d8b02e2b6be0733330585fc3e7d9175794c342e9dbd4fde908","N-Nothing. Kindly leave
+me alone."
+"2405/527","line","Player","32","9b0453d9275f9047fbfb4cf5916ea4d520efcf8a3de38392c7ff43c40dcc0803",": (What was THAT about?)"
+"2406/264","line","Mari","14","28c662f1d89af22f1d34becb9ca3e88980d2edfcf84434dc8ee5034970f76a75","Oh..."
+"2406/313","line","Player","47","5f370eeff8d1ad35b5cf4b9cabbd164002d13169d07b79379d6e96e28ce3194e",": What's up? You haven't
+been answering the phone. Busy?"
+"2406/444","line","Player","20","46f1fa6938734df9b8d9ef5fdf6aa8a608a755ea37a1164a9147a92bb83c21d6",": D-Did something happen?"
+"2406/521","line","Player","30","65d0c2ed42710bc3e1abf7502164d9e4f238b48b797c4a3d98e0d289aa587006",": You can talk to me, you know."
+"2406/623","line","Mari","24","791b01899f91e567650a879e0aff53a5aa2fe0a17e8d274bd17a6fc8fcc6877a","...I don't know anymore."
+"2406/656","line","Player","6","1508751b8f2a253d1f3d4db67afabd2c4a5f7b8593cb34cd76fda02242608470",": Huh?"
+"2406/738","line","Mari","29","eb3fe2b66735dfaac74610127deb4c6fd045d958846c517b4f4b4522d1cb1015","I don't even know myself..."
+"2406/826","line","Mari","30","d8375f802fc5781f5601aa3e7d08c803ba39262894d1098491385541008cd6c2","The other day,
+my parents said..."
+"2406/883","line","Mari","90","e36f4b7511977b0f3750a079116ece9b1f3db6db61c2a4bf77c6073df28eb822","""Don't you think you've lost
+your edge? You've had it far too
+easy in that ill-equipped school."""
+"2406/982","line","Player","12","aeb80f312fa525fc6581e176d7bf2bf59e4a069ee9ec6cd563720c695c31b610",": That's..."
+"2406/1043","line","Mari","57","06b9dada1e306b8847f20b4beb219892f74514056393a248068d968c9bac22b2","After all the trouble
+I took to come here against
+their wishes..."
+"2406/1136 2428/705","line","Player","16","eed3c5425bf9dc5e28718d1ec40e5f7c9b928ced6d91deff0b420cf40d763b82",": Oh, I see..."
+"2406/1161","line","Player","22","4e1898a523a3a3e3e0b001ef33714e6142412a9adf42c8d1e76c09fcf9192ff6",": Why this school?"
+"2406/1220","line","Mari","66","b3dadf9ad3f34574e0c8bcf8e59dac95abd37a01a61b947f95ab3433bde404b8","I couldn't bear a lifetime
+on the path my parents
+had laid out..."
+"2406/1335","line","Mari","78","371d7b0a7ab7cdea2957d8dd65db7b452f999e8e940c9d4c3ff3eee83753755c","True, all I'd have had to do
+was drop their names, and any
+drama school would have taken me."
+"2406/1477","line","Mari","63","1723ce362b64fafff632edcb9971662f2be7395996b6bfd1b169c39681df0dac","But I'd never hear the end
+of how I got there."
+"2406/1591","line","Mari","94","dbf6c7d5c060196a0b808e5e91318f2da41cdffddff4fba8a68dc7b4e245296b","However well I acted,
+they'd see only my parents'
+names. I couldn't bear that."
+"2406/1732","line","Mari","10","ebc355678c3dae6dc8694e29dfbc075f3d6db13063e5cfbeedf7070f1d6f5ed3","And..."
+"2406/1791","line","Mari","65","91c899e291069583ce05d38e04b4603832b1f763ceb3f3fc249f4202a5802b68","I thought I'd never surpass
+them if all I did was follow
+their lead."
+"2406/1898","line","Mari","57","d2ef4b5f4b5d1bf254606c64328bdbe9b049ad15b82347e6caf4a1319ee7241e","So I defied them on purpose.
+I chose an ordinary school."
+"2406/1982","line","Mari","59","9a0e47ab2c086a2cb18c3a18dd363c9b9578fbec3113e20e5e7a5c7a59d992af","I was sure I'd find
+something here I'd never
+find on their path..."
+"2406/2055 2411/910","line","Player","20","afa765db2d1392c4a25f807d474e5e321e6c7211c3fbcc3d5cf72fb45a69a745",": Oh, I see..."
+"2406/2160","line","Mari","82","ba5dece48e125b76d77f2b478f5f45c2fadec3df9ab2264c23953fa9e4764f41","And now they say it's cost
+me my edge... That perhaps I've
+grown too pleased with myself."
+"2406/2269","line","Mari","86","d0b6f33950d32f9e272e1b282ecad7dc2fda878da36e41f6bb85a761d22e4136","I can't stop hearing it.
+""You've lost your edge.""
+And I keep slipping up in Drama..."
+"2406/2382","line","Mari","53","181d16b1c34015bbd928cd14da0ba661b90832f118b77ab84a02b4b85c4a53aa","Even our adviser scolded me.
+My heart wasn't in it."
+"2406/2498","line","Mari","57","fff8e42c614959d967cd63d44db70642cbf791b7e82e45b1870a1192b5453bd4","So I've been practicing in secret
+to put my doubts to rest."
+"2406/2564","line","Player","16","56190049bd782c10fd04e8116158c5e6c1b3578bb6b8582c38a873da5f2e1a85",": ...I see."
+"2406/2649","line","Mari","39","1ea34a5df4bae84acf1a0f6d89d778ea403fa4c526f7cd4a9340c6dd6214e946","But I... I still can't do it."
+"2406/2715","line","Mari","86","dcfbb96d1427f0f7f0a248b5a0d7486b650f60ba9d458a16d0637b8d7f9ac2bb","I keep thinking, what
+if I was wrong? Over and over.
+I can't concentrate at all..."
+"2406/2867","line","Mari","41","cd28130745fbdcd9691f8b3adb6a1ad29e66cd13fbcbc940963d3b573ef3e810","I can't go onstage like this."
+"2406/2935","line","Mari","70","885eed49f4296185cc9ab67c34c9ae355ba78daf8abdbf5523c1a9fb473df19b","It's been made painfully
+clear to me... I'm not
+nearly as strong as I thought."
+"2406/3034","direct","Menu","31","87e91efa74f5cd2d56f34714b3204c73a207a6b90d74d531c5feb5723c723bfc","You chose right."
+"2406/3068","choice","Menu","36","9731891350ff17c105083cc000d91af0df72e31fe0b7f7b181a9311694fc207e","Think you chose wrong?"
+"2406/3107","choice","Menu","18","9d4fd3997d8d0440cd4e7e0ae20cd9552f70bd092e02a30876aa3a2c478140a0","Trust yourself."
+"2406/3277","line","Mari","14","ababe517e2f80bab5fd196d1c68651d3d2ce1a545df25e1d746bf63d9414679b","...Thank you."
+"2406/3342","line","Mari","41","06735d723e80a45f053832975cc522d5e7c8319e4efa542a8edc984c02a2a07d","Somehow... I feel
+a little better."
+"2406/3410","line","Mari","94","9b982c78ffd6251d356bbee0f38b4a1944eef478b80f5baebc53e8dc33073d30","Perhaps I just needed
+someone to tell me that...
+Needed to hear it said aloud."
+"2406/3563","line","Mari","55","ceb6b93d5828ac99e06f59cc2d27b870becee8335595d102b94fd250fa4c9a69","Yes... I chose this road myself.
+I don't want to regret it."
+"2406/3645","line","Mari","66","130f46e858822561bff3b502490e16042b631a55ff45b2a6fbae2908a764f44c","Thank you. I think I'll go
+home, let things settle
+and give it some thought."
+"2406/3720","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah. Good idea."
+"2406/3847","line","Mari","49","957ea135f520e5f86598801be1a6a4fa4bd26af7a7c1b8e3d24308427c617643","No, of course not!
+I was absolutely right!"
+"2406/3923","line","Mari","68","c6b2dcb07195c3a2640d70490af9c50a80f6235c33471b885640d1f546559672","I left that path because there
+was something I had to find."
+"2406/4228","line","Mari","70","7c810bc3e54cea24441651441f5e2cb3efa70bace9d6fc647c7c2634dbc4483a","That's right... It wouldn't
+be like me to give up over
+a thing like this, would it?"
+"2406/4307 2412/1845 2412/3132","line","Player","18","c346223a75062cb666a991456edf30adc7fbe7cf3fda0ba935ab0b5348509919",": Exactly."
+"2406/4415","line","Mari","45","94a9b17c3eaa969b35a8ac7154a56712935f6ecc576f4afe3595e9c08810b62e","Thank you. I do feel
+better now."
+"2406/4487","line","Mari","53","01c5f3fb44e07db4e5afb6bc806155b7ebb648a9573f4b597f23ca9136b020c3","I'll go home and give it some
+thought once I've calmed down."
+"2406/4622","line","Player","24","1eb5d5eaaaa9c1d463a7ce10976551f10fa97744b4f74cbfa9536cbb6e8e5ba0"," will be
+all right, I hope.)"
+"2407/121","line","Mari","4","babe97432ec5a7af1c6441412af7d7c44a1598ddedab2a263ab862e02222c829","Oh"
+"2407/202 2413/252","line","Mari","2","2600e793a148cc2f0df4d5702f6719493c629f0bfa929fc02719804a9c8d8855",", "
+"2407/233","line","Player","13","ad06919f50b8bf9b951a1e1a0e3145079ab7a492ccde7ccd5b247d1bcb36c8e8",".
+Rehearsing?"
+"2407/398","line","Mari","8","abfb3a3c7adbaa8491d10b46feb4cae68d472acd802e4c2c31a219b3a09333c4","Yes..."
+"2407/415","line","Player","16","d6e7b41a7d3d6d057795b8c0368a86ad9942c771e3353658b90514c8cffa8afe",": What's up?"
+"2407/480","line","Mari","56","7de4d16c695506ba43e77d7721019d934ee98001a33b9a411621fc914c14efe1","Tell me... What was my acting
+like before?"
+"2407/545","line","Player","8","1ea5f5e820ff3f73f66e7d53d9c8115457b3b61f6956623c64437bb347542025",": Huh?"
+"2407/658","line","Mari","96","82dc55543ef6a6af73f58d4006b2cb9dd001ca3d088751c7ac70b7486ad0bcbb","I used to pick up a script and
+the gestures just came to me.
+I took that for granted..."
+"2407/817","line","Mari","92","877b380d3c958e12bc33bf4d6d94dce4ad406652a2802bd3ecfcb0d147d7b8bd","Now, no matter how I try...
+Even our adviser says I'm just
+going through the motions."
+"2407/991","line","Mari","39","c5d20483eff5a580aedbaa0fe4b6da64d61d4fdd4d9eebdefd386c6b75ab5b04","I just don't know what to do..."
+"2407/1039","choice","Menu","32","501bbcd43a5b2e9cbaa5df568f5073a5a9abb95c5b5d64d9d8c3db259f1c3b9c","Show me, then."
+"2407/1074","choice","Menu","38","9e355289ccd0e57040d81ba1b1d547ced1b3988d9881a4ee2296672b9ae8307e","Try a change of pace."
+"2407/1427","line","Mari","61","d6291c7ba38e01c0d480ea0465eaf6b76b8db1a024f70dab37d81b58d36e8f0a","Oh, I couldn't possibly.
+Not the way I'm acting now."
+"2407/1497","line","Player","71","1e659a331fb03141adcaf7b2008121401d6c8e9076ae33afa82627caf43866b6",": But maybe it'd help to have
+an audience. Even if it's just me."
+"2407/1615","line","Mari","10","89975d8bbbb8760e9edce6fb379bd2b82298e31e7e8212e40d15ad4a13dbfb9f","Audience?"
+"2407/1786","line","Mari","86","176a5642c4ea1037d549b54daeb6358f252b03855a82ed0034d6a9513e75254e","Of course... We perform for
+an audience. How could I have
+forgotten the very heart of it?"
+"2407/1974","line","Mari","53","cdf1032ba62b59b276c65abd3f35732a0552cd29761e323eecf4b54f9d0321cf","I got so caught up in technique,
+I lost myself."
+"2407/2157","line","Mari","76","5b91c7ab7f1ead55d040b268c2281f72a73e06725abf7e24ec7ab066643a2b9a","I'll let you watch another time,
+though. I'd like to think this
+over on my own."
+"2407/2260","line","Mari","62","c6994571f6f688b2c2750942b36bbb23f30f34f0ae092fd1e4dc1d4f24fcad85","When I do, might I impose
+on you again? Well, good day."
+"2407/2357","line","Player","34","ff57faf5496ec249b2ee20a672c00d19d91d62454c7cdaac17a1be8fd5244e8e",": (I guess I helped
+a little...)"
+"2407/2583","line","Mari","41","49c706daeea6b2e378b21022a68d6358ff6c03c9d085574f6e7c6f15a697b77f","I can't think of anything else."
+"2407/2661","line","Mari","41","b687e6895e17fb240f9312620337985e164be08fe58e0a679db5134c529b089e","Forgive me, but would
+you leave me alone for a while?"
+"2407/2731","line","Player","22","3f6d91f988a0b7707117c2ae7479cc2ed3b19caaf21b5a5924988472985ef5b8",": (Did I say the wrong thing?)"
+"2408/75","line","Mari","8","ae92cce2e2fba0510fc198aaffed5b1d13a3539ab66d04d7ba8c7744fdad5079","...Oh."
+"2408/150","line","Mari","35","25e7f62d350b6f2e82d50d6a51b99005952ef66b4b623bca252acb343097e583","You startled me, rushing
+in like that."
+"2408/194","line","Player","18","b58923430ef802561a08dac98133d754b1e2f4da2905cee61dc7b2ccc4e5b4fb",": Sorry. Rehearsing?"
+"2408/315 2408/475","line","Mari","8","e57d4644d919f5a2d226bfb280d8b9fef1a122097c982543472b2fdbc7b45478","..."
+"2408/375 2409/435","line","Mari","14","1b19e17803107c32c7224dd9ea69e6468498872f6171dad2bc9c4521643cba96","...Yes..."
+"2408/398","line","Player","18","368771d6abe3a49a49ce8d480930cebf027ba872fa23bd60500bc65a3b5c47f8",": Is something wrong?"
+"2408/602","line","Mari","34","c91dd93bc47a28dfcd058277d3340209a6f2be0722d6281e353e553272bf696e","I can't hide a thing
+from you, can I?"
+"2408/704","line","Mari","45","07a4715b8b018ee45d489f096e1f16c5c51b7975b3a5cc5ceeba65f5cb443317","The truth is... I'm having
+trouble with a part."
+"2408/786","line","Mari","66","743e19bb668fe235ade3d154b9275159b2aeb93b56e5f092005194ce075741e4","It's a tiny role.
+With my ability,
+it ought to be child's play..."
+"2408/879","line","Mari","59","480afee6d98bc696c8af7ccb52a039fc1c8ced0c06220c6e07d4bfaf232794fb","Our adviser pointed out that
+there's something missing from
+my performance."
+"2408/1025","line","Mari","53","76a6c8a02414ea0a54f20def0e11293bf6ec0f490747e92ec55e426039b31793","My timing and my delivery
+should both be flawless,
+and yet..."
+"2408/1087","choice","Menu","30","c5866926d0750f5241a072c5ddc9a8e58b2090b47bc16ae563b11c85fd89bea5","What does she feel?"
+"2408/1120","choice","Menu","32","9ffc077e681a12bf8aa6da46765b5b43a467044904bb4aa1321a7a99e7c5fad3","Need more rehearsal?"
+"2408/1425","line","Mari","10","5b08e10f9321115293a22ba94dcca68463acd96145454acde94b0fafd94fd1a1","...True."
+"2408/1462","line","Mari","39","5fde3084f1c9e45ec8cacd3dea1dd968bb86a03a435bddb1f40002e0a96d712c","Now that you mention it,
+perhaps you're right."
+"2408/1528","line","Mari","41","80bf6edd36c66df6f0cd43b11e0c45a5cc5e4320a07c9b4b712dfb525b91b71b","Know your character's
+heart. Rule one."
+"2408/1695","line","Mari","78","535f80116c4be5757093ed8b81adaededc52b7312f2dcb72343c98d64bb47d1d","I've been warned about
+that before. I tend to rely
+too much on technique."
+"2408/1854","line","Mari","45","b912e832a1f27ee1a1665cff4f0c6b178c78655fb529b53f135b96ea889a12d2","Perhaps I've forgotten
+the very basics..."
+"2408/1926","line","Mari","66","dddd84c9aed9875331c4baa478766d3377e70c5244aa40fc57f6af95560eb1ba","Very well. I'll start again
+with what my character
+is feeling."
+"2408/2001 2410/2906 2411/2867 2412/3280","line","Player","22","3494812502b9ca7901b940d75ea40056071bbc9c06442523482af83f00c09d3a",": Good luck!"
+"2408/2108","line","Mari","16","4226f79c75611490fefd44ec414bd17e4a4e03a6265b0d297f5364754b8ae358","Yes... Goodbye."
+"2408/2159 2409/2958 2412/2238","line","Player","13","656e122d7003970ce7f0fdaf0caf0c52c549e7af19f5b064b0155edf7d458a31",": (I'm glad "
+"2408/2177","line","Player","26","b8ff931c75ad0cc66fb8ce3bf9cf9a8cced4d5a8fe83b1aa5c77a4b7c8f16457","
+got some help.)"
+"2408/2395","line","Mari","24","e91db935199794e04a65bfe0c2272b00c852bf0f76ccf0823feeafa27afe5c9f","That's impossible."
+"2408/2478","line","Mari","49","266bf43cab9e4b63a6252219650b7d1ee5a32fdf34d6fa6163fa4e6e1ac57d4f","At least, I don't think so...
+I'm not so sure anymore."
+"2408/2536","line","Player","16","a9bf2c7a5408e3c12a521c31f7c274d045c780949b22c5f5a0f99e177f055357",": S-Sorry..."
+"2408/2589 2409/3318","line","Mari","8","3984ce2e99759b0e9c0181a4d2b75f6ff81285947197da8d2b29a8e63aece967","Sigh..."
+"2408/2624","line","Mari","47","d15d0347322dc6310cbbe997c46a470f995b1d03034e481e5e2b51d53deee97a","There's no point telling
+you all this, is there?"
+"2408/2720","line","Mari","47","e9004aaefaa1f29c76b94f0100e6bf6abd0dfcbf93079d9e4781e7c97f8ed6c9","I'm sorry, but would
+you leave me alone for a while?"
+"2408/2796 2410/3529 2411/3321 2412/3750","line","Player","28","d2f65b67cba9cc825e277b279e586af586c7d819333c27dbd8701160fa2d5ff1",": (She's having a rough time...)"
+"2409/145","line","Mari","34","0dad03a8ffd13a733d37dd0b5cd52d2b989e9d07073a7a06bb876bfc6f5092be","You might have said hello."
+"2409/199","line","Player","52","134c301a26f2a963e500f9ca0d62fdaab8a8c7ed34080f512e31c0a9e4e137c9",". I was
+just passing by. Rehearsing?"
+"2409/666","line","Mari","8","c42204488d44df3c79ea82e5a8052d9930e64caa5d983868da56dd8237021124","Say, "
+"2409/775","line","Mari","43","59140b8a499726d2f72a91c28cc20a78ec77fe345b3e4d4d2ee59932bb88400c","could I ask your advice about
+something?"
+"2409/827","line","Player","14","69f6402d9054f4ac3bbcf36d7498cb4e7e8782de92f834bcea417ad70c5171eb",": What is it?"
+"2409/900","line","Mari","71","9f0a6e501dda0a8a20b32748ccd01712dc26a641567c9695dffe648980e9df30","I'm rehearsing the part of a
+delightfully uninhibited woman."
+"2409/980","line","Player","20","56d97d84de8b7f3237b89566c4a7e7857559f4ea9c8f901e2bcce0e3ee560b7c",": Oh, really?"
+"2409/1063","line","Mari","56","4573eb7b4db3ae55220723cb3639526164742202957782d31c23a0b1e6882b53","Yes. No matter what anyone
+asks her, she simply smiles."
+"2409/1190","line","Mari","43","886220133d7910b26b41db6d46351f6f0200785c631701fd7549e7ce77811da4","Only...
+I can't get her smile right."
+"2409/1318","line","Mari","108","eae2dae2006dac99ac12d9e2ee9ddfb7334fc45fad91791f8b9c3e3771db18fc","I can't imagine why she'd have
+to smile all the time. I don't
+even know how she would smile."
+"2409/1484","line","Mari","82","64c29ff5aa0b60f7e9e5f76caae988cfbfe752ba6d425b6957fbf695969aecc7","I've studied every possible
+sort of smile, and none of them
+seems quite right for her..."
+"2409/1627","line","Mari","61","45bed133e09904d40ec5b1fedfb7a79bf2a5259d4fd8cb1458bc7b0f8ca884a7","No matter how I smile,
+our adviser tells me it's wrong."
+"2409/1751","line","Mari","45","b3a03becbad87cf1a353c790be1f6d510cc8fa5bc779749e43cb8b1b4af95ec0","How on earth am I to smile?"
+"2409/1805","choice","Menu","42","89365fa903ab7790db40742a2fdfcee56e918819a1eef9cdc6e33ae95331aa76","Maybe she's just shy?"
+"2409/1850","choice","Menu","32","0f523004f46353b1804cd1a499f00a74c6ec7b34a144529eae3a36c8c9cc8182","Heh heh! Or ha ha ha!"
+"2409/2069","line","Mari","22","6b8007c7b72799f01f0adfc736c076d9db28aebe033fc089cdbc433d24e9a8e3","Just... shy...?"
+"2409/2128","line","Mari","26","2f3beb9d57d583856648f14650148b84b06c4300c6b2a8ed342cb54582946b69","Not amused at all...?"
+"2409/2239","line","Mari","47","fe5ee0ff460d4dacfc7dfb9005c1a2796176bdc9b3230eed42ecd50b49b7d869","Y-Yes...
+Perhaps she is simply shy."
+"2409/2425","line","Mari","98","974357a28921c08100f69fd15d86640dd6bb21207fd571ee2ba66f6985eacc3a","Perhaps I've been so intent
+on building her character that
+I've neglected her feelings."
+"2409/2581","line","Mari","48","c46f044fcd7a376023758845dc3dfcdb8da41e05b4238b4bdbf841eb3915cb07","Of course. Just let myself
+feel shy. Don't think..."
+"2409/2638 2411/2532","line","Player","24","b9ecea2e67bb4abb6445758c10cf67ccfab14ffbf229a063884924abf099bf01",": Yeah, I bet that's it."
+"2409/2743","line","Mari","59","14499746c16b61c3f424beb5aab1d7faa3f3aee1574ff0981048fbfc4cb63311","I'll go back to the clubroom
+and try to follow
+her heart again."
+"2409/2811 2416/2786","line","Player","16","26011d65a8f59f5bb012030997f48f5444a758d858baa560c3aa21e9c62eb852",": Good luck, "
+"2409/2897","line","Mari","26","a58cc0da5e0310abfdd8ab47757f3eba733e8631e11ceca7f8f918d13fe4ce21","Yes... Good day."
+"2409/2976","line","Player","22","b3f76d2fed7b1adbcf73eae21856c9df254273033bf965d2ea127212ffee2e46","
+found that useful.)"
+"2409/3188","line","Mari","64","3a0a71923be3f111a0ef317d011e9138f45489d43143963e3bcaf04156a613cb","I've tried those already!
+But it seems something
+isn't quite right..."
+"2409/3353","line","Mari","74","b96ff39909a22b5a2f204370c8dad0353070b2a208e51614cd18ce78e96239bd","Never mind. Forgive me
+for asking such an odd thing...
+Would you leave me alone a while?"
+"2409/3456","line","Player","20","8247caedff8144af101b0f6c75133bd3f7d45c0efc13de2e351564f9c947a186",": (Acting's hard...)"
+"2410/384","line","Player","18","9807825e07ebba5c6ae55fa9602465065d99b431b6db7cb8d9f1bdceb28c4f04",": What's wrong, "
+"2410/407 2412/1574","line","Player","2","aab1cc273568ef9d4a5805eb6525b765ed50a902553a9eaad868a245d43e7067","?"
+"2410/548","line","Mari","47","8fbb090f2dba78f6f8183f9bdd062a2a77227e68a051c54daf67d55c9dd58d72","Oh, forgive me. I was lost
+in thought..."
+"2410/604","line","Player","14","d8f1761f39bea760dbd34449917bdf78974cac28d33b802c32270e20f17eecc7",": About what?"
+"2410/713","line","Mari","60","ffe2ad8c20b8bd3df8819b0181bb4076d65a64569f61c17dcf6e9e2947b1e6f4","Well... There's a point
+of acting I simply can't
+make sense of..."
+"2410/782","line","Player","10","91eebd916a697ceb13a1228fc207d7881bd7ef78b8c7796553c737a85dcaa9ec",": What's that?"
+"2410/819","line","Mari","76","95bbfc8949a0f62baab9f488d564aee3171fdf58c5f2f06db7cf4fcd95614380","I'm playing a poor village
+girl who wins the heart
+of a kind prince and marries him."
+"2410/946","line","Mari","68","b4cd1bb938cb7de427f03e8b2644e5894f4d5868a88b5c9c7fbd666102476730","Our adviser's only comment was
+that I'd picked the wrong climax."
+"2410/1121","line","Mari","110","c99fedcd8294988fe76678a4e6978ec781ccff3a59e5f60e0593b62a6a536393","It's a poor girl's happy ending.
+Surely the climax is the scene
+where she dances in that gown?"
+"2410/1268","line","Mari","78","0d103669f797817fcb836c3fd7a3ce8220d0862d5c5304eb65b35b5335fd39b1","I've read the script
+to shreds since then,
+and I still can't understand it."
+"2410/1455","line","Mari","22","ecafbaa1a63e68d6a266ce3c03cead0991b8233468f334a6ec2b8974185a26a5","Why is that, I wonder?"
+"2410/1486","choice","Menu","40","468a44d97167d7a9fe1e90b67c4a7e2634666e71b367e153d1515a56b3c86276","Your happiest memory?"
+"2410/1529","choice","Menu","30","8f39f4f73af0ed1a9b8635a5b3863cc390db3d7d66de3c5068a36d9d2c6c7887","Ask your adviser?"
+"2410/1793","line","Mari","26","3c95544c5798d44e394706e8ba0af2aa553386d0560b4211b24a787adb3c33b6","When was I... happiest?"
+"2410/1843","line","Player","16","a6cbbd4614dd05abeb74a27370b7934577e81b1dc91d5fa3124074365384df49",": Yeah..."
+"2410/2010 2433/612","line","Mari","12","2b19573bfe44fa5a6fd063319e3489d08deb4bec16fb5d129dd9e286d1df31fe","Let's see..."
+"2410/2058 2412/2407","line","Player","18","e50b2dff29a6e18f23cb97e5ab016d2474674948aa7b57824dbefd767139350c",": Remember something?"
+"2410/2123","line","Mari","68","829ceb419525b0bffc19fa52760b33aa72a29481a4cc0966bf7280c8e204f805","Yes... One of my birthdays.
+Just the three of us, celebrating
+it together that night..."
+"2410/2298","line","Mari","80","b244b86cdaeff263b3807834f456181c58a113abbe4d90f1822a534e83e698da","Of all the expensive gifts,
+none made me half as happy
+as having my family there..."
+"2410/2459","line","Mari","35","97ebb9f14335feada8c24108f93f30976755d6a9ce9dff8a8f5a1b3ef9414125","That's happiness, isn't it?"
+"2410/2557","line","Mari","68","4b88ea15245929fa14e61b4ca284ce9a89f37c20c9984116d36ebbffb858a88c","One can have everything money
+can buy and still not be happy."
+"2410/2728","line","Mari","82","f5eb36cd969a7bc1399af72b4c81eea8090fa9be6555ff4478a59038a0e91601","You've been such a help.
+It's so easy to lose perspective
+on one's own. Thank you."
+"2410/2837","line","Mari","60","dfae4de036bffe1f4ec837b7c0eba99629627f6de03443fd20b205edcf408203","I'll go back to the beginning
+and think about what
+she's feeling."
+"2410/2991","line","Mari","20","2b9101a51761a9535d91da176ca4382279d48f6a41a85015515f5666802dab21","Yes... Thank you."
+"2410/3046 2411/3011 2412/3445","line","Player","12","8820801ca025eb82355538e79c05cd8b03194ccb77778bc56b4ebc230315f5e7",": (I'm glad "
+"2410/3063 2411/3028 2412/3462","line","Player","23","697cc6a11a838b0e033ec279c7f1865592cfb8cfa5580c52605cb1ebfabb25ce","
+found that useful.)"
+"2410/3256","line","Mari","61","941169ecd4f37a49284d8746df00262081adda5bebc7c76b8a715239a8be6517","If I could get an answer
+that way, I wouldn't
+be here agonizing over it."
+"2410/3359 2411/3154 2412/3588","line","Mari","10","c371673e4272ccd0a2c52bd59def98e7748d03d8157d607c9f97cd81691220fa","Oh..."
+"2410/3418","line","Mari","82","8abd5f39b9416f6a84148ea13c4257a0e00a27d9b235964f884ee558e49db3cc","Of course... There's no point
+asking you. Would you leave
+me alone for a while?"
+"2411/75","line","Mari","29","b272daed6b38d035fc8743af03017f24df757dbe3bf028fad782f80d6cd4e3f1","Hyaaah! ...Hah!"
+"2411/113","line","Player","14","de8de1882a97e47b779143115e7ee3043c88f15a1914895ba3e391138aaf5134",": What the...?"
+"2411/129","line","Player","15","7debdf4008f9e7926a481d379056ae7850409bbfe01fb524a41a4444db5f6b5b","
+I'll go see."
+"2411/718","line","Mari","18","2cbb389f4cee3950fb21b4b9491e298c20b4c93d75b03777a4b8477767a0022b","is something wrong?"
+"2411/745","line","Player","45","5cc1d341e00570ebafae1f42615932a9c0f084f1e42877065fe198bb97ab83b6",": I heard someone shouting
+and came to see..."
+"2411/827","line","Mari","74","a075e22dbfa520a9ca3ad90d752a97069d88b66d06afc39b8e3b8738c948febf","Oh, I'm rehearsing.
+I'm playing a swordswoman
+who fights for justice."
+"2411/993","line","Mari","66","afd4af10bed1c53ec1f3d986512060ba1ddc7dd560a1d09f348ebac1845eed3f","Circumstances oblige
+her to conceal her identity
+and pass as a man."
+"2411/1155","line","Mari","46","da30f5da4dca36b68392005361e590f4b33b221767340c0664b9858607bbb4c6","But apparently there's
+something missing from
+my performance."
+"2411/1228","line","Mari","67","09e27a677c9b42f1e1472021c62ddb7e1795ff2a274dd2ca744a075ce6e3967b","It's the scene where
+she fights to protect
+a wounded child."
+"2411/1380","line","Mari","68","b29359faa127b654a4ce499a5d0c6460d6250a1b61bdd0e312a21664702ecf5b","I had to repeat it over
+and over. They couldn't see her
+desperation to save the child."
+"2411/1550","line","Mari","78","3ef5e6734b81fedd26824bdecfa221eb90ef23588743787d0086cf8408bc6d2e","She's disguised as a man.
+I thought I'd mastered
+a man's every mannerism."
+"2411/1686","line","Mari","36","162e069b0ce9ce318a8968e3e935936e2a4cfb667d470e27d68f8b3f61cb45f8","What do you think I'm missing?"
+"2411/1731","choice","Menu","42","dd314392cf8cc000256a129684307a1753e7064e67d2d7cf66992b23c633a31d","Her guard might slip."
+"2411/1776","choice","Menu","32","dda470013bd8f13405ae9255b444b0d50ab3f9fe6a36b17a06a24958b758d6c9","More spirit!"
+"2411/1946","line","Mari","12","e063fdc5bf2d399875ef232f6625da2cd7db1202a83b1ccf8db72d054bdd3c6e","I see..."
+"2411/1985","line","Mari","32","1980f68443e297a1769f71cd3619ac6e81b435abdaf1aeafacac034551f302ce","Perhaps you're right."
+"2411/2113","line","Mari","72","f20cb8c2dae2b719177fa785e4a9a20e843ff0359e07389230811804707566ee","The woman she's been hiding
+comes to the surface in spite
+of herself... Is that it?"
+"2411/2292","line","Mari","63","9d66b9799fb3c365199b5ddc83be5b65777845768e74584d6185f192e0b6b111","Even the way she holds
+her sword might give a hint
+of the woman beneath."
+"2411/2435","line","Mari","88","66e080390d42b5a14e5f83f92fbc412403d7e24100dfe14284c19c69e08e0b47","I played the man to perfection
+all the way through. No wonder
+they couldn't see her feelings."
+"2411/2659","line","Mari","84","f6e5c4f787c5eb7f592eee0f61a9bf8d78a8c6bb7949c4f7d831f1927296a110","I'm so glad I asked.
+Left to myself I might never
+have realized..."
+"2411/2752","line","Player","18","d95754027b73a724894cd8bac8cb56276f65322a0032ca498db411fd0bdf883f",": Oh, I..."
+"2411/2797","line","Mari","61","9e421b13668841c5ffc924611be484c06a62b98507ca7cf6a6b077266b81b385","I'll read the script
+again and give the whole part
+some fresh thought."
+"2411/2952","line","Mari","24","fb922ded52e2faacb2c5283bac61a6904053b1e910f9179dd79262f2c180e6c0","Yes... Good day."
+"2411/3173","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-sorry."
+"2411/3236","line","Mari","56","733a50f60516290e8a77b069670fd35680c217d34d20ca3ce3bbb044dcdbac0b","I see. It can't be helped...
+Would you leave me alone a while?"
+"2412/115","line","Mari","6","653d720179afa7e5665f07ce286790ae3ab3570bae211f25e594a0989b597546","Oh, "
+"2412/229","line","Player","17","70e3ffcc229d21cf840a9e0e2e30369ac2f1417b8ab63833f4a851bde7937201","!
+How goes it?"
+"2412/346","line","Mari","14","fd4da1cd07fdb790ea0375eb49aedd496c7d75160d8a439966307c414261bb7a","Y-Yes..."
+"2412/484","line","Mari","37","376c439da098149a80919503f21a3bca7ef5fc693e027424ce1495dd6d52fe80","Um... Might I ask your advice?"
+"2412/580","line","Mari","57","4fd5e963faab8c68d08e67e9aa3cb7be0485737bfc1480715ae49e0125f70d60","You see, I'm rehearsing
+a romance at the moment..."
+"2412/778","line","Mari","63","d20e51fad8961ed55ed9d97fe825e7e136c54d6e163ef22fe393efeecbf86231","But when I come to a scene
+where I must show I'm in love,
+it all goes wrong."
+"2412/899","line","Mari","49","8288d80b75a28846de323cef3601f6c5dbe1729d0b3b306c693c729be077ea90","They say my acting is too
+conventional. Dull."
+"2412/1028","line","Mari","39","4e6d1a3ea7bae7ef8e4d5c3b27173085b7ebc8f0d9654751264884b8b73944df","How can I make it convincing?"
+"2412/1076","choice","Menu","38","1fddcc0bbf0b43aee2519e821925658df6edb18c035a969dbb5788ab2ce97ba9","Ever felt that way?"
+"2412/1117","choice","Menu","20","996bb8c42b0b811bc01363bd1dd00ffe74879eb3373c7e4e602eb4c34a7aed73","Hmm... That's tough."
+"2412/1430","line","Mari","14","867d93cf873a6d2d0c629c43e4d750f3bb0f65159db57b3800424fe6250dd35e","...What...?"
+"2412/1754","line","Mari","82","3559265ddafabd67bca424386ee0e12a1791e78b5b502f00c344afbcc2143fb0","Oh, forgive me. Yes...
+I should try to imagine what I'd
+do myself in that situation..."
+"2412/1988","line","Mari","70","6ac354547baa98d26a3f702d33dfb276752ebac6e81e08a3bab3adc736c4805b","I understand. I'll take some time
+alone now to think it over."
+"2412/2067","line","Player","16","c1217c89aef4f9442452cd46cc40db6d2d2bf4a9006a18ea8ff1da58307bcf66",": Good luck."
+"2412/2125","line","Mari","29","6e5c7142f28c744ba14042626021826569da9e157608e979765ed0f249059087","Y-Yes. Thank you so much."
+"2412/2181","line","Mari","22","2aa62444b330144067582ef48e75bbc23310d87d8c4152dec319fdd543e74f0a","Well, if you'll excuse me..."
+"2412/2256","line","Player","22","6b4927aa0e6a82bfd6d251f02469d1d844c0d1da6b43d690233533a9e6d48ac1","
+found that useful...)"
+"2412/2386","line","Mari","12","31b30d238ff898056c6d90a1444cc20e7bdc9878a99e3170ae41ae86897fa302","...Yes..."
+"2412/2508","line","Mari","45","3c915d8ed79ce1a56d2d95fa644c77a4da7bcba6957d51ee006e04adba1f4f86","Y-Yes... Before I was even
+old enough for school."
+"2412/2580","line","Mari","73","94c5b75e774ba1f2e6b9e87aaf376db0c4103f925f940d73e7268d2bb4299204","I went to see Mother
+onstage. One of her fellow
+actors was very kind to me."
+"2412/2716","line","Mari","98","a49239173dc46dbea786f36522c858a9ff9b645f16079062ddd2001fed6eb6aa","When I stood before him, my chest
+felt so tight I couldn't speak.
+I never even thanked him..."
+"2412/2872","line","Mari","100","8c3b602da94560bd7646fb22fba323bc8f2dadca2e61beb807a65d406dcbef65","A faint, fleeting memory.
+But looking back, I think that
+might have been my first love."
+"2412/3078","line","Mari","45","01cec43652b5830e20de10fb628828fe197710aba9e38d2bc0a42f3de8e75ca2","Perhaps I need only recall
+how I felt then."
+"2412/3211","line","Mari","60","3f83dde7640ffb213a8c7b3f32b76ecb384804e61e4e2e93557bafc4e5748115","You've been a great help.
+I'll think it over on my own
+for a while."
+"2412/3365","line","Mari","45","047a7224f23ff570214ed0f3c62c1f194effa77e094fe116ed78a1445e339359","Thank you.
+I'm glad I could talk to you."
+"2412/3647","line","Mari","74","567bc5797b3101d17a4657e6aba0ffabb7fd48b20a8ef210972d067b620122ae","True... It's no use asking.
+Would you leave me alone
+for a while?"
+"2413/171","line","Mari","4","ef465261f5df009e8a91597272c54f73ee11c8b9c32de52eaa035d6753c403bd","Um"
+"2413/283","line","Player","16","c3825f7f1cfa67d33903cae8bc7cc1c42ad3d771e9d5a3d0468153d1c6bb6ca8",".
+What's up?"
+"2413/362","line","Mari","64","c0ff48e13ff9e8978fae3ddda9d5dd79d25246cd6bf9430951f4da7bc6263f67","Yes. There's something
+I'd like to tell you...
+Do you have a moment?"
+"2413/435","choice","Menu","16","3ca7c7b0325387bb53a65ca6be4c0b7ad15a967d8070ad66992ed76d9554c461","Sure!"
+"2413/454","choice","Menu","22","3d6c25eb9e87cc11a58caed2bfa8a3831615265c199b26b6006b0b62478bdad6","Sorry, I'm busy."
+"2413/622","line","Mari","43","71218abd0bb89043f2957de693a65cb53c553408a6890f335e570f32e61cf1c8","Good.
+Shall we go up to the roof?"
+"2413/913","line","Mari","60","bb59c54aeece9623bbdea4c8119a7f282ab217b6ce017082fff69572e26996c3","I see... Another time,
+then. If you'll excuse me."
+"2413/1002","line","Player","28","839b09b37a4c90df97feccf1aaa4a2bb39bff96fbddab04e42f99a795d02d7c2",": (Was that unkind?)"
+"2413/1249","line","Mari","20","d925a3e62ef95992df3415457eff0db629abf169075b6b6935eeaa7cb420b19c","What a lovely sunset..."
+"2413/1278 2421/1018 2421/1216","line","Player","14","95647e3d22a2cdd5328685e4426958754d6d6c26152b0432e75fd92d1098b965",": Yeah..."
+"2413/1301","line","Player","18","ac60e1be523d71520353a2f956e4b0fc20db735f7253364823b911609264b1c4",": So, what's up?"
+"2413/1382","line","Mari","30","328e707583a80f7a4b054c6ffff0893dc2e910fb0c131fea8d0b760f61363715","Oh, it's nothing important."
+"2413/1473","line","Mari","51","f78bd31d80e1aed3bae1c522ce2ad6234bbb902eb0233d1616bb7b0ffff72135","It's just... You've done
+so much for me."
+"2413/1570","line","Mari","64","051ed176cffef94e51d556b2f88e1ba4cb75dad36c8295648b038c62a088fb09","Ever since my parents
+told me I'd lost my edge,
+I've been in such turmoil."
+"2413/1683","line","Mari","58","5543070cd5d949844e1619874e33b1be5f9d74eab8da12f15a7b277965ef840d","I lost faith in my own
+judgment. I was terribly low..."
+"2413/1805","line","Mari","57","831b24f466b84103b8acad2ecbeee8b3d706ccf2880f2e73ae477d1605f53c95","I'd always thought I came
+to this school of my own
+free will..."
+"2413/1889","line","Mari","74","7683830e105dcb37fe0364bfbd6f65b458e76b67dbefcdd040414d7c9b32b5a2","Then one day I was afraid
+I'd done it simply to defy
+my parents."
+"2413/2024","line","Mari","92","08804142ef03ebdc15687ccf4581567b0e9fcd3a381a6f54eae29108e00eff2f","But I know now. This feeling
+I've discovered here...
+It's very precious to me."
+"2413/2143","line","Mari","78","9e93d5d7486e727ef79115419ef7fa750481ae76f1010a5291e74133e36ea018","It's something I'd never
+have known if I'd simply
+gone along with their plans."
+"2413/2248","line","Mari","69","26a65a10fff3c6587e83fed772fa877164268bc7640ed3c3f9a2347082c79937","So at last I'm sure of it.
+I didn't make a mistake."
+"2413/2380","line","Mari","80","10066d36e666a2e555cb578146e6c5521d685d9baafc01b76e873253216b1e91","And I intend to prove it,
+in my own way... Onstage."
+"2413/2570","line","Mari","68","acbe9f2bea4b9947b698e3335b3ea38f195a455607ad08cf6d203bbe66dd95f2","I'm sorry...
+That's all I wanted to tell you."
+"2413/2665","line","Mari","47","d1d763396fbad2a88edd95fcd9ad7809228d766e221beebdbb8297edc32f39d1","I've been such a bother
+to you..."
+"2413/2726","line","Player","24","650ddc6720b3d0ec34539d412e79f182c178b0e9bb862e2ca06612023551262b",": No, you haven't..."
+"2413/2861","line","Mari","6","c27dcd43c7d175debf58af5544b07dca3e6ad6a19c83bc491555080874990798","Truly?"
+"2413/2988","line","Mari","56","749228f1b370254bdde2bb34891096de49235d7257431861573b4d718a37d202","If anything else should happen...
+may I still come to you?"
+"2413/3053","line","Player","22","649708c4fecdb657a1f4ef873c0087b43878e51f1a8064f2e57f9e9809368912",": Yes, of course!"
+"2413/3151 2421/2167","line","Mari","14","f0e2da67fc532f750bddb96ba843e9f5e64d285095059ea6d9a3854da4a58d2e","Thank you..."
+"2413/3202","line","Mari","60","604edd81ade71c2189d5d7acf3d42f1980fb9bd04b1fec07d4e5f4d5a8011dfe","I'm so very glad I came to
+this school... that I met you..."
+"2413/3492","line","Mari","41","9ba398317fadf8e0814a0fa89ce48901d912fd87190df9b932c8590939c28fde","W-Well, if you'll excuse me..."
+"2413/3592","line","Player","24","a3ef1ff38f6bbc06b17942099b2865e834352ff147555fdef9046ca00a161944"," found
+her way again.)"
+"2414/190 2414/310 2414/555 2414/688 2415/190 2415/315 2415/527 2415/660 2434/148 2434/275 2434/467 2434/600 2435/148 2435/275 2435/467 2435/600","line","Guest","4","de3e6aff66caf27fa3a5153d6a19931a9cb90c391100c5a163fb50608ed2c1da","Pres"
+"2414/223","line","Guest","77","2a8f92246e1b1d8971ece32b9d7137ec1961dbdf742861ddc9fb0e39eb7c8718","Well, our club has been
+selected for the national
+high school drama competition!"
+"2414/343","line","Guest","104","8c6fc9b4d3daea69fd915335a87e77ba3f83341d52062336ea66bf37d8926bae","Now for the cast...
+I'd like Oda to play our heroine.
+And for our leading man..."
+"2414/588 2415/560 2434/500 2435/500","line","Guest","90","c2211368a3c54d1886b74ea636c080f72574917007bef4d27799933528b7017a","As you all know, people from
+all over the theater world will
+be watching this competition."
+"2414/721 2415/693 2434/633 2435/633","line","Guest","61","950f6b41c11b291069704c64c2c92049a3b1eafa404366f8e671efd171ec66d4","Be proud we made it.
+Let's pull together and give
+it all we've got!"
+"2414/1004","line","Mari","45","520bd02e773ff998ee8c66ff7a1fa00405c2de3f70b16393f997cf1f30bba513","So you got the lead. I'm glad."
+"2414/1207","line","Mari","84","20e31b827a64ab3b959e9460be9d7d566f7b91cf04af6a579681b803bf49e624","I'm looking forward
+to sharing the stage with you.
+Our performance will be flawless!"
+"2414/1354","line","Mari","37","4e2345805fe86d97c9289758a438f08f78ab2d026c3ec7b8a16249b16e026a13","Let's aim for first prize."
+"2414/1400 2415/1671","line","Player","22","10b8fbbdec1b29b995c75c0296e71c79686618df3e788bfb570bef830b8060b9",": Yeah... I'll do my best!"
+"2414/1480","line","Mari","41","2f91fe0c7eb8f045ec474ac51614a85144b841f02679513a4053401f0350e5ed","Then let's begin
+rehearsing at once."
+"2414/1604","line","Mari","90","e6468a207392b0aa91404ed141dfb09c2bae0b743ffb678ffc4209c17f8ba1a4","Are you quite equal to such
+a demanding role? You'll have to
+work very hard to pull it off."
+"2414/1703","line","Player","28","ba05da051bbd78951a84ee5619fac434c1cf8532406b65b6b91d95e04adeadbe",": Uh, yeah, of course!"
+"2414/1789","line","Mari","63","cbba8ee86736e8fd2578da5d343c4588e7b17a8ff532bbe537cf608276d7fa34","We're aiming for first prize.
+Let's get straight to rehearsal."
+"2414/1881 2415/2304 2434/763 2435/751","line","Player","22","3faef54f18ca991ed4f06b1356153ceccc24f1dde21df864275ebe9220bd422d",": (Okay, let's do this!)"
+"2415/223","line","Guest","82","8572bb2326cc72487fdc06d1521fa90f352a5a92da6c7e54b10afce8903cf7d7","Well, this year our club has
+been selected for the national
+high school drama competition!"
+"2415/348","line","Guest","71","2a99630f36ac7675d00f8b5588a31d859b47832cba9e1e3edec3b475a3ed654b","As for the cast...
+I'd like Oda to play our heroine."
+"2415/1126","addressed","Mari","23","7ac57cdd439449a76c6f94eb0cd6caff9a7c6d92a676d6d14853cdc128e899f9","You'll be
+backstage."
+"2415/1158","line","Player","20","703c3cf4e55008a9e9cec246350b860410ed4b51b65ce8f9ff0d84a1e7b04509",": Yeah, I guess..."
+"2415/1386","line","Mari","82","2284a1ac839cd8d576581a1ba5a070ad7383c5af9787e63f7eaf06c0f7b3e7ec","Such a pity. I was so
+looking forward to sharing
+the stage with you."
+"2415/1560","line","Mari","102","2a7b157699083e41ef8c676976988634a4c6b216a42d707dd5530a4fabcf3d5c","I'll be flawless, for you too.
+Let's put on a marvelous show
+and take first prize!"
+"2415/1775","line","Mari","43","28838b1e6f87d51ae97b0d7c6a62a034f7ae1218b37a17a6e57912059ec4ec9b","Let's get straight
+to rehearsal."
+"2415/2034","line","Mari","80","c6f7f2e10ca69d781a4437890814b07975be553a738bd7b2e4e250aad2a30466","My sympathies on being backstage.
+I trust you'll do your utmost
+to support my performance?"
+"2415/2123","line","Player","29","68c818e35fcd4f521b71b41394e6bf0aea29a3bb2d8fb25cb452d9ec0eb74031",": Uh, yeah, of course!"
+"2415/2210","line","Mari","65","7c166993f23e93dcf65ae0233bfcfa63a13b65288cbae5d3f8eddd25c2a5da82","We're aiming for first prize.
+Let's get straight to rehearsal."
+"2416/126","line","Masaki","86","aa542f6c3f3c262cddd8f91cb4cbf8ee001f0f231fbbf1d9ec79a39f5288dc21","Have you heard? Our Drama Club
+has made it to the national
+high school competition."
+"2416/270","line","Masaki","37","85fd6643e69c164b7f83a324928ca5b5fd6f577eaf36e7eb206fce972db7cbf6","Mari's been cast as
+the heroine."
+"2416/316","line","Player","22","09cddac5c70b9052e4d33d42b318847c2bde86fb01415e269d2e175472ea0c23",": Oh, really...?"
+"2416/423","line","Player","10","45033704b63bfa453e60b0b459f1685b2c7e6960c15a029b0f3426061a5a07a4",": (Oh, "
+"2416/438","line","Player","23","a3fb02b4ec71cf06c13017593ac71e9f2d3fc76e8bc6ae37377a4411cdc022f6"," is
+in Drama.)"
+"2416/749","line","Mari","51","2021429458f2abb2796fdad88969fd4215add32af5413cf0142713c690dc454b","Why, what are you two
+discussing?"
+"2416/902","line","Masaki","55","20aecb8431c4d1a00b196c07a612a488dd9b6c09e471af99f7796aea2be173ff","Heh... Why, the drama
+competition, of course, Mari."
+"2416/1010","line","Player","13","28a7a84e80a9f79ac7bc2174a79ad5ef0d84886b0f6331bda343cb9da5f5990d",": Hey, "
+"2416/1028","line","Player","35","bd5e42119350fd948d9f4cc1681cade903f2d90ab9acfbd90850e976011b78b4",", you got
+the lead! Congrats!"
+"2416/1299","line","Mari","86","a45b6031752b16844b035857e22f7e493a2fc58fae0bc3db2bb3aa48ce13b65d","Oh, it's far too early
+for congratulations.
+The competition still lies ahead."
+"2416/1429","line","Mari","49","a60cecfb45d74240c49f7bf3c16b4611f8917a6be69470b4cf56fe797234cb15","With my talent, I suppose
+it was inevitable."
+"2416/1715","line","Mari","6","d22ac711887b31928fabc3af809003ce8edf8d3da53f433b7822ebfe81899657","But, "
+"2416/1821","addressed","Mari","70","216f5f0a675e0a842fb7d749c4a25feaf13539348e9183c3e96afdaaf700d52a","It's
+a shame. Had you joined Drama,
+we might have shared the stage..."
+"2416/1959 2416/2482","line","Masaki","41","8efa5da0e98caf48ffbbdf2bf7aa8d894f744d2aa721888aa96468f0653d0c0b","Heh... A pity I'm not
+in Drama."
+"2416/2009 2416/2532","line","Player","20","60e76c09cb0bfec8e27ba30fcfc86094e89596d9e83473843191eed23447fc88",": ...Look, you..."
+"2416/2243","line","Mari","47","88c42bde5d095b0835b7a9b58bff980c76cd4b06baf5f013bcbbd753b049632c","Still, they've yet to cast
+my leading man."
+"2416/2348","line","Mari","76","5a7adde1a21271048b3427f90723762bf8b0a6824de42fcbb20ee20e003fd464","It's so rare to find
+someone with the stage presence
+to match my talent."
+"2416/2589","line","Mari","61","7a78ad09845d761afdf124acd94b93740b3a06b69df9e25c78ef1d7ac2641714","Even if we don't share
+the stage, you'll be there
+to cheer me on, won't you?"
+"2416/2659","line","Player","22","ea2e97ad52360024e7e550008b69f6ea917f479c151bb014da10c71c84661dcb",": Of course I will."
+"2416/2728","line","Mari","49","258393d3604fe91f4044ec1fb1560a44f28988c7a05f35fe281e1a4760886c0d","Then I'll give rehearsals
+my all and aim for first prize!"
+"2417/139","line","Mari","86","b22c3f7f6e17de069c7647930456a8f37a45ff244e1d10029a2d76ea44d4143b","So you really are leaving us...
+Before the competition? Will
+you abandon the path you chose?"
+"2417/274","line","Mari","20","55729d44a938bfc8338dc6ef1d04e250d33d857c6e23de75c144bb969249f018","I'll miss you."
+"2417/308","line","Player","51","e4bb1914dce3b9d155caeffa86a493d71204291afe86de050a077000afcb24f4",": I'm sorry. Good luck.
+I'll be cheering for you."
+"2417/461","line","Mari","55","5eb0c73caa861c73b1bc30d7c74d2f3ae1fb24c7087db2060d3b36195fd9d9db","Thank you. I'll rehearse
+every day for that first prize."
+"2418/184","line","Mari","51","94b9db0045f098a2dc3869d27b39e55b8f5f8a98555bfc17fd3dcbae5536f584","So you really are leaving...
+Before the competition?"
+"2418/244","line","Player","12","a84ebaa7ed79af3856e35289511aa5429d21ca9298065e8b4851beaf7546ed8b",": Yeah..."
+"2418/399","line","Mari","33","5623105880cfdcb4de21fa15690a2c673cfdc459274515e76b9d9aa08ec3efa7","What a shame.
+It can't be helped."
+"2418/441 2418/662","line","Player","12","f6e1eaea9f1681690d2d05eb17385f7cca9c9962aca5e2f3a5fdcd610d204b1d",": Sorry..."
+"2418/490","line","Mari","49","c45242c6ae5cf21389de21837c01bd7865f786bfc2f9f6ef68de40a848a5adf4","We'll all work hard to win
+first prize."
+"2418/604","line","Mari","49","1c7337cc7d836116e8017a52bcf362baf58ed4f931e1efa2a8e6b0e83df74b33","And I thought you showed
+some promise... Oh well."
+"2418/711","line","Mari","45","e8455ee9a72c94ad59950e6e1f9b9014a18d94a154ecbeb61c26ad50fd610f7e","Very well. I, for one,
+intend to win."
+"2418/765","line","Player","41","414621feac5813aa85933a19296e5eedf19ee2b3c2581938c4f5982a60c2fb18",": I see. Good luck.
+I'm rooting for you!"
+"2418/869","line","Mari","16","92491787efd8f0988d022d387b8aa2999c9624c8ad990ed06b3ff645eae4b39e","Yes. Good day."
+"2419/189","addressed","Mari","78","37487d10bbcade16922f2a09f5d3ccbd01a36d132f32344c7e92ba5649ec6c9a","Welcome!
+We've a competition to prepare for.
+I'll be counting on you."
+"2419/276 2420/402","line","Player","14","a3af70cd5c56fec7e65d39c6063d3a3495a88dc1860ccdd9152ec01b7d6cf7a7",": Competition?"
+"2419/353","line","Mari","98","70116cc8baa951501a7122b0890e89816c8a3d0653717d934f3cb18e98a02a87","Yes. Hadn't you heard? We've
+been selected for the national
+high school drama competition."
+"2419/460","line","Player","18","5560cb7f2e65f1094b8e79dd6e943c1bcc835e3344c625511fe5983c225b265e",": Wow! Really?"
+"2419/609","line","Mari","98","d7c5bbb7dec009fd0b6a1fd66e0c132e8517972dc6687d102e4386f241440b15","Naturally, I'm the star. If only
+you'd joined a little sooner,
+we could've shared the stage..."
+"2419/787","line","Mari","49","2f23fb2e716c9cb25ce0e2f570dc0959f608f5cf0162555d2b75241f0b5303bd","Let's aim for first
+prize together!"
+"2419/845","line","Player","20","c5c2ba9a85a1ecbf744f1f7009e0b02a1ce3a7a3cc7a65166b04ced3d362a1e2",": Yeah, I will."
+"2419/923 2420/1390","line","Mari","35","855537fbdc7bf796955e1535d7713aa97c08118d087d36c946f42ae6f0c20261","Then let's begin at once."
+"2420/338","line","Mari","55","47ab3f8b169ea64dc6a43f3c4353161cae1dffaa6d2276b38237f903e9899107","you've joined us!
+Let's get ready for the competition."
+"2420/564","line","Mari","72","2056385dff6c32de3b2641c2c3d0793f756341d0af6f525d40c59c4f4164b7f2","Yes, we've been selected
+for the national high school
+drama competition."
+"2420/716","line","Mari","49","94b27085553f404bda5acf37bab93ec0adebee23aaf5fe71de69c33294a0853f","The cast is set, so you'll
+be working backstage..."
+"2420/823","line","Mari","53","bae755de112146493579731394ae1028bec7e3cf82016bc83ea1963e9f99aa40","Let's all pull together
+and put on a marvelous show!"
+"2420/885","line","Player","18","172cd9a8fa10c0810bb479be990dad555f299b1c3ccb3b6b275a0cc69cf473d0",": Glad to be here!"
+"2420/995","line","Mari","88","5cc47c817683c0d7090fd24d83772fb3e45d6fcc941cc8a9bfc2753987caf0f6","You haven't heard? We've
+been selected for the national
+high school drama competition."
+"2420/1120","line","Mari","90","76db61d48a27e0b6dafa55f9569a8b3ccf861611afb5ab3d230833a26999081e","Naturally, I'm the star.
+The cast is set, so you'll
+be working backstage."
+"2420/1237","line","Mari","53","6869be1526fc19b742bad82698921af1d61b162d6b16c3e4a965606e9b7726f9","Consider it an honor to join
+such a distinguished club."
+"2420/1304","line","Player","28","2a0daffb83c60214262ced67c09d7cef431d3f22c045ac509e144211d0d52894",": Y-Yeah. Thanks."
+"2421/54","line","Player","18","af5be2fa5829f0277eb5269716a894f320da902ce771987ad23c2adf6f80839f",": Hello, "
+"2421/77","line","Player","6","012b50f14d96911c6c4a07e2828c15c6c2a48668672ef35902a2202f84dc39c7"," here."
+"2421/110","line","Mari","56","d246bf778264639f9778b2826485e9b5a86632adf94c41502dc7144cea46ea02","Oh... Hello, it's Oda.
+Forgive me for calling so late."
+"2421/186","line","Player","14","0d8fd35e0d39898f6f800e50f506983d1dbb3b7561eba8adcfefb13ab99db87e","!
+What's up?"
+"2421/227","line","Mari","78","8c45f29600ed3a788b5a964bd505b581dacd27748bb4e714d86e84d2c906be6a","Well... I wasn't sure
+you'd heard about tomorrow.
+I thought I'd ring just in case."
+"2421/314","line","Player","12","94cde66b6cc8f4fde0ae137483046b135df2a8b1e587b21c358c6c9e5aff115a",": Tomorrow?"
+"2421/353","line","Mari","53","8247bfac011b7698bbd04b80262228ad2db3167990127311386b7b38d8102228","Tomorrow is the national
+high school drama competition."
+"2421/433","line","Mari","57","22b13f54cb1a217dc611f8d353fc8554ac407645883ab3f0e813069ed9cfe688","Our club earned a place on
+the strength of our past work."
+"2421/608","line","Player","24","d05b6d32f9fbb880079a993d5d8f71376a7ed8339aafd9dabb4b27db30d83382",": Oh, the drama competition."
+"2421/648","line","Player","28","a756bfb509af59edab1fc2a2521568d582172edfea81414fc44fa1f5f5898d2b",": Huh, a drama competition..."
+"2421/685","direct","Menu","25","c05281ce7284f8a5fdec7e1f75faf6d472c22eb937279962faf553d5092cc746","With you, they'll win!"
+"2421/713","choice","Menu","30","8a8b079794a6a78524cd37b906db15d6680af4f3b38dd2bc19b20340bb4918c1","Relax! Good luck!"
+"2421/894","line","Mari","45","9745ef10b538326edafa2a6d4a18a88d5fe8a95704f64808075439cd577b8c26","Oh, no...
+I could never do it alone."
+"2421/966","line","Mari","43","6c552b97cd0f4b3c1f0daf56f46e29b9413069253a90d3987f2575a03d2fc825","A production is the work
+of an entire company."
+"2421/1066","line","Mari","47","bc2378bd2e0104d470feee6b434f11cd81eb82bfa3f56c5e17fb204082dfecbe","Oh, my... May I take
+you at your word?"
+"2421/1140","line","Mari","67","29be4e501f55b7a2bffbe377b711f16258a91c8aa27144c26114017bf78b14ff","But theater draws on every art.
+Who can tell until
+the curtain falls?"
+"2421/1264","line","Mari","58","d982925f1ee50d176d26eb698b2fa134b05f2456ef832a52daae0224f87c450b","Yes... Just hearing your voice
+has put me quite at ease."
+"2421/1349","line","Mari","37","12849625de01f4df0f308dc9b5415a2ad82e827502d542c43301f0829e8abf54","I can give it my best
+tomorrow."
+"2421/1395","line","Player","18","810b34a2c7d8c3a289134b9b280143ead314d92ab71895def71ba3f3a35d1802",": I'm glad."
+"2421/1440","line","Mari","16","972f90a41b10a4f574b4a73c93bbbd2d745f4d53337a3328475f85de9f5f26bc","Um, about that..."
+"2421/1483","line","Mari","55","0e7a135f7cce9de5a1b27d2929b41e0e6ceec8976aa3d0b7d8be5dcf58e1be16","If you'd like to... I'd
+love for you to come and see me."
+"2421/1565","line","Mari","24","d484fab8d9848a833dedc578884b71e6f1dfb08cad74e2057028e60add809bc8","Would you have time?"
+"2421/1598","choice","Menu","28","cd9ae5cec22ed4db5f12638d96904838e707af6e934ccf842b8f6c9c6224e0fb","Of course I'll come!"
+"2421/1629","choice","Menu","28","69a23d4aeea0b15b2a3aa8be6baef5adb47b2474687e12c0d80ac65cd9dacdb9","Sorry, busy tomorrow."
+"2421/1720","line","Mari","25","dd3a3ac07d46baa8aeecfa9a83f7be4ce69366c84e1769a33da534ac8c893a84","Really? Oh, I'm so glad..."
+"2421/1772","line","Mari","55","4cc9f7d97895d764da297150a14b5c3b6d89e96ac20d4d3ad23b47b66eaf0717","With you there, I won't
+be afraid of a thing."
+"2421/1961","line","Mari","65","c402fe6c5f22dc0caed665fee3972aa1a204363acfcf1385aecc2ab64ec6ff51","Together we'll put
+on a performance you'll
+never forget..."
+"2421/2060","line","Mari","45","f1059b95e2c065c921dd99429f20e7ca800c127b8f93adb45dfc42caaf5c3881","I'll do everything
+in my power to win..."
+"2421/2114","line","Player","26","84d525d6a38e4daa5ae0c8a1a33cf556964c17d1d11ebebd673173077013f81f",": Yeah. I'll look forward to it."
+"2421/2208","line","Mari","4","e1d4f4bc0d7fa40a91488a4c3c4fc7c19acde7789a5c7730045e94b5b3384265","So, "
+"2421/2312","line","Mari","31","3443f51acf66e115630ff8b7b0d1b6c5cb1c0d5c021185acc458ba89b3d37db4","I'll see
+you there tomorrow."
+"2421/2370","line","Mari","18","490f101365d2abf3a388107bc2b14cebba0a859a769b083fa8153e4741e5b243","Good night."
+"2421/2397 2421/2765","line","Player","20","fa2c57a0eabaabcfebe1c8c38cc44fcb9f26848abf517b962a5705c65a5717f4",": Yeah. Night..."
+"2421/2433","line","Player","33","9470f6507b6e37cf0a7563f25dd23056b0975a758244f4acbc1dd2f1188e651e",": (I can't wait for
+tomorrow's show.)"
+"2421/2529","line","Mari","22","45080883ec2fb54729f7433693bccc78a1d65ef5fa24b130f7264cf03a7b70a2","I see... What a pity."
+"2421/2578","line","Mari","47","3d83a870f13ebd9f2952c92c1a9c9641de123d8345689ad29c7622c6cbe2a091","Your presence would
+have been such a comfort..."
+"2421/2634","line","Player","52","0212dff28b2135402a65df917243e164b71c12ef1458492024c9627bdcd071b9",": Sorry... Good luck!
+I'll be rooting for you."
+"2421/2713","line","Mari","43","1cd2249399f74cebbf620e311d481ef5c862124f67a3dcc5745cce423d44ba09","Thank you. Well, good night."
+"2421/2808","line","Player","22","54fb340d997f15d1c2ac0960d8fa86a82c435f80eed21dcfe47eb237ee71138a"," can win,
+I hope.)"
+"2422/552 2423/552 2424/552 2425/552 2426/382 2427/382 2436/118 2437/118 2438/118 2439/118","line","Player","26","0ab28ea636f3ca745602d633ca5a9a7c82290c401e61a75097f12229b5546281",": (Drama competition today!)"
+"2422/594 2423/594","line","Player","55","c143f2672c7d70189e050632d9e3a74afa4f417dc47d209de5dd37d643d4da54"," is
+really giving it her all.
+I have to do my part, too!)"
+"2422/870 2423/870","line","Mari","84","3c61f5f0e26689ead1d2eeb8de2e964cfd197bce6ebd59d47b1f5272afe8c943","I'm princess of this realm.
+I must one day wed a nobleman
+and take my father's throne."
+"2422/996 2423/996","line","Mari","57","fa858f9ea1c4fba69f91cd4956caa8adcd50975c06f121b092d69c4f6b4739f8","Born to a royal house,
+I took this duty for granted."
+"2422/1141 2423/1141","line","Mari","49","d4b53197a9c2f48b215890875e99a631aa0ef4c48aaa0a0fafc8ebfac6ffd12c","When did my heart grow
+so restless?"
+"2422/1232 2423/1232","line","Mari","53","c061fbbfa1b964afbc2cc15f1d7eac2fb5ca7c9c8248908492d202afa4d04c61","At the mere thought of you,
+it is thrown into turmoil."
+"2422/1294 2423/1294","line","Player","10","bb7d6797de0f473416fb4e958d659c36c4534918b96e2d86498190ed249ad6e7",": Princess"
+"2422/1351 2423/1351","line","Mari","26","ac807174613325281ba2ad0c4647822d357c0e8b22d30c9df994adcbec2304dc","Please. Say nothing..."
+"2422/1419 2423/1419","line","Mari","76","b653b80a1aee5303c11d1b6b1997ea7c5e1d7dcbb57c44a5342858f45e1d5f66","Lay aside your rank
+as captain of the guard.
+Hear me now simply as a man."
+"2422/1654 2423/1654","line","Mari","74","82dda28c050030a1ae940756bba5e84cc9aa250fd83855c59f62c51587431df3","You taught me there is one
+thing dearer than wealth,
+dearer than rank..."
+"2422/1755 2423/1755","line","Mari","24","31334e033cb6d96bc33c322c33482b1f9b3cf28d4a4b302aa700219455978840","A heart that can love."
+"2422/1974 2423/1826 2424/2058 2425/1696 2426/1879 2427/1514","line","Mari","61","09a2fa5ba0d8905f2d2048262d1868584876c311e710b8ea58c3d25525b9c358","Though I perish, my heart
+shall never change."
+"2422/2341 2423/1968","line","Mari","61","b0911ded7e6650c27a2b850970d8a905a6e5225a5cea35eb5611aba7284c7dd9","I love you.
+And more than anything,
+I wish to live my life with you..."
+"2422/2411","line","Player","49","5b14498d80dcbecb42ac6a746381eef48f389b3e6ba0ce57bd1097f531a80928",": (It feels so real...
+All that extra practice paid off.)"
+"2422/2844","line","Player","33","bc4456eeeea9eeb586c2653f901070bad6486e3506ab69fd6a111468d7567382",": (First prize! We did it!)"
+"2423/2045 2425/1948","line","Player","51","5c40f3468658d5b8cc03b5414f65a08c79ef6f4225661f75900b530a916fd992"," is good...
+but something's missing.)"
+"2423/2480","line","Player","29","b7d9135f4c5c05e5f3389c03bc4b422b406fd53c949dd1739e01376bf18f78ab",": (Second... So close.)"
+"2424/587 2425/587 2426/417 2427/417","line","Player","12","4b1454dcdee70f89ef0bf055002b9f39aec5c9e7066bdfb8aac3258d4de947b6",": (Onstage, "
+"2424/604 2425/604","line","Player","50","a4ac478121903f002e995d69d6e473e0c0204cf451b8ecd824b66978789e2a81","
+is giving it her all. Time
+to do my bit backstage!)"
+"2424/875 2425/875 2426/674 2427/674","line","Mari","88","287cd56b71991b875593873853c40161127605f8447e2037791ed63388b18846","True, you are a prince
+of an allied realm. None could
+object if I were to marry you."
+"2424/1005 2425/1005 2426/804 2427/804","line","Mari","70","c7ee886ee0c5c2814756fc465c009743dcd1930a9c614f458284b24070f6925a","Indeed, my father the king
+and all the people of both realms
+must long for our marriage."
+"2424/1168 2425/1168 2426/967 2427/967","line","Mari","57","e58b95be4370c0525e67233f00726ba41fd9d88221f5dfc6440e8402cf031e98","And yet... there is room
+in my heart for him alone."
+"2424/1392 2426/1215","line","Mari","22","5b24c93144ed8a0ba925031f1607a648114e30e207b3e74a1486b33d971770a8","I can see it still..."
+"2424/1475","line","Mari","47","5fa3881bf80fec8236106df5f2638c53899ab392b35b084dc291ffe8e87aec12","The look in his eyes
+the day we met..."
+"2424/1593 2426/1414","line","Mari","76","f4627cf0327d799b4ca98d1b47a8c374331699f94c3ef3251e20253088d64e99","A princess in love
+with a common soldier...
+They will surely think me mad."
+"2424/1711 2425/1502 2426/1532 2427/1320","line","Mari","84","398168ba4a4c47043a0004033199cdaf0ba1c36a06a5fb75d511b2cdebe2fe21","Yet he taught me there
+is one thing dearer than wealth,
+dearer than rank..."
+"2424/1837 2425/1628 2426/1658 2427/1446","line","Mari","26","6b8051eddddd402640499f8cbd828b613d9bec0d17b8ca75d2f7614cac02f0de","A heart that can love."
+"2424/2425 2425/1860 2426/2246 2427/1656","line","Mari","72","970521052a714ec5c4a274b6ff83662f136db657c010bb8d95fd40bdbc5df13a","I stand before you now
+as a woman in love with him.
+My crown means nothing..."
+"2424/2506","line","Player","47","5efec531a9a63096c6e97a339d4457a993633a2072ed405594b06f7f27eea717",": (It feels so real...
+All that extra practice paid off.)"
+"2424/2937 2426/2800","line","Player","19","df92b1b1ad486d65b6759261bc67adbb072cdf60e6cd2ab6516066c328626486",": (Second, but "
+"2424/2961 2426/2824","line","Player","29","ec7160738bde224016b757e3c9915b6aa2e64e095c5827483e049ea9aa880734","
+gave it her all.)"
+"2425/1382 2427/1200","line","Mari","78","d8c45f8b8d77430dad5619636e088de395aabf430f5fee6e7fe2a32f2d0c22ab","A princess in love
+with a common soldier...
+They will surely think me mad."
+"2425/2389","line","Player","33","aea973d8596b5fa7711328886347b3b3313c80bb1553a92ece474caa4c19be9c",": (Third... What a shame.)"
+"2426/434 2427/434","line","Player","21","92d988218db2cd4908f61948f0b272c92b98419a69eb63ad762b08602aa97830","'s
+doing great...)"
+"2426/1298","line","Mari","45","2b7374685b1e69c6c6d8137a9d5f2af4d44f34b4d192ce88b24cd49bf97026ae","The look in his eyes
+the day we met..."
+"2426/2327","line","Player","45","893f47401b618538768f0945eb7b4f5269c3bb44cf6664c94653bf1762cf28c4",": (It feels so real...
+All that extra practice paid off.)"
+"2427/1744","line","Player","53","44a2f3cfbf1d4fc9d2543e462eef7eabc139fe9df40f1ca3edbbb297334894f0"," is amazing,
+but something's missing...)"
+"2427/2201","line","Player","31","3cc6f3d903cbbaf7bdbeb07a88c88df75e8812d94334577c6a22065212bd609b",": (Third... What a shame.)"
+"2428/54","line","Player","12","384d903e0132b5348ef29259da444003faed139abea3c6fb44c671f394a22347",": Hello?"
+"2428/93","line","Mari","24","7a8ae97b3a903b04d32cdc1b1e63af293dac27abe0701f00db84446f69ee1030","Hello, it's Oda."
+"2428/133","line","Player","14","24ec219425fe9ede7f0acf657d62bcb029b3730b02b23d004768c5d1538a8ad7",", what's up?"
+"2428/174","line","Mari","53","5c4e1b9c871f52851672682661417acec4627f598870e1f71e97968c7d80b8da","Well, the competition
+is over now, so... um..."
+"2428/254","line","Mari","70","cb3d84832fb90413dca765dbe82c408f594d260ffc09dc84b6d178fbd505bc6f","I just wanted to call
+and tell you...
+to tell you how grateful I am."
+"2428/333","line","Player","43","4493812694791de6b51c0499c09c32bdb3560953feae3b1ee5d5e02cdcb226f1",": Oh... How did it go?
+Went well?"
+"2428/403","line","Mari","43","1cc620c9911adee7908e319c0497ec9cfd11ce09ecc64ee5b1a42f3e10699294","I'm afraid first prize
+eluded us..."
+"2428/455","line","Player","27","1c4f62de203d61108f50b01f6ec4af4327e4fee59fbaccde61be9fe17ad4ee92",": Second? So close!"
+"2428/509","line","Mari","82","af47ddaa1b380aa2053c0909ccd02415213f73757c5b14c0d3ac6aa625b6a192","Yes... But I'm content.
+On my own I doubt I'd even
+have placed..."
+"2428/618","line","Mari","78","f5b89de905368b5db69896e59488bf5781a6bab4b20e4ac60ea1191e3c04ae70","I was reminded just how
+many hands it takes to bring
+a play to life."
+"2428/748","line","Mari","37","5f47aea5a7bd059cb7d052f2b21fdb22b0a4909d677e15479c7bc51ab6bf0760","I'm so very grateful to you."
+"2428/812","line","Mari","30","825f98b94b5e802197b0c33671ee4d356b098286e51c85d29d59f4414e3102bc","Thank you... for everything."
+"2428/851","line","Player","24","8d0606282ff10f609de511ba09478636ccad20f448b1f050289cfa59e7689604",": Don't mention it."
+"2428/902","line","Mari","6","f97dad27598e32872ca59d908c83bb188e8e99c6cb8c504544508460ab74d188","Well, "
+"2428/924","line","Mari","16","0d6346d8c6db42cb5519f782532b556e21e8dfe76ba19f4c9cd4e599c5a01857","good night."
+"2428/949","line","Player","16","1aa2184dd0da1a3fcb2e59cd75c28c2ad9337df6c6fa904410cb875819d6db2e",": OK. Bye."
+"2428/996","line","Player","20","c4f6f4b4e31332900decc16114e18f78cf2db942c8f51ce7ac0a13402461b6e6","
+worked so hard.)"
+"2429/378 2430/378","line","Mari","10","547df1e25eac957deb5babecc4359867b24f8b7462c95ed62ba8c4e35eb539ac","O-Oh, "
+"2429/489","line","Mari","12","91a54a66b4fe5ef94b87908e58be524b5a76a67a99c123fa37a6377fdca6ecd9","what is it?"
+"2429/558 2430/560","line","Player","17","cdf75430f4b81ab364413ec1a386523a2eeaf692c864c4e6e7c9e23e51cd5fa3",": Huh? Well, "
+"2429/580 2430/582","line","Player","53","8069081d519bd90d02d8847d0ce8edff10a8f22f6cac5622d977b4e99f6524d4",",
+is something wrong? You look
+a little flustered..."
+"2429/726 2430/728","line","Mari","26","ef6e6c027e948f847d06b76f48659cabf34ca8d277e2a42cda346a0b6d9947e3","N-No... It's nothing."
+"2429/766 2430/768","line","Player","12","b6e700218d82aa9fe677571eb8c9bb4f822096e19305fd99844a89546226eae9",": (...?)"
+"2429/1108","line","Masaki","20","f8532e08be97c86ce5daec33a48e3fa927a4d2e1b4abfa71686f50e8c9c1d212","Sorry to keep you, Mari!"
+"2429/1164","line","Player","8","6349c8125138a7d8e7dc413bc5596b09951236ed394cbee0aefc331943124b94",": Shiratori!"
+"2429/1235","line","Masaki","35","dcbc985c228b669ee44220df4f3156d11f276c69f51a2e9a6174deec59dfcc3a","Oh, it's you. Heh.
+I've no business with you."
+"2429/1373","line","Masaki","41","64579c8ef98b0cb864ac9d6676372f38c66c1f98f4b17c1e87534f7d44814953","Tell me, Mari, how was
+the drama competition?"
+"2429/1557","line","Mari","84","95d84c5c3be80c752837579f61d6a429fd0dd2f55e747ddc34bf92fa53b37854","It all went well. I wanted
+to thank you in person,
+Shiratori-kun... Thank you."
+"2429/1705","line","Masaki","47","2624beeb13ec760b8442e664cf7af1af8053d636558c9bd108b3a40db7b78cee","A success, then?
+Splendid news."
+"2429/1864","line","Mari","45","7ae2bc14ef1231210d481f2acede4a6c74916e57cd323718dfa743565484f2b9","Truly, Shiratori-kun, I owe
+you a great deal."
+"2429/1999","line","Masaki","69","edba2f2fc1a0c01156601ef33628b7c69796cc96c591e53381950c646b68cce3","Ha ha ha! No thanks
+necessary. To be of service
+to you, Mari, is all I ask."
+"2429/2095","line","Mari","66","4ebe9031481aac7110495cb01948857063e8006ce4b3261cdadbfe9f6501872e","Could we talk a little in the
+clubroom? If you have a moment..."
+"2429/2224","line","Masaki","26","a47d20d8b3364f76e1a7fc708dcd04e9c9880872cbf923d6edbed137bb224eee","Heh. But of course."
+"2429/2330","line","Mari","31","30f73aceec512101e4f9c63fc9fa32ca3b578c13af8c5a141d43bdbbcd80609d","I'm delighted. Shall we?"
+"2429/2471","line","Masaki","74","ed7b317825a7a8bc4a802a766ce7dc21b6023b4c5325d7e7f06f0613eb383045","Ha ha ha! There you have it.
+No role for you in this play.
+Good day."
+"2429/2574 2430/2664","line","Player","28","62cd0687ab6fa6d0480090518a1d8fb828eedeb96b8f0cb64deb8deb7c25efcb",": (What's going on here...?)"
+"2430/489","line","Mari","14","0c8cebc5c6e3f7dc906c082cad4aee538e1d029264397a86f00329f570abe252","what do you want?"
+"2430/1132","line","Takuo","22","4dd75d5a49b131382bcbff91f8d4f3b3c97b6f4a8e924ba30190974ce360b38d","Sorry I'm late, Mari!"
+"2430/1190","line","Player","8","d425866158a5ddd624619754c9219281f16778a5eeb9bed4b8037c7811ddf9f7",": Yabe!"
+"2430/1261","line","Takuo","64","9dc015fd37f6e546422c1830ca00342edf9f18585f5791127ee7e93999c9476b","Hey, it's you. What are
+you doing here? Well, whatever."
+"2430/1406","line","Takuo","49","3b5da42938feac84091e8340ec5fe3a81e11440b84f2ce054ffef1e0aaca6ce3","So, Mari, how'd it go?
+The drama competition?"
+"2430/1598","line","Mari","82","d2fe3adee55e9020f526636ad61e1c9bebeb5fe424aa7a4feec14f4932820cbb","It all went well. I wanted
+to thank you in person,
+Yabe-kun... Thank you."
+"2430/1765","line","Takuo","24","4566c31f967d35980cefdfdb9004cc79e5be128e6b5285cfb5d977fcf4380d66","Aw, shucks. Heh heh..."
+"2430/1901","line","Mari","49","a47819af1abaf697b6097e4fa265bcc5fdb2dc72f69a7313493fae1ae25b5b96","Truly, Yabe-kun, I owe
+you a great deal."
+"2430/2057","line","Takuo","88","502d8e5b1bc343d3d7b8d95d7f019b8266529907b73a73c445a73b3f3d4b2d83","Hey, any time!
+As long as I can help you out,
+Mari, I'm a happy man."
+"2430/2154","line","Player","45","1324c6d79b32ba75f205d788bacab0bcdc2b36572e188c782416d7052a0c63dc",": (Man, this guy...
+Same old smooth talker.)"
+"2430/2226","line","Mari","68","9c3d3e5286003d2d7f9108131240429e54390e7b0bbf4d95c75c0f96f7b2d4be","Could we talk a little in the
+clubroom? If you have a moment..."
+"2430/2357","line","Takuo","18","b9e519b08a1e19f59284d6701979ff292856c7ce9cafd005dbe7658b2b6de134","Heh heh! Sure!"
+"2430/2455","line","Mari","18","5fcc80ee99f9d7c4558e2f2ad552ecdf12d50a3c7c143b07e1a9ad4ee5b9d970","Shall we go?"
+"2430/2540","line","Takuo","68","36dc3954bccbefca3431e8bf781d6d8b208f0ad2452839e06c8f4f4fcbcd0d3c","Oh, you're still here?
+Leave Mari to me. Run along home."
+"2430/2617","line","Player","18","f786b2043e24b37d8c060a8282d686a56adc1e9ec8a8ac6a4597c805a9ada0ac",": N-Now look..."
+"2431/521 2432/521","line","Mari","34","9d2e1d37db6670530ea14026056688f0def508886c9240812edd241fab045f7d","what brings you here...?"
+"2431/564","line","Player","35","ecede273ef23f52f3c5e35a5b072d28eca3ac82e1230c1419bef12511cfc196b",": Oh, just passing by.
+What about you, "
+"2431/604 2432/610","line","Player","22","49acdf1995906f6196e757565b4a80137dd37d8c89569611cc10f787e0d2878a","?
+What's going on?"
+"2431/728","line","Masaki","86","53894d2de417717b24c0dfe7d77f620d3a8e21a047d692948657a4ca940d0064","Heh. I was merely advising
+Mari. Hardly a problem
+you could hope to solve."
+"2431/867 2432/865","direct","Menu","25","37064b5d4a10dd957af19730a5c0c9780ea872dc6e2f0f6c3463dc26c51e9b00","Something wrong?"
+"2431/895 2432/893","direct","Menu","33","b87478b1bea32afd2366ee42afa17b63afa70b9ba11b74bd4d9ee1930c333dc4","Can I help?"
+"2431/1052","line","Mari","24","6ba011f7d281f57e953ecfe5f692009eba1c9d6c4b5b1eedbc17516228602dcd","I'm quite all right now."
+"2431/1129","line","Player","41","f3ee76b70b999f9c1edbe662e25847d2629cf27dc66797e8c2d30fc92ee51be6",": O-Oh. (She told Shiratori...)"
+"2431/1294","line","Mari","55","1b718342d0c2714bb1de723201fced9f4852f9e87863b488d4f5a68a084f4688","No need for concern. Good day...
+Shall we, Shiratori-kun?"
+"2431/1449 2431/2094","line","Masaki","33","fe14a0a32cf482ee7bd9c93b5f7499cb7acdb3220b48a58bdd33007ce2623c7d","Heh. So there it is. Farewell."
+"2431/1511","line","Player","35","0c6c6ad21ce5e882e70ffd34671a4c7b12c57a58e36678146ba1577d8f255088",": (Why...? That hurts.)"
+"2431/1660 2432/1666","line","Mari","51","b0d87b69b3491552f201d46b9582a2168afddef51970cf31d916568d7758516c","How kind of you.
+But I'm quite all right now."
+"2431/1764","line","Player","51","e390e22524827aa18cdc22eac6be895f23941a245dce164e125ca7e0aa95cbc3",": Oh... (Because she talked
+to Shiratori?)"
+"2431/1939","line","Mari","55","5b966b74efa3cf7798bb9a3b172285ecb68ed91049b20d4f0114eff7175269b4","Thank you for worrying.
+Come along, Shiratori-kun."
+"2431/2156","line","Player","49","5cd0ec129da29a263e7a22be13f3cb30a347085af811ec285f9b4d9ecbf58b4c",": (She can tell Shiratori,
+but she can't come to me?)"
+"2432/564","line","Player","41","c91ac46713cdec5a79aa55b1b0364a8923018dbd490393fc3acc9a5bb45e7c47",": Just passing by. What
+about you, "
+"2432/734","line","Takuo","78","782af9a6edc676553793a94f171d3da557188b80e7d58cff1e8a601a3bb837d8","Heh heh, none of your business!
+Just giving Mari
+a little advice."
+"2432/1050","line","Mari","32","f6a23584df2c1fe9d1d24241a59a95fc93a37cc65584f828adf41996ea0a915d","That's all taken care of."
+"2432/1135","line","Player","41","4d09f7c5fbf5d9cf1280183fd8745f4b9c8d71be2c0d7927e3a9d2799abbe688",": O-Oh. (She told Yabe...)"
+"2432/1300","line","Mari","55","7ab1328198ecb1a34c5e2e9ba72efcaa8904d42297a29ea8076c2329d06e346f","No need for concern.
+Good day... Shall we, Yabe-kun?"
+"2432/1455 2432/2100","line","Takuo","35","f34ed11c80b9c3af0a11d1fdc3ea3a5462d5e04f9b46f075b221de8b9ebf2efe","Well, there you go. See ya!"
+"2432/1519 2432/2164","line","Player","33","fc962bfc3c608c226f6eb8c724ff936f06028dc73bb97dfe3adfd8ede0ba179c",": (Why...? That hurts.)"
+"2432/1770","line","Player","51","97b1bd65525c91fc2ff79d2d3878b00b2cd0a57265c8f5054264702e140b9612",": Oh... (Because she talked
+to Yabe?)"
+"2432/1945","line","Mari","55","560e49279b3dd42e9956386e369c9290edd26179afeff8d9ce1ca9fed4eb7735","Thank you for worrying.
+Come along, Yabe-kun."
+"2432/2206","line","Player","49","7fb741b84fab3036ae857a7b1124eb2753706c70d88b3e5de983655f32770ec8",": (She can tell Yabe,
+but she can't come to me?)"
+"2433/238","line","Mari","8","c115a662dccc62c17a06005cd91efd4ff1347e06dd47904557a47a4a457fb295","Oh... "
+"2433/339","line","Player","8","a93b763c402a1262dd47f997af119b66ff8cafc9162b0bba102a06d55336371f",": Hey, "
+"2433/430","line","Mari","59","99855cc40ad2da627f4721b22798353b2c4e0b6747f3a3bad6e0fc461aeef6e6","I thought I'd sketch a little.
+I'm looking for a suitable spot."
+"2433/498","line","Player","55","3bed1bd0b9b3c5a79a085aa664e0f2ae9c5a9f017196a1e23cbeb8d53ead3fbb",": Why not draw something
+around here? It's a nice day."
+"2433/683 2433/1391","line","Mari","14","6ec763b0f0941b3359f61b3f4928ae6b40657240d39a269a1c34fe6ba980d868","......"
+"2433/706","line","Player","32","9f126b92f303613594679dd2240668c7d84a30ea8ffbaaaba31bdf1962780c93",": What's up?
+You've gone quiet..."
+"2433/819","line","Mari","28","05d158002ced7dd1552b8010667bab8804193325d4b187920351c075aefcc18c","Would you hold still a moment?"
+"2433/856","line","Player","8","7830d7d5ab77898452ba19663387a42d8ce0020c26914a40be7deb68444aa894",": Huh?"
+"2433/945","line","Mari","12","eadb3b3d7c561979d1f1f7419100418152c4b3a8e8df76d4b7050880d8163227","Don't move!"
+"2433/966","line","Player","12","b5bf5abd587adb4f5666ccb82e0ecc88aaeff13ae3faa8265c5ff668de47775c",": (Why...?)"
+"2433/1414","line","Player","28","c1d6eb65efc979889e2b1c6cb56f37d988a9eaf55919b52865f28047a50f1722",": Um... What exactly...?"
+"2433/1579","line","Mari","12","d3686ee9b08d04ebf48749c01041dcd02facf748dd574641817374831a1ec898","Hold still."
+"2433/1755","line","Player","56","f9f12fd5d02b42ff3a49d74d5218c848ae41dcc9374b7d88533a7905eb776d06",": ... (Oh boy.
+Guess I'd better stay still.)"
+"2433/1972","line","Mari","35","2184751472f0b5f5e5e5b7ef0c2ec06f01192a5a0df8be1fa545611c0cca33e3","A lovely sketch. Thank you."
+"2433/2016","line","Player","18","5a7ce7dd1e1a506d017045d8553b115f52e4b4cc4b0a36eb43433217f6f29aed",": What sketch?"
+"2433/2141","line","Mari","90","4ae19288b4e92b69973dec03278656fa95a200203316b2f6a02089f9419819bb","You and the scenery made such
+a lovely composition, I simply
+had to draw it. Forgive me."
+"2433/2240","line","Player","16","298a2391360f5844932cb3e4ab75df6e60598d669219091eecae7cd143ee6481",": Huh? Really?"
+"2433/2314","line","Mari","37","8edd353a072fa2b30d88054bc105312404475716ea3fadd1ebcfa46ab388bed3","Yes. Such a striking profile."
+"2433/2360","line","Player","26","05eb132945fe69568d8fb243358794a26c57905c8ee96af28986ba5bc47dc97f",": Wow, let me see!"
+"2433/2625","line","Mari","94","a573bb67804c4d2008e33a44579fe90fd29ce1320ab6097fae71481a904a25f6","Oh, well, I... It isn't
+perfect yet. I couldn't possibly
+show you an unfinished work."
+"2433/2728","choice","Menu","20","0181fe08b68f06b8d380007efa0347cac76af8b5a518168e5d1de1e6b4e9b97a","Come on!"
+"2433/2751","choice","Menu","22","28043c06557a08f3d142533d15656a6deb01b3277abc4e25bafe3ed20f75a11e","Can't be helped."
+"2433/2848 2433/2968","line","Mari","34","4cef65345cda04792b6863cbf4b68d6d7db32b499355b0b749faa4d5db78fc35","I'll show you when it's
+finished."
+"2433/2891","line","Player","12","680df6c13141642007ddadddd00a776a3ded91493db332a08b7b566cd22286a8",": Aw..."
+"2433/3011","line","Player","30","1a05e958626d3104e3d1a1abe30814224ae7e06b0462225bb95a5c32fdaa6fd5",": Okay. Can't wait!"
+"2433/3126","line","Mari","80","9f8f85fa63ed1c4090b5444285bf7229cf31d7497058dc9772fd7015836ae084","How strange. When I spend
+time with you like this,
+I feel so much at peace..."
+"2433/3215","line","Player","14","8d126712dd3d30f7997192ee7bab971817490d9e314478e071207b7a2c107549",": Y-You think?"
+"2433/3292","line","Mari","20","76dd6d52d142d9b5ebb346180e809ddbf8fe9630dc247c4176c9ccadd92dc524","Yes, I enjoyed it."
+"2433/3321","line","Player","16","ef96f9a692e73017c379377cae3009ff5c9334267e36f78b1a53ca7959a32549",": (For some reason, "
+"2433/3342","line","Player","21","6aab5748b28349f5ffa9c35f8e62c7a0a425a3ae23addebd8700f39cf8271f6b","
+is so open today...)"
+"2434/181 2435/181","line","Guest","84","41db4eadee769c1163e1d7526bf126a53e84ba2da53d5fcf3ed24984299a3a06","Well, this year our club has
+been selected for the national
+high school drama competition!"
+"2434/308 2435/308","line","Guest","51","a702c2de41946dce15eb96e5868ac5ad749d21e5ca82a19d99069c3a3adaba41","Now I'll announce the cast
+and crew assignments."
+"2434/703","line","Player","51","f9358fd32e741cf8b1c493c0b0f7ffc9bfa44598a67d018a63362538ec73edb0",": (Me, the lead?
+That's a big responsibility...)"
+"2435/703","line","Player","39","db57bd8cee7cc3084ebba809ac4a8f0ed16b83fec80faa31b11ea87d7c12786c",": (Backstage, huh?
+It's an important job.)"
+"2436/153 2437/153","line","Player","68","4d5539e75ef7bdeaae685a310d1720620fc0b58dce518eab66a96b0623e9f764",": (Almost my cue. I'm the lead.
+It's up to me to bring
+this show to life!)"
+"2436/351","line","Player","35","f4de5b4e7823a9674e51cd974f9b7d1932ac9b5d132757dc3a6cef05933b55a8",": (We did it! First prize
+at last!)"
+"2437/351","line","Player","27","874a335d45e3aae75130218ccece7728dd92903bcc388508b73f1253b1c2d1a4",": (Second... So close.)"
+"2438/153 2439/153","line","Player","45","531f7e51c15a3d8c4432c40c55a90cd03fb4f82ebe54b154eb585cad0504a505",": (It's up to us backstage
+to keep the show running.)"
+"2438/328","line","Player","45","2be8259b7b366e0607e34a19581395eeac42761d436f202f9e91b07832cf6f4f",": (Second... Still,
+we all gave it our best.)"
+"2439/328","line","Player","25","42b433030696dcd705bfe33400ffc96203f3934111e0dd320a3055c56826d509",": (Third... So close.)"
+"2440/47","line","Player","20","8cb42732e7c90e198df73f540c672e55cef197eab4d31938eb10e833b0c49e80",": (I joined Drama.)"
+"2440/76","line","Player","66","55586af86201495cb91769f5e1334ad328d0259d7110f9182f02e584cb6f9221",": (Come to think of it,
+they've made it to the national
+drama competition.)"
+"2440/151","line","Player","47","e6ee4b0b626dca5fa55deb43b367cbcb262cfb8c65d2b481b14e9b2d1eba40a6",": (Backstage is important,
+too. I'll do my best!)"

@@ -1,0 +1,10 @@
+__pycache__/
+*.iso
+*.ISO
+*.7z
+*.BIN
+*.bin
+SLPM_650.80
+private/
+review.csv
+candidates.csv

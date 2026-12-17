@@ -1,0 +1,176 @@
+event,voice,until,caption
+maze,A6301,1.5,Eek!
+maze,A6302,1.7,We're running out of time!
+maze,A6303,2.9,Hey... Did you hear something?
+bowling/air hockey,A6305,1.5,I'm gonna beat you!
+bowling/air hockey,A6306,2.0,I'm just warming up!
+bowling,A6307,1.5,Nice spare!
+bowling,A6308,2.5,You got a strike! Way to go!
+bowling,A6309,2.2,Yes! I got a spare!
+bowling,A6310,2.0,Yay! A strike!
+bowling,A6311,1.5,Good luck!
+prize,A6314,2.8,I want that hamster!
+tug/air hockey,A6324,1.5,Yay!
+dash,A6325,2.1,You did it! Congratulations!
+dash,A6326,2.6,You gave it your all. Nice work!
+dash/tug,A6327,1.5,"Aw, that's too bad."
+race,A6332,1.6,S-Sorry!
+race,A6333,2.7,Hee hee! You looked so cool!
+tug,A6334,1.5,Keep it up!
+tug,A6335,2.3,"Wow, you're winning!"
+tug,A6336,1.5,Don't give up!
+maze,B6426,1.5,Eek!
+maze,B6427,3.6,I-I'm not scared!
+maze,B6428,1.9,Let's get out of here!
+bowling/air hockey,B6430,1.6,No way I'm losing!
+bowling/air hockey,B6431,2.9,Grr... I won't lose!
+bowling,B6433,1.5,"Hey, nice spare!"
+bowling,B6434,2.4,Yes! You got a strike!
+bowling,B6435,2.3,All right! I got a spare!
+bowling,B6436,2.4,Whee! A strike!
+bowling,B6437,1.5,Go get 'em!
+tug/air hockey,B6453,1.5,Woo-hoo!
+dash,B6454,3.3,Wow! You really went for it!
+dash,B6455,3.0,Huh. So that's how fast you are.
+dash/tug,B6456,3.5,"Aww, too bad..."
+race,B6461,3.6,"Ugh! Get it together, will you?"
+race,B6462,1.5,We did it!
+tug,B6463,1.5,"Go, go, go!"
+tug,B6464,2.9,Whoa! You're winning! You're winning!
+tug,B6465,3.0,Come on! Don't let 'em beat you!
+maze,C5560,1.5,Aah!
+maze,C5561,1.5,"Oh, I-I hate this!"
+maze,C5562,2.1,Wh-Where's the exit?!
+bowling/air hockey,C5564,1.5,I won't let you win!
+bowling/air hockey,C5565,1.9,This is hardly over.
+bowling,C5566,1.8,"Oh, a spare."
+bowling,C5567,2.2,A strike! Well played.
+bowling,C5568,3.0,A spare. Naturally.
+bowling,C5569,2.3,A strike! I did it!
+bowling,C5570,1.5,"Well then, do your best."
+tug/air hockey,C5582,1.5,Splendid!
+dash,C5583,1.9,"Not bad. For you, that is."
+dash,C5584,3.6,About what I'd expect of you.
+dash/tug,C5585,1.5,How pathetic.
+race,C5590,1.8,What on earth are you doing?
+race,C5591,2.4,You have me to thank for that.
+race,C5592,2.4,Really! I've had quite enough!
+race,C5593,1.5,If you'll excuse me.
+tug,C5594,2.0,Come now. Put your back into it!
+tug,C5595,1.9,That's it! Keep pulling!
+tug,C5596,2.6,What are you doing? You're losing!
+bowling,D6298,1.9,"All right, now we're talkin'!"
+bowling,D6299,3.0,Ha ha! Nailed it! A strike!
+bowling,D6300,1.5,Give it all you've got!
+tug/air hockey,D6312,1.5,Yes!
+dash,D6313,3.3,"Well, look at you! Pretty slick!"
+dash,D6314,3.2,"Aw, so close! Just one more!"
+dash/tug,D6315,3.0,"Oh, man. You blew it!"
+race,D6320,2.8,Ow! What's the big idea?!
+tug,D6321,1.6,"That's it, keep goin'!"
+tug,D6322,1.5,Lookin' good!
+tug,D6323,1.5,"Hey, you're losin'!"
+maze,D6324,1.5,Yah!
+maze,D6325,2.7,D-Did you hear somethin'?
+maze,D6326,1.7,Uh-oh! Time's almost up!
+bowling/air hockey,D6328,1.6,You're goin' down!
+bowling/air hockey,D6329,1.8,Time to step it up!
+bowling,D6330,1.5,Nice spare!
+bowling,D6331,1.8,A strike! Look at you!
+race,D6332,1.6,Now that's teamwork!
+maze,E5496,1.5,Ah!
+maze,E5497,3.0,Oh... I heard something just now.
+maze,E5498,2.4,Time's running out. Let's hurry!
+bowling/air hockey,E5500,1.5,I'll do my best!
+bowling/air hockey,E5501,1.5,We've only just begun.
+bowling,E5502,1.5,What a lovely spare!
+bowling,E5503,2.9,A strike! Congratulations!
+bowling,E5504,1.6,Hee hee! A spare!
+bowling,E5505,2.2,A strike! I did it!
+bowling,E5506,1.5,Good luck to you!
+tug/air hockey,E5518,1.5,Hee hee!
+dash,E5519,3.0,Congratulations! You were wonderful.
+dash,E5520,1.5,You did so well!
+dash/tug,E5521,1.5,"Oh, what a shame."
+race,E5526,1.5,Are you all right?
+race,E5527,2.0,"Hee hee! We did well, didn't we?"
+tug,E5528,1.5,You can do it!
+tug,E5529,1.5,You're ahead!
+tug,E5530,1.5,Let's keep fighting!
+air hockey,F5012,1.5,Yes! Got it!
+maze,F5134,1.5,Hmm.
+maze,F5135,2.2,That was supposed to scare me?
+maze,F5136,2.3,Time's short. Let's get out of here.
+bowling/air hockey,F5138,1.5,I'm not losing to you.
+bowling/air hockey,F5139,1.7,Can't lose this one.
+bowling,F5140,1.5,Nice spare!
+bowling,F5141,2.2,"A strike, huh? Not bad."
+bowling,F5142,2.4,"All right, a spare! Keep it up."
+bowling,F5143,1.7,Yes! A strike!
+bowling,F5144,1.8,All right. Go get 'em.
+tug,F5156,1.6,Ha! We did it!
+dash,F5157,2.2,"Hey, you're pretty good."
+dash,F5158,1.5,"Well, you did all right."
+dash/tug,F5159,1.7,"Eh, we all have bad days."
+race,F5164,1.5,Good grief.
+race,F5165,2.9,Ha! This is fun once in a while.
+race,F5166,2.7,I can't keep doing this.
+race,F5167,2.1,Think I'll sit this one out.
+tug,F5168,1.5,Give it your best shot!
+tug,F5169,1.5,You're winning!
+tug,F5170,2.0,Hey! They're pulling you in!
+maze,G4362,1.5,Eek!
+maze,G4363,2.4,"Oh, c-come on! Quit it!"
+maze,G4364,1.7,Wh-What do we do?!
+bowling/air hockey,G4366,1.5,Here goes!
+bowling/air hockey,G4367,1.9,Okay! Let's do this!
+bowling,G4368,1.5,"Ooh, nice one!"
+bowling,G4369,1.5,Wow! Amazing!
+bowling,G4370,2.0,There it is! A spare!
+bowling,G4371,2.4,Yes! Yes! A strike!
+bowling,G4372,1.5,Go for it!
+tug,G4384,2.4,Nyahaha! We won! We won!
+dash/air hockey,G4385,2.0,Yay! All right!
+dash,G4386,2.1,Nice try! So close!
+dash/tug,G4387,1.5,Aww...
+race,G4392,1.5,Owww!
+race,G4393,2.6,Yeah! Piece of cake!
+tug,G4394,2.5,Come on! Show 'em some guts!
+tug,G4395,3.6,You're ahead! One big pull!
+tug,G4396,2.8,You're losing! Dig in!
+air hockey,H4758,1.5,I did it!
+maze,H4881,1.5,Ah!
+maze,H4882,1.5,Let's hurry.
+maze,H4883,1.8,I wonder where the exit is.
+bowling/air hockey,H4885,1.5,"I won't lose, you know."
+bowling/air hockey,H4886,2.2,I... I won't lose.
+bowling,H4887,1.5,Nice spare.
+bowling,H4888,2.6,A strike! Well done.
+bowling,H4889,1.9,I did it! A spare!
+bowling,H4890,2.0,I did it! A strike!
+bowling,H4891,1.5,Good luck.
+tug,H4903,2.2,Hee hee! We did it!
+dash,H4904,3.2,Congratulations. You did so well!
+dash,H4905,3.8,Well done. You nearly had it.
+dash/tug,H4906,1.5,What a pity.
+race,H4912,2.3,Oh... Let's keep going.
+race,H4913,2.3,Hee hee! We did it!
+tug,H4914,1.5,Keep going!
+tug,H4915,1.5,You're ahead!
+tug,H4916,1.5,Don't give up!
+dash/tug,I454,2.0,Hmph. Nicely done.
+dash/tug,I455,2.1,Hmph. About what I expected.
+dash,I456,3.7,"Honestly, you're hopeless."
+race,I461,1.7,Do try not to hold me back.
+race,I462,1.9,Hmph. All thanks to me.
+tug,I463,2.5,Ha ha ha! Do your best!
+tug,I464,1.7,Good! Keep it up!
+tug,I465,1.5,Put some effort into it!
+dash/tug,J474,1.6,Guess you got lucky.
+dash/tug,J475,2.4,Hmm. No big deal.
+dash,J476,2.4,Heh heh heh! How embarrassing!
+race,J481,2.5,Huff... Huff... Huff...
+race,J482,2.0,Whew... We did it!
+tug,J483,1.8,All right! Go for it!
+tug,J484,1.7,"Hey, you're winning!"
+tug,J485,2.9,You're losing! Put some heart in it!

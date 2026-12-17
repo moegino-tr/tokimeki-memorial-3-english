@@ -1,0 +1,279 @@
+"sector","offset","kind","speaker","bytes","source_sha256","translation"
+"0","0x9dbf","speaker","Rika","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"0","0x9dd1","line","Rika","75","6a34bfb3cca6fcc9558166e91693cfdf5bdb9066a2cf09ad0fd486b2e8428e37","Okay! See that over there?
+That's our target for today.
+Aaand... locking on now!"
+"0","0x9e38","speaker","Rika","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"0","0x9e4a","line","Rika","82","8e6e81a1deaa865e6a1f4aec392438377649443268fa5c67120cd3e3df47a778","All systems green!
+Begin countdown.
+Charge at... 80%... 90%..."
+"0","0x9eb8","speaker","Rika","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"0","0x9eca","line","Rika","12","238c424a4763bd52870afcfb060a3036a623d068b01507166bf728dd705f2c4f","Fire!"
+"0","0x9f13","speaker","Rika","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"0","0x9f25","line","Rika","27","7b7571dadc82163d22b538738029fc414f1c93271ec90ee23cf7d22bf09f21ab","We did it!
+A total success!"
+"0","0x9f5c","line","Player","57","a7157bf7bdb8d5f927ce285303cb7c6d02f45ee5212c4d62d28f040d8854909b",": (A success, sure...
+But she went way overboard.)"
+"0","0x9fa3","speaker","Rika","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"0","0x9fb5","line","Rika","26","61e2aa61c38ec9e8d6472e4049686f1a236c81a8b3bdc7011de1b99a7b29cd09","Hee hee. I goofed."
+"0","0x9feb","line","Player","18","af2d6821294c5cb2b7df5c0ecf1a5c564cafa155dcaba0a76b169c31942988b3",": (Now, hold on!)"
+"45","0x7bbf","speaker","Rika","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"45","0x7bd1","line","Rika","37","779b9179ee4dd8832e9749e8fcd18dfea06e6fda3acea0846944df9f3859a45f","All units, lift off!
+...Combine!"
+"45","0x7c4e","speaker","Rika","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"45","0x7c60","line","Rika","10","d2f0ec5e7ccd607f3ab6128c43d07bd6289a585abe610945fdd020e2a70efccd","Assembled!"
+"45","0x7c78","speaker","Rika","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"45","0x7c8a","line","Rika","6","e6fcbcd1e3361f26e75622f385d22f244db4bcc39fe874d1c36af79bbaa5de9d","..."
+"124","0x2fb7","line","Yukiko","18","fd49784be1cf9924410e8f99adf31fb52a02375c9509702754a9f9c6fc283747",": Granny and Me"
+"124","0x2fd2","essay","Yukiko","511","f957b67e4b9cd1dbab82e3cc7452bf6d2455b43bccbabc1fb6b704d4143110da",": There's a lady I love dearly.
+I call her Granny. She runs a little
+candy shop near Moegino High.
+She's always telling me,
+""A girl should always remember
+to be kind and think of others.""
+I think she's right. That's the kind
+of person I want to be.
+I don't know what the future holds.
+But years and years from now,
+when I'm an old lady myself,
+I hope the children will love me
+as much as they love Granny.
+So I'll do my best, every day,
+to be kind and think of others."
+"124","0x31da","line","Yukiko","18","fd49784be1cf9924410e8f99adf31fb52a02375c9509702754a9f9c6fc283747",": Granny and Me"
+"124","0x31f5","essay","Yukiko","529","dcbf2e16697d61cd19dfee454fcacfcdab365c014a2b69646d6a94760a4cb0da",": There's a lady I love dearly.
+I call her Granny. She used to run
+a candy shop near Moegino High.
+She's in heaven now. I miss her...
+but she still lives in my heart.
+She used to tell me,
+""A girl should always remember
+to be kind and think of others.""
+I don't know what the future holds.
+But years and years from now,
+when I'm an old lady myself,
+I hope the children will love me
+as much as they loved Granny.
+So I'll do my best, every day,
+to be kind and think of others."
+"124","0x3434","speaker","Yukiko","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x3446","line","Yukiko","18","e00abbbf2e31a003bb391295c681632fce540a7a5f84f0c47b1a934f798c79a6","Granny and Me."
+"124","0x3474","speaker","Yukiko","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x3486","line","Yukiko","41","3bd74438916771690d4190a67ad14c395d4589294b568502a22a42a1607d05f2","There's a lady I love.
+I call her Granny."
+"124","0x34cb","line","Yukiko","102","e588d25d2059796c9fa31d137f45b19b2e5179c12aa04362eb52a22c280ced32",": ""Remember to be kind
+and think of others.""
+She's always telling me that."
+"124","0x354d","line","Yukiko","69","d88174ef194175acf05861dff29ee71b16967b1348ad00fa3f7122fe7bfa35b6",": Granny runs a little candy
+shop near Moegino High."
+"124","0x35ae","line","Yukiko","102","32679da9c4df655c5e346e51acca117a257cf8ab1808ae3a52c75963577980c4",": Whenever I stop by her shop,
+she gives me the warmest smile.
+That's what I love about Granny."
+"124","0x3630","line","Yukiko","55","3c8479caa2c2581a6bb6750c3b904352e5151f64849a3665235beef4aaa3de71",": I don't know what lies ahead.
+I hope to be a woman like her."
+"124","0x3683","line","Yukiko","71","c1758b932621628da4238ef73b4f7da11bc172417de1c4fdb6ceac8b5cc1bd1d",": I want Granny to see the
+happy home I build with
+someone I love."
+"124","0x36e6","line","Yukiko","77","57e7a4df1022eb02068e0449f601c84fc350231c4cd1c0ff09e3d0e7f11a3e9a",": So every day I'll try to be
+kind and to think of others,
+just as Granny says."
+"124","0x377c","speaker","Yukiko","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x378e","line","Yukiko","18","e00abbbf2e31a003bb391295c681632fce540a7a5f84f0c47b1a934f798c79a6","Granny and Me."
+"124","0x37bc","speaker","Yukiko","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x37ce","line","Yukiko","43","7cfe17576f77e693e0442298d3ee2ceaa303e8e2d2c70f09776c3e2c3e26ecd8","There was a lady I loved.
+I called her Granny."
+"124","0x3815","line","Yukiko","102","5d7d5a4f1fecef488f5a7852fdb5b64fecc5716f7a05c48af1b7ec750588606a",": ""Remember to be kind
+and think of others.""
+She told me that all the time."
+"124","0x3897","line","Yukiko","69","d88174ef194175acf05861dff29ee71b16967b1348ad00fa3f7122fe7bfa35b6",": Granny used to run a little
+candy shop near Moegino High."
+"124","0x38f8","line","Yukiko","61","eccc28c3c5d011f14fb9b906173593e5ffb70c97d857befbe7f3a78e764e9f3b",": Whenever I went to visit,
+she'd greet me with the
+warmest smile."
+"124","0x3951","line","Yukiko","86","17d9012d79302e40eeef2a17ee3aa22c1f6e1f2ce2d70b0b4e915807d571883e",": She's in heaven now.
+But I still love her just as
+much as I ever did."
+"124","0x39c3","line","Yukiko","55","c5d95a2bf1cb308b097062330efe2ff937af62e180d0309a2734983f2c09735e",": I don't know what lies ahead.
+I hope to be a woman like her."
+"124","0x3a16","line","Yukiko","78","264c606f95faaae2a8004958459ed4f2905f82d4260b5c3bbaa03cb4d13d7e2a",": I hope Granny can look down
+from heaven and see the happy home
+I build with someone I love."
+"124","0x3a80","line","Yukiko","77","57e7a4df1022eb02068e0449f601c84fc350231c4cd1c0ff09e3d0e7f11a3e9a",": So every day I'll try to be
+kind and to think of others,
+just as Granny told me."
+"124","0x3b14","speaker","Rika","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x3b26","line","Rika","18","ff6f74c12419a1700f9bdfae0e75597847336c5f27285d6e65f61a26d5988217","My Research."
+"124","0x3b54","speaker","Rika","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x3b66","line","Rika","92","5f19ef24201eda8fbefba2d57f9b425b0a429e1e2692478c8987fad868b1db25","I'm building a four-legged
+robot. It's fully autonomous,
+with modular control software."
+"124","0x3bde","line","Rika","96","4f105ca623333e0683302429ac31bc09a41299364e10a9be5bc70fd959e31ef5",": It uses a subsumption
+architecture to run several
+tasks in parallel."
+"124","0x3c5a","line","Rika","112","645ea3a58e9e3f49bdb611ab145de8d8ed4e45ab8d33dbf34e182d47dfc10376",": It has G sensors, six-axis
+force sensors, angle, speed and
+touch sensors, solid-state imagers,"
+"124","0x3ce6","line","Rika","57","717255a3c553f9a7d1a4ce8c474058209bbd2c1f30288296a7c91458cb4278c5",": and more. Their data updates
+each behavior flag in turn."
+"124","0x3d3b","line","Rika","59","c3ade321dc679a68d16f120a79ef1f6f09c4fd56b505f18d20f3e91f8792950a",": The current state then
+determines what it does next."
+"124","0x3d92","line","Rika","72","0dd07a94374f3a43470414a6c9b8d6e267e8994b4b94a9c135c38f6357966c7d",": In sync with the signals
+to the linear motor array
+in each joint,"
+"124","0x3df6","line","Rika","75","f03ff3b6d16a4a3c85ec696dc64428967610ce71f91d0467476958c77b25970d",": an external interrupt uses
+those flags to compute joint
+motion in real time."
+"124","0x3e5d","line","Rika","112","20ff2ce219c59712898b97fa53164bd395f9658a310f9e296d3ac7e75b383225",": The robot adjusts its posture
+in real time using feedback
+from its accelerometers."
+"124","0x3ee9","line","Rika","73","82a3124365dfa84bef291584cab8ce6582d6d3093b3699291ce03936aa904f8f",": The great thing about linear
+motor arrays is that very little
+energy goes to waste."
+"124","0x3f4e","line","Rika","57","c1775dc88321b7b95b868e99c5f6d062c8db10f2526dce927c79f67f865749f2",": They're tiny, yet they
+deliver plenty of torque."
+"124","0x3fa3","line","Rika","73","ff21ec85e42027eb3999c0d5bf894d098bb59db801ff251c2812442414a32ea7",": This time I got the weight
+down without sacrificing power."
+"124","0x4008","line","Rika","86","31771714d914470f4e0c0bcce2fc6135878f2ad4eeda166852bebacb329449d0",": Next, I'd like to tackle
+one problem unique to these arrays.
+All that wiring!"
+"124","0x4098","line","Player","35","5b89696826e6e4bfb6073a788aea8fa509d0c446a705d2efa2fc7b03f6bff8aa",": (That wasn't a speech!
+But that's "
+"124","0x40c0","line","Player","14","a440e541356a3cf57358fca90642906bd8c4e06e285dd39879e9b2e4f49c07fc"," for you.)"
+"124","0x40dc","line","Player","30","6ea0ce16b7623d17b1ef1492f5c9820df7395821fa25561df3ba426648d839fb",": (Wh-What was that?)"
+"124","0x4144","speaker","Chitose","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x4156","line","Chitose","10","5ac7d9d293b3620e00c60ec4dbf215ed1e4bc4840d4e6cdea5634b8c390d6bab","My Dream."
+"124","0x417c","speaker","Chitose","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x418e","line","Chitose","53","d8ca4ba9795143739f765ef241632ccd0ce233cf9053569b7179c68247e4aca1","My dream? Well...
+I haven't quite figured it out."
+"124","0x41df","line","Chitose","100","2d2fb4018ee82ead385e396faf2a2c20e9bbf751fc2921c2abd80b8e1f033a65",": College? A job? I wanna do
+something BIG. Something that
+has my name all over it!"
+"124","0x425f","line","Chitose","63","d2405bc416253ec6628cf2fb04fccfeb9e4791a04898c1a6f72b94a8c4cba58b",": English is the one thing
+I'm good at. And I'm real curious
+about other countries."
+"124","0x42ba","line","Chitose","75","63e25dda63a5e5d109f60da6deb78f7f38edd65664ecdff59806a45ed26a6f0d",": So why not take my work all
+over the world? I wanna be
+somebody BIG!"
+"124","0x4321","line","Chitose","68","dc00c1a57a673a0763ad5e766c78ab4de341b41efaec3d4a9d4185f9242217aa",": Oh, and before ya ask...
+I don't mean I wanna get taller."
+"124","0x43ac","speaker","Emi","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x43be","line","Emi","12","6ae8a3b04d3de31e1d57eb0a95b2a3510f15b085674260a26217e32b5f17fb27","My Club and I"
+"124","0x43e6","speaker","Emi","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x43f8","line","Emi","75","10a75215ac41ac355b88e453602e21f900ee353afa6769e8b725d99fdcadb014","I decided to join the Aikido
+Club as soon as I entered
+Moegino High."
+"124","0x445f","line","Emi","67","b98eaf70c6308e50e0a63a876887923b5187087258cfce8728f027367144cd9f",": I've practiced aikido since
+I was little. I wanted to take
+it further."
+"124","0x44be","line","Emi","84","2ea342e00402a26c72f75257598b0608497ccb5c89efbf1ce847fb13b68120a8",": It is no exaggeration to say
+that, for three years, this club
+has been my life at school."
+"124","0x452e","line","Emi","65","23ba281e4679f866ee3261a5e6661516e8099199802282fbf2db26c888e9a483",": Yet I learned so much more
+there than aikido."
+"124","0x458b","line","Emi","75","88e93aeecf01dd46c40c0e844909f4aaafb581e14b35dfe4c89843341aff5058",": I learned just how many
+people I could count on."
+"124","0x45f2","line","Emi","86","61095dc2a95c17c30122bfa5787e73b281e3fbff4ed685b40129c2a4987bf437",": The friends who trained
+beside me, day after day,
+helped me see that simple truth."
+"124","0x4664","line","Emi","92","21e44d23280cc83390e6a4c87f9430f32a90ef6db4f8e3d05fe7f0b1a6a0ee14",": To each of them, I want
+to say this from the bottom of
+my heart. Thank you..."
+"124","0x470c","speaker","Hotaru","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x471e","line","Hotaru","22","a375ed30998aa52ae5983475307208e156f19e2e7432bfdce53e9cff08ca373d","Looking Back."
+"124","0x4750","speaker","Hotaru","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"124","0x4762","line","Hotaru","65","8f80cf84f58c9be19e2158b4a65d77de89ca3fdd3b92da2b32959a859e4b1625","When I first came here,
+I had no hopes for high school.
+None at all."
+"124","0x47bf","line","Hotaru","90","d7039004e0cea813aea9d0a53178e4bb6bb54ccb17230f892f31b97cdd51837d",": When I look back now,
+those three years seem to have
+gone by in a moment."
+"124","0x4835","line","Hotaru","106","d5d7b4303fdc39cc10556b9cb52c072160242adbf1ec04a5cacbf586b52b6d86",": Learning something new each
+day and being with my teachers
+and friends kept me going."
+"124","0x48bb","line","Hotaru","71","235d243aaaf54757372e60398daec86f310d2e631d0ca5dd2eec47436342a10c",": We have so little time left
+in high school. I want to treasure
+each moment"
+"124","0x491e","line","Hotaru","53","cedc00fd5ab0d359e138bea7898dbff8e89d9e603b32128760248f171fa2683d",": and make the most of
+the days we still have together."
+"135","0x4a1c","speaker","Chitose","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"135","0x4a2e","line","Chitose","80","622691bfce9fc7543d3ae45dfe3be7aaf35bfa33c08e6454947377294d8e3f93","Thanks for waitin', folks!
+It's the Broadcast Club's Tongue
+Twister Battle Royal... the finals"
+"135","0x4a9c","line","Chitose","84","e1ebe03c7d4591298464752dbc14425e6b989da232af1c97f8fe7a06a7b8ad5c",": Two titans have talked their
+way to the top! But only one
+gets the glory! Who'll it be?"
+"135","0x4b0c","line","Chitose","39","e2ad998b1c1e6864addfa9724d61ae1e83bc2adede1f85bca2775346449f943e",": It's the final showdown!
+"
+"135","0x4b66","guest","A","8","1a3f79e9508fc3f494dcbef9e8f97a054dd78d47eee9e7ed2d69f58ead5c7898","Player A"
+"135","0x4b75","line","A","32","6f0235b9fd59f6342b7f74b9823e59359ea6567fc7c99dc44a5ca52d394e83d5",": Raw rye, raw rice, raw eggs!"
+"135","0x4baa","guest","B","8","e7efc9b574f4942438576294566335324de0c8bb3b217a97b5c4f310afedca9b","Player B"
+"135","0x4bb9","line","B","36","953675cdd89023168504236e263454ee2809afb09e4a042bbf65934a500ab855",": Red PJs, blue PJs,
+yellow PJs!"
+"135","0x4bf2","guest","A","8","1a3f79e9508fc3f494dcbef9e8f97a054dd78d47eee9e7ed2d69f58ead5c7898","Player A"
+"135","0x4c01","line","A","30","1c3f9915392232ee6f6a80980161389cb13001cdcdebc5d3ad29509f4967cc5f",": Pete packs in persimmons!"
+"135","0x4c34","guest","B","8","e7efc9b574f4942438576294566335324de0c8bb3b217a97b5c4f310afedca9b","Player B"
+"135","0x4c43","line","B","41","723b365a44e17f13a45c5ccc63fa73044a7b1a9984255a252575c59fcb92942f",": A monk sketches monks
+on silken screens"
+"135","0x4c83","guest","A","8","1a3f79e9508fc3f494dcbef9e8f97a054dd78d47eee9e7ed2d69f58ead5c7898","Player A"
+"135","0x4c92","line","A","20","ab1cd4da943f992294db50246057e831d3a57fce417f0cd7a8023eaab336464c",": Tokyo patent panel"
+"135","0x4cbd","guest","B","8","e7efc9b574f4942438576294566335324de0c8bb3b217a97b5c4f310afedca9b","Player B"
+"135","0x4ccc","line","B","45","319d19d8054ea8b78084c29a5c42879166c32fab226d3477d072780842bdd46e",": New singers sing
+New Year's chansons!"
+"135","0x4d0e","guest","A","8","1a3f79e9508fc3f494dcbef9e8f97a054dd78d47eee9e7ed2d69f58ead5c7898","Player A"
+"135","0x4d1d","line","A","67","795e7ef42f2cc1003554f0cdf99227ca89489957d4312aadbe9f36d74fe2d442",": I prop bamboo by bamboo fences
+because I like to prop up bamboo"
+"135","0x4d77","guest","B","8","e7efc9b574f4942438576294566335324de0c8bb3b217a97b5c4f310afedca9b","Player B"
+"135","0x4d86","line","B","73","a1b3e716a06fe8872b139f3f912227ebd43fb5999fa20faca07d1dcb225f411a",": Three frogs flop,
+three frogs hop!
+Six slick frogs flip-flop"
+"135","0x4de6","guest","A","8","1a3f79e9508fc3f494dcbef9e8f97a054dd78d47eee9e7ed2d69f58ead5c7898","Player A"
+"135","0x4df5","line","A","22","3fbaa8a55b7a562fe62c884db4885ae85cc9c93926117a7ee2bc9199844cc66a",": Peachy plump plums!"
+"135","0x4e20","guest","B","8","e7efc9b574f4942438576294566335324de0c8bb3b217a97b5c4f310afedca9b","Player B"
+"135","0x4e2f","line","B","28","dba763b777cf67477b20afe35f4c17b7d0ff67d2d0549d4ba97a2dee1e9430cb",": Two hens in the hen pen!"
+"135","0x4e60","guest","A","8","1a3f79e9508fc3f494dcbef9e8f97a054dd78d47eee9e7ed2d69f58ead5c7898","Player A"
+"135","0x4e6f","line","A","18","b9ca467f623ee5136eb428df4a04eb0e466be56f50ebf5bf482f7006f6ff9b63",": Bus gas blast!"
+"135","0x4e96","guest","B","8","e7efc9b574f4942438576294566335324de0c8bb3b217a97b5c4f310afedca9b","Player B"
+"135","0x4ea5","line","B","24","d5b43b6a2e7879cc555c0255ac0bde8d9f7be939401ffd156afc77d54643550e",": Aya, make amends to Ma!"
+"135","0x4efa","line","Chitose","66","cd923372bb038d993e880cb63d0d99fbc4412fc28d44e24c78f0510713590d52",": Whew! What a match!
+That's all, folks! Till next time!
+"
+"135","0x4f74","line","Chitose","60","fd9d14b7cf7f90e2144de8ce201ccf720e0a932e1fbe0b2aeeb5735a0c7da9c2",": Uh... w-well! On that note,
+we'll see ya next time!
+..."
+"5152","0x3d93","speaker","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"5152","0x3d9a","line","Player","20","f967224cd0995e6704ce200daf039f7765054d7ad6823e7c294a1282c528f17f"," and me... A match?"
+"5152","0x3dc9","speaker","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"5152","0x3dd0","line","Player","20","f967224cd0995e6704ce200daf039f7765054d7ad6823e7c294a1282c528f17f"," and me... A match?"
+"5152","0x3dff","speaker","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"5152","0x3e06","line","Player","20","f967224cd0995e6704ce200daf039f7765054d7ad6823e7c294a1282c528f17f"," and me... A match?"
+"5152","0x3e35","speaker","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"5152","0x3e3c","line","Player","20","f967224cd0995e6704ce200daf039f7765054d7ad6823e7c294a1282c528f17f"," and me... A match?"
+"5152","0x3e6b","speaker","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"5152","0x3e72","line","Player","20","f967224cd0995e6704ce200daf039f7765054d7ad6823e7c294a1282c528f17f"," and me... A match?"
+"5152","0x3ea1","speaker","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"5152","0x3ea8","line","Player","20","f967224cd0995e6704ce200daf039f7765054d7ad6823e7c294a1282c528f17f"," and me... A match?"
+"5152","0x3ed7","speaker","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"5152","0x3ede","line","Player","20","f967224cd0995e6704ce200daf039f7765054d7ad6823e7c294a1282c528f17f"," and me... A match?"
+"5152","0x3f0d","speaker","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"5152","0x3f14","line","Player","20","f967224cd0995e6704ce200daf039f7765054d7ad6823e7c294a1282c528f17f"," and me... A match?"
+"5152","0x3f43","speaker","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"5152","0x3f4a","line","Player","20","f967224cd0995e6704ce200daf039f7765054d7ad6823e7c294a1282c528f17f"," and me... A match?"
+"5152","0x3f79","speaker","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"5152","0x3f80","line","Player","20","f967224cd0995e6704ce200daf039f7765054d7ad6823e7c294a1282c528f17f"," and me... A match?"
+"5152","0x3fa2","line","Player","18","bc0f78d681236811d2952cfe0d6aacf405a9b813a29930c7625a75f5061083f9",": How do we rate?"
+"5152","0x3ffe","line","Player","26","dc96b7ff4c4feb03f02736d621442c2dbf57a012e6b65864e902830e1088cdbc",": Who should I try it with?"
+"5152","0x4062","line","Prompt","28","d651e75e887d5d747258c45634e695ca7c104ca8e387c077a1c9f5055507af7b","When is their birthday?"
+"5152","0x40d0","line","Player","28","c2883569eae6681dbf43e02aaeae1fb43e209b5bc6aae24b29c4c26b7895c0a5",": (Nooo! I hate this result!)"
+"5152","0x4109","line","Player","26","fe4b4fb439e3164ea2a9bb033a4e9b64976d07bdfae37d1a523b53b554a7039e",": (What's that supposed
+to mean?)"
+"5152","0x4140","line","Player","20","055343a24ecf4292725d15024d3d5fc44f0f5413154d7869e6500105d6b7d534",": (About right.)"
+"5152","0x4171","line","Player","42","9b8d8f03d378ac41361600c86c45eaaaa92ee6b4fd75a63a47fa682f7d7d3593",": (Hmm. That sounds about
+right... Or does it?)"
+"5152","0x41b8","line","Player","42","e518b1ff69b7b54b078c9f3c7c1959ac957f1e7927cf3d06587592e5078a6980",": (Knew it. I wasn't
+expecting much anyway.)"
+"5152","0x420c","line","Player","26","29a26a535f0809b1b0587a9ba7d8a4aa96058320c7f8a3e9a7c9a31e3d97b8d3",": (Yes! A perfect match!)"
+"5152","0x4243","line","Player","28","563e70f1ef9b24ba8d34cffc876c80280e6e58e3ba731c76d85b6ca8cb4f54fa",": (Hey, not bad at all!)"
+"5152","0x427c","line","Player","32","6da516085e9d5cc7bed3179aa7cab19463f35c128d12bcf9f7c665c1a9e7e422",": (Hmm... Could that be true?)"
+"5152","0x42b9","line","Player","26","3c6d432ab25da1c4b60447b87f7d320f5f839d783a97f480d62a0c86ca7f619e",": (Ugh. Gotta try harder.)"
+"5152","0x42f0","line","Player","32","1a5c1c01a244edd3853ad7c81e0331d2fc26010bb2a59ef3005f950b68f2a78c",": (No... It can't be...)"
+"5152","0x4340","line","Prompt","22","143110667e82a7d6ceb30858832fbb5ad60089a76b199d05cef17921ba29c994","When's your birthday?"

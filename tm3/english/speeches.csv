@@ -1,0 +1,145 @@
+id,source_sha256,translation
+DATA5.BIN#266167,681df2e38c6dd49dc4dec44a70ccfd3aa65b843b6392589307c7751bfa168a56,Granny and Me
+DATA5.BIN#266194,e31c5616f54d6554d834e37ee77e9faa0624f574912f9688e5afc89a94a81a8b,"There's a lady I call Granny.
+I love her very much. She
+runs a little candy shop near
+Moegino High. ""A girl should
+always remember to be kind and
+to think of others,"" she often
+tells me. I think she's right.
+That's the kind of person I
+want to be. I don't know what
+the future holds, but someday,
+a long, long time from now,
+I hope I'll be a lovely old
+lady like Granny, the kind
+children love. So every day,
+I'll try to remember to be
+kind and to think of others."
+DATA5.BIN#266741,276c9032f285abab0a652a2c711a4df54ed86f7f4ce11baafb9cf52c4fbf01af,"There's a lady I call Granny.
+I love her very much. She used
+to run a little candy shop near
+Moegino High. She's gone to
+heaven now, and I miss her...
+but she still lives on in my
+heart. ""A girl should always
+remember to be kind and to think
+of others,"" she used to tell me.
+I don't know what the future
+holds, but someday, a long, long
+time from now, I hope I'll be
+a lovely old lady like Granny,
+the kind children love. So every
+day, I'll try to remember to be
+kind and to think of others."
+DATA5.BIN#267334,47cb5670ccd2a1a1e93720323305e55a82c6879ca95c855e93642b014be4b747,Granny and Me.
+DATA5.BIN#267398,0545194bbc5368d1c5466e78ad60690cae873decb63eb58f1a342d2a19b0c005,"I love the lady
+I call Granny."
+DATA5.BIN#267467,ebdcad277967f1d92601e20acff972121d6282fc0419a527b1f3e33f7f8c0afd,"""Remember to be kind and to
+think of others."" I hear that
+from her almost every day."
+DATA5.BIN#267597,bb851567140c94f5c3ade7395ff80b461ea53ab36f9584b355c5d3d958186115,"You know the little candy shop
+near Moegino High? That's hers."
+DATA5.BIN#267694,566778ca3f40feb8768cc45ce5cfa0c6144c61d96b51ed3e330fb3eda7d1061b,"Whenever I visit, she greets
+me with the warmest smile.
+I love that about her."
+DATA5.BIN#267824,ad79ca83dd561c44081e9ae2d0c0e308d315304df539797702ccad50072591f2,"I hope to grow into a
+woman she'll be proud of."
+DATA5.BIN#267907,1948c4f5fe228a25e1517dca40f3b7a2538dd7ea95764ca91aff29400bdf4fe7,"Someday I want to show her the happy
+home I make with someone special."
+DATA5.BIN#268006,8b65c09bf5cdf0fa4a7eb2ff0043fbc32f57018e87396db98ff01112f4078670,"So I'll remember every day to
+be kind and to think of others."
+DATA5.BIN#268238,6ff18339ca699ad794f26da6b6cb5b686a77ca3b0cd2dbd425a12be04eb00dde,"I loved a lady I
+called Granny."
+DATA5.BIN#268309,168b2d2b0b455ef1265fc16f90102ec61e73a76c0c99b93681b7b593962813dd,"""Remember to be kind and to
+think of others."" I used to hear
+that from her almost every day."
+DATA5.BIN#268536,4f3196acdfe92403e8530fa58add2a0a72071b741233cdd3748d25a04e2aa554,"Whenever I visited, she greeted
+me with the warmest smile."
+DATA5.BIN#268625,3b4d6d64d59bcc23546a71234640723385a6b78f634611a9e06a065c21246499,"She's gone to heaven
+now, but I still love
+her just as much."
+DATA5.BIN#268739,27dea5db9febdb5a8a6aa52e12e5202502f1cb22d95f6b9d27e4320f04e2c2aa,"I hope to grow into a
+woman she'd be proud of."
+DATA5.BIN#268822,30d04b1bdd9a06ff8eb61ffffc4f8fc4e1b13b0b86010f97e6a47173df8d0481,"I hope she'll see from
+heaven the happy home I
+make with someone special."
+DATA5.BIN#269094,e98411a03d3fb33ec3062dcd3e6ab014d2a098b1e2d2a93e7e45541c94973ed6,My Research.
+DATA5.BIN#269158,c5c9cccd10c8ac6e7b5dc2d3439df4b3dc4330f8f15a1ebef93288ced2afab26,"I'm developing a fully
+autonomous four-legged
+robot. Its modular software"
+DATA5.BIN#269278,7e749c6caa38a4f6f56fb2e978b5539228a9b1aea393608499d9291afdde6f4e,"uses a subsumption
+architecture to handle
+several tasks in parallel."
+DATA5.BIN#269402,f7a2f9adec39de89b42c57eeb60f359b9a83df078ec3602a7ce0fdbfb2263250,"It has G sensors, six-axis force
+sensors, angle, speed and touch
+sensors, solid-state image sensors,"
+DATA5.BIN#269542,306bb6d0ac2204d08bbc655137daa540ef31a19b3bf70fd281a1bc826fbe685b,"and more. Their input updates
+a series of behavior flags."
+DATA5.BIN#269627,bb586bdc991a6555610bdb4c0874e4852b65a409b506c73c294f84ec0aa9a74b,"The resulting state determines
+what the robot does next."
+DATA5.BIN#269714,93e169181ce81cbd0f67e013e0b7eb90b6f3db29fb7f7d7b1e55e235031b58dd,"In sync with the control
+signals to each joint's
+linear motor array,"
+DATA5.BIN#269814,8c09aeff499227a7d3a02070b0b948b58dab4d862b56afcea7c5da47edf2b64b,"interrupts trigger real-time joint
+calculations based on those flags."
+DATA5.BIN#269917,9f25035a04c99c349623aa9473389e7419d5c1fd5274dd25327b644bfdd45210,"The robot's overall motion is
+computed in real time using posture
+control with accelerometer feedback."
+DATA5.BIN#270057,9ae51fa3ada56e08fbad2ab6c2dff57ec03e5f1e462df45d8c410d8a382fd129,"The advantage of a linear motor array
+is that it minimizes energy loss"
+DATA5.BIN#270158,282b5417b90121c4714693ee329218d5123e2502949c3bee8a3985c1b5677512,"and delivers high torque
+in very little space."
+DATA5.BIN#270243,8c9478d6fa56a84ddb156ab797c0b30e31982d84f4678727a18f9e2c690867de,"This let me reduce the robot's
+weight without sacrificing power."
+DATA5.BIN#270344,cefd43ec5366e021836f0599c190e5fa4554060ccda773540d58227b365eb1c8,"Next I'd like to simplify the
+wiring, which is particularly
+complex with these arrays."
+DATA5.BIN#270488,d2e9f9d13e58c6df5e9c776598c7fc4e2aa19faa64babeb41b3c5df5e483da9e,"(That's no speech...
+Well, that's "
+DATA5.BIN#270528,05a72491d64eca10c2f6ef6d706431b0b14f3522ca6c63436a6dd257ce550f82, for you...)
+DATA5.BIN#270556,5383bdbd80b1fc15293d5a40751fd43d8a095c75a80fb5d7bd90c1b4c86fbeae,(W-What was that...?)
+DATA5.BIN#270678,9ae1e11d81a7464fde0e7a990b99edee10d10533685fe21b4d71c0447083fd87,My Dream.
+DATA5.BIN#270734,6d8e68c1321cf38fa0f574248208c104783d71d22a99a44ad8bac6a7da4cf25c,"My dream for the
+future? Wish I knew."
+DATA5.BIN#270815,f21557a439c6d3eb636b70f7a6ceccb1ceff5156336ff3497f1a5c6d317e713a,"College, a job... I want to
+do something big, something
+that's got my name all over it."
+DATA5.BIN#270943,3cda3e5d9249ee78d9d76ea2a5f28356db02db2674a110d58640b5b443207a7a,"I'm good at English, and I love
+learning about other countries."
+DATA5.BIN#271034,15677acb758f25a67f9029380c8d21e0ed5eb15a34e36fb7851e4f5d6caf6fdd,"So I figure, why not be a big
+shot and work all over the world?"
+DATA5.BIN#271137,1c975f50d9e717d1f98833f4ea1331ffe7504195ece899df6f685c1eee3a3b8d,"...Oh, and by ""big,""
+I don't mean I'm
+hoping to get taller."
+DATA5.BIN#271294,28cbddb31b3d83574418604f169f75df95154905ae6d6143101d97e17fa4bcd3,Club Life.
+DATA5.BIN#271352,96c5b4607dc2a6dc2b0de80b41770522075981132920d8581692acd5c83993d7,"As soon as I started at Moegino High,
+I decided to join the aikido club."
+DATA5.BIN#271455,5805089c3f04b7c6a3f2d15864b641473f8305544c1a797430e2fa7661245f8a,"I've practiced since childhood
+and wanted to learn more."
+DATA5.BIN#271550,b3cd8e177600341cf321f40224cc178d29114a99b14c8e81adbf40b165aa0790,"For three years now, I can
+truly say my life here has
+revolved around the club."
+DATA5.BIN#271662,2880531d24096aaacc5369304d7c8df1d1d366bc713b03eae9565378bf39325e,"And yet I've learned so
+much more than aikido."
+DATA5.BIN#271755,0e36d45a14a2aeb4c126afdf2f078b1e2aebc99789ace0264cf46466f0e700c2,"I've learned just how many people
+it takes to keep me on my feet..."
+DATA5.BIN#271858,138c77133d78972b7d23a546146ab63aac51965982f878433df35bb99737174d,"It took three years of
+practice with my friends for
+me to see something so simple."
+DATA5.BIN#271972,1754b04c5600790fb16ed25a19eceac5feef9524923abf82a842569d9c9417bd,"To everyone who's stood
+beside me, from the bottom
+of my heart... thank you."
+DATA5.BIN#272158,dee201c6249250b46b3750b60836cad6a8ff450ea86e7f71c000621553eb3ac6,Looking Back.
+DATA5.BIN#272226,41b5250633d598961f7acf8455c774344086eb8ffc58480401d1bd955804b484,"When I started here, I had
+nothing to look forward to."
+DATA5.BIN#272319,a191bffda31f67ee0539ef5ca09d9935a7da80a695a9f624e8b78415fe3fd9dc,"And yet, looking back now,
+it feels as if these three
+years went by in an instant."
+DATA5.BIN#272437,d19c0c92e648925c896037258c0f0bb5e93df9408f5681b940419822cbc6daec,"Every day I learned something
+new. My days with my teachers and
+friends helped me through so much."
+DATA5.BIN#272571,1de096f76fc93e62f19a3ff93cff5e2a975f644b7f33a2aa5f87425178d81afa,"We have so little time left here.
+I want to treasure every moment"
+DATA5.BIN#272670,2a71bd5169a03d4ef35334fa01f805afb170d7db2b134cfc8d3539614fff2cce,"and make the most of
+the days we have left."

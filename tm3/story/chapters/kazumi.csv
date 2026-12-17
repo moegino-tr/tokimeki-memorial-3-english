@@ -1,0 +1,773 @@
+"locations","kind","speaker","bytes","source_sha256","translation"
+"13355/65","line","Player","34","b1a282c19f27ffb933bc80e006dcb49434735c79aa606310969865f8ef7f0491",": April Fools' Day, huh..."
+"13355/108","line","Player","24","5f2f30887c36b5a45d0385a3b0d89c0b176087ea916d2dff6a729998f5f6a6fb",": Hey, isn't
+that "
+"13355/137","line","Player","45","41d070efb99e23de173c7b3a5db048f86d9ffea1b2d9a9b2d3f26110c75f5e6c","? Let's
+play a little trick on her."
+"13355/246","choice","Menu","14","2ef580b40369be5a094425519487a92f568dfccae6b5112f55ed9030581dedb1","Say hi"
+"13355/263","choice","Menu","16","d2994472c5787c6dfd03b81c975a7a93af2f2f908bd3e8305930f3bfac2353a7","Leave her be"
+"13355/305 13389/123 13391/690 13392/287 13397/7680 13397/7737 13529/1823 13529/3082 13532/911 13533/956 13534/1198 13534/2744 13534/4192 13534/4762 13534/5199","line","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"13355/312 13385/315 13390/970 13390/1249 13534/1187","line","Player, Kazumi","2","3420e8cfecc1fac671a6338ded49d4259808687840e47f302bb0d3c3a18531c7","."
+"13355/530 13355/851 13355/1002 13355/1202 13355/1369 13355/1508 13355/1855 13355/1982 13355/2267 13355/2591 13355/2724 13385/211 13385/362 13385/523 13385/713 13385/907 13389/342 13390/555 13390/631 13390/669 13391/384 13391/551 13391/710 13391/927 13391/1157 13391/1474 13391/1581 13391/1761 13392/348 13392/619 13392/731 13392/862 13393/446 13393/905 13393/1588 13393/2022 13393/2603 13393/4516 13397/351 13397/458 13397/749 13397/819 13397/1007 13397/1235 13397/1343 13397/1527 13397/1723 13397/1822 13397/1997 13397/2352 13397/2642 13397/2818 13397/2921 13397/3153 13397/3333 13397/3461 13397/3595 13397/3811 13397/3889 13397/4052 13397/4163 13397/4350 13397/4916 13397/5197 13397/5469 13397/5788 13397/5872 13397/5935 13397/6304 13397/6570 13397/6838 13397/6887 13397/7806 13397/8059 13397/8134 13397/8248 13397/8818 13397/8972 13397/9333 13397/9454 13397/9678 13397/9898 13397/10371 13397/10560 13397/10890 13397/10991 13397/11053 13397/11106 13397/11377 13397/11637 13397/11741 13397/11897 13397/12131 13397/12262 13397/12399 13525/319 13525/447 13525/581 13525/689 13525/819 13525/1090 13525/1268 13525/1425 13525/1582 13526/76 13526/213 13526/374 13526/656 13526/1025 13526/1270 13526/1467 13526/1710 13526/2090 13526/2333 13526/2441 13526/2626 13526/2718 13527/434 13527/672 13527/878 13527/1245 13527/1455 13527/1705 13527/1971 13527/2158 13527/2383 13527/2548 13527/2725 13527/2904 13527/3199 13527/3549 13528/220 13528/311 13528/423 13528/532 13528/632 13528/720 13528/843 13528/952 13528/1063 13528/1333 13528/1398 13528/1595 13528/1687 13528/1984 13528/2064 13528/2197 13529/200 13529/522 13529/617 13529/985 13529/1098 13529/1275 13529/1435 13529/1566 13529/1725 13529/2001 13529/2110 13529/2256 13529/2331 13529/2440 13529/2637 13529/2793 13529/2984 13529/3297 13529/3456 13529/3531 13529/3651 13529/3783 13529/3946 13529/4229 13529/4380 13529/4630 13530/467 13530/571 13530/723 13530/966 13530/1145 13530/1257 13530/1394 13530/1527 13531/467 13531/571 13531/719 13531/940 13531/1132 13531/1244 13531/1366 13531/1499 13532/142 13532/395 13532/488 13532/569 13532/826 13532/966 13532/1018 13532/1148 13532/1321 13532/1461 13532/1670 13532/1809 13533/121 13533/403 13533/488 13533/586 13533/857 13533/1011 13533/1095 13533/1269 13533/1442 13533/1668 13533/1827 13534/114 13534/204 13534/305 13534/507 13534/692 13534/1083 13534/1260 13534/1359 13534/1420 13534/1555 13534/1610 13534/1688 13534/1762 13534/1868 13534/1907 13534/2000 13534/2083 13534/2179 13534/2236 13534/2346 13534/2432 13534/2465 13534/2784 13534/2833 13534/3832 13534/4155 13534/4232 13534/4627 13534/4797 13534/4912 13534/4999 13534/5116 13534/5234 13534/5398 13534/5715 13534/5868 13534/6095 13534/6296 13534/6403 13536/458 13536/538 13536/698 13536/919 13536/1044 13536/1175 13536/1385 13536/1503 13536/1619 13537/458 13537/531 13537/686 13537/905 13537/1051 13537/1182 13537/1358 13537/1476 13537/1592","speaker","Kazumi, Guest, Masaki, Takuo, Yukiko, Emi","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"13355/548 13355/1526 13530/741 13531/737","line","Kazumi","4","3a709696f91a17f3316a3deb8bd1d2d6dbe0db445c75392eabc4a079da44c1ec","Oh, "
+"13355/634 13355/1286 13355/1612 13355/2386 13385/629 13392/458 13397/572 13529/308 13530/827 13531/823 13533/229 13534/4713","line","Kazumi, Emi","3","0f1162e5d07d6ce6f390bb67a8dbe153876af963010fb63d7b88a3e1000faf5b",",
+"
+"13355/653","line","Kazumi","12","0fe83ba666f023aff1def50771be94643a2f10df97558b5b4a62b3f1036d70e8","what's up?"
+"13355/709","line","Player","28","c7beed94bf90b26586bc2b1a49a3386877904a2b0d692bdb19e6adcc4909167b",": Good!
+I've been looking for you."
+"13355/746","line","Player","71","2342f8d3ffbc09f3785582dc61295040de3bbf4a44130a6dea24bed66707dceb",": There's a place nearby
+doing all-you-can-eat
+monjayaki right now."
+"13355/869","line","Kazumi","12","c9ff3317dd174b1d00097150092d6a7b3b096077f13154c15f8f73272f619561","Oh, really"
+"13355/892","line","Player","70","70d23e36637dbc574a0c46e30f441e71a73c2c571f462208b632a7ae9580e798",": Yep! Grand opening, today only.
+First fifty people! "
+"13355/967","line","Player","26","f192d2b785f00d3fe3bd2bcf73165f6e31f0e0f42a869a8f8f35235369efae68",",
+I had to tell you."
+"13355/1020","line","Kazumi","23","bff985bf5ec48b6a20b7f36e08fcabdc8a7402e366f945d62b9edd018c313dbf","Gotta go!"
+"13355/1091 13355/2117","line","Player","14","5741162553345ff9e8cef89b3150083fbc222b0f250cbe1168c9b722a03ce1bb",": H-Hey..."
+"13355/1305","addressed","Kazumi","22","888771571c29a662692d9e08ba19355afea53b921c03a787a954a039251cd3de","Thanks for the tip!"
+"13355/1387 13355/2742","line","Kazumi","28","588e3195d6b48504cf33daa172be79fb62d6fc0c329c26e0f161b04f28f16234","All I can eat! All I can EAT!"
+"13355/1424","line","Player","31","bb0025890054b406135b82f3d7e08346afacee30142162f719653f50817a7606",": Off she goes... Too easy."
+"13355/1631","line","Kazumi","12","750135c76158c1af355b7210e2f1f90b93b7a06765eb06f37319fb0e0d32f4bf","hey there!"
+"13355/1687","line","Player","37","1b4f394d89506323dc9d082001681c0b085828200e2326f80d4c34b576b791c4",": Perfect timing!
+I was looking for you."
+"13355/1733","line","Player","88","5b10b9fc8423780ee75282a82328d8ec552df2bca3f7bd107aaa3313ee65f475",": A conveyor belt sushi
+bar just opened nearby! Grand
+opening special, all you can eat!"
+"13355/1873","line","Kazumi","4","1c160b563c9522635883406f56f971673f53ba0cd59d060b6b151d9c6e2dbc68","Huh"
+"13355/1879","line","Kazumi","9","fc671170037eff71797eaf2bd5fdbc9c3dc98a8e4fb1ae9fb4e356ffb3285b89","
+Really"
+"13355/1899","line","Player","43","1bb440c389e74ed3d1d5ba863b326b5180a279c71523f0dad10e4e5f2dbdc098",": Yep! First fifty eat
+for free! "
+"13355/1947","line","Player","26","f192d2b785f00d3fe3bd2bcf73165f6e31f0e0f42a869a8f8f35235369efae68",", I had
+to tell you."
+"13355/2000","line","Kazumi","20","91e3ea07d344bf0bab965c554e4d38ff5e1abede91064b05fd5868f8f6e9b745","Oh boy, OH BOY!"
+"13355/2285","line","Kazumi","19","bbbbcb8c050f28291953754d1e736ad4f1e9d56e881b703f6bdaf9dd6692f8f3","Wait a sec, "
+"13355/2405","line","Kazumi","40","e370f427e9e4bdd9cc9e422bb2fa142bd47be344252a972fefacdbc5c9bdec09","didn't we do this last year?"
+"13355/2454","line","Player","43","31357b27d613bbda2a5ae96f6ed485b5f49de3d392458fe1af2e2952f948d6d6",": D-Did we? (She remembers...)"
+"13355/2609","line","Kazumi","78","565cb18299795d8651d4dc8be0a4bbf29b3bd3c48db1c9ee7da5517c6d67e837","Oh well, I'd hate to miss
+it if it's true!
+Gonna go check. Bye!"
+"13355/2779","line","Player","43","b6ab26ac9e3790d5c8e56ae3348cf4b341d9a96a3311f40fde7d7027c6499a8f",": Off she goes...
+Think it over a little!"
+"13355/2855","line","Player","73","7d81f97f46636b75755dff235ba43b9e99ba1558c9cf9392a8b171ecaff4a0f7",": Even on April Fools' Day,
+that'd be going too far."
+"13385/229","line","Kazumi","2","73170355cd1bc70b8cacb33a972fbdbafc98b9db122d8c9176dba98bfd6c8d09","Oh"
+"13385/308 13397/1318 13397/9802 13534/4706","line","Kazumi, Player","2","2600e793a148cc2f0df4d5702f6719493c629f0bfa929fc02719804a9c8d8855","... "
+"13385/326 13385/677","line","Player","8","37cd77f99aeee8c876bff0727e02d4ad595f1ed4c2c17d24f0d9f40eac9b6938",": Hey, "
+"13385/339 13385/690","line","Player","14","30dce9008432887abb3ae30b535bb9547cce4038a4de188eb83311e48fcac36e","!
+That getup!"
+"13385/380","line","Kazumi","39","bdb053cb8b4049cd88a7cde200aae2c4e604f3083b66d649b991d89bd95f5449","I'm on the clock. Bye!"
+"13385/448","line","Player","28","9ae38b49270fb7208c7ed0c779ad3aafb1be3e2db744f3b5b49f478c5f7b215f",": (Does she hate me?)"
+"13385/541","line","Kazumi","6","d335447343b84f3c433381cf926c19b39f88f0f919ad5c9a61697ceb15684057","Hey, "
+"13385/648","line","Kazumi","20","540d0de556ef58da5a5d5d8b5efc99aaad52418f1c1c5d746fafa5cb25900294","out shopping?"
+"13385/731","line","Kazumi","80","c970ddeb7cd19c78e655eab6b7f32b600fc6d314dff4813002dfaa7c0bd35270","Haha, working!
+At that deli over there.
+Come get your dinner from us!"
+"13385/820 13526/1391 13526/2550","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"13385/843","line","Player","24","ea5cdcbf81180b6e16e81c40cbf8f08d8411b293f85ce176b25f1847bbc5c100",": (Doing what, exactly?)"
+"13385/925","line","Kazumi","66","2b1e452ae0b77376fd33ed249ddc12f16c59189ee0506b638d38bd373d4b52af","Oops, almost forgot!
+Gotta pick up soy sauce
+and miso. Later!"
+"13385/1000","line","Player","18","a377d010c7e097d443ebcd8de8112f6a4398e0c0740c4ce3b327926c37b925f4",": Yeah, bye."
+"13385/1047","line","Player","30","5940210bdb844980871ff430d714ab69b75234d1d29d55a34d9febf08092982e",": (Busy as ever...)"
+"13389/47","line","Player","16","7e900bfad637e2899b76d27ead0b3c39dfb5cee2b7674c03d5a9781a81ef5abc",": (Time to go.)"
+"13389/72","line","Player","25","ae74a4fdd6af68586bf7dfa7917ba88aa3795673581f98badcd60494a6055ae7",": (Is that "
+"13389/102","line","Player","12","bbd13b16c820d056e6d282a972e5ef90a92a078bafc4f863e4badfbaf67280ec","?)"
+"13389/130","line","Player","2","51825c32bf188d6f7e7aca4c6d8608a9a7298c2b0d02cf8c262e96e8580b9533","!"
+"13389/360","line","Kazumi","57","38a01d2dcdce1c930a7ef935b1eabfbdf7098199dadb454b71aa994ff2dfb7ca","Hey... We're not that close.
+Quit calling me that, okay?"
+"13389/446","line","Player","34","c0e8fda60ad05763dc2d49e1b5082f49460b3fca9d7250dfaf221dfba318c96b",": (What did I do...?)"
+"13390/78","line","Player","14","01c2afca0991e8072ec1bec16affe59b14cb9f5e51787898112f9b6c1f99945d",": Wh-What?"
+"13390/573 13390/687","line","Kazumi","6","e2a9c2d975120757e6da6a201e17da196e6bbcb22c80917c7c916467de9b35af","Oh!"
+"13390/649","line","Kazumi","6","f95823115e725ca15f896d33aae19deb19b66a89bff614ae30cd9e43d7e684a0","Oh..."
+"13390/957","line","Player","8","37cd77f99aeee8c876bff0727e02d4ad595f1ed4c2c17d24f0d9f40eac9b6938",": Hey, "
+"13390/1124 13390/1158 13390/1197","line","Kazumi","8","a88ad4c509034e7e3bb59160705d7cdd38b4ad78e1780cfe01c24679afa74464",": ..."
+"13390/1234","line","Player","10","cb12eca6613aecddd0d1b5794c23aa70e79c9f982f7ac7a0c466d98b0906b011",": ...Oh, "
+"13390/1260","line","Player","20","0ae24e2797fc96cde63b74ec676e180b81629ec9363f690dfd10711a46a134e2",": (Did I hurt "
+"13390/1285","line","Player","31","8c0a02e44276bc1478ab9e8db242ad2844025b9ef6a917443a75a54494acc453","
+without realizing it?)"
+"13391/223","line","Player","30","603b2ba3334a865de3666482a971492b567548c531db0a82e98ede02d6e26f11",": (Who's up at this hour?)"
+"13391/402","line","Kazumi","13","988143c8a40d22abcf4bbe2bfe779a53f98914304e31713400a574d56c73fd01","Um... "
+"13391/497 13391/635 13393/530 13393/989 13393/1672 13393/2106 13393/4600 13397/9809 13532/226 13534/651 13534/5351","line","Kazumi, Yukiko","2","0e482408b344ed30ceeebe40386ccd82956b39b30d828f4723ef91a918888a16",","
+"13391/515","addressed","Kazumi","10","14c6caf351791402fc1aff6659ad2e9af8ec28326ea089f431da25d999d9f65c","Morning."
+"13391/653","addressed","Kazumi","12","1318c7c25e82e3f308e94ffded02b3e264970d339cf7f5cb76b5f022f865e475","Morning!"
+"13391/697 13392/294 13529/1830 13529/3089 13534/4199 13534/5206 13534/5495","line","Player","4","0652435a4f76e2089277f9956312dd70cb0540a87828e0cdb72c7cc4516826ab","..."
+"13391/728","line","Kazumi","32","806a14c22cf2828c9ad52ac2e0368d113ac616f41e949f963c6814198b8a769a","Hey, wanna walk to school
+together?"
+"13391/769","choice","Menu","18","e9d00fa616cffc3d9ca24869be2cbbe923f0c970581a03a0e8c543a3be84098b","Walk together"
+"13391/790","choice","Menu","28","773445bbd23e162540d6a0a1e9d8618e6c4197dff3724668b3960a2dd7a7e573","Sorry, still sleepy..."
+"13391/844","line","Player","42","03ff7737592d4c0994fe4ead6d1cd95d59d4de98ded334282bc19f1710ab0e60",": Wait a sec.
+I'll be ready in a minute."
+"13391/945","line","Kazumi","20","be9f26eabcf376beda475307d9a6218ae53b7b8dd03f7b8d1c7302e73947d506","Haha, great!"
+"13391/1175","line","Kazumi","72","e43dad3c72939d5505e7a336d9897a8c01f846a1d1b74c92f7e82f239a71c9d3","Um... Starting tomorrow,
+I'll come get you for a while,
+okay? If you don't mind."
+"13391/1256 13392/922 13393/4689","line","Player","20","5e8fd2e8a0ec29fd4eb9174e0bf48bd35268f7e07f2db53f9326b7a0f8a10cf7",": Thanks!"
+"13391/1285","line","Player","12","87e26b715b23262cf8218b49005403f3e646e80acabf50a115b0ccb09cc3d9b0",": (And so "
+"13391/1302","line","Player","18","453275269729bebe49772faa536e4ca6e71a17e3df7548cd3273dfa91aa51b41","
+and I walked
+to school.)"
+"13391/1492","line","Kazumi","16","72895d40d9aa652a1a1543ea97e86b89ddc02607acf8a0e6771a047c977b6f9d","O-Oh..."
+"13391/1599","line","Kazumi","72","c5c53932163a4e9642923cfc0ebb201673917a5e536556fe2fa12ddd4f749e12","Well, can't be helped.
+I'll go on ahead. Don't be late!"
+"13391/1779","line","Kazumi","78","7eed85be2cee931540be922ab19ff95737175b6968d4fef53db2690b1fb739c7","Aw, bummer! Okay, I'm going ahead.
+You'd better not be late!"
+"13391/1887","line","Player","18","fecb188664c748c27edb545006dd2fefaaa40b530aae4957de009a9f7c5d966f",": Yeah, sorry."
+"13391/2003","line","Player","59","2cee25bbab5abf2ff51fd92a56820239fdae14ed837f91b530afb523384b0054",": (Was that mean? Oh well...
+Back to bed.)"
+"13392/47","line","Player","25","e1684d7859bd2e532c9f7609db6b63102c8b6b423aa4845b880bd0d3cd158ed7",": (Ugh... Just my luck.)"
+"13392/93","line","Player","25","1761a332e02c3929e509302c6a239fedcdd071aa79d9a30c74779a7f58c19652",": Yeees? (Who is it?)"
+"13392/366","line","Kazumi","10","b26544d37f775f2d0f55b89bdb37753b0c6348861ec161382fdb1d28eefb991e","Um, "
+"13392/477","line","Kazumi","16","b936f9747476e51ef53df74f9373509cb3c379cd9596a4e2ffc566487915584b","you left early"
+"13392/495","line","Kazumi","13","accae31270a48b769de516f01cb0a314155135202f2dfe78cd25eddb6b766192","
+Are you sick"
+"13392/510","line","Kazumi","8","2b802d1933ef82e1708918b02271d6095d14e7fe2900d8b65915912e12514bf4"," You OK?"
+"13392/527","line","Player","20","3376f8d58c85b3e87424179ba2b65b6bf1cc4587a25abf57fc9e1923735e7dd1",": Hanging in there."
+"13392/637","line","Kazumi","54","605dfa00840cb3f6c67b306015944cc13beac4646d76da7de4eca37a8235dff6","Aha, good! You're doing better
+than I thought. What a relief!"
+"13392/749","line","Kazumi","24","4fb23b9abdf52a55b6268d19beb7786373e617f46594d2a2333ea87478b2a11e","Well, I'm going home now."
+"13392/880","line","Kazumi","33","810ba58ea5a72391881a2f48c3d767c7ab9d4961881b3fad2cf57c5f85e26bbb","Um... Get well soon, okay?"
+"13392/1057","line","Player","45","ae5ab401650f8fb8f8ef0ba6cffcde64fad7cace5a4a58a8c7a2f316758a7cfc",": (She came all this way
+for me... Wow.)"
+"13393/548 13393/1007 13393/2124 13393/4618","addressed","Kazumi","62","e508ffc7ad46ad6a7a040db39830d2b7e1cf788ad4dd5f813f8d1fcd3526ed64","All that drive!
+I'd better get moving too."
+"13393/1690","addressed","Kazumi","37","6ebcf5b75f8c67a22ac70e5cb7c2a6b9edb042647c4ce352c9b6aba48a4d86c0","You're on fire!"
+"13393/2621","line","Kazumi","45","ece7fa01f51ea347b56e640fc2c79b817b9c01e10cf5c92214c11b1a40590dea","I dunno why, but you're
+on a roll!"
+"13393/4718","line","Player","28","0bd88072ed5c2c8233086a5e8d2afde7e3aec1ea8cfaa8133aa95054367f2a62",": (I'm glad she said that.)"
+"13397/40","line","Player","29","113e5bea28c98332992f14e47b60e044f49648211954e65bc10b7de76bff64a2",": (Hm? Who'd be here
+this late?)"
+"13397/369","line","Kazumi","35","31d16cb3d713de3946aa78a66134e58e6f7bd19a9f19cd53721d831e93b8d2e5","Haha, ahahaha... H-Hey there!"
+"13397/413 13528/276 13528/685","line","Player","6","5675ed77d0a1e0acd1299bb14816e69f8fd606c8331cc254d4e7721d1199a884",": Oh, "
+"13397/424 13528/287 13528/696","line","Player","15","2b45bc27b23b7f402a14cb5df3758f834c66327744608763d211a830f4a03fcc","!
+What's up?"
+"13397/476","line","Kazumi","14","4b6f475456b91b17d48bdd9fd4dfdd338fc448c8de6feb15888e4748338850c8","Um, hey, "
+"13397/591","line","Kazumi","59","e9fc5ca7417048ac2d13553d52a4dba4219451e1cb2b372d40088575e0f22139","it's your birthday, right?
+So I brought a present!"
+"13397/664","line","Player","6","71cb349ca64b001f0312d9be9bbb7a8a64cd19712d9709214ad59f8d149d9cbe",": Oh"
+"13397/672","line","Player","31","1795e1cdab8ab3d94ce6075fae13a2dd645f3a03d114472da57151d00ce583a6","
+This is great! Thanks!"
+"13397/767","line","Kazumi","18","2fddb65cd4a3bdec1c463530bc4a8f46919080a74c9934dbcaf28e6c44e9994e","Oh, and..."
+"13397/794","line","Player","6","651ce06d12a91937718efb34496d43f353bf79dd84c44bb9249147604f148330",": Hm?"
+"13397/837","line","Kazumi","90","8b41c6696bb3b51ea87f87101e2b5b8e4312d181e71a6cd7d82331951ba78870","Um, I just got off work and,
+well... We had some c-cake left,
+so I brought it over."
+"13397/1025 13397/1545","line","Kazumi","68","e1fe09213434c1a009a877c3542a85d02f8427127faa79dbcf8afb2fcda5b977","I thought maybe we
+could share it... Ahaha,
+if you don't mind leftovers."
+"13397/1102","line","Player","51","26755f6ebc19633b2f7b3534bf16570f3032d5f91f144328e85010d4ce8e9315",": Cake, huh? Sounds great!
+Come on in."
+"13397/1253","line","Kazumi","9","1d89e702bcfa84576673c2c9264ea8b05d1e3211e2127d3cab929ccba3dc73ad","Haha, "
+"13397/1278","line","Kazumi","24","d4b6a5b52c8563d2eba6b0e278636978a3a81f8137a5166435c0fe5183a929e2","I-I came to visit..."
+"13397/1311 13397/6996 13526/1601 13526/2879 13527/3013 13528/2125 13529/3729 13534/6201 13534/6466","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
+"13397/1322","line","Player","2","4f4b3db09de98c3abc5b671e116f867a6020f9d18adc8bcaa20aaa6e0d0d880a",")"
+"13397/1361","line","Kazumi","86","e569b4b86c2ecdd41387d30ba92671fae1023e1fad94758871acc96e0a643d21","Um, I just got off work and,
+well... We had some c-cake left,
+so I brought it over."
+"13397/1622","line","Player","61","364405dfbae5cd56843238a918ad15416452f171b59d31b1558c4ed3904670a3",": You came all this way...
+Thanks. Come on in."
+"13397/1741","line","Kazumi","29","9cd55f0eb6292b50bc25ee9e77127d1ef2624a220b3c1ec6a8f2c0f70b4cafab","Okay...
+Th-Thanks for having me!"
+"13397/1840","line","Kazumi","10","0ff754e2d9b80fd082e233c648357d54b218b1571f61ddd430ff3519dadb0713","Ow!"
+"13397/2015","line","Kazumi","82","90554eaa303f827e0d6d1750449b39c59ac8d7a7c126232c0f3d8fb3a04c4bb2","Ow, ow... Banged my head on
+the wall. Ahaha, I get nervous
+in other people's houses..."
+"13397/2133","line","Player","22","dd7c807726b795d7971efea187bddfc963a3a191f0d656bcc3f63f3d4350c995",": ...You sure are clumsy."
+"13397/2370","line","Kazumi","74","331577e7f7de02d7da71c93ba0519c430e46d53bd4072d270d55bff97102afa9","Ahaha... This is my first
+time here, isn't it? So this
+is what your room looks like."
+"13397/2453","choice","Menu","22","732df0e5cbbad75442b4083908a2b70a17208c06348c1cd851b2635f9dbe9a65","Bit of a mess, huh?"
+"13397/2478","choice","Menu","28","2c8862c90ebaceb084ff5ed6bf687f54be0654ca0346e0fe84256d876de8dc94","Pretty tidy, huh?"
+"13397/2509","choice","Menu","40","c98ead215a04af8016156a29343db967f83812aa67db8ac0a77dcbf87a329eeb","Don't check the closet!"
+"13397/2660","line","Kazumi","45","574c29d13c89eb013528c26cb137e0b719140d47e2273a98c6a88cc1a4a77920","Y-You think so?
+I don't think it's that bad..."
+"13397/2724","line","Player","10","a0038e793b6726be9b5ac97e872648b41ce2af8b6ce8c72f8f80b668e780afec",": ...No?"
+"13397/2836","line","Kazumi","45","07c56f4509c20a6c09a49d566d48387232a69e103327874f6247227a821e8adf","B-But this is how boys'
+rooms are, right?"
+"13397/2939","line","Kazumi","71","87dfa94b10ddbfcc84b5086276f4dcfe6a9f2d8394df4a65c4429dca10703cd5","All the ones I saw when
+I was working as a housekeeper
+looked about like this..."
+"13397/3019 13397/3687 13397/4255","line","Player","55","8c794de4aa474294cbc40b9fc444ab89de39e0cfffe555e5c39de3245fd959f8",": Oh, really? (She does
+that too...?)"
+"13397/3171","line","Kazumi","41","29720c1d46a32a68f8cd4f34599197771ff6112e37e647d6a5c71e347f2e4210","Y-Yeah! I'm a little
+surprised..."
+"13397/3351","line","Kazumi","4","8decb7b1897af5fb56f9571e9d08e593cc8f8162155cb4391c244309c029fba1","Oh!"
+"13397/3479","line","Kazumi","76","4f6c5963b37e31fb8442045a135d3c24f7f65d37875278ef7a3f181ec25082ae","Uh, well, you know...
+I just thought all boys'
+rooms were a mess!"
+"13397/3613","line","Kazumi","65","c9aae3b698c39f648c386e2432eb035805c4f3e03f3a1174b4c63fbeeff03df6","They all were in the houses where
+I worked as a housekeeper..."
+"13397/3829","line","Kazumi","20","e2a9937d1814a7543f222dbe2f2701331fd846431484b520dbd36b270127bd30","Huh? The closet?"
+"13397/3907","line","Kazumi","84","cc6e469560f83e9c2407631ae01ab9748529c60025892f75f01817f00e637384","Aha! Did you just take
+everything off the floor
+and stuff it in the closet?"
+"13397/4000","line","Player","12","ee1fe4e9f659fca55abcf2368cafe94ef1d217fbd8a569e344bbc4e0f8462502",": (...Gulp.)"
+"13397/4070","line","Kazumi","53","48e4c13ee5b3e9e50a69dba74e57e82cf8e1376c0dea954ac89562689a82fdda","Aha! Well, boys' rooms
+are all like that, right?"
+"13397/4181","line","Kazumi","65","9e5184d1363e9d4fef417d91d2b046f2e25e0847948e0f06b6ae71586617ad2f","The houses where I worked
+as a housekeeper were
+like that too..."
+"13397/4368","line","Kazumi","68","d26ea787ee1334747d35bc6b5ae58518e204b6af56840799f00f40637b14977e","C'mon, let's dig in! I've been
+looking forward to this cake!"
+"13397/4445","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, good idea."
+"13397/4934","line","Kazumi","43","bb9384a06e6a297ced4ab209e2f29ea0cbc16847e8c53b591bef431f48d686dc","Hey, this place makes
+a pretty good cake!"
+"13397/4986","line","Player","45","a7fa4eebf7c9389074e0545f4708e41f34ddf92ab4a1ab4843a5e0abaef77d47",": You work there and you've
+never tried it?"
+"13397/5215","line","Kazumi","78","125b9430b1196b9ef80ec3a4d51fa506e06e2d0525ba65528815047a44f848fa","Ahahaha, I just sell it!
+I've been dying for a taste
+since I started my shift."
+"13397/5487","line","Kazumi","63","114f0022902e08b6a39a1165132770eb7f8099588c7c0b502b0264fb924701ec","B-But that's not why
+I brought it over here, okay?"
+"13397/5559","line","Player","26","bd2c379a0b9314b23d6baf2239082503bd0f63898b8d893f54bc825335163d57",": Haha, I know, I know."
+"13397/5806","line","Kazumi","57","0ad8fd04df37dea09f476997e20f490ad24fba037b2508ecfcdf7d7718e4ee3b","Still, it's a shame.
+It's not quite baked right."
+"13397/5890","line","Kazumi","36","94ddb959918768cfd54b0956303d83c1d20df1eebb3950d6e64570dd8c45194c","They got the oven
+setting wrong."
+"13397/5953","line","Kazumi","40","7e39b5e0eec66ebbac2c9811e8d1fca6634cb01748a12c7c2681555e461aff27","Hmm, could've whipped
+the cream a bit more, too."
+"13397/6002 13397/8173 13530/1075 13531/1057","line","Player","4","2c4bab713737e185c14a73aff5dfab06197fcb0e0e396cf99577f141009c7ccf",": ... "
+"13397/6011","line","Player","25","a1159ea663b4b30ed2b3380a902cefa0f75d5d2fd9f8d6703fdefefea83c937f",", you can
+tell just by tasting it?"
+"13397/6322","line","Kazumi","80","629ff99a078ea993188d84c70ea2a52cb195df2df03bd41994a013f590739dfc","Haha, you bet! Cooking's
+my specialty! I bake
+cakes all the time!"
+"13397/6588","line","Kazumi","54","7eca099355fd78cb2e9998e474b3349be95d43f318a4be2e425212f1b5967edb","Uh, hey... I'll bake
+you one sometime, okay...?"
+"13397/6651","line","Player","26","84d525d6a38e4daa5ae0c8a1a33cf556964c17d1d11ebebd673173077013f81f",": Yeah. I'll look forward to it."
+"13397/6856","line","Kazumi","22","992b70fb513f8b5b07cc26b97b89a77ec5a0cc3580a05901c76017ef69014679","Ahh... I'm so happy."
+"13397/6905","line","Kazumi","82","1a53a061fca75c0a7c4ae155eedb1ebe1368dce612205ea9a44df381e61173ff","On a day like this... I just...
+didn't want to be alone.
+I feel so safe here..."
+"13397/7003 13527/3020","line","Player","4","2c6f9224cf8a4e8be15217c4d2077aae3fe29f8e011785d1bca1863b1decd36d","...)"
+"13397/7687","line","Player","41","3e1543ea0eacea3e6110d89a1cf94a3ecaafbf1a38f29b8c06f4780f6d6a74e7",", I got us some
+juice. Which one do you want?"
+"13397/7744","line","Player","4","7ce9aa1d52c8f2e59338ae69ac727c283e2b45e9e57d63f7ab6d73dd97335dcc","...?"
+"13397/7824","line","Kazumi","49","567c8867439fd4315000ace4d1a1e4e063238bb57118e8fdecefe8d1787eb4e0","Mmm... mumble... Watarai,
+going on break..."
+"13397/7908","line","Player","59","ab9f711ce5c2fd28824a14a4160ca2f8f0b944d235f9e0f9ac6944dccfd6464b",": (...Out like a light.
+She must be worn out from work...)"
+"13397/8077","line","Kazumi","4","f85d32489db8f6596bd126960fc5f0abbda4363fd27de4c7433e7a1a981399f0","... "
+"13397/8086 13397/11009 13397/11124 13534/2018 13534/2450","line","Kazumi","6","e6fcbcd1e3361f26e75622f385d22f244db4bcc39fe874d1c36af79bbaa5de9d","..."
+"13397/8101 13527/2048","line","Player","8","1ea5f5e820ff3f73f66e7d53d9c8115457b3b61f6956623c64437bb347542025",": Huh?"
+"13397/8152","line","Kazumi","12","6e350da71a5765d16b702de5cb98276024a51c99a1181c30598dff8b9c7f93c8","...zzz..."
+"13397/8266","line","Kazumi","20","b465af3ab498df070ab0ce175d19882a13d013b27b7d90757e50647324229314","...Mmm, mumble..."
+"13397/8321","line","Player","27","da693a94db4bda3295f008077e97de0d481b813fa30729fa56e892a1b2fed88f",": (Oh... She startled me.)"
+"13397/8363","line","Player","34","d242054155b679b1dec4e933c168eaad301afff82feb0654fd781d3a3ec989b6",": (...I'll let her sleep
+a little longer.)"
+"13397/8836","line","Kazumi","69","44805b43440b0c384bf980ac4640df5cf63d357dcaabccf048270923ceac777e","I'm s-so sorry! I just...
+I was out like a light..."
+"13397/8990","line","Kazumi","72","06bb2289c3d8d891915359543f88dd679adbc5308ffde2d09ec67d72feb3f095","We finally get to spend Christmas
+together and I sleep right
+through it... So rude of me."
+"13397/9071","choice","Menu","34","b6c101126ab428957e1e2aef1c2520e73a5a9e8100538df2410778b130f0e24b","Don't worry about it."
+"13397/9108","direct","Menu","31","1e6ced8c78254c70794de095271e5fa9a429e7ca6c6155900885258f68ce5932","You're cute asleep."
+"13397/9351","line","Kazumi","58","903aff722163914e23c57fd5488b7279346366641d0f3451726e247ecb1fc04f","B-But... I came all this way
+and all I did was sleep!"
+"13397/9472","line","Kazumi","16","1bc876963ca8ba70a10ebdd8e7a762670ff4af2c1c7cb5d0caf9aa793504bb9c","What's with me..."
+"13397/9497","line","Player","12","e3951911ecad0536c23e6a91cc9addfeb0cd37306bc18147524849cb0d199a0e",": (That's so "
+"13397/9514","line","Player","14","4a73d18889053dafabcec255f2de892effb0736462c0f8140b5172e209c88e03","...)"
+"13397/9696","line","Kazumi","29","d9ef07ba41fb11c25dd5fbf623fe0200a33303b653f731771e21ca719e23eb66","Wh-What are you
+saying?! "
+"13397/9827","addressed","Kazumi","16","3b9a08dbe926268b6c1ab91ded5a17771c2e215059379db076d25cf8eab52402","You
+watched me?"
+"13397/9916","line","Kazumi","70","7b4730ab4a0b604fc24b579f03c92b33f0d62895479d0cf4a2a323c4e598ee91","J-Jeez... You could've
+woken me up. You're so mean..."
+"13397/10389","line","Kazumi","60","de54642d34467ff9549f211a5a8bcfeb6e2d33b00078500a226d89d29ae30ba8","Um, hey... Thanks for walking
+me home. I had fun today."
+"13397/10458","line","Player","22","e7d0de081f1b90981b15016c73da2ea7a2a1faef08f8045f1ea6011e4b6ada72",": No, thank you..."
+"13397/10578","line","Kazumi","57","3ef03782636293200c3233c69b426be2e321d68da7d04696cd59afa04740105f","Haha, there's nobody around
+this late. It's so quiet."
+"13397/10644","line","Player","8","54aede81764cfe6a12ba9f1b4845d81e24a16da2812a8ce4bb7dc0d13c441055",": Yeah."
+"13397/10908","line","Kazumi","64","e74159612f13c58a11c9e00b5cced4835c8ac737239d5969baff334d541b44fb","Oh... I guess... it's been just
+the two of us for a while now."
+"13397/11024 13534/2064","line","Player, Kazumi","10","4090a8b7bf5164d4ed53a266ecfda5e2ca35743f8e2294dd3b57fec5bb913638",": ..."
+"13397/11071","line","Kazumi","16","512e35aef2f7545f664bade7ca4f24fea31320033c7fefd49b2b508271c40a22","Um... You know..."
+"13397/11395","line","Kazumi","12","f0d912769d0e5e8c143ea9272c9518d9d1348bfde3208656ef0b194275416d64","Oh... Snow."
+"13397/11655","line","Kazumi","25","2bbe6e9a63ef51c73d560e9aa635101bd5064994a9db396a2e6f7fac0a070a31","Hey, look! Look! It's snowing!"
+"13397/11711","line","Player","16","7d10c15ef2a814ee5e3feb83bb96eb26977e6f7909df389a22e70c954725205c",": ...It is."
+"13397/11759","line","Kazumi","49","082ae099dd5c8784c76f8b8df49856577bc47b5d13c54b4419ba6a6ff4a8cae4","I hope it sticks. Makes
+work a pain, though."
+"13397/11915","line","Kazumi","37","0b1f9bd26dccf5708515d01c55eaf4e1dca8f32ebf57d8d823748fa97d987f9f","But it's so pretty! Ahaha!"
+"13397/12149","line","Kazumi","72","3bd6ab8a18adc3404daf4e3a937e49d12e66d18cc7ab4ad06e2f8735809bec19","...It really is a good day.
+We get to watch all this
+beautiful snow together..."
+"13397/12280","line","Kazumi","47","49645ccbd1f90185a79d47e11401e20f582f3d2550e4e3d8910771cf1e45f824","I hope we get another day
+like this. I really do..."
+"13397/12336","line","Player","18","6c931f34e7914eac104a15a7687ef354cfd9f7189a9f34e9cc523295859b74bd",": Yeah... True."
+"13397/12417","line","Kazumi","20","ce54056f106c9788e1919358d57b707d1e5e4b688d2d7f1e371960c78a3d7aff","Good night, then."
+"13397/12446","line","Player","18","389ee69e0eb2f3c38e87db3a56f315823cca74d126b73c4616c160ddad213c15",": Yeah. Night."
+"13397/12545","notice","Item","12","0c3aeba1116f963ef531b9c28e671cbd282a05f4da482970afd0f0dc491d68b6"," found"
+"13397/12593","notice","Item","10","5baaff90f28777a665d49b9942ac15fcb6d41ae4fdc50661d81df6f3f0958f7a"," used"
+"13397/12646","notice","Item","16","0235475982aede3bf7cda9b060a13fcf5afcbd6d895771d12407191903959129"," gifted"
+"13525/95","line","Player","63","0afd6723c12e75b07664e80dca89766f9a913a1c5bb915345d7125fa641bb394",": (I'm getting hungry...
+Hmm, nothing in the kitchen.)"
+"13525/167","line","Player","30","43b2d6ba3fc2261e88532e582995d06b63eb45294d8071bf98394b00b7f6b6fe",": (Guess I'll order in.)"
+"13525/206","choice","Menu","18","9f248c0316394903ddd6f7731238ef467f846ac973be22f0ba5418017331e19a","Soba"
+"13525/227","choice","Menu","22","ba82d525df124249799054fdd01f5786c94daa15610f6820b15e824edaabfc79","Ramen"
+"13525/252","choice","Menu","22","98b03d34211b7ff45e8f2dc75de5e826266b9af94701a162c8db5e399342fb14","Katsudon"
+"13525/337 13525/465 13525/599","line","Kazumi","14","d800a7c1a7940cbd7acd05c6f14b98fe918bb46c77731231f7fafe67b375956e","Hi there!"
+"13525/360","line","Player","56","ef5b1a14dac37e68a3f563d380cbe0eba24d91fac6ef73d70132fb72719347b3",": Hi! Cold soba with tempura
+for delivery, please."
+"13525/488","line","Player","62","3d180e8932a493846b72eaad30a2714d43fe32c997425de5a2b7ef73f1ddc6c8",": Hi! Could I get an order
+of roast pork ramen delivered?"
+"13525/622","line","Player","58","fc3d12b525ffd962177ec9949a9632fafc8f65a58a034a2b1d0522ab21ba0def",": Hi! Could I get a katsudon
+set delivered?"
+"13525/707","line","Kazumi","49","6eec17362cfffc999e2e194161ab2318daa97d80d320d2cc3b4a74a59d6c6736","You got it! Be right there!"
+"13525/772","line","Player","20","56cf207e2c22c4b0a716bf3055fc4e4070a0dae76350e04672316cecbb38e918",": (Man, I'm hungry...)"
+"13525/800","line","Player","10","3258195a54c4c6c75fa2ab6bcee65426139e94ae8d5eb957edbf1b5115e052d8","Ding-dong!"
+"13525/837","line","Kazumi","41","8fe8ce324874ea2c0a586116cbe57ff99641e9ed22d4cdf6f0088440fa2b6604","Hi there! One delivery,
+coming up!"
+"13525/887","line","Player","8","a63208a8d5c50683997fda7039f5ac08147c7a6b17ca2b02006c5572241b5377",": What?!"
+"13525/897","line","Player","42","67a15ca6a718f87ab50319cb0513a330db3acbe8f8eb35a655d93308fff14660","
+Already? That was crazy fast!"
+"13525/1108","line","Kazumi","47","25cda485f671143bcc39d837409853f954b83d935c7e70406ed0c51c06a0550b","Here's your order!
+Make sure it's all there."
+"13525/1164","line","Player","59","18a271cbf51b228ae20c214ea566add139611643410f65e772d1611e9df6a7d9",": Uh, yeah, that's it...
+Wow, that was fast!"
+"13525/1286","line","Kazumi","59","122896b6b9eb795e38b7fb5e20685aa91fd7a8574128077b9acf691af81bacdc","Well, sure! Everybody
+knows we're fast and cheap."
+"13525/1443","line","Kazumi","47","ec4bee72219af64e8f9458bfa7d293dabd7af9f6798d6d29819969f12bccfa94","And delicious,
+of course! Ahaha!"
+"13525/1499","line","Player","43","5a34aa46990ab3a67aacd70e507d91cbbb54939d17dfaac7ef0d70dc88abfef2",": Oh, right... Well,
+here's the money."
+"13525/1600","line","Kazumi","31","c94537e7b4417ab8c11f32f048a31ca8a1cac783b964e32b9afd0ebc0bcfd829","Thanks! See ya!"
+"13525/1702","line","Player","80","c67c9a343e15fff324dc4288a1dbde3a546067d470768086a2db8820eccd8fb4",": Um, wait... (Huh,
+she's gone. Busy girl...)"
+"13525/1791","line","Player","78","16122dc480afdc4d7e200675d80c016d74a04265cf59d5a36b896f4800d902f1",": (But how'd she get here
+that fast? A pro. A real pro!)"
+"13525/1916 13525/2512 13525/4425 13525/4440 13525/4455 13528/2486 13528/4399 13528/4414 13528/4429 13534/6683 13534/8596 13534/8611 13534/8626","line","Sound","6","5da8ff810397be5cb51db6d62f26d4257cb18b6eda20194b29c48e3575e14357","Click"
+"13525/2316 13525/4041 13525/4264 13525/4300 13528/4015 13528/4238 13528/4274 13534/8212 13534/8435 13534/8471","line","Sound","16","c894eec486b75ff289405f734c606207f5f4831209e5fcc9cfa38ff25c30ec8f","Rrrring..."
+"13526/94","line","Kazumi","22","c46d8239a2d91b90274a1b176349d5b51f864e6f44b6cce5a80b27b05e52aa34","Whoa, look out!"
+"13526/125","line","Player","6","1508751b8f2a253d1f3d4db67afabd2c4a5f7b8593cb34cd76fda02242608470",": Huh?"
+"13526/231","line","Kazumi","66","544eadda520a83d04d4a23a8d5e1e72eb2fe081681d1d97c219436e010ef8d0f","Spacing out in the middle
+of the hall?
+You're blocking traffic!"
+"13526/392","line","Kazumi","49","73e201e2890fd1c2e131553d6b38a914b126ff3a5583681e382a6150a15871b1","Don't blame me if some klutz
+knocks you over!"
+"13526/450","choice","Menu","26","fc9cf49d52c751cdf95c8ba1c2ee1977a7d666e2dceb38611b9015e7523cf5d3","Right, I'll be careful."
+"13526/479","choice","Menu","36","a2ecf541d801de46fad2f3a0961a27356884802481caeaf4617996a02c5ffdfe","A klutz like you?"
+"13526/674","line","Kazumi","70","50950026f236477dea6970d87a27d2607448b604e06e26a469e0502915493001","Good boy! Now be careful
+on your way home. Kidding! Ahaha!"
+"13526/753","line","Player","80","ce9c404f3d2baf9caf49ddf0fdcd45adef4b5f58ccbf9f67eeb6853c3d86bb86",": (Who IS this girl? Friendly,
+or just really forward...?
+What a character.)"
+"13526/842 13526/1891","line","Player","58","33b480ffa95f3984e2b25b7d57e021bbda3c7703beee89da012ccce695db87aa",": (Hm? Haven't I seen her
+somewhere...? Oh, right!)"
+"13526/909 13526/1958","line","Player","49","5c1026c052ffe0a19ee44263b57107b3712e14e1252fd2d8f724d3c499c64d22",": Hey... Didn't you deliver
+food to my house once?"
+"13526/1043","line","Kazumi","74","05865f9a824bd183928d2260a63cc3c46d7c1e0fea32776d11e33e90b4638152","Did I? Sorry, I don't remember.
+I make tons
+of deliveries every day."
+"13526/1126 13526/2189","full","Player","60","0a4eca6db6fe7043526e04b11b11ed5817882d3ad276a97b16597166c1baacaf",": Good point...
+I'm {family} {given}.
+You?"
+"13526/1288","line","Kazumi","76","c32e992bf8ae47dbb96937a695b8c511d90dc54c89fc040a528117973cac4d06","I'm Kazumi Watarai!
+Nice to meet ya! Oh,
+and keep those orders coming!"
+"13526/1485 13526/2644","line","Kazumi","22","c6480702034820cd47f9b6ed40b5fa1e3b56961ccc58ac37b7f3c4f959e41601","Well, see ya!"
+"13526/1536","line","Player","56","4499b4a33a0bfdbb4786ec299b96f5d158d4259702db06f0bb3330ae5a40342f",": Um, hey... (She's gone...
+Always in a hurry, huh?)"
+"13526/1608 13526/2886","line","Player","6","749f5ccbffe17ce52bf1dbb26696d9dc4c257bf68ef015540fae4e7f88fe0818","...)"
+"13526/1728","line","Kazumi","76","6a084d8878db0496219bdada8457b1452a0de2163a9b1067628d6064834875bc","Oho, big talk! And just what
+part of me says ""klutz,"" huh?"
+"13526/1825","line","Player","57","58a286a5108be63828df4603509995b8f0f3a1364517e615ac568563d7b0f2c9",": Wh-What part...? (Wow,
+she's feisty...)"
+"13526/2108","line","Kazumi","72","52d5d87454df76f5b5f50ddda1f7a110c56f1c69e2314d6e72aaba8bb374f6d0","Huh, did I? Hmm, can't remember.
+I make tons
+of deliveries every day."
+"13526/2351","line","Kazumi","32","5d3c1c88bbab17e53eece1e0240e843809f4fffeeebb71894d6d93a9e0c2b6c6","Kazumi Watarai! Hi!"
+"13526/2459","line","Kazumi","82","cde9b71f531b9f583f9d71a59ef7aa22e681253995813cc24893887be635d7f4","Oh, and thanks for the business!
+Order again and I'll forgive
+that little crack."
+"13526/2695","line","Player","14","07f8c812431be7faf96e3dadda5f3ccbbf44a546d7c2c43d1a2196f6770243e4",": Um... "
+"13526/2736","line","Kazumi","12","4fe68c2ab1549e9bc3aa6332daa769895706456bc71e5d14ba0db2d506ce9a58","Eeeeek!"
+"13526/2803","line","Player","67","d442fb3e9947ec6c971db9ec17e62b20cb9c3bef9b69f604275b82acf79d89f1",": (...See? A total klutz.
+Seems like a nice girl, though.)"
+"13527/421 13527/659","line","Guest","6","864e5e1f0b9d10790bfe488eaaa526b3e243476b72430c2f1c91d6f1506104ff","???"
+"13527/452","line","Kazumi","6","653d720179afa7e5665f07ce286790ae3ab3570bae211f25e594a0989b597546","Oh! "
+"13527/474","line","Kazumi","12","a4db8c739e74846db50a817c8785f4ad28ca3c69542db710f27ba43ae3ce9282","Hey there!"
+"13527/495","line","Player","17","b15eeccac338ec7b50bad1b626578172b54da8638b3db80543ce23f5209c1241",": Whoa! What the"
+"13527/690","line","Kazumi","51","d325b4803ba0fac1cacee0ef016906254aa63569e6b9d73a1f8f6b34a4719ce0","Ahaha! Can't tell, huh?
+It's me! Me!"
+"13527/896","line","Kazumi","8","a9043c46a7764cae59a4d0ed96d9588e399ff53eca95f673b5f8425b70c6c8b9","See...?"
+"13527/913","line","Player","4","e54b9a04f3f5597722f90d69f42234deb06df723c24538eb9ef083d8ba15774a",": Huh"
+"13527/919","line","Player","13","455f2b07036b6aa2ce4deb9077a76ecdb08632b819a3b2ffb6b5e39c575c47c0","
+It IS "
+"13527/937","line","Player","31","10149a482a7feaf4fc70852f3e3b4f028484c1ad8430cbd6cae12f98fca1937b","! What's
+with the outfit?"
+"13527/1263","line","Kazumi","35","f7bb1d08337b5a7c38f616c1fe351d3a93f90ece4168b6f64968a7b3d6d62605","Oh, um... I'm at work..."
+"13527/1473","line","Kazumi","53","fd5fdc38d25749a09e0d1985e19f18e7e3dc95c0b5b59ee38608daa4e59e6b26","What's it look like?
+I'm working!"
+"13527/1535","line","Player","68","fa114ea09edc91c6518af374ccd654b5e244efdc9496aaa9c66c29437b9c71d8",": Ah, I see. Boy, you sure work
+at a lot of different places."
+"13527/1723","line","Kazumi","45","7e37b58656f8fcb8b6e27186e885e9212db62fb91b52a61721dbc1ba005ff2fe","You bet! Born to work"
+"13527/1779 13529/2401 13532/1261 13533/1230","line","Player","20","3872db844c4cfe168fb082deab4bccd5c918347e7b36858c4dbbe7cd3c5a50a2",": Oh, yeah...?"
+"13527/1989","line","Kazumi","50","438a4ca6c29c7845d0a55f09f14f84f2ea7a461baf430b9012670f28ddae7ed9","Yup. See, I'm living
+with relatives right now."
+"13527/2176","line","Kazumi","76","d160587260081350870ff549f90b50c169ede869db2ed75c9eeb897ee9d4898e","It's just me and my dad...
+And he's been sick,
+in the hospital for ages."
+"13527/2261","line","Player","20","afa765db2d1392c4a25f807d474e5e321e6c7211c3fbcc3d5cf72fb45a69a745",": Oh, I see..."
+"13527/2401","line","Kazumi","45","9531a214ab6313ba3aebc29483f18b49c4970aa7a292a350574d1e87c8c43069","Don't get me wrong.
+My uncle and everyone are great."
+"13527/2566","line","Kazumi","57","31f02919b58fe4275ef5fd64352adfd85de22e3633901c9e0a0202bb4ada3f40","But you can't keep living
+off people forever, right?"
+"13527/2743","line","Kazumi","59","261b9f34f106c344ff141da87fc731e220656c0b40ec34f1b74305dc27d4761f","So I figured I'd better earn
+at least enough to feed myself."
+"13527/2922","line","Kazumi","82","cd8c4a16df75f3f64b0cc321954bd16cdd30287c20cbc90c10ec2e2d8a1eb783","And that's how our heroine
+triumphs over adversity! Pure,
+noble and beautiful... Kidding!"
+"13527/3217","line","Kazumi","41","49b70a53bbb29c8a4c928302bc5b172eec3e6beca0adbf542d0b37d3b5e5737b","Oops, sorry!
+Gotta get back to work!"
+"13527/3567","line","Kazumi","22","07a25ee8b8b2c868286eede708c3063217aeb0ce7f3b7d62474e650a0a2b2b52","Okay, see you around!"
+"13527/3598","line","Player","22","c4c9296aa7f4e3912310380e9dadf312fa2f91297291b22adfacd87a362895a5",": Good luck!"
+"13527/3655","line","Player","26","6fa25a8ac89ce39eea0536cb9556993a867b15680147bde402e1249c02a55b5a",": (I had no idea...)"
+"13528/72","line","Player","20","2bc5d5704065768e641db7fb0660650fa38ef5c989937e1c1db08bdd6c3b547c",": Huh? Who's that?"
+"13528/101","line","Player","18","af5be2fa5829f0277eb5269716a894f320da902ce771987ad23c2adf6f80839f",": Hello?"
+"13528/238","line","Kazumi","29","f61975960f36b80b62fad5074e7bf9fce387ef9f89aa835e3ea201c00b0637a5","Uh, um... Watarai here..."
+"13528/329","line","Kazumi","54","c225d6417147f44e2ff1ce0d2972883bd4d6c61059af441364b248abfc4ea936","Um, hey... I was thinking...
+Wanna go to the theme park
+next Sunday?"
+"13528/392 13528/812","line","Player","22","ac3576b817e75be3dfd17439ba58ad6f27bbcec03a024569110715c7504eeb76",": Huh? Next Sunday?"
+"13528/441 13528/861","line","Kazumi","82","6b5f1935ffd1a24309ed103215979992a4f181690da842b3389c7eef2afa91e8","I-I'm working
+at the theme park right now,
+and they gave me tickets."
+"13528/550","line","Kazumi","66","242e01847dd72db6d0eed649869cc90b171fb16d9b74360cbbd57e7239b99bec","S-So, if you'd like to,
+I thought we could go together...
+Are you free?"
+"13528/650","line","Kazumi","26","208298f3b9007ec7360a8f4bd9886d19443fc2b1f8f2feb528de486ded43d1b2","Hello, Watarai here!"
+"13528/738","line","Kazumi","65","7acc4893738f80aff48a17b9f881e8274b677f85b9d87edfe86f218de2003601","Hey, free next Sunday? Wanna
+go to the theme park together?"
+"13528/970","line","Kazumi","57","1841bf0b1644f1aeb9986af34d1d49ae4a9a7c4bd66a3414e800efc6ee3b084c","Ahahaha! Jobs come
+with perks, y'know!"
+"13528/1036","line","Player","18","22aeaa6e1a42d3b55dc21d9fd6d87f87ab1787dbaedfeb5105f774079ebb9155",": Y-Yeah..."
+"13528/1081","line","Kazumi","59","69bf10920fa380798bfd4b39cbe80e539e2f84d8e8460d04488adb9a655f98e4","So I figured I'd take you along!
+What do you say? Free?"
+"13528/1149","choice","Menu","18","2be228b8ff0f4ccb76bd131d42d7d009a7cc9c7a5ffea43131eb26578ecbf949","You bet!"
+"13528/1170","choice","Menu","26","8ba4d9de17b35b9fb2a53e1f380a4b5e3e5048653e67f61c13785431aa1500de","Sorry, I've got plans."
+"13528/1351","line","Kazumi","6","fa7bb60a4e24e7f29ee1e9479754a0ee8681b5b18937f1e423f51f4b159ef57d","Really"
+"13528/1359","line","Kazumi","23","5f8d83e924beaab9ef7a8efa3b114ff8fff6bad6313aa80d99114c10fffca6f6","
+Ahaha! I'm glad!"
+"13528/1416","line","Kazumi","29","ef6e7f45394289b5d0b1595d4693585a2d9bcf57e532fedbee4dec77ed73043d","Yes! That's the spirit!"
+"13528/1454","line","Player","40","6e87cfabf4fde0bdf9aa47d4192874812be07c92f423167ce72e32575af375ad",": Meet outside
+the station, then?"
+"13528/1613","line","Kazumi","58","13893e6ebb9797bbc003232be8e468e434a492b79a5896900fde783791043d72","Y-Yeah! Um... I'm really
+looking forward to it!"
+"13528/1705","line","Kazumi","43","992b0caf507dc81d29c60e716c53d7d2b22f1b783167f668e981732be9767093","Works for me! You'd better
+show up! I'll be waiting!"
+"13528/1764","line","Player","63","c2678f3baf795ca77258a3c26ca16e0366227879c8d8be06514959df1aea9f23",": (Free tickets! Nice.
+Can't wait for Sunday.)"
+"13528/2002","line","Kazumi","53","e4cf248d95add616c18acf2292b8c23d23181de8466575b35ac227a9bf073115","O-Oh... Well, I did kinda
+spring it on you..."
+"13528/2082","line","Kazumi","27","37e760d151754aa103264c9fe94c6b4944163cc5a06730a3ab37c791cd6e6d53","So, um... Next time..."
+"13528/2132","line","Player","49","a44dbc6f32888fd8da398ca0ea926546418d8ca1c76ab494c4b23d522f18896d"," looked
+disappointed. Did I hurt her
+feelings?)"
+"13528/2215","line","Kazumi","64","d27982995f98744a4a18e6e4fde83f025022a95817b6566672e8467ef2381d74","Oh, okay. Guess it was
+short notice. Well, next time!"
+"13528/2295","line","Player","24","b01cb3e8d0dc89e4ce5daa3729b6380effc7b66625661ba28d010f34a86238ed",": (That's it...?)"
+"13529/218","line","Kazumi","8","e195b4fd0c3ff05a5a527dcf8875f3dae9b3cdaa4f0ef96e4da0d6f7f5dde30c","Oh, "
+"13529/327","line","Kazumi","12","8b188479ba0a830c886a003b75018b2221d9631c6e9bb38c336ea0d5005ae6cf","hey..."
+"13529/348","line","Player","14","960fab993b18ead1b9189583b5964d3edb95d9514c29f0f0e32fdfec2a06b8c9",": (Huh? "
+"13529/367","line","Player","25","22c9de666935796aa95bf79c0d62b7eab95127af29017965cc6908312e9e4557"," seems
+a little off.)"
+"13529/401","choice","Menu","34","8c0a2fcbdfdf41f2a16b9c6aea8359c8d835352098df174bece2d14d5c17a11a","You okay? You seem down."
+"13529/438","choice","Menu","22","845077902a41814800fb1e462cc2f2363c84fc2746075c1d54ff683ac9e2e8f0","Got a cold?"
+"13529/540","line","Kazumi","25","4cdd247ab226214b31120e39974876d19cca31c68823c5667dd1e5991df4acae","Yeah... Kinda."
+"13529/635","line","Kazumi","41","8f5cfe90586cc20747a13f9203b228b492bb7b4b1a5f52fac2c5492daa0c43b8","No... It's nothing
+like that..."
+"13529/793 13529/1850","choice","Menu","24","9a46d52ce7148ec2131b38cc071468a67a3b55c90de4e6b7b129208890ae1b5c","Lose your wallet?"
+"13529/820 13529/1877","choice","Menu","30","7f327a3d8f25a41d864088fa6f9f28fa551545a0c82e7056046fdedcad86ab88","Get fired?"
+"13529/853","choice","Menu","34","dc2c2bf32611e22fcf4d3a9510b8fd9b1999ab2a9a831ac2d7683b4e31983683","Is it your dad?"
+"13529/1003","line","Kazumi","66","5a73afe0fd15c0dd9a0f15a4a2b674e4b20918e295b339b8c81144e3fe259814","...Ahaha. If it was just
+that, I wouldn't care one bit..."
+"13529/1116 13529/2128","line","Kazumi","64","0d4370c1a284d42fd129ffd4cb3ba6168d65066e9cd66c9d9cbfdbf556c74080","If it's money,
+I can always work more.
+But when somebody's sick..."
+"13529/1189","line","Player","41","c9036f0053ffc096af291d4f34354a82bd06801d15dfb16668eaf55ad4a8341f",": Sick...? Is it your dad?"
+"13529/1293 13529/1453","line","Kazumi","68","f019de46b544c593e40b11a3bb96859d596d43d5d4943dae5600ab276c48c713","Y-Yeah... Dad's taken
+a turn for the worse lately..."
+"13529/1584","line","Kazumi","86","d73844690f464f01bb1068bf76a7992c08071949108088e7cb1f1ef744008421","He's in so much pain.
+I can't just leave him there...
+But I can't miss work either."
+"13529/1743 13529/3002","line","Kazumi","61","b3cf2a19154fb29054c8bdc7eaa0186a42af4694a711c255dbb8d12a0f0b1456","Ahaha... Guess I went a little
+overboard with the shifts, huh?"
+"13529/2019","line","Kazumi","62","ce1bdf61198453bdbdcd9adccfd36fd1923d17692b57b8db11670ed3457db584","...Ahaha. If it was just
+that, I wouldn't care one bit..."
+"13529/2201","line","Player","10","78714c5165ab0db8efed66184b1953e982fd886a97815df57a8824eec06ed6fa",": Sick...?"
+"13529/2274","line","Kazumi","12","5a19d942fd5816c914daabcb92ee2457b0521125d9e9614db6f6ba1e148f2cc0","Y-yeah... "
+"13529/2349","line","Kazumi","43","2f108dd45701bf31ba5459f8f1702beeef502d65541fb42b7ba87704ea837451","It's my dad. He's really sick."
+"13529/2458","line","Kazumi","112","175f34f535e89bb627dc10a23f3d716093d5980ba8a155536a6eea278833b882","It's just the two of us.
+He's been in the hospital forever,
+so I'm staying with relatives."
+"13529/2655","line","Kazumi","76","e6ac67823c181be8f599736ab90494dd4513e17db86cac1b1f65af5b44f9ff0c","He's gotten a little
+worse lately...
+And he's in so much pain."
+"13529/2811","line","Kazumi","96","2aea26ab3a4033db8ce627e4079d1a4538c607f20625d0f48d56c45028b7866e","Usually my aunt's there,
+but I can't just leave him...
+And I can't miss work either."
+"13529/3102","choice","Menu","28","940284877a36b70cd019a1eb8b14e78f3840efa7dd3aeede0f90da1cd5e9ea19","Don't overdo it."
+"13529/3133","choice","Menu","32","f9c2827d41d7d53b75d3216db58d70ec338d9ee5290d2f3216961df7d694e82d","Why not quit?"
+"13529/3168","choice","Menu","30","44581efdf5ae65a17c72fd0584c1c6fe1ad73718619a5914c394efefb5186585","Skip school, then."
+"13529/3315","line","Kazumi","74","c6fa6cf5e81e106b00dba6377ee0c6ef9ebdada4654fde18ef1e7af0e6183093","Yeah, thanks. We'd really
+be in trouble if I got sick too."
+"13529/3474","line","Kazumi","26","97b56ad19f6ab4e8443a4757bf3246bac0ef54ce7872fa99aa65c2de725973f5","Right. I'll take care
+of myself."
+"13529/3549","line","Kazumi","57","2dc5319598000a7beed52af8e3cf0409b200fbaed869cfcb51b651705997d878","No way. I hate leaving
+things half done."
+"13529/3669","line","Kazumi","51","a86f0f84d90a5224b05d70e743b11d2d6b39599d12a129afdc9a0bd34a178ecd","If I take a job, I've gotta
+see it through."
+"13529/3736","line","Player","16","459bafa4b2179b8d3672f50cef32cb690fbba458857abda06a860a0ce6a713d0","'s so earnest.)"
+"13529/3801","line","Kazumi","78","7002ce2f58a39378edc41725536acd0fbd2274f231611f780abb887e00872b99","No way. I promised Dad
+I'd go to school. Every day."
+"13529/3964","line","Kazumi","49","e1fa1c0e6a5dcb84583611233e2f945e5f74f3d4e4ff4ff9556c6e932e4da96c","I'm gonna be a regular
+student, like everyone else."
+"13529/4022","line","Player","16","eed3c5425bf9dc5e28718d1ec40e5f7c9b928ced6d91deff0b420cf40d763b82",": Oh, I see..."
+"13529/4247","line","Kazumi","82","499fa6b04dc5b63dcf9c5c6ad5f03f1140e2ef32c154f9ae20ffbb0ac85053c7","And besides... I like school.
+I get to see people who mean
+a lot to me, you know..."
+"13529/4398","line","Kazumi","84","2368858ee81a8622298b0ff8b64df621886020c835306d714715fc924a1fe6f7","Besides, I like school.
+Tons of friends, and I'm going
+for perfect attendance! Ahaha!"
+"13529/4491","line","Player","45","300b950d796404f8ee366fd289e90ca9fbe7e92231fe61df7193b5014eec750e",": I see... Hope your dad
+gets better soon."
+"13529/4648","line","Kazumi","23","e31524e82d9ce0713de868214ac4ac27934c9a21760a8b56e704b7a045a4c5ca","Y-Yeah... Thanks."
+"13530/485","line","Kazumi","46","d6223a357e074832586c811afa315059484094d2cb6187b37811b7bce11a7014","Y-Yeah, you're right...
+Thanks, Shiratori-kun."
+"13530/589","line","Masaki","88","698e30fdca0833188817a10d5618b018a4590126b6bb6184acc302e48a250894","Heh. No thanks necessary.
+For you, I, Masaki Shiratori,
+would gladly give my all!"
+"13530/846 13531/842","line","Kazumi","16","b7c897e515db271556c805739be2ac3c4960a4be542e9b6a98419bfb0cc4f9f6","h-hey there..."
+"13530/871 13531/867","line","Player","33","83aa5f38a6dfaaee1f62c9292ea7c98d26ba57a70fc796fa05c5ec8d5f526c0c",": Y-Yeah... What's up
+with you two?"
+"13530/984","line","Masaki","82","96cf7d9f0114e4bd3a3b0ac4ef61478d9fabafb063ae875fb7ae714d4d46696f","Heh. Lending Kazumi
+a sympathetic ear. A man's duty,
+when he's as dependable as I am."
+"13530/1084 13531/1066","line","Player","16","ca7cf6ae895ae89d38dd5c4de944a36ca40eaa653f58dce7fcea0e199215ef26",",
+something wrong?"
+"13530/1163 13531/1150","line","Kazumi","27","ccd2747ddc1e5e1e8676afd2407136adf05b750caa20e17acf43847da365fc00","Yeah... Kinda..."
+"13530/1275","line","Masaki","79","1a5732f5f846651ad8b99196abd5e4e3a75c94588baca01bc242809fa16b100e","Chin up now.
+You can always count on me."
+"13530/1412 13531/1384","line","Kazumi","33","10af1649c1b041ef516ab3256ff7ed2751fb6f8ec0c12ff728b6c86e94cbe58a","Okay. Thanks... See you!"
+"13530/1545","line","Masaki","75","5001ddff502078f2c6d8f68975642b91dbc9f7cf9fa65d0977a50d38e73cf352","Kazumi's looking herself
+again. Heh. My advice
+appears to have done the trick."
+"13530/1649 13531/1610","line","Player","4","b53b62aafdee92b0e388b67caa37646ed83ebe383369671d35ac5b32d5f82822",": ("
+"13530/1658 13531/1619","line","Player","22","bbfeadd460473b89576057428dd25589e363c524a57de2a9219e6d0cf03fa1d0","...
+Is she okay?)"
+"13531/485","line","Kazumi","46","b9587c67d597ea2ee275ffded3ba6e35c49d051f4e8623fd418b6b8555e29ecf","Y-Yeah, you're right...
+Thanks, Yabe-kun."
+"13531/589","line","Takuo","84","54fbe4f60ec61c7e030096c4aa6598dc2a3c27e901226538b5b0fee53a8fa144","Heh heh. Leave it to me!
+Anything for you, Kazumi!"
+"13531/958","line","Takuo","90","0563499b543eaf840f9ef1e3c35813c11ea5586fabfda7c070951c84cde61e3b","Hehe. Listening to Kazumi's
+troubles. Man, people sure
+know they can trust me!"
+"13531/1262","line","Takuo","59","29bed3505080e2f0438ad9857ef769f9b805597fece9f1869ed7882c1cf93908","Hang in there, Kazumi!
+I'm rooting for ya!"
+"13531/1517","line","Takuo","84","aa71a53f7043371304cdac62826635b3cbe67496235582036a2de1ad0ca7531e","Yep! Kazumi's her old
+self again!
+Must've been my expert advice."
+"13532/244","addressed","Yukiko","37","30bf5bf2f4af0139348e96c963b1f6e8ac5d943714add8b2c1362278d91ec2c0","Hey...
+Have you seen Kazumi?"
+"13532/290 13533/293","choice","Menu","18","07326d8a471db836ba286705a5e3972a38eb72ff3a4d24d80621720f0cfad773","Something up?"
+"13532/311 13533/314","choice","Menu","22","edf6bd41b71f6953c1040dcc87703a539a579bcec172e129f141b080ff01b801","Need to talk to her?"
+"13532/413","line","Yukiko","23","75289ac794ac8bbbc47c769614c3019926ae8ca2fcdfaeabdd693a71ae999e6b","Yeah... A little."
+"13532/506","line","Yukiko","39","52131d7c92fb9129240314ddf49d97516325754ccd95cf1d46c8fb23c239c959","No, nothing like that..."
+"13532/587","line","Yukiko","37","27de0355c42a8d2e8251f758c748c419abd290027a2fbc2035f2636f6f12f7e3","Have you heard about
+Kazumi's dad?"
+"13532/741","line","Player","40","a3adc4cd88fd1416f96d244e25a1984ebd7441e878af3a32035c42b44269c206",": He's sick, right?
+In the hospital..."
+"13532/844","line","Yukiko","51","d40094d51efdc7fc8477059a2dac5ff210fd19e06fe6d95aa88895113fdaafce","Yeah, and...
+I hear he's been getting worse."
+"13532/918 13533/963","line","Player","24","f2707d3768b2e1c0bf3c89f66df8b3a5fe5f012d4511032fb3d6b38ec9b28471","'s dad?
+What about him?"
+"13532/984","line","Yukiko","25","ed653265347bfe57bfde264b2966e28e4fe894e671163c4ddcf46a027348b2d8","Well, um..."
+"13532/1036","line","Yukiko","45","d8737a1fd42955abf9f03ddea15663c7ba11b51bb315b0dd62d0f3281302a0e5","Kazumi lost her mom when
+she was little."
+"13532/1166","line","Yukiko","86","4b47675f29fe18eb61cccac48d14218b647caca5b0c165574d12d87e92feab58","Her dad's been sick
+in the hospital for ages.
+And I hear he's getting worse..."
+"13532/1339","line","Yukiko","82","bfcba950e3443504041f38e006b040748bdec49bd67d47568efe0db4b1834a2e","Relatives have been looking
+after her. But you know how
+she hates putting people out?"
+"13532/1479","line","Yukiko","96","0b541bd2abac576cd6abc7a099de2e93cfe274e68ca6fd0ab181e12dd6f9194f","Says she can't stay
+for free. So she works part-time
+and gives them a little money."
+"13532/1584 13532/1872 13533/1577 13533/1898","line","Player","13","747ab90cdebced388edac82cae35baca1408a635c6318628165932b552746a27",": (I see. "
+"13532/1602 13533/1595","line","Player","28","3e1ce0d4b05fe04eb774aedc566409fa104d098c298890ef87e6de1616f789a1","
+has all that on her plate...)"
+"13532/1688","line","Yukiko","76","f5eaea6fe42ef13b6120ad2e5534c0f80faf5d95a647b56169c10db774a7ef7c","She may not look it, but Kazumi
+keeps her worries to herself.
+I hope it's not too much..."
+"13532/1827","line","Yukiko","16","da764c54fb18b30ae26c532e566789cee4f849e3e5474836759f2c2258a5a50e","Well... Bye."
+"13532/1890","line","Player","16","54aca419ac5848264b0761cea00c29d3a84ad5aba885f1a88849f9e8bf23a27d","...
+Is she okay?)"
+"13533/139","line","Emi","8","91508cd529e5ffe01343fbb085a764578eebee2c2506668f6c80dba6d83c98db","Um, "
+"13533/248","line","Emi","36","3152477305c548cf738cf1ab698bf0b7e77a8de5acfb65d21c94a32f3055594b","have you seen Kazumi?"
+"13533/421","line","Emi","10","9506fb57550c95e722afb39eb074db3bc696b2cd5758d21678a7714fedc5ca54","...Yes."
+"13533/506","line","Emi","35","56eaa92a42ff764cb3d13d69553b5df6d6460220e9b3e0a0e84ea7a27792cb79","Well, yes... I do..."
+"13533/604","line","Emi","49","f66d09e4b5c159da65bb269af4f9ac931756b56254210cf1f30e51cd22c516b7","Do you know about
+Kazumi's father?"
+"13533/770","line","Player","42","75688571f644574f74277019b4d3812e59c90af8be8880cf9fa7b3fc290b0825",": I heard he was sick,
+in the hospital..."
+"13533/875","line","Emi","65","51b47903f35add3021bfce2d62ca0bb226bc85f741f6023de83ed4bb01c70b81","Yes, he is... And I'm afraid
+he's taken a turn for the worse."
+"13533/1029","line","Emi","21","01ed069abf441840e2862a1a3cdcc80310a6981d2c313fc39e8a3f3a63b0fce0","Yes... Well..."
+"13533/1113","line","Emi","108","2f545433df12b698ea77aa0d716a5d6e93342b47a02a9529f7d73ca31aba3197","Kazumi's father has been in the
+hospital a long time. I'm told
+his health has taken a turn..."
+"13533/1287","line","Emi","88","4d0f52bc6c45629f45a40dd8e8e1ee0ec4997675c60ed6b426cc9f64e449d015","She lost her mother very
+young, and her relatives
+have been taking care of her..."
+"13533/1460","line","Emi","108","0aa1a980f504bce35efab3fcbe5878c1adad632e6afa54fc5bb96fc77e62dd27","But you know Kazumi.
+She hates to impose, so she's
+working hard to pay her share..."
+"13533/1686","line","Emi","96","9e796e5f7de3bd70979f249e8fda1b2aa86c3444ef138dbae6d72dea1d1db447","Kazumi's more sensitive
+than she lets on. I do hope
+she isn't taking this too hard..."
+"13533/1845","line","Emi","24","441523a0f9add048c6c1046c450eeeb32ca8f78910cb276f129930d3d08f10a1","Well, excuse me."
+"13533/1916","line","Player","18","46b9eaf24964b4f8498fbf028d582b915151429c9f2d190bee32c62135fad2d8","
+has it rough...)"
+"13534/76","line","Player","18","d1d914b3ddc66a4e24bb6a5c0815cdb539d15b586d87012819a86e986f64adb6",": ...Hello, "
+"13534/99","line","Player","6","012b50f14d96911c6c4a07e2828c15c6c2a48668672ef35902a2202f84dc39c7"," here."
+"13534/132","line","Kazumi","33","be696d13a5486fe1daf022f8a893a72ed18ddc27723b7a160c61a14334954ccb","Um... It's me. Watarai..."
+"13534/174","line","Player","14","1d41ee9ced76945549867dfce1c7582062997a5fe314e1cf97356a24a33a14dc",": What's up, "
+"13534/193","line","Player","2","3420e8cfecc1fac671a6338ded49d4259808687840e47f302bb0d3c3a18531c7","?"
+"13534/222","line","Kazumi","74","7459e420d7c77c438799221c91a12bbe4eb2a0b363e430a87c76e2d370df4e92","I'm at the hospital...
+Dad... They said Dad...
+He suddenly got worse..."
+"13534/323","line","Kazumi","47","abc454c77faa5238d16c66129d9fc203a6025a76cff73d78a8b100ce842798e4","I-I don't know what to do..."
+"13534/379","choice","Menu","32","195488cbf4e9ebd8dd59d5cc2c77f03a1b9e1b1de1b7bf5de3af7a9e599da470","I'll be right there!"
+"13534/414","choice","Menu","26","df2e5cc6aa872883bf0e4b62ee3094ea5dfcccc9b567fe35897b0446e94c96a4","Stay strong!"
+"13534/443","choice","Menu","34","4d8048f703b900d5e41c16ce15ad0377c05ffc5b56466552c7cf9c79c14f5d79","Sorry, I'm busy."
+"13534/525","line","Kazumi","4","f84af1212c03fddbba22bd09002372ff3cc1a64f7a59450b3bbbf7f4673d24ca","Huh"
+"13534/531","line","Kazumi","38","104c92866c75dd03715cc2a1cede23afcf14356fd57bd5b31b59397f54ace881","
+You'll really come? Thank
+you... "
+"13534/669","addressed","Kazumi","14","f0e2da67fc532f750bddb96ba843e9f5e64d285095059ea6d9a3854da4a58d2e","Thank you..."
+"13534/710","line","Kazumi","68","d52b5ecb3dec5b9079aca741451192845e80981fde99c4ee8ab988b172f216a8","It's Moegino General. Promise
+you'll come, okay? Promise me!"
+"13534/787","line","Player","20","3db9f989cead9009043a30d3f2817f880844d552951943e17941819325b425ab",": I promise."
+"13534/1101","line","Kazumi","4","b36f3b06c2c60e56309ddc9791a5cf36229a81baa417e514afeec1ca892284de","Oh, "
+"13534/1205","line","Player","31","c1596749230b9f56842348cc0c85cd149a725a55e539cb65e14fb713c76d26e2","... How's
+your dad?"
+"13534/1278","line","Kazumi","72","b11bf3bddde2f9e35f1a4a49c15289561054bc49fa9560eca2d4769240272639","Well... He got worse
+all of a sudden last night.
+They put him in intensive care..."
+"13534/1377","line","Kazumi","34","c6511ddc1181757b69da5b442bdf31d41418acb5246b8ffb6f6c8dadc5f5849e","The doctor says tonight's
+critical..."
+"13534/1438","line","Kazumi","84","dbccb56ea930b7d26536c9b04a347f1e0ec4480ec86641abacc62aae1fa66cf3","My aunt and uncle are away
+on a trip, so... it's just
+been me here, looking after him."
+"13534/1573","line","Kazumi","28","051a89bbadd2f315e66416066c586b5e413c6f088735134f985e299f94ebc52d","Dad's unconscious..."
+"13534/1628","line","Kazumi","51","01b2b9646bff656669b9e0e9514ecad0ec5bca8c5fca6f3aa9ca59f8be1c592c","I call his name...
+I hold his hand...
+He doesn't know I'm there."
+"13534/1706","line","Kazumi","47","678d0e6ebd3d3e70e563899cb5ccbe70c1bd4968832dd26b35a9a2d63814caae","Even with the mask he's
+fighting for every breath..."
+"13534/1780","line","Kazumi","57","d9f2e60535a5b581b1412f20c5df2b57d31ffb96be61e85af767d3dbf9b27025","The doctors and nurses are
+doing everything they can..."
+"13534/1886","line","Kazumi","12","d627ebbcfdbf4c16ce26e6d2e47486ba02a004b7c602e3870fb51b13a4a7b9a2","But..."
+"13534/1925","line","Kazumi","42","a2429738e6ea9938a879b6ac2f219c80384df80c09a30dbed8e7dfe71acb4453","But there's nothing I can
+do for him..."
+"13534/2101","line","Kazumi","69","52a1c62f9733cd036f56a8a2fae1a7e60ee3d6f38fba5969c28142c97b218182","It really hits you at a time
+like this...
+how helpless you are."
+"13534/2197","line","Kazumi","30","2483204de2e245ce0eebf7d17b558bd1665e797aac8ed4e4f19fee73413ba62d","I can sew, cook, clean..."
+"13534/2254","line","Kazumi","61","d59d3f981e9a6103e558dfbbc712248ebcce5a46a19b70f9ffb3da8f9ede358a","Babysit, make deliveries,
+work the register...
+All that, and still..."
+"13534/2364","line","Kazumi","59","6d3221ea2caef539dcf1daabc2dd8422283539611f7bd17a9cf351abf508dc7c","I can't... I can't do a single
+thing for my dad..."
+"13534/2483","line","Kazumi","55","afabb8f9316641a9526db88d6d39800a5a2c6263ee0b69d53f21540121a33bfe","If I lose him...
+I... I..."
+"13534/2751","line","Player","24","9583460b5060f54a61776da3f66a3fcc63486ebbbbdc159850ab2ae360a48c78","... I'll be right
+here with you."
+"13534/2802","line","Kazumi","22","61aea5ee809ff5e9b261fa8b48373e7498edc468a1b53bc99dc5c8e0753aedcf","...Yeah. Thanks."
+"13534/2851","line","Kazumi","16","a1b047e5bff486dfc2b8b813f216ec0ad5d8f1ad68c3afd9b4c038b911113d2e","...Thank you..."
+"13534/3742","line","Player","11","8b67771411d38e973c850269c5b223eed8adb4c39d19fcfc833df06aa9d3876b",": (Dawn... "
+"13534/3758","line","Player","43","3f185fd7a1dcfca5506919d2d7512397ea2d1c9d9b3863d8cc6fb48825bcab07","
+is asleep. She must've been
+exhausted.)"
+"13534/3819","line","Guest","6","93e4cca598cc9e06599bd22639911a51b9e4f9946a8fcf5c630e1b6435dceccf","Nurse"
+"13534/3850","line","Guest","53","962692831251ea0b7914a6655d280911853874067c25d35a3f265871ded18930","Watarai? Is Mr. Watarai's
+family here?"
+"13534/4173","line","Kazumi","10","eb93b36284751c58fdb7b9411e2b8a716f1a326c96e79d87952f8c03748fb559","Oh no..."
+"13534/4250","line","Kazumi","27","4c185ede096f204a10cdce7bed8a109d7b3b6e1bbc34dfe5d4426a14afd29354","Yeah... I'll go..."
+"13534/4311","line","Player","20","24cdbc90c548e95ef24b3942d214e5371913c76129c711418ad41b3bd316b868",": (I've never
+seen "
+"13534/4336","line","Player","38","6010997103117de5a3e11e2953b48e299ff9c8f7ffb22411943611c3c636e66d"," so tense.
+Is she gonna be okay?)"
+"13534/4383","line","Player","37","d8c5559bb1382360ce0d83d3ed11d6e22027e3b6c43234782f37d37b15a69666",": (If her dad doesn't
+make it... "
+"13534/4425","line","Player","39","b4bec6995f0ed6c84ef4d027849b15e1a5c7353e7c4c504f0abeacd751f9f9df","...
+What's she gonna do now?)"
+"13534/4473","line","Player","8","7b763f0f4fdc1f7f65fd922ae3d9011dcfa273392dc94c94ec6aaa300fa9b21f",": (...)"
+"13534/4490","line","Player","10","5b3271adb7377d3e9fab584f03e881453a2b77776b04366d0b1d92e566793ca4",": (...)"
+"13534/4509","line","Player","16","63ec802507ec48c43fd861cad6981ddfae69e528ad5f0d62caa83647c14808b4",": (Taking a while...)"
+"13534/4534","line","Player","20","3fd0d16d6c51f74ed835b06b1705c9a8d5b88ac653a303e194628fc83d5491f1",": (Could it be...?)"
+"13534/4732","addressed","Kazumi","21","fa97e5efce975b4179c51cee7bd1aefa3dde885305cdbe6bb11d7b18d8059822","Listen... I..."
+"13534/4769","line","Player","17","616697412918077a0b2f74ec02b0f718fd0cf679bb17fd1cd5a6df93429b85b3","... Don't
+tell me..."
+"13534/4815","line","Kazumi","14","f3e857771f7cf1555030107fa3842dd06a3d48484035632b95f80299ef29bfe8","...Dad..."
+"13534/4930","line","Kazumi","26","0bb92ff04d38bb0dd8a04d1a6acb8da6d14b7333e12eb18e4f62f3909f1c7803","Dad's gonna make it..."
+"13534/4965","line","Player","8","6585fdd098436b24fe29670cf58ce5ca762b5cdfdc99bfbb6b35d6d0f9733602",": Really"
+"13534/5017","line","Kazumi","51","04618de999ae64f6b1974d35afd05ab1c7ba3c7e688cb4e0c48650559878b169","Yeah. He's stable.
+They said it's a miracle..."
+"13534/5134","line","Kazumi","56","c722638ab5d828fd9b3126c9453a04f829b6dce4c2e66d49d74cdfa076ddc907","Thank goodness. He's okay...
+My dad's alive..."
+"13534/5252","line","Kazumi","17","3f2cf2d6ef1dccbf6f1147401ec6f8bd3bde07ca6b3bbf17cbbe7e8d061b16af","Th-Thanks, "
+"13534/5369","addressed","Kazumi","20","1f6afd15777c55c0e1d0422d0c8fcce431ba24b4a9ac6d09c55f3206abd3548b","For
+staying with me..."
+"13534/5416","line","Kazumi","59","09d3fef9987c375be0235ee034d64f0a1bf6fb9e329b455fc0a36bf7b5ea244e","If you hadn't... I...
+I couldn't have taken it..."
+"13534/5484","line","Player","6","5e5759b4a64bf9d71c41f97a8102e7fe892e0ba0150ac9e89d4b959f064d58e3",": ... "
+"13534/5733","line","Kazumi","55","bf97c2fcb1a12210bc89eb95e42efd5c451819f2ec44867fb629b6d9a47ee590","...Ahaha. Now that I can
+breathe again, I'm starving."
+"13534/5886","line","Kazumi","78","bbdf4974febe80cbfb532bae74d6ee8c1f86a5524d1202ff3a935ad97d648d91","Haven't eaten since last night...
+Ha! Here I am, thinking about food
+already. Ahaha..."
+"13534/5973","line","Player","22","d4a6804e8d135aa3b0ef68f1340c1af8903594263e7df24c0b036a635e25cfa8",": (Thank goodness...)"
+"13534/6113","line","Kazumi","72","a79fde56ac6376c2a3e80ce0815858f754f354c012cf0829311ada323886ce1e","Y-Yeah... You're right.
+I have to hold it together.
+I'm sorry."
+"13534/6208 13534/6473","line","Player","61","f2dd6a9fe3898b1e71611120172d43d2115fc7e9821cca237f5020ab3aea53e0"," sounded
+pretty desperate... Should
+I have gone?)"
+"13534/6314","line","Kazumi","80","e1105eeb3cd9d2af0204449a88f36ae0c3c59ae38c471d3c78cb723aaf28dab4","Oh, right... Yeah.
+You don't need me dumping
+all this on you out of nowhere..."
+"13534/6421","line","Kazumi","29","9cf989d793ae6320377d9c647a51e0ee1c45df31db23c641d68a374d9d000f00","...I'm sorry. Bye..."
+"13536/476","line","Masaki","38","6adcc89e62511272816a6f8a3c0cda68a681015728be359051e5587aba0fe0ce","So, how's your father
+doing now?"
+"13536/556 13537/549","line","Kazumi","57","17381b69ce45b5507785019e20470319ba968550bd566902d3a2fc71ca7e5f61","He's getting better by the day!
+Thank you for all your kindness."
+"13536/716 13537/704","line","Kazumi","32","dbf772e543530456aadd99dd50a3d4bbaa86499f70875da2e0eb68d29114e4e3","Oh! Get me, all formal. Ahaha!"
+"13536/801","line","Player","29","ae0353f7ea79412ef00edf2030f9579a66081a14dea1ae1821cb713b0148b706",": What're you two talking about?"
+"13536/937","line","Kazumi","88","f146562ed73dbe67dcb468534943ec76cc4f041af3ded3efa62fd7134381f450","Well, when Dad was in danger
+the other day, Shiratori
+stayed with me the whole time."
+"13536/1062 13537/1069","line","Kazumi","51","f383f31eb9a21b0d418e6aa7e95c3373d511d803583b36fdfd1dac1a8632d095","I was scared to death.
+I really leaned on him."
+"13536/1193","line","Masaki","102","fa35589885afdb67ed51a7ccca6a29fe806759d763cd9bba742791a087e8aa53","Heh. Any man would have done
+the same. I, Masaki Shiratori,
+would die for you any day."
+"13536/1403","line","Kazumi","55","70913d1e4c2d073959086d1ee9942d06538f93bf7b79df6cf24850013b5fa571","There you go again! Ahaha!
+But I mean it. Thanks."
+"13536/1521 13537/1494","line","Kazumi","16","12ee4d83b1d01c2b8bf1c54366f208ebd824beb34a911329534bffcb1f09662c","Oh, see ya!"
+"13536/1637","line","Masaki","33","e63c617d8980a955eb265b351d240da40491193a83f4acc6b2207761ecfabab6","Heh. And there you have it.
+Farewell."
+"13536/1699 13537/1676","line","Player","28","456ff3338e0cb863c0f0e15f4b1253f4dd16356967fc1c249bdfd585b4de467f",": (Smooth as ever...)"
+"13537/476","line","Takuo","36","03908a186fe5b0ca2c9036b3ba3d157751c028f1226e0580282d7ad13c9fa2af","So how's your dad doing now?"
+"13537/789","line","Player","27","0066b267964695a3afd516443e4a726756487a4a3af0aa2c478b117d7f426c97",": What're you two
+talking about?"
+"13537/923","line","Kazumi","88","5a17dc3cf850ac079b76c2a258324b76fbc3503690a4dee8d0893c7810264400","Well, when Dad was in danger
+the other day, Yabe stayed
+with me the whole time."
+"13537/1200","line","Takuo","78","5cee0c1254db2ad52be3653626c51214cd69d3a0c03f469f56b691f123dc728d","Aw, c'mon! I'd do anything
+for you, Kazumi!"
+"13537/1376","line","Kazumi","55","c9482a54b26c8d2f283a5623be42e7aad1282fa73846cca7497c72f4fb4cebaa","Ahahaha, there you go again!
+But I mean it. Thanks."
+"13537/1610","line","Takuo","37","0d5367d58c61e8de012af1fc0cf1f3cf8523878b2103bf25ebff0fb66ac94ba1","Well, that's the story! Later!"

@@ -1,0 +1,931 @@
+"locations","kind","speaker","bytes","source_sha256","translation"
+"12677/47","line","Player","34","b1a282c19f27ffb933bc80e006dcb49434735c79aa606310969865f8ef7f0491",": April Fools' Day, huh..."
+"12677/90","line","Player","24","5f2f30887c36b5a45d0385a3b0d89c0b176087ea916d2dff6a729998f5f6a6fb",": Hey, isn't
+that "
+"12677/119","line","Player","45","41d070efb99e23de173c7b3a5db048f86d9ffea1b2d9a9b2d3f26110c75f5e6c","? Let's
+play a little trick on her."
+"12677/228","choice","Menu","14","2ef580b40369be5a094425519487a92f568dfccae6b5112f55ed9030581dedb1","Say hi"
+"12677/245","choice","Menu","16","d2994472c5787c6dfd03b81c975a7a93af2f2f908bd3e8305930f3bfac2353a7","Leave her be"
+"12677/287 12728/123","line","Player","10","32cb09abcc183682edc67fba8354953842b5aa46041bf7cf8ba315dc1caee6de",": Hey, "
+"12677/302 12728/138 12888/72 12892/18192","line","Player","2","51825c32bf188d6f7e7aca4c6d8608a9a7298c2b0d02cf8c262e96e8580b9533","!"
+"12677/520 12677/869 12677/1009 12677/1155 12677/1306 12677/1399 12677/1497 12677/1647 12677/1814 12677/2134 12677/2311 12677/2449 12677/2586 12723/710 12723/915 12723/1109 12723/1206 12723/1363 12723/1520 12723/1581 12723/1705 12728/304 12729/528 12729/604 12729/640 12729/1065 12730/383 12730/448 12730/585 12730/967 12730/1206 12730/1484 12730/1626 12731/372 12731/694 12731/836 12731/1049 12731/1176 12732/446 12732/985 12732/1748 12732/2311 12732/2972 12732/4950 12734/89 12734/282 12734/379 12734/540 12734/658 12734/905 12734/1004 12734/1109 12734/1255 12734/1377 12734/1538 12734/1654 12735/385 12735/473 12735/734 12735/842 12735/969 12735/1177 12735/1259 12735/1548 12735/1665 12735/1876 12735/2791 12735/2982 12735/3101 12735/3241 12735/3319 12735/3472 12735/3559 12735/3664 12735/3738 12735/3849 12735/4263 12735/4406 12735/4530 12735/4621 12735/4699 12735/4770 12735/5148 12735/5269 12735/5330 12735/5434 12883/193 12883/268 12883/332 12883/536 12883/606 12883/787 12883/986 12883/1113 12883/1211 12883/1320 12883/1426 12883/1521 12883/1593 12883/1701 12883/1924 12883/2141 12883/2356 12883/2429 12884/991 12884/1224 12884/1566 12884/1854 12884/2035 12884/2504 12884/2568 12885/849 12885/1171 12885/1267 12885/1420 12885/1513 12885/1658 12885/1801 12886/262 12886/384 12886/611 12886/760 12886/922 12887/181 12887/450 12887/550 12887/911 12887/1182 12887/1326 12887/1440 12887/1562 12887/1744 12888/283 12888/362 12888/552 12888/852 12888/988 12888/1071 12888/1191 12888/1259 12888/1539 12888/1620 12889/225 12889/394 12889/516 12889/610 12889/802 12889/921 12889/1092 12889/1289 12889/1417 12889/1509 12889/1833 12889/2029 12889/2253 12890/308 12890/441 12890/636 12890/753 12890/877 12890/999 12890/1226 12890/1360 12890/1495 12890/1740 12890/1864 12890/2176 12890/2354 12890/2584 12890/2675 12891/99 12891/329 12891/480 12891/554 12891/850 12892/168 12892/282 12892/412 12892/496 12892/582 12892/658 12892/2524 12892/2636 12892/2837 12892/2938 12892/3627 12892/3784 12892/4459 12892/4713 12892/5357 12892/5678 12892/5900 12892/6756 12892/6865 12892/7488 12892/7667 12892/7965 12892/8225 12892/8504 12892/8609 12892/9292 12892/10427 12892/11361 12892/11420 12892/11515 12892/11624 12892/11672 12892/11959 12892/12048 12892/12120 12892/12225 12892/12948 12892/13547 12892/14788 12892/14868 12892/15110 12892/16089 12892/16207 12892/17298 12892/17816 12892/18219 12892/18348 12892/19283 12892/19386 12892/20432 12892/20558 12892/20742 12892/20847 12892/20973 12892/21308 12892/21417 12892/21671 12892/21844 12892/22284 12892/22374 12892/25648 12892/25766 12892/25884 12892/26103 12892/26235 12892/26454 12892/26593 12892/27182 12892/27279 12892/27726 12892/28481 12892/28584 12892/29194 12892/29265 12892/29356 12892/29544 12892/29693 12892/30104 12892/30480 12892/31469 12892/31544 12892/31637 12892/31701 12892/31792 12892/32098 12892/32555 12892/33098 12892/33183 12892/33271 12892/33395 12892/33603 12892/33675 12892/33766 12892/33873 12892/33941 12892/34017 12892/34207 12892/34273 12892/34378 12892/34597 12892/34720 12892/34902 12892/34978 12892/35091 12892/35297 12892/35434 12892/35612 12892/35729 12892/35888 12892/35989 12892/36193 12892/36330 12892/36452 12892/36723 12892/37250 12892/37435 12892/37476 12892/37565 12892/37876 12892/37984 12892/38071 12898/193 12898/332 12898/470 12898/569 12898/746 12898/1021 12898/1173 12898/1336 12898/1448 12898/1588 12898/1687 12902/54 12902/234 12902/414 12902/501 12902/584 12902/673 12902/737 12902/809 12902/994 12902/1117 12902/1282","speaker","Serika, Takuo, Guest","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"12677/538","line","Serika","18","b7f79910117c9eb3f42c5c861c6975cd9143e5fb8a00f9c42dd0cebf42cca170","What's up, "
+"12677/638 12677/1918 12723/824 12723/1811 12731/478 12732/552 12732/1091 12732/2417 12732/5056 12734/195 12883/2059 12883/2256 12888/468 12888/658 12891/209 12892/27810","line","Serika","3","0f1162e5d07d6ce6f390bb67a8dbe153876af963010fb63d7b88a3e1000faf5b",",
+"
+"12677/657","line","Serika","16","1bcfc27ccb522e134c28b65caf84283acd475a59123c49b7fd0c2ae8fe11ff53","need me?"
+"12677/717","line","Player","68","ce501a72e7aa043be92c6830d194a029b859931437c2ed26e2ee7bd330297f41",": Y-Yeah! Just now, under
+that willow on the corner,
+I saw a ghost! A woman!"
+"12677/887","line","Serika","16","aea84532712c86dd9c3d75aae6ad2680e15dbbf7b15cbfa7ac45b24bd2d8b97b","Huh. By day?"
+"12677/912","line","Player","30","23bbd986d95135663b1b8e2b5d386288ae7474dd5aba204cf27b30d7141ba11e",": S-She comes out
+in the day, too."
+"12677/1027","line","Serika","52","c738c9490ed82f3fbbea197cb4f89bfba878be6814bba25fc89a7d69509f12f9","Right... Say,
+was her hair about THIS long?"
+"12677/1088","line","Player","22","ae83b81facf44ee26be36a302bd4bda8a93a019db80a22d2ef3c18ae1dd78f5f",": Y-Yeah! That's right."
+"12677/1173","line","Serika","62","29b2c1bedf5013ff79a057b9c583732d19cf40831565ac36381d2ed2a3f3c2ed","Lemme guess. Eyes slanting
+up, mouth split ear to ear?"
+"12677/1244","line","Player","22","4b3b351739dffa3dd57ee966732a78e7a74a9ab934c5c9e054d32e05e1508b53",": Y-Yeah, of course."
+"12677/1324","line","Serika","39","6c26d7771ca7303e15830eacded655129d597e2f20c6383531d55b9822c33b82","Oh, her?
+Just ran into her myself."
+"12677/1372","line","Player","8","e506cb3592ba9415024ca4c522e0ed81d9420e11d76b7546d6cf91d6b427bbe9",": Huh?"
+"12677/1417","line","Serika","35","2e91ee5cdf6bd9aaf451d6386e670c4b2e25d2cbe503b55aef313e2cf9bab363","What do you mean, ""huh""?
+You know her, right?"
+"12677/1515","line","Serika","73","5f3d9c3b06226e9f24512ce16d9e56b97d872866aa610cebbe34402493f0980f","Says hi. Next time she comes
+to scare you, she's bringing
+you a little something."
+"12677/1597","line","Player","10","937ef53241e77d9810520fcc4f990a85d9a69e9725ffa4dd36244f8c2fbe3af4",": ...Sorry?"
+"12677/1665","line","Serika","32","6ae49c1de4cb427be1d97cfae2073b992f39376c2061b8d26df421347f1b1740","Lucky you. Well, see ya."
+"12677/1726 12677/2647 12891/1159","line","Player","12","1e06f30cb43c4e9872fbc157d52ce5539fba9b70046d043f6d444c0172d602bf",": ..."
+"12677/1747","line","Player","14","ab942f73c7c558667983a9e90e840fd489545659ad71734b3c8850fe8de2dc78",": Um, hey..."
+"12677/1832","line","Serika","4","2d9cf5889a594cf25a0c3e01364122ca2b32e24fac52b41b5a56cc722a90d1e5","Oh, "
+"12677/1937","line","Serika","24","7717ec1cd321030925db2c4068787a44e338f3beeff3007b9487d1331dd4e943","what're you doing here?"
+"12677/2005","line","Player","41","d7ef597fa36966ea6ac6ea587c2c413ccd31aacc46bc0e82494d99d127c75385",": (Okay! This year I'll get
+her for sure!)"
+"12677/2055","line","Player","39","f2d3da1cbf67f34bf9f17b171e30700a2abc910f0c45a7c24a4690e787af0183",": W-Well, just now,
+at that corner...!"
+"12677/2152","line","Serika","78","d6ce9bba4b29c7d204a15a9155da46841a61d5888490964c610e0cd255a81db5","The ghost under the willow?
+She's moving out.
+You did go and say goodbye, right?"
+"12677/2239","line","Player","27","defbc1c9baebbb376ef342df08b91b5c036bba263f4bd8d1225382690ffe3638",": Huh...? Y-Yeah..."
+"12677/2329","line","Serika","80","113046851762786db7f540590fbf04999147fce0e8e4a9e9a54b2da8aaa672bc","Good. She was in tears, you know.
+Couldn't stand the thought
+of never seeing you again."
+"12677/2467","line","Serika","49","b5665a9ea094a2fb39092dcdb0acd21ddb1395b4824f175ea8d86ad74756665b","Heartbreaker.
+Write to her once in a while, huh?"
+"12677/2525","line","Player","16","85e85f2ccd693dbb7fd7f29413e8c2f8a9a859e866c06af625659626ca480875",": ...Yeah..."
+"12677/2604","line","Serika","14","a1d40ff9506f7b1480205e3f14ab70ecb886426f5bae93bf2fc3d4eacc11b8ba","Well, see ya."
+"12677/2668","line","Player","24","1c8528d51815ffb86ae31ff6000fb67498bb5f8781f78692c563401dbc3bd88d",": (What am I even doing...?)"
+"12677/2725","line","Player","73","7d81f97f46636b75755dff235ba43b9e99ba1558c9cf9392a8b171ecaff4a0f7",": Even on April Fools' Day,
+that'd be going too far."
+"12723/728","line","Serika","14","f92d0ae88b5e88c2ebdcd817edc6201879accb2c1106dc4392595e97962232ff","Oh... H-Hey, "
+"12723/843","line","Serika","26","8007f8bd420b85f7030c53b760d5393a2d63ba687656259ceadc35b4f4845563","what brings you here?"
+"12723/878 12731/542 12886/157 12889/1584","line","Player","8","4ecb6aa5377843511ddef9de856a0af66f9932401607dbcb0ac15320eb0a51ed",": Oh, "
+"12723/891","line","Player","15","8c6c6b89be38aa8d22775eb925bf7ca889c622e16bbab1959df30b13408ffda4",", off
+to school?"
+"12723/933","line","Serika","53","43de40020aa8e44c65804f1d695ba5b930ceb36d2701213e3a55d20693c8cd9a","Y-Yeah. Got a little
+business in the classroom."
+"12723/995","choice","Menu","30","d8f7ca03bda1f90558259a33e82cde214bab98f2800a675e57256015d9b7492d","You're in a club?"
+"12723/1028","choice","Menu","24","4065e02be2bfec1bb962bafa3d7618a4366454613841c3329073392c850782b6","Forget something?"
+"12723/1127","line","Serika","70","b3dc48c4bc81d227d0570596b4fb12e7955bd4367dd211d2074b56d60b4c39cf","Me? No way. Can't be bothered
+with all that club stuff."
+"12723/1224","line","Serika","35","10bc73a672af8ae8dc43ae67d78400469eca56347e6a101a03bf667ff303fb5f","Just picking up something
+I forgot."
+"12723/1381","line","Serika","51","69bee31dbe32b07e79450cb372c93ba501f0da86acdea2dab1db9867e0c3d08a","Bingo. Left something
+in the classroom."
+"12723/1538","line","Serika","34","d239999e2589aa2311edcbc2ae3cc3e2921ec1e91d26a0af4e563eb1de971a60","Well, I'd better get moving."
+"12723/1599","line","Serika","66","eb5d77fc3946f5f3c8f4b9234e36d750b324e181539f8f6d4f4a8f59872cac20","Gonna get this over
+with and go home to bed.
+It's my day off, after all."
+"12723/1723","line","Serika","6","1f55e4d5c1c1a4181dbe5ed11ddf47ac0f1cdffbd9c87517744099e0577d5866","Well, "
+"12723/1830","line","Serika","8","14bfad2431c92d96f6832bbeb01f708ef70cb1e9f49eb70fa7ea3d17d39f735d","see ya."
+"12723/1847 12891/1029 12898/1732","line","Player","18","a377d010c7e097d443ebcd8de8112f6a4398e0c0740c4ce3b327926c37b925f4",": Yeah, bye."
+"12728/47","line","Player","16","7e900bfad637e2899b76d27ead0b3c39dfb5cee2b7674c03d5a9781a81ef5abc",": (Time to go.)"
+"12728/72","line","Player","25","ae74a4fdd6af68586bf7dfa7917ba88aa3795673581f98badcd60494a6055ae7",": (Is that "
+"12728/102","line","Player","12","bbd13b16c820d056e6d282a972e5ef90a92a078bafc4f863e4badfbaf67280ec","?)"
+"12728/322","line","Serika","84","4d598a87ec1eabedb8f69ef54ee0907dc07166242f84f660c06dfeb83d1b505e","Oh, you. Do me a favor
+and quit calling me that,
+will ya? Rubs me the wrong way."
+"12728/435","line","Player","30","4909174842d7d6e456362d7b0a1a0952e9aca0686c6b6251ee268ffe549dbdbe",": (What did I do...?)"
+"12729/78","line","Player","14","01c2afca0991e8072ec1bec16affe59b14cb9f5e51787898112f9b6c1f99945d",": Wh-What?"
+"12729/546","line","Serika","6","f95823115e725ca15f896d33aae19deb19b66a89bff614ae30cd9e43d7e684a0","Oh..."
+"12729/622 12729/658 12885/1189 12888/878 12892/2740","line","Serika, Guest","4","e36cf06d44bf490fe0a6a012a7909095d72cb910148b996407505116c2de8ced","...!"
+"12729/888","line","Player","8","37cd77f99aeee8c876bff0727e02d4ad595f1ed4c2c17d24f0d9f40eac9b6938",": Hey, "
+"12729/901 12729/1203 12884/1075 12887/287 12889/1166 12890/1579 12890/1631 12891/88 12892/147 12892/19375 12892/19634 12898/299 12898/321","line","Player, Serika","2","3420e8cfecc1fac671a6338ded49d4259808687840e47f302bb0d3c3a18531c7","."
+"12729/1083","line","Serika","28","575dc38582555fd5395ab1847f68e52db0a031b61f3def3d5168f473c887d821","Sorry, I'm gonna head
+off first."
+"12729/1127 12729/1151 12735/4604 12885/1005","line","Serika, Player","8","a88ad4c509034e7e3bb59160705d7cdd38b4ad78e1780cfe01c24679afa74464",": ..."
+"12729/1188","line","Player","10","cb12eca6613aecddd0d1b5794c23aa70e79c9f982f7ac7a0c466d98b0906b011",": ...Oh, "
+"12729/1214","line","Player","20","0ae24e2797fc96cde63b74ec676e180b81629ec9363f690dfd10711a46a134e2",": (Did I hurt "
+"12729/1239","line","Player","31","8c0a02e44276bc1478ab9e8db242ad2844025b9ef6a917443a75a54494acc453","
+without realizing it?)"
+"12730/174","line","Player","30","603b2ba3334a865de3666482a971492b567548c531db0a82e98ede02d6e26f11",": (Who's up at this hour?)"
+"12730/401","line","Serika","31","04ce402655acfc8115dc6e4177bc559dc8f04d737a2db90018ed656627697f2f","Yo, morning! You up?"
+"12730/466","line","Serika","16","49f9b5047b2272fcd5b98a98b740d091b1cc179b80703265501ee0394439c4f6","Hey, morning."
+"12730/491 12735/779 12885/808 12885/1323 12887/157 12891/77 12892/136","line","Player","6","5675ed77d0a1e0acd1299bb14816e69f8fd606c8331cc254d4e7721d1199a884",": Oh, "
+"12730/502","line","Player","27","822a3a764dfb89c8f524c39add90cb96e7c8a5aa7f4829ba0a46482cb80edee9","...
+What are you doing here?"
+"12730/603","line","Serika","94","baf4a75f436a4b27bac7a1064e6aeb322950f4e3f2df88bdf49601350b692817","Ah, nothing much. Just, uh...
+Thought maybe you'd wanna
+walk to school together."
+"12730/747","choice","Menu","18","e9d00fa616cffc3d9ca24869be2cbbe923f0c970581a03a0e8c543a3be84098b","Walk together"
+"12730/768","choice","Menu","28","773445bbd23e162540d6a0a1e9d8618e6c4197dff3724668b3960a2dd7a7e573","Sorry, still sleepy..."
+"12730/854","line","Player","72","9610afde41834539ca39a719fcb41b9f31ec665591485c9c8ac847aa66a830ad",": Sure! Can you give me a sec?
+I'll get ready right now."
+"12730/985","line","Serika","24","2b0c771446584791bddb1a338ab1740048dd6bf5b178ceb4810da48af38c0aa2","Ha! Knew you'd be up for it."
+"12730/1224","line","Serika","45","0fd9b9636d9e5cc210c85e207f447182690e6af26ec28638e2de3be20fcc8870","Heh. This is kinda nice
+once in a while."
+"12730/1278 12888/1603","line","Player","8","54aede81764cfe6a12ba9f1b4845d81e24a16da2812a8ce4bb7dc0d13c441055",": Yeah."
+"12730/1295","line","Player","12","87e26b715b23262cf8218b49005403f3e646e80acabf50a115b0ccb09cc3d9b0",": (And so "
+"12730/1312","line","Player","18","453275269729bebe49772faa536e4ca6e71a17e3df7548cd3273dfa91aa51b41","
+and I walked
+to school.)"
+"12730/1502","line","Serika","78","4bf990fde39719f1b96660f19fe3ee07b5a3c6fad4a325db12b3a77eb5e759ca","Yeah, figures. Can't
+say I don't know the feeling.
+Catch you later... at school."
+"12730/1644","line","Serika","49","34decf1a407aec9dd822670b269c5b089d584c36e857f1c123a2807cbcc05b1f","Fair enough. All right,
+see you at school."
+"12730/1713","line","Player","18","fecb188664c748c27edb545006dd2fefaaa40b530aae4957de009a9f7c5d966f",": Yeah, sorry."
+"12730/1829","line","Player","59","2cee25bbab5abf2ff51fd92a56820239fdae14ed837f91b530afb523384b0054",": (Was that mean? Oh well...
+Back to bed.)"
+"12731/47","line","Player","25","e1684d7859bd2e532c9f7609db6b63102c8b6b423aa4845b880bd0d3cd158ed7",": (Ugh... Just my luck.)"
+"12731/93","line","Player","25","1761a332e02c3929e509302c6a239fedcdd071aa79d9a30c74779a7f58c19652",": Yeees? (Who is it?)"
+"12731/390 12732/464 12732/1003 12732/2329 12732/4968 12734/107 12888/380 12888/570","line","Serika","6","a3e9e832220c5b34fc4b89f85bf4b642ca6d0422ac73020a7c2966c56969495b","Hey, "
+"12731/497","line","Serika","36","003b554e626ef83f45e7af7042f8e324703a985cb039179248057c17e370da6a","heard you left early. You okay?"
+"12731/555","line","Player","40","b87335c697802dc88ba6a3f41c6e8f131de14a971aee7ec448b804c6579a84be","...
+You came to check on me?"
+"12731/712","line","Serika","74","9a744dadbb297219866f12c4b197991b0be85f227919b5e24d6929c39f66f020","Uh... Something like that.
+Just happened to be
+in the neighborhood."
+"12731/854","line","Serika","38","8630bdb3ec2edfdc93dda4ed694756d9ad26eb6878abfbbebcacfe2f6f979ff1","So... How's it going?
+Still feel lousy?"
+"12731/901","line","Player","49","31b2994b074706c4ab125491b38fe48e8bade8cc70ccb1618c028f0a6dab3c7f",": No, I'm fine now.
+Sorry I worried you."
+"12731/1067","line","Serika","69","ad5579c344ea6824299ed8edaad0871d2a543996c8dbd1923989c279ed7f3ba2","I-I wasn't worried
+or anything...
+Glad you're doing okay, though."
+"12731/1194","line","Serika","84","4884b9af776279a75bc9ac18ac413108f8fc4fb6cba28dfd828f1d416682a134","You need anything,
+let me know. If it's something
+I can do, you got it. See ya."
+"12731/1393","line","Player","45","ae5ab401650f8fb8f8ef0ba6cffcde64fad7cace5a4a58a8c7a2f316758a7cfc",": (She came all this way
+for me... Wow.)"
+"12732/571 12732/1110 12732/2436 12732/5075","line","Serika","53","042b2e886e1e6866ab1f470586766da34f11c31e719dfc4f6eb3dd35b4562e54","you're on a roll lately.
+Keep it up!"
+"12732/633 12732/1172 12732/1959 12732/2498 12732/3075 12732/5137","line","Player","20","5e8fd2e8a0ec29fd4eb9174e0bf48bd35268f7e07f2db53f9326b7a0f8a10cf7",": Thanks!"
+"12732/662 12732/1201 12732/1988 12732/2527 12732/5166","line","Player","28","0bd88072ed5c2c8233086a5e8d2afde7e3aec1ea8cfaa8133aa95054367f2a62",": (I'm glad she said that.)"
+"12732/1766","line","Serika","72","26094704b3fc1ee56fcbb4125f35fbf55cb4bad19105d9e5ca5fa00525737c2d","Hey, looking
+good lately! Keep working
+out, "
+"12732/1920 12891/992 12892/7572 12892/32184 12898/1257 12902/138","line","Serika","2","0e482408b344ed30ceeebe40386ccd82956b39b30d828f4723ef91a918888a16",","
+"12732/1938","addressed","Serika","12","b02b5f32bb484e0e60ac21931c570f8816f8280c5a244ddd6e63fa9bec42f642","It pays off."
+"12732/2990","line","Serika","76","55b83802559d6675fe04581ecadd4f312fa5bfdae3595e927382fec10c602af2","Hey, you're doing pretty
+good lately. Got some color back,
+too. Pays to get some rest."
+"12734/54","line","Player","18","af5be2fa5829f0277eb5269716a894f320da902ce771987ad23c2adf6f80839f",": Hello?"
+"12734/214","line","Serika","20","3af7a85402758342fd570f2ee01c4108c8f72397c29056fc5c38131aedf1b995","it's me. Shinjo."
+"12734/243","line","Player","8","8c7604a8fe75384a0f946bbcb717dba7ef5c8e5d1e7a603a0dd36377a87d91e8",": Oh, "
+"12734/256","line","Player","17","e5d849cd40cde1ad54f8ee9dc472ccea1a32b480345e70c75f8ba4b48af1788a","...
+What's up?"
+"12734/300","line","Serika","70","95bcd2289a9baf509540b89b59dc48ed50e888ac76e6764883cb08bad7e40ecc","Nah, no big deal... Just,
+uh, you doing anything tomorrow?"
+"12734/397","line","Serika","47","daf3c95a45dc73c496ab015b9360710312d6835108e28ab92e81ccf903cec5ab","If you're free... wanna
+come over? To my place?"
+"12734/510 12734/628","line","Player","10","ad7cc623f11b3b602cf003b3d892fe2a7b83bfb02e82cf60b27ff21e982d4c83",": Your place, "
+"12734/525 12734/643","line","Player","6","a7b8cbbee4a577a6b4ea805034ff104c325e07d6784a92c7e5921314b937d34c","?"
+"12734/558","line","Serika","54","1ba23bc7bbd23a61f487b0e2b0db519f767345cacfe3b84f3a23bea19ffbe3b7","W-Well, yeah. You've been
+here before, haven't you?"
+"12734/676","line","Serika","70","24e9878da7b8962f2939199c7635e67f54779273c2e1332f157757d0eb703246","Course I do. Wait...
+You've never been here, have you?"
+"12734/755","line","Player","26","8e09bf289792f76302045de80cbac06a35c7a4455b443d4adaa6da088652a238",": Come to think of it, no..."
+"12734/790","line","Player","22","c5cbf328483c70c224645ca3822581b512c86835a9f6cdb97a5299eab7ef11e3",": (What should I do?)"
+"12734/821","choice","Menu","22","4b8331b2267dd51a1394e1cbd803cdded596d4c134da6e41fdd562009b17a8d1","Of course!"
+"12734/846","choice","Menu","22","cf0a99eb2c620299f73576cec4c24d2caae78a0fea72b219a7e1e9878a605482","Sorry, I'm busy."
+"12734/923","line","Serika","72","ec69435ae27d4a053e1ec9ae88a8c707e5ea6154bd7942444a26888dcfba7399","Ha! Good. Had me sweating there.
+Didn't know what I'd do
+if you said no."
+"12734/1022","line","Serika","51","b823026657362f59da56e61940b9b6c2ed82ce3bfae139a96b135deeb999a1c7","All right, then.
+Better get everything ready."
+"12734/1082","line","Player","18","1e0144bda924b2bb91fc4ed316b4b6be1b2f3c0a5a9dcfdb385211df571704da",": Ready for what?"
+"12734/1127","line","Serika","74","5bb2ae3adbf0544547412012f345bd6460830117d998fb10dddc588c52cc2bff","Just stuff.
+Can't have you over and not
+have anything for you, can I?"
+"12734/1273","line","Serika","70","b5368b71718991ef1a2d0983ce826e0de0e1568a960e070bb08ffe45529d896d","So, uh... How about we meet
+at the empty lot by school?"
+"12734/1352","line","Player","16","265c06009c038637290cb80c87b4a6791181345651a358500700d1044915ded1",": Yeah, okay."
+"12734/1395","line","Serika","50","d396757232a0cd3954e979ed57c307f939219a53e292f6c687f9f2bfd36ba6c4","Great. Don't forget!
+See you tomorrow. Night."
+"12734/1454","line","Player","16","9a634372dfdc5b5b397dfe9b199d1d8e3865bf3d34a1dc350a899eec78355c41",": Yeah. Night."
+"12734/1486","line","Player","22","64ba7d19bedff7a74b0215970696a07c58b6a607aaf3a35606baf270d24dd9a3",": (I can't wait...)"
+"12734/1556","line","Serika","39","30fd5e1035107b4e6ebf7eda27c92268b36b3891fad99155a04f52c9f4537e56","Oh... Well, can't be helped."
+"12734/1604","line","Player","41","5d693429b25b4c970baa64a309fbd6dd5f766cab3f17f33209bc9b3db94dda63",": I'm sorry. You went to all
+the trouble of calling..."
+"12734/1672","line","Serika","66","08185647fbfa390c53bd864525f2dbdb9e2dd524109f3284115e4ad907d7697d","Forget it. Sorry I put
+you on the spot. Later..."
+"12734/1754","line","Player","28","f7f1eb0198d6af599780a0a066c93b8cdbcad2fba912e56ad101e3af25c41d68",": (Did I hurt her feelings?)"
+"12734/1920 12734/3833 12734/3848 12734/3863","line","Sound","6","5da8ff810397be5cb51db6d62f26d4257cb18b6eda20194b29c48e3575e14357","Click"
+"12734/3449 12734/3672 12734/3708","line","Sound","16","c894eec486b75ff289405f734c606207f5f4831209e5fcc9cfa38ff25c30ec8f","Rrrring..."
+"12735/47","line","Player","16","c664107b4e957911f9d38f77ad3423f7d9650d6bb3df813d2a6fe38b2e0b5050",": (Time to meet "
+"12735/68","line","Player","38","44bcd656e395767980b41c65ef9b206936aa00fc12122d03efbd8669a91317da",".
+Better get going.)"
+"12735/227","line","Player","6","a16fb646f90f7920cf02dae4f31fa2c0d9673907d27e1beb760e3cdb6cc1e126",": (So "
+"12735/238","line","Player","23","4fcdc3dc1ebb1cce94229879e110f9c8de9cab17322b208979bb60587e1c168a"," lives
+here?)"
+"12735/403 12735/752","line","Serika","18","67a8a7f042721d63c90f0befa64ea6f2bbc965f766f763a20265a09dcf825421","Hey. Been waiting."
+"12735/430","line","Player","34","0259cc3b7b8dae833677418bcb0de43fe6fba0e389cc70cb61d29ea08f6db9e0",": You came out to meet me?"
+"12735/491","line","Serika","35","e56a1acab204787862e14905af38f3046f85137c9362a8ac9721c2840b56b5bc","Course I did. Come on,
+let's head up."
+"12735/542","line","Player","45","5c5974b1842128f2de9d849d6cc25206a00ed7f97bbed873971ef982e4fabd72",": (We said the empty lot
+by school, right?)"
+"12735/790","line","Player","12","b59238be3ddd3a07d1d5f5224a252df41b917e9b813d9d71d88ca68383dc18ce",",
+long wait?"
+"12735/860","line","Serika","26","2f747d8df3504f861d83d956fd507e346bb2fdbb530fd2f8d1b8c6cfcd80572c","Ah, just a bit... I guess."
+"12735/895 12735/3910 12883/2547 12888/65 12888/891 12892/1346 12892/1488 12892/2557 12892/18185 12892/19757 12892/31510 12892/36310 12892/38197","line","Player","2","eebf02ef0fa3c695807a103fcceb7dff864fc961f2607515432b606571150bc1",": "
+"12735/902","line","Player","27","0100809fa8c007131725a080e36a91d8359dd25e02430b44d03dea4e59f435f2",", live
+near here?"
+"12735/987","line","Serika","37","aa365555e5613e02e9d923cead2556a7a842333fd98d5d996d68f7c27b246261","Yeah, right here. Let's go."
+"12735/1195","line","Serika","20","0ae753e2bf8f9ec793e47b288829cc3570ae77a97d645f6eb87a92627b8d4a6d","This is my place."
+"12735/1224","line","Player","26","53342766da0737501b286ad539048b8305df90397739847c8bf929cbc0d04dd7",": Oh, an apartment."
+"12735/1277","line","Serika","35","3300220ee2e36f530f589f91b8eac4bed91bd516f1fe2726c6f1c48004513417","Yeah. Come on in,
+don't be shy."
+"12735/1387","line","Player","18","e30659b7230e6df0518a1606d37fb8d9765bfecf76c1536a65695637d9ef7e17",": Thanks for having me!"
+"12735/1454","line","Player","45","778a83d68bbd77202f3180dca26a067cb7ed0c8b592dd8f74fd6cc2d11b7018e",": (Whoa... What happened
+to the kitchen?)"
+"12735/1566","line","Serika","45","85317de32c5e5acc011133658afad745b0008f5e1fa126c7417f643d90165806","What's up? You're just
+standing there."
+"12735/1620","line","Player","36","854ad01a700f391c6a674bfd736c511283802f026e483cb7c5203ed84c1dcc6a",": Huh? Oh, nothing..."
+"12735/1683","line","Serika","59","2862437fe91b2da9ee363398e88f13a684fc7b5df80088defb6413cf309e494c","Okay... Get in there,
+then. Made you a feast, y'know."
+"12735/1751","line","Player","16","d0136f09dc7408d4b334688dbf6a01d9e4baa5fed1c9ceb536c4d7cc15514a9f",": You mean "
+"12735/1772","line","Player","25","e821a8bd58e3467638db0f987463ff980b591d9005fc6f4fa1836eef6cc5bc03","
+cooked? Can't wait!"
+"12735/1894","line","Serika","38","7e9229df9055e52b9556b9b926fa5129a60da1bd1862163fad499325fb95be12","D-Don't get your hopes
+up, okay?"
+"12735/2671","line","Player","44","2f8ea20f024a15ac33e52a805571de31d9977fd94a83e6768909afb32dbdaaa0",": (So the big feast
+is sukiyaki...)"
+"12735/2724","line","Player","58","6901dddf397cce763fa2e1c0d4e0fa0012013a97cb8cadf04d2a27e0c1627c53",": (Feels kinda weird having
+sukiyaki on Christmas, though.)"
+"12735/2875 12735/3917 12886/170 12887/168 12892/36317","line","Serika, Player","4","0652435a4f76e2089277f9956312dd70cb0540a87828e0cdb72c7cc4516826ab","..."
+"12735/3000","line","Serika","59","d1c790a0314ceaa7d2f6eca91f7d9f16136ee3e3f2955183e7a9b1d6f40ac43e","Guess sukiyaki's not
+very Christmassy, huh..."
+"12735/3068","line","Player","24","7feb35dea13335215c4e990ebee1ce78b46c479f966320a9eb85eb0297eaa08b",": N-No, it's great!"
+"12735/3119","line","Serika","68","6b446bcd54d9c75bb8ccc180e4663b5c5e653f69f3dcf03bf5c40d45de0a0228","You don't have to say that.
+Kinda thought so myself."
+"12735/3259","line","Serika","51","1f8ec07a2bb5449b8fc849cc723b0165c596a68d5a64f6b6f058b7dfe8d86e9f","It's just... I wanted
+to make you something special."
+"12735/3337","line","Serika","64","45c3deb9d5a80376a87719ba6e8b2d553cae3462fde138e94cce68df6af3f6de","And when I thought
+""something special""...
+this was all I could think of."
+"12735/3410","line","Player","8","37ee416f1b855dfb325dc64851965df18aec8d07b0ee15f15ae0b9d07475149a",": Huh?"
+"12735/3490","line","Serika","60","f6c9916e65c8460b04e70a378dd1891ecf30280b27648ce947b72d0f3753a313","I like eating out of one pot.
+Makes you feel
+like you're all here together."
+"12735/3577","line","Serika","33","007f68e67ba6aa07f7d161ed2849f8123c10f7a9d31cde6025f191c736ffd716","It's warm... Tastes good..."
+"12735/3682","line","Serika","47","5f821620444fc6e39e3a3491c8f97ea7437dd79210a677ebd2b8d88b99c121be","How long's it been since
+I last had it?"
+"12735/3756","line","Serika","24","531c8860a38b434f12942313c5733912a1d782fc12b4cf34ba16428d36d755b9","Dad was there. Mom, too..."
+"12735/3867","line","Serika","34","354682dcfdbd9b30978d3b6dc07637167951db57343c06cbf747e29bb41635d1","And me, of course..."
+"12735/4281","line","Serika","56","1748e3aaad299f67e7eb46cd55d58c50f967af5ae219661159b7febcc372f0b8","Hey, sorry. Didn't mean
+to get into all that..."
+"12735/4424","line","Serika","52","a8722ecfd2839babc505982fbce96500c59c74f713a3ebba1be88ed24725f84f","But sitting here like this,
+it all kinda came back."
+"12735/4548","line","Serika","47","caa40933e9bb8d1deb0e3e625e41a3cda7960fa23daee4d93825ed7f6ad58219","For a second there...
+felt like I was back then."
+"12735/4639 12892/20576 12892/31810","line","Serika","6","e6fcbcd1e3361f26e75622f385d22f244db4bcc39fe874d1c36af79bbaa5de9d","..."
+"12735/4717","line","Serika","44","e912b76fe4ee3d4f3436b1b3cefcfc2c898c4d2a58afabff613856aeb32cec87","H-Hey, don't hold back. Dig in."
+"12735/4788","line","Serika","29","f6be924e0758c0b7c0f255e88d0bac8284b5ab77c923d7f06fe2af3be9031712","Eat before it boils dry."
+"12735/4826 12887/1646","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12735/5166","line","Serika","30","df1a3ae983dd6b8f590989fe6f6f542b1da2f9ea2ffca89da4094600768d558d","Thanks for coming over today."
+"12735/5205","line","Player","45","989ab863b03f824a0934e19c7a2dc5ff5ecc6b8cd712a44fe54a48cd92156a6a",": Hey, thanks for inviting me!"
+"12735/5287","line","Serika","34","e101a53eaff700476751627ad533f97300445da979053f3598ac29ec39ca3aa7","What? Course I did."
+"12735/5348","line","Serika","24","51963bfe0e7a1cbe91d7301fbb2eca73ccfa7ebdee3589cf53434ba918532391","Yeah... 'Cause it's you..."
+"12735/5386 12888/1023 12889/499 12902/536","line","Player","8","1ea5f5e820ff3f73f66e7d53d9c8115457b3b61f6956623c64437bb347542025",": Huh?"
+"12735/5452","line","Serika","26","f789fb361518dbe4c1e022b831142e41ac158d1caa11cb256dd969df85e0c081","It's nothing! See ya!"
+"12735/5487","line","Player","20","47bafc27f3ae7f021ae9088fa5fb7ef4ea9450e4b3e70c7cc1617a2e3d928c7b",": Y-Yeah. Later."
+"12883/127","line","Player","57","4e616708224973d7c44b76935a62b2a8befad925a9629bc7e4ba20ad9d049b5f",": Man, it feels good up
+on the roof. So quiet
+with nobody here..."
+"12883/211","line","Serika","6","79b4847c7561a8bbabc3b872b7786eef4d1307b123469a1210e508d503b85dfc","Mm..."
+"12883/226","line","Player","33","2a06dff73ea88295657ab2606dfc7a68b95854226bf08a1b1c5a1720ec14653b",": Huh? I heard a voice...
+Someone here?"
+"12883/286 12892/37268","line","Serika","10","0a0a39a23d968038b6135eb7825a35667f28ef942d728f4925e6018672732e6b","......"
+"12883/305","line","Player","18","e67786091cab725a4dcab1befdfdabd415546e3e039c9bbf5a0f1282861dcfc1",": I imagined it..."
+"12883/350","line","Serika","24","5ac5196186a8da049cdc1df708d81895e23c46a5c6cc90f01dcfbaed79876f23","Ugh... What's all the noise?"
+"12883/554","line","Serika","12","823a30135478462c81d0ffb3e755671f1d82e474fc90521ab66f53fe6d986338","Yaaawn..."
+"12883/624","line","Serika","48","c423f55c3da4fc4bd982a599289d61ac69ee413cf84c4133f3ea2cdcabb1acee","Geez, I was having a great
+nap, too..."
+"12883/681","line","Player","66","cbd6390b4e734ca1db33e458903ad81f783f51db76a95487e7b8b3c3cdcf1a47",": S-Sorry! I didn't think anyone
+would be sleeping up here..."
+"12883/805","line","Serika","18","49092d7546d73051957d84afb2f29e25d34d1730f8d788c5aa4db95c79ccb9b0","Oh... Yeah?"
+"12883/832","choice","Menu","32","4cbc88446384b43b8dc87356bdb736b3895e787f42521994c43f3e1b969e4398","Sorry I woke you."
+"12883/867","choice","Menu","40","0570307af5233db122cff724f10645a2b428162e6725d95bab02218f06330944","Nobody naps up here."
+"12883/1004","line","Serika","62","78576cb233c993a21416cd1a8936b33dd010301787c02c6689deb90559bf879f","Nah, it's fine. I'm the one
+who decided to crash up here."
+"12883/1131","line","Serika","61","07ecf822517d155da58a7dcbdbc7b343bd6d8b2e4ed48495fd07c5ac9ed23bdb","Well, excuse me for being weird.
+I can nap wherever I want."
+"12883/1229","line","Serika","82","227f6dae32af54bad6550f1d196bcd8f22488ee26f8dfc7a2fc331817677d95e","Great. People. So much for peace
+and quiet. Guess I'll finish
+my nap somewhere else..."
+"12883/1338","line","Serika","41","84e8c431129e689e9336df955ce2a66541ed8b744d7a02188f51a1a93b800783","I'll find another spot.
+All yours."
+"12883/1393","line","Player","14","07f8c812431be7faf96e3dadda5f3ccbbf44a546d7c2c43d1a2196f6770243e4",": Um... "
+"12883/1444","line","Serika","20","57fdb2b2871834d69e511c5e590474a8138dc77be900c9dd22f64de7c6c09679","Hm? Something else?"
+"12883/1473","line","Player","39","0fbcdce2e5d3b35e59552babcf2e84aa4ec009bdda6963ba006780af3a172a66",": Sorry I bothered you. Um..."
+"12883/1539","line","Serika","10","52c53a05fe4040afeff3cddcf21058ec7a08727cd85e632cec637e917d01f70f","Serika Shinjo."
+"12883/1576","line","Player","8","68fc5fa92c548b5ce7c7d5df71dbb7b1db4285e99aea5548ccd9a0332b380bf7",": Huh?"
+"12883/1611","line","Serika","28","ad1bc579e742ec05c6af60a433763feb75153ec1add65521b150cec12a31a580","My name. Yours?"
+"12883/1648","line","Player","8","a2031fc6fe6227c6516b7b91fe10b3ae8254482a28ecb7b3f985c0d908fdf40f",": ...Me?"
+"12883/1719","line","Serika","45","fb9c1feab302d2780d80290c6b668bae9677c3b41e7662e0e65bee180e1efd2c","Your NAME. Not fair
+if I'm the only one who says it."
+"12883/1773","full","Player","29","599f01b97297d3a9c79708b4fb52ee547827bb2f262c0b5102d3b6319727cc55",": I'm {family} {given}...
+Hi."
+"12883/1942","line","Serika","35","fca94b640dfcd680c92fdeebbd1639fe8ecf15741c5011254be5e4ce0fddcc12","Huh. Same class,
+eh? Look, "
+"12883/2078 12883/2275","line","Serika","16","c9fd0717424b27b043c8b4fb254136028d2251fbb4cdf08219a7b1b7d79c5fd6","word of advice."
+"12883/2159","line","Serika","15","81fb3f2855be25eb0fd18e9a98b940b581610c0fe2ec805df4a6702a4416c911","Hmm. Hey, "
+"12883/2300","line","Player","16","24df852a9eefdd8921347cdb3d6de3cfa92fd201f1f89ab7ecbc7171bcf1a5ea",": Uh... What?"
+"12883/2374","line","Serika","46","4283c24cf148e0339bb69bc29ec3455b878da65d36f76bb71642b70957cde92b","Quit saying sorry all the time.
+Be a man."
+"12883/2447","line","Serika","8","cb6c849cec5879a3f01a9547afbddf33ff7873408e3fa7739c2671083665a8e7","Later."
+"12883/2554","line","Player","6","1d07d564aaef0bb53ad2b0ce1807ab4377219acc03d7ddd97bd9f968cdcef747","..."
+"12883/2651","line","Player","59","4b12f130243609aaf40064ea70ac125091c6ab439451538084db5031b723af88",": She said she's in my class,
+but... What a strange girl."
+"12883/2726","line","Player","28","e9447a3adb6261b58eb0f846c739993171189f4e3b27395f5a007608202192a9",": What a strange girl..."
+"12884/229","line","Player","57","323c59f0225fd6603d10afcea59987934025ea0670ca780d97e4b7283c511c11",": Those clouds look nasty.
+It'll start raining any minute."
+"12884/295","choice","Menu","30","c740e3126a40da71e671ede1c36ea9a0a9a4875f279e33c5a61ea697abf1dd99","Run for it!"
+"12884/328","choice","Menu","32","40b0b3d572f72a5a6c348ecd6895cbae1c23e03fb52ae3d157ad08159a7b12fb","I'll be fine."
+"12884/490","line","Player","24","b9e1f383112117edf7016d3bbbfd228eaa5e82a17ed5de2fe808189bfa809909",": Whoa! Here it comes!"
+"12884/523","line","Player","18","1ce72a4c9047d4e96c89207fbc96476b4919eabcc89d3eaadf8bfb4199346541",": B-Better hurry!"
+"12884/591","line","Player","33","a63730838d7079f6528e2f2e23a281af5f1dab731b8a37742c8f334b51cf9f9c",": I'm soaked... Just my luck."
+"12884/704","line","Player","28","fae04d96e6f3fa214f569e4197cb196e15f0fec5e51eb09f34bb49abe5c154bd",": ...Spoke too soon.
+Just my luck."
+"12884/941","line","Player","41","dc7dc00364d0d47799dc105607347fc174a0b8d85a6a734c3069b69a2e46afc6",": What now? I didn't bring
+an umbrella..."
+"12884/1242","line","Serika","43","13c9f0e2fdef0ccb4fe91171cd2ff344635204d8460d0658fc09303abdafc892","What're you standing
+around here for?"
+"12884/1294","line","Player","43","da1d7f4f4b74276050b00d25a50bd9d0ee3ceb5912f5bfe862da38363d31256e",": Oh, no reason in particular..."
+"12884/1584","line","Serika","37","55343a1db866625b34f6da7eda457fe47c50452fbf4eac086d94cb4aa93dabfc","Hm? You didn't bring
+an umbrella?"
+"12884/1630","line","Player","45","8e8c5e50891211f8940cb123cc6a6604c18aee6d88e404d1c515f7e0d2c5c94e",": ...No.
+I didn't think it'd rain..."
+"12884/1872","line","Serika","61","db2bc6372c4d74a7685596cc4d696e477dbb5a7040ea2c98aae34cc241f226b3","Tough break. Here,
+you can use mine."
+"12884/1942","line","Player","25","53c0c56fa84597595aa811e49190097c4b3ec396a9e625490dd4f6a5c41ccd42",": I can't. What
+about "
+"12884/1972","line","Player","14","82ff1c9db7febeee7551f7fefe8c19d684c734a5a593a53885b98ca666396492","?"
+"12884/2053","line","Serika","68","1d3adc17094b2a0db9e3b98c3b48fc18cd9af4316dd6b15c6588af8527e14849","Don't you worry about me.
+I'm used to it. Go on, take it."
+"12884/2522","line","Serika","6","ee74ca3cbbc20f2841584caeb7bd9a9a7d71684ab01d7281ca3437be0a507b32","Here."
+"12884/2586 12890/2693","line","Serika","14","ff6dfaacd9d49595e72147cdbb4c6cf229493f849474708ce3020982201371b6","See ya."
+"12884/2726 12889/1155 12890/1620 12898/310","line","Player","6","1103eca2fc63c53c2e265969563a1dd768b51cbd0830b99e1474de5103893ff8",": Oh... "
+"12884/2737","line","Player","27","b91e4de299900ecfe7c5a613037ca2fd5e06803a4769445e63d5be04338cbd9e","!
+(She ran off...)"
+"12884/2773","line","Player","47","9f254431d0656702dad44b75f6ac2a2273378ed24bf4dad6d0ba79a84fd3090c",": (She says she's used to it,
+but I still feel bad...)"
+"12884/2829","line","Player","45","5b6d553eec8e2924292c308cbdac2cc2dbe48332e180374bc7537fd440cea969",": (I'd better give her umbrella
+back next time I see her.)"
+"12885/132","line","Player","19","a3f02af3b7ce46ca77367cd04fe323b6bda289054577834f09b2e8ffc0b2080f",": Oh, right. I've still
+got "
+"12885/156","line","Player","24","ccc1d4cc1680420deb0e8db140c4480a03c3c275a758379511dc4ee249b75626","'s umbrella."
+"12885/189","line","Player","30","6a01fd844f45a4a2819af52ae4ddd0b2431cf7e445923100bc898224212449b3",": It's about time I gave
+it back..."
+"12885/235","line","Player","21","081c0ce4151cc87e79ddc5368634b0ad2790b41f8fb12b6bb6a07e3d152c4b24",": Time
+to return "
+"12885/261","line","Player","18","f7e605a20ff121c45aca53cf11c016b3f0443c553617aee87b4a7d19e4064a6d","'s
+umbrella..."
+"12885/370","line","Player","6","f57f535122d189be5bfedcd87209c9d8bb4ba7333a1cda6051dd3b34d36363b4",": But "
+"12885/381","line","Player","51","789011842e4f044d12ece8a37629612722646a53ba93371060e303893338be80"," always
+goes off somewhere at recess."
+"12885/441","line","Player","34","a87d60e5214b5ef1297e79e88b35b49bd519a525474cdccc0d917300c127fc77",": Sometimes she doesn't even
+show up for class."
+"12885/491","line","Player","14","d5b5f1b573a38e796d0878d40a36f1c95a64d95dd11da575e4857852a3ae3222",": What class is "
+"12885/510","line","Player","68","479b932a4d4d8f1c3a0edb1672a0bb0e7a49a6b523cc37e9b8b6ef0a8b94fa3e","
+in again? I hardly ever see
+her around..."
+"12885/587","line","Player","35","8ff6347d3a60c63fd2f463aee499a802ccef3d21eea6ebdd5ca167c6f61a3b21",": Oh well. I'll go look for her."
+"12885/819","line","Player","21","bd9410b881ddabb95c36883b83624eb18d60a048f8bd1f954e7c785fd38aa4eb","!
+Perfect timing."
+"12885/867 12885/1285","line","Serika","29","7b7d569a676ea3c6585fe0735dbe0fd4efcbe352dfcf366b939bf3631aca666a","Oh, it's you. Need me?"
+"12885/912","line","Player","22","c55cc6e48719c6d1b30d1168ba74093065ed6126a89680faa76610765f6898e5",": Where is she?"
+"12885/1084","line","Player","16","95dcc98cda4bc6b749b362d00926a381b1596df335ba527e1cddf005ccb54be5",": Not here..."
+"12885/1334","line","Player","29","57f7358477a6e87efedc88d18236461ee65f7c0e281c5c8adb4cb64227cfdd92","!
+There you are."
+"12885/1372","line","Player","39","7b398603d644b021092a887d6334dcd72877f3c56512e24e9e15926bbdc4d1a4",": Hey, thanks for the umbrella.
+Here you go."
+"12885/1438","line","Serika","66","95df79d7da5be275997e15aa7828778307e5758782191897ddad4807f9ed4ea3","Oh, that? Forget about it.
+I'm the one who offered,
+after all."
+"12885/1531","line","Serika","39","44624fdb5711f824f7046f54fdc1a022e2690ba57c92f317a49f41ced70fed2a","Could've just kept it,
+you know."
+"12885/1579","line","Player","26","37a49d569aaa355d72bd9b86ac579ddea2c4f201b1038ff302f474246e185c42",": No, I couldn't..."
+"12885/1676","line","Serika","62","3bf8bddb53004ebc5637e621a9aac0383d320ff1f3376f615c6b2991ddcbc452","Whoa, that late already?
+I've got stuff to do. Gotta run."
+"12885/1747","line","Player","14","9d8fa9e09e8acb6e8d30b9c9c0b641dd533620b35ac85c0a90c3507a907c1646",": Oh... Okay."
+"12885/1819 12898/1705","line","Serika","18","3d68b27efcb12a5c6d3914a143904a7a9c590469b978d783fac6dc6686dc1c57","Well, later."
+"12885/1846","line","Player","12","8d0b22e74ce924ce5ef62333e9705e184c834065c9b24d4736632245d08de856",": Y-Yeah."
+"12886/280","line","Serika","12","944305d90e4db6426fb32ed480a0ddacded1af8f83f28c9fa7fdc10c35105c64","H-Hey..."
+"12886/301","line","Player","43","cbad4d6cb5835fc10c43bda4f6fe1ae85708638d788dfd676e7a9d6ba1d1645b",": What happened? Are you hurt?"
+"12886/402","line","Serika","18","1d00fac50f640c6579a8fc796971ff5549de3e8247099b7394fe111d81d30a37","Oh, yeah... Kinda."
+"12886/429","choice","Menu","38","bfe848ded0b7b8b8d8d1330954c1f86142a72521857cebbdca7cc84d89ced1e4","An accident?!"
+"12886/470","choice","Menu","36","340e1666ed5b4693564f410e963400f8a0b66454384c1d5a9b79998c321096f8","A fight?!"
+"12886/629","line","Serika","80","c4d13d380a501e03f1edc0ce531200d5f23a8c2ceef8f43c6a87cf8429f8d14a","Don't jinx me. Just
+took a little spill.
+It's nothing serious."
+"12886/718","line","Player","33","32ca02964ea832b4337502fba324c6894369b1ed0f89ca6e60d825a13559438f",": Oh... Well, if you're sure..."
+"12886/778","line","Serika","58","42a2ac251fe33a207f48a2844bc313c811430fd80a5b628e4eb9f1297832d285","I oughta know, right?
+Have a little faith in me."
+"12886/845","line","Player","37","f3dcd8e2dfb009e51dc13f02b98b430d64ce1b83216efa6ccbff8b4e6c94a85c",": Yeah... Okay, if you say so..."
+"12886/940","line","Serika","43","d6e2837573497f634fd9b5046ba96a3f882ecd46ad7590f6e977145afca62fec","Well, I'm off. See ya."
+"12886/1012","line","Player","27","b671e0a173e6b25fa4d35d75abf7ce8cac7d98930799dada42fb06be8097a3f1",": (She fell, huh?
+Maybe "
+"12886/1044","line","Player","37","133b9ffd66bf3f7bffafa8926d94c33114be093685bd1ed2bd5aee3c8632fb55"," is clumsier
+than she looks.)"
+"12887/199","line","Serika","4","5f3acb76407c65445cf93731aec3f739e03bcffc427a58989729d55baa350584","Hey"
+"12887/280 12892/32177","line","Serika","2","2600e793a148cc2f0df4d5702f6719493c629f0bfa929fc02719804a9c8d8855","... "
+"12887/298","line","Player","24","771ab700abfc0420e0d5a01e7437ec9f671803d0c3bf5e278807252b469b9930",": How'd you get hurt?"
+"12887/468","line","Serika","42","d828eccd4869dd7d680ffe30baa153b2b5a9328ef251d264e2decfed72ffe30f","Oh, this? It's nothing."
+"12887/568","line","Serika","49","ebefe745b84150d417098d5dcc9e458c5c625fe6b92dbe1a0e4b49ec08c429cc","Just me being a klutz.
+I tripped in the street."
+"12887/734","line","Player","49","461d03715f41bb0e1dabc69847d8c7ccf7be4937564c1e57fa496942ea4825b5",": But didn't you say
+you fell last time, too?"
+"12887/929","line","Serika","74","f7489afcbbdef142374aab1d91f61c5cb7bd10bf8d2212933b0acf003188be89","Did I? Well, I'm a klutz.
+Who says I can only fall once?"
+"12887/1019","line","Player","32","768003c515104d308e5d437aa0d9320d39175728580578704ebbd2538bf5f1f2",": Right... Well,
+if you're sure..."
+"12887/1200 12892/2542","line","Serika","6","9b54585b1b43ed430120ffa6d83bd4b2e31435688395c1cf02270d0421132426","Ow..."
+"12887/1215","line","Player","14","f65a400225ed8a0810f1829ba4173b27f57df97a4e0a2c068e6b6aa0ddf60233",": A-Are you okay?"
+"12887/1344","line","Serika","41","15741be5c00b31764aaed9cefd7a951dfc84b570eec952bdeada83d1b2409131","Told you... It's... nothing..."
+"12887/1458","line","Serika","64","5ec020fbec28963ea5d11bf2d155da45f9e4739a8a9eede0407d84a261b1f937","A-Anyway, if I say I'm fine,
+I'm fine."
+"12887/1580","line","Serika","57","f8682b9cf0a79b41a0541ba7790c95edadc874737bf8a842b49a71e4e0def4a6","Geez. Nobody likes it
+when you don't believe 'em."
+"12887/1762","line","Serika","33","0f101976a0903f5c7006d135ef2ed7287132d48165ce1e567017684d03fb07a4","So that's that. See ya."
+"12887/1804","line","Player","18","a0bdcbd657ceb5086b154730b438a0d90a06cbe79762ae2fd46bacdfcc8550ec",": Oh... Okay. Bye."
+"12887/1917 12892/25170 12892/27359","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
+"12887/1924","line","Player","35","604b8e192128812ddc3612aecc44c8ade64f2d06f65702197c49f69c3416cdef"," says she's
+fine, but is she...?)"
+"12888/301","line","Serika","14","fafa691b3f8191b9265b59887e971508391d520c12d3206e3aab1b52c1196cb5","...What?"
+"12888/487","line","Serika","18","729c7f42a9b6a18c7085043703286d82d824bbf2f8c1db361e4274ab1b395716","something wrong?"
+"12888/677","line","Serika","20","758e48dc0240ba4ae1d80e14ca01c3b4626283089212944b7c3513c7798c72c4","need something?"
+"12888/706","line","Player","30","7e07b04e3fcb9b474cc2338b0c6c0acb7989053e61fd305c306f9e32c68b72bf",": Wanna walk home together?"
+"12888/898 12892/31834","line","Player","2","aab1cc273568ef9d4a5805eb6525b765ed50a902553a9eaad868a245d43e7067","?"
+"12888/1006","line","Serika","8","3900e755a8793d9bd168d1890cbba654a7091b60bcb448ed15729280deb55151","Sorry."
+"12888/1089","line","Serika","35","78074db4641f6bbf71b1509acb3b2593d1da9e05953eac802aefa4cf9a2980bb","Forgot. Got a job today..."
+"12888/1133 12902/646","line","Player","8","d3af425b0c24d1d568b7fb20cfcc29c4cb1f80134fb79eed3fc10dd5f67beffb",": A job?"
+"12888/1209","line","Serika","41","4ba8cec58feabdbdf32ff5a45a9fe7ed08cbde82849eca4ecf8a4d52db027bce","I mean... I've got
+stuff to do."
+"12888/1277","line","Serika","43","ddf902a8f819c697323414e1419987a7be098ba71b4d7b00208d82ecfabbbae2","Gonna have to pass today.
+Sorry, okay?"
+"12888/1329","choice","Menu","28","5e79cd76aded608627cf7498d46ac55dc9282252ca5b7361364d43cb41efaa7c","If you're busy, okay."
+"12888/1360","choice","Menu","20","149611a78c363c2c47723167396aaa9653117c410c8e0b37d443b9a916ae1660","Aw, too bad."
+"12888/1557","line","Serika","37","9eebeab279a5a0fc72a4a43aa581379f93564b5a6d48601ceaaf5b46a961c5b2","Sorry. We'll walk home
+some other time."
+"12888/1638","line","Serika","16","6d527110496823c41c7b6f3f85df8cc4fc4ff9b234a7fc94eec254970dbea021","See ya..."
+"12888/1705","line","Player","33","553451e2b5844006626b998416045ddeda0838e81ef03daa47c8f467a988ad51",": Oh well. Guess I'm walking
+home alone."
+"12888/1747","line","Player","41","08064aaec1c8a25f5bc2f78465ae8a3002d953c155cfab57fc3b29ac7e54d753",": (What kind of stuff, though?)"
+"12889/98","line","Player","57","b7fe4f5d5d3e29587f9dac8e82786238e7b176b1ad8fd28a8763639796910eea",": What's all the fuss about?
+Did something happen?"
+"12889/243","line","Takuo","74","e5af117814963881a5ab50ad377d7c0a3ddcaa9fcf2b760603845ef29fb5fbd4","Hey, hey, you hear about it?
+Wild stuff, man!
+The whole school's going crazy!"
+"12889/326","line","Player","28","8c909c7f069c13418d562ef3f72f5699254b44286cc558fdee1b6db1f7911f0d",": Wild stuff? What?"
+"12889/412","line","Takuo","78","dbf4d960801b059bbe60da36e00f9a2c3e609a99c22877040fef91d668e9eb42","You don't know? Where've
+you been? Somebody trashed
+the gym storeroom!"
+"12889/534","line","Takuo","67","384ce12491a2b063916deceee87cd66d1d31555dd417dae8a139e413b87cfe07","The whole place is a wreck!
+They say it looks like a storm
+went through there."
+"12889/628","line","Takuo","82","5ca91302aebffbf3730a9f0654f759f573421f1faa714f31d203e4ed8ec07f4f","But get this.
+For all the damage they did,
+they didn't steal a single thing!"
+"12889/719","line","Player","43","677f10f5417cf330590e2837960e133dba6cdc8cac7cc1524b1422d958bcee90",": Wow... But why the gym
+storeroom?"
+"12889/820","line","Takuo","51","3ef9c60bce0098e5fa6181464392f916c69ea67295a9181a2c8f69f7c9e7a820","How should I know?
+That's the story!"
+"12889/939","line","Takuo","78","2e17211344e55f0e4acecd5b91ef3fa3913c61852b71dd767e3a353b93558bf2","So... who do I tell next?
+Yukko-chan, maybe? Man,
+I'm busy, busy, busy..."
+"12889/1046","line","Player","37","e115bb01c8e146ddf99af3be47d2c43dce88800f453f86585d63a57fa3947d41",": Huh.
+So that's what happened..."
+"12889/1110","line","Serika","6","3e44af9d33aa4ac62ffed8dd8cbb6ce81398933eaf11c240b6f265de6f8b907e","Hey."
+"12889/1307","line","Serika","64","6250e25744db09f9351771c55b0ccfb3a7713f8846d0178f5b86c10430ce708c","Sorry about yesterday.
+Couldn't get out of it,
+no matter what."
+"12889/1380","line","Player","28","9d9bd4c10c893bc95c2e25bea4c12a4b3ee8e85ffcbb8d5692dfb557fa2d9530",": Oh, don't worry about it."
+"12889/1435","line","Serika","58","04f3b8712f80c54ed73fc96a9ca36ce31183a8eaa45c26db828d855146a108a0","Say, what's all the noise
+about? Something happen?"
+"12889/1527","line","Serika","48","ca49cc6fae17688867a143464719b98c19d3215f7be56aa24c123d893a6ee3fb","What's all the fuss?
+Something up?"
+"12889/1597","line","Player","60","f66c880954b79c9a37bb2a7bdbd55061de13477e2523075bce745c1fee63c553",",
+you haven't heard? Someone
+trashed the gym storeroom."
+"12889/1851","line","Serika","58","d3dba18c9d001c99020edd48f981a04b095f7c56fdcd24ee9ba16f6110aed630","Oh, huh... News to me.
+Not that I care."
+"12889/1918","line","Player","71","a384018fcc27f8cac8982d20e97de8e78726c01057f33e5e89e9dc41a63d7999",": They didn't even steal
+anything, so I guess it wasn't
+a thief... Weird, huh?"
+"12889/2047","line","Serika","62","dff58e777d99ba51f1f727a891ad6f6e7228d20302cbe5f7ce712a744c45bb61","Think so? Probably just
+somebody fooling around."
+"12889/2271","line","Serika","74","165205e7b3f2bc75138bf19ac98713fe6a5539a42c358458a78f0acd99479fd1","Well, I'd better go. Busy
+girl, me... Got stuff to do."
+"12889/2354","line","Player","24","68be1b1634dd1b61fdeeda21339f3f62721bc78163c0b1e6d3feb7394d4fe550",": Oh... Okay, bye."
+"12890/178","line","Player","60","83a06d68ec18060c4f0e5d487d6e3808f1d14df0f605aa7da1a51e6befc4eade",": What's with the crowd?
+Did something happen?"
+"12890/326","line","Takuo","31","84041511c51f9b9dea3f87a630a43f19cacb6b72912fc14ff7bf8bbe4016b0ee","Yo. Here to see it too?"
+"12890/366","line","Player","35","5c675eb35caea92c408740c1d8ab68ae0faac0d9b87e736eee1455346a2b21ce",": See what? What's going on?"
+"12890/459","line","Takuo","56","0269b23035b9ef2132348b8a380756037975d2a51a8944c672c368d72a83c6f0","The school vandal, dude! This
+time it's the principal's office!"
+"12890/524","line","Player","18","b911ab8abb9635adae208207dbd1fe6daced8711bcef9df961284a2fe4b6b4b1",": The principal's?!"
+"12890/551","line","Player","45","5274868df5724b10f3df0bae59ca7a9916bb90357a054bcc1a6d84e301c69b8c",": No wonder there's a crowd..."
+"12890/654","line","Takuo","59","c2215990b992c9eb4b31be1f2fc6bc9340507fd2711e1e0e5c260067159cbef7","Yeah, and it's BAD.
+The whole place is trashed!"
+"12890/771","line","Takuo","66","c38501c73bee615dffe36dd3e31b6416e353ff2102e9484bbd0df92e3e378539","Teachers are going nuts
+trying to figure out who did it.
+Emergency meeting!"
+"12890/895","line","Takuo","33","1c4221ff77e877a7b2a36e2bf207dbf18732b750e4b687c629d3611fd059bd32","But it's weird, y'know?"
+"12890/937","line","Player","22","9310ff2716827bc0a3a44db4319a80f6886fa62608ba3456cf2a2a559403b11d",": What's weird?"
+"12890/1017","line","Takuo","94","c30b3c0e97fa064b8e1daa2bec6a2ac0a188606249ab7192760cb32a84a067d4","Same as last time. Nothing
+stolen. Somebody just went in,
+wrecked the place and left."
+"12890/1120","line","Player","28","88155739e29f024475da9091ab9ecd19cf3dd5921bdeb1868540b21f656f7fde",": Huh. What for?"
+"12890/1244","line","Takuo","76","fbee53e5c8d1f8fc9665c88710b82c358d50f0860adc239b7aaea610fb858299","Beats me. But I bet there's
+gonna be a next time...
+Kinda looking forward to it!"
+"12890/1378","line","Takuo","32","b9e82e543256f36bf6bbfea3528f1ae5319555dc05029a68bb0b33216b9ec4ee","Anyway, later!"
+"12890/1439","line","Player","47","8196c786c3f3e0139100bff20da2179b890c2b23f09259ae3b4b652972f79dce",": Don't say that... Still,
+the principal's office..."
+"12890/1758","line","Serika","66","52969a1cf629e0e88057be9c5e8ec211ba68960a40e8d40b881f519f9467c5a3","Sorry about yesterday.
+Had something I couldn't
+get out of..."
+"12890/1882","line","Serika","62","987f9f6fd8dfd4e7eb52fdce02ec658183c21176ad1a26debcc2eb6153571082","Hm? What's up? And what's
+with the crowd? Something happen?"
+"12890/1953","line","Player","47","846b789777b7508e9e5f3ce7caf7fcc9cf756e09dc29e14f6d2989ed338357e0",": Someone trashed
+the principal's office."
+"12890/2194","line","Serika","64","a61a25eb11f593324762ca08ab27d7088ac3995619267f432b407b4384d439b1","Oh, r-really?
+The principal's office, huh?
+What's the fun in trashing that?"
+"12890/2267","line","Player","47","88e3c1429a26835ece1a7c777bd6abb9f61cab4a84ebba4d1e16347bca468fce",": Who would even do
+that, though?"
+"12890/2372","line","Serika","68","60f30f4c4f7715c7379c82e2f7154ac49689ae8364fc1fd21969b0856960f618","Who knows? Who cares,
+anyway? Nothing to do with me."
+"12890/2602","line","Serika","64","a87781f78353b4864adb1d4427b01970a39538b20b892bc5cfd33cd60d1730dc","W-Well, I've still got
+stuff to do, so I'll be going."
+"12890/2716","line","Player","12","1f08bbe382d8bbab94680536b1f0dee4f51497137fbcb34c2c4b67771775a012",": Oh, OK."
+"12891/117 12892/186","line","Serika","10","25f5001f38e527b328bb2f5b3b39ee0a13565ddf84d4ff2c006c202a7a956a80","H-hey, "
+"12891/228 12892/212","line","Serika","10","4b1350cedbd317256b787cf52773df5515a332fbd49851d70e97080902b09f6a","off home?"
+"12891/247 12892/231","line","Player","29","a497a9c5442a9f6cc1b753934f9fb2ae3bc10d7a4244d18c5a9813894cd5f82b",": Yeah, I'm heading home.
+You too, "
+"12891/281 12892/265","line","Player","8","cba10b0c87e497ec79361aa76391d34e28a42a6108112be03a9cfd476111d60f","?"
+"12891/347 12892/300","line","Serika","70","73f3379d34712592bc760c927fd680c548141f9b0bffb87ec452b89efe05cc9b","Nah, I'm going back
+to school. Got some stuff to do."
+"12891/426 12892/379","line","Player","14","633f46d8ca49ccd6162fe955534464ec3bc72f9881ea6eddba39b3969ede68b3",": What stuff?"
+"12891/498 12892/430","line","Serika","47","d14288f6ffce6b01b2cbd9ef240cfbf4449a4debae6722b073ff591df4e46ce9","Just stuff. No big deal."
+"12891/572","line","Serika","47","7107e5e86ba443da4b136094de74cf466b200dc85fc4715c5600dddea6f36a9a","Though today's gonna
+be a little tricky..."
+"12891/868","line","Serika","42","eb12201568d038f81368810d7f006a3bffd301b9a0ffa523570f57896b99adfd","Well, I'd better get going.
+Hey, "
+"12892/676","line","Serika","10","73e3317a331a6211eb435486f473fa010cec0e524a41e8d86aa55044a45deb8b","Take care."
+"12891/1010","addressed","Serika","10","73e3317a331a6211eb435486f473fa010cec0e524a41e8d86aa55044a45deb8b","Take care."
+"12891/1076","line","Player","74","26f316367dccf1b4006613e32612cce214472dccf814456566bfc5b2b6238d34",": ""Take care""? Boy, that's a bit
+much. You'd think we were never
+gonna see each other again..."
+"12891/1180","line","Player","18","6522735136b24b4cc0e5e13b6026ef7488221d821a7ec554205ef681628620e8",": (No way... Right?)"
+"12892/514","line","Serika","30","ebac6fb135dff2657a2efa68323cb8b7be3b40b63890d4da9db0f3d0296123f3","Really. It's nothing."
+"12892/553","line","Player","10","ee2e29b8eeaa113179c2dc856491aa69e7e3fa7db2833d41a96a9f3f99934700",": I see..."
+"12892/600","line","Serika","49","7c180821e6a56eeff805332227e2b0e1e056d876b253a2e68c383c26878ad7d3","Well, I'd better get going.
+So..."
+"12892/695","line","Player","14","4ab5f08d57be53efcd6542c2bdeb93f93c91e3f23d8103591e4825d2d88c4970",": Oh, okay..."
+"12892/744","line","Player","8","5491a5fc31309d0eef19f00142eb3adcb1a5630dc67ca4ba6872f0338366cd40",": Huh..."
+"12892/763","line","Player","16","b2192a0c5f7ba02f212015cc7dfafc41562a343ea335a3aa49b5a2a5d89e80ad",": ""Take care""..."
+"12892/790","line","Player","43","38de1c328fe050c3f062c9fb98af90546a83e6ac469de26d45e8d730285133b1",": What did she mean,
+""take care""...?"
+"12892/842","line","Player","28","876457de5466c571de63368c910721d65b2f30736060530062f89f119a24c5d9",": She had some stuff
+to do, right?"
+"12892/879","line","Player","51","e4c577a470767c3f4b3848ad8345800d43fd21c70297afc4336ba684802ef7d4",": But something was different
+about her today..."
+"12892/956","choice","Menu","26","6f0e33a83cac3b2fe7bdd4e525ef94f5a24dd5b4e3927739c61b6466ad7098e1","I can't let this go..."
+"12892/985","choice","Menu","32","619c35ba1ad7b82a0e6d334e1b22462f112ee286ee11e54d8634b401d8c6745f","Nothing to worry about."
+"12892/1055","line","Player","30","7c56595bdcb08de1b74f2dcffb9308371b60174b2af43ba3e78306e537612ddc",": No... I can't just leave it!"
+"12892/1094","line","Player","18","da0b6e8036ee03b562d0f98612c9629e3ade72b1bf3b9e00586d148c76cb4cb8",": Back to school!"
+"12892/1212","line","Player","42","67901dc6a4b688e5757edf2b6868e001cbcbc349a29c85ef448328c8010befd5",": This late, of course
+there's nobody here..."
+"12892/1353","line","Player","24","fa62bb06122f206aa5f4dc7602393de29ffa2970692b0760739c71a8d106bdc1","... Where
+could she be?"
+"12892/1457","line","Player","22","f2aeebf1f891547cea35801c9b66d57a17aa4ed844673912b46bfc58a0e83eea",": Not here, either..."
+"12892/1495","line","Player","18","49064b6a0fac6c1408fcd1de750cd6e3090bfc40352eb1d84c12c61dfa52e296",", where
+are you?"
+"12892/2564","line","Player","25","6347071abf1f1cbc4920355d939543b06f745bb789c84043b3d60c7218fbb9ac","...?
+What're you doing?"
+"12892/2654","line","Serika","4","42f700a3f24a4e36a3d75847b8ec2cddff69be5dc816d577410f74f57fecf5a5","Oh, "
+"12892/2855","line","Serika","68","aba786366d62b223b09350304bbf95c96f55d1ad0edad5e4ecfdf443797d4165","Y-You idiot! Why'd you come
+here?! This is no place for you!"
+"12892/2925 12892/3614","line","Guest","6","864e5e1f0b9d10790bfe488eaaa526b3e243476b72430c2f1c91d6f1506104ff","???"
+"12892/2956","line","Guest","27","3bf214da8174518d886c84e463f63a724a8f3e28d2435b37eb89b75809160777","Hmph. Who's this? How rude."
+"12892/2992","line","Player","16","d6f9c69e0b01657f69c2ce9b8536452296453e34f8563ebb3645d6b6183ba876",": Huh? That voice..."
+"12892/3645","line","Guest","55","3806bd0d99b5d3b750b502429a1c42d728634fc2443575634c6022bd3757761b","Well, well...
+I was expecting one guest,
+and now we have an audience."
+"12892/3728","line","Player","37","882a2c76938e17aaad4da277c335cf501568f8c3b501000ec151a32c995508d0",": Wh-What's that?
+It's not human...?"
+"12892/3802","line","Serika","24","e1866274bbe309eac55a92cb728735aac28d8d93415a95ca1d13d5378d1b6caa","Just what it looks like. A demon."
+"12892/3835","line","Player","6","7c5a0fdaeb26d0199e5c9478436fdf1918c3e6ec15b6b29fbea6b3fa47a4b5d8",": Demon"
+"12892/4477","line","Serika","70","6c5515245c8cee92611b5b07e159f2871a882e690870fdd2ceabdc315b01f23a","Yeah. All those ghost
+stories, the Seven Mysteries
+of our school? Now you know why."
+"12892/4698 12892/5663 12892/6741 12892/6850 12892/7652 12892/7950 12892/8594 12892/11405 12892/11609 12892/11944 12892/12105 12892/12210 12892/14853 12892/18204 12892/18333 12892/22269 12892/22359 12892/25633 12892/25751 12892/25869 12892/26088 12892/26220 12892/26439 12892/26578 12892/27167 12892/27264 12892/28569 12892/29341 12892/29678 12892/30465","line","Guest","4","57393e38fec5bb63fbf0eb2b10a954aa555ce3a1d6a40be928a128ad579bed8d","Demon"
+"12892/4731","line","Guest","51","b25a8643c7b0650965930c0f9f9a0f6b5326201daf030957417299563e91fa3c","Yes... And that girl
+chose to hunt us down."
+"12892/5375","line","Serika","49","cce0872e1768f0e5d5d1c13f43da30dc1f838bc2bc99b95028bafeb5b4ff3992","But it ends today.
+You're the last one!"
+"12892/5696","line","Guest","70","231e4330837367feadeb3a6ac72a57a80b0509eee7ba4f543d9215daf5c46c69","Thank you for the introduction.
+In return, I'll invite you into
+my world. Your friend, too!"
+"12892/5818","line","Player","8","a68ac4ac22c9bd2fe29d5585eb1fcefe5af7c54e06e059cca97a4296bcdaded0",": Whoa!"
+"12892/5918","line","Serika","8","c8cc2d971e8552793a007ece8691ada28ab82c8a4407c47cc8ae47523858098a","Ngh...!"
+"12892/6116","line","Player","22","d67bf1eaf97ea2d98b7fff3848b12ddd6d4595144a7a0d5e3bdcad71c90ebe2c",": Aaaaaaah!"
+"12892/6635","line","Player","24","978b27ccfe3a9b46819dbbf4ff288abe14de5453c8b9b7a740193144160471ce",": Wh-Where are we?!"
+"12892/6774","line","Guest","66","5788f3d7981cfd3f85c9aaf94137432b7d76ef0b0f4d10052ebf39f83cf9a6d9","Welcome... I created
+this world especially
+for the three of us."
+"12892/6883","line","Guest","76","baa85c284a08f52d93b9bbdfe7eeae6d5119a7b0d014559c5804301b6ff0eead","No one to interrupt.
+Delighted, aren't you? We
+can play till your dying breath!"
+"12892/7590","line","Serika","52","7cbcb507fc781174f3973ab2f26970df86c66a70296b474cf9429b5923ca8d13","I'll use
+my power to keep the exit
+open. Run!"
+"12892/7685","line","Guest","41","fa8599b53a37327f3a51bfa161edea1dc723f8abd9615034768408432b529210","Rest easy.
+It's you I'm after..."
+"12892/7983","line","Guest","50","933e2be31a2c7f87e7c99490f5f16081771a25d730a6558d4c38b2033bf38caf","Of course, when your strength
+gives out, who can say?"
+"12892/8243","line","Serika","14","e0189d206bbd121fc2885feab893774e066bbf20524c12f1b7c11448cc161f9f","Like hell!"
+"12892/8522","line","Serika","62","d30318bc1e1074e16b275f82f948b9cdaebab27ecb0f59a4357f565d1c6f43e8","No one to interrupt? Good.
+Then I don't have to hold back!"
+"12892/8627","line","Guest","58","84cbbc41b3f63d1bb6402ab5ef57a096088538d9419239e17117d73481eded9c","Oh? Do try to entertain me,
+then. Ha... Ha ha ha ha!"
+"12892/9310","line","Serika","14","7a1ea455431aac823c0d2a9c072641d28a1e9c0552e3e967692b2fbad2370735","Ngh... You!"
+"12892/10445","line","Serika","10","766b2ed34107f79aac560fe62cb1b52fac5d8164e493099f29a1b2274cf4b6f5","Aaagh!"
+"12892/11379","line","Serika","16","cc8d0efb27d391cd3bd5d06d8ff77e1765d2d12eed1922fb3379a047ed61a0c8","Ngh... How...?"
+"12892/11438","line","Guest","68","60693697a800f487b2b1343e60e47f96417d31c3cd9b3c398eac2e637a00d23a","My, how pathetic. Where's
+all that fire now? All for show?"
+"12892/11533","line","Serika","66","634450d4f99c75c9f534c80a80b9ec578a4b2192fdc8df14a9d931edc224cf1d","How are you this strong?
+I beat all your allies...
+You're the only one left!"
+"12892/11642","line","Guest","21","2077a603bb3f11e4dae646cbd4d98c039bba461cafb52e7ef9e478bd12580177","My allies? Hardly."
+"12892/11690","line","Serika","16","68236f2ceab78ff53ca3fb0d16ebc5fe657b0937934af542d2eb54141287b42d","Wh-What...?"
+"12892/11977","line","Guest","47","93b740f7e0440afe51c87df35e71da0058cb107865a2919b4b868eeea165cd5c","You destroyed the locks
+that kept me sealed away."
+"12892/12066","line","Serika","14","58c92fe236170307f693715be199d8dd1bbc8ecedbfc65b897ca864093867ed8","Locks...?"
+"12892/12138","line","Guest","47","35b4b9a7c706d844db547a9dd5bb37dd0d05b6f667ccd7f4b76c8acaf9a92fe5","You went to all that trouble
+to set me free."
+"12892/12243","line","Guest","47","fbacee5c186ad653e583c0b9a6301938494e73c5779363d611db4d8a54db410e","My power has returned.
+You have my thanks!"
+"12892/12966","line","Serika","22","bfd3d2bc3482b5b3afcd9ecba17901ffc89aca619330219e0cc0ad2a3df18e21","You're LYING!"
+"12892/13565","line","Serika","12","90927595ef7ea12b50cfc7fbcd4f7ed3927faa3bf5e137a64b4a0cc77cd84683","Aaaagh!"
+"12892/14806","line","Serika","18","91d90c3e2a28da63a9c206b56e38a5e53e34d1cbd9d961299018e2b72fd7dffa","Guh... Aaah...!"
+"12892/14886","line","Guest","82","f02199929b2c66492558967a667bf5833b22c401d8f6c917ff77a0c413f9d7aa","Does it hurt? It seems
+those battles of yours
+have taken quite a toll..."
+"12892/15128","line","Serika","20","b54a283f9e2e4981b288bfcf8ea706fb9b560f3e9d7b0669f52d7e8c764112c5","Shut up... Shut UP!"
+"12892/16107","line","Serika","26","cf717a01a13c7b045175548397cfa37b5dc2c53d8630d10658847c97faaffec2","I'm not gonna... I'm not
+gonna let you..."
+"12892/16225","line","Serika","22","0c5a55fd2c281b470f303683ffd4f494526093cae9de0f8e3f7923dabc8e4b38","BEAT ME!"
+"12892/17316","line","Serika","20","2f32815b2bd521f48d2f8f9b4cea5d8dc3bc0cb595011de79c7055a93a335eac","Aaaaaagh!"
+"12892/17834","line","Serika","24","b0eb88f7acd7b541570bb52a2cae449ca8c20285f44fe0a8446416d470b3fb42","Ngh... Ugh... Aah..."
+"12892/18237","line","Guest","53","2b06eedd48088185bed91d7a9288a04fd3af15a295bdff39373dfb4d930aeba8","All that power, yet still
+only human. So fragile..."
+"12892/18366","line","Guest","48","fa75b21dd64e09c7e90945f42caa07d15f425deb5ce4d1d44295ff7844ea03f9","Come. It's time I put
+an end to your suffering!"
+"12892/19029","line","Player","16","2e136218e7ac5ec1dd31147d41eda88dd7dbf531699462059c4d81b41240a9a2",": At this rate, "
+"12892/19050","line","Player","31","83cb2fc04e1c3d517ee8dfcdc9b507705e578d95b798b01945ea561778efca71","
+will... What do I do?"
+"12892/19301","line","Serika","56","bb2595185511a4dd353c0137d1fe8516ef6d9034d316be57ad4386d6e6424487","Ugh... What are you doing?
+Run... while you can..."
+"12892/19366 12892/31825","line","Player","4","2c4bab713737e185c14a73aff5dfab06197fcb0e0e396cf99577f141009c7ccf",": ... "
+"12892/19404","line","Serika","10","a0b0ce19ca9a3ab5b19f5566883597def0c9f124b236b68502cd63fd21aee963","Now...!"
+"12892/19623","line","Player","6","5e5759b4a64bf9d71c41f97a8102e7fe892e0ba0150ac9e89d4b959f064d58e3",": ... "
+"12892/19645","line","Player","10","6ba7868e615d083e0ad53776f849dd9f29d898f739a21e7d25f95a0c2f4ae335",": I...!"
+"12892/19664","choice","Menu","23","1a0507157a8dc4f7d86d13c6d234e57c44ae71fb1be491ff3a8c53e81176c083","Protect @!"
+"12892/19690","choice","Menu","22","20847cfcc66729f389a9e89480ce99120bc74b0ec48458e2603865e40f9a7ac6","I have to run!"
+"12892/19764","line","Player","15","8ea797e28056ef98eaef578635c6c7c55c13de8f5d110d6deab51a7d52a7316e","! No!
+I'll save you, "
+"12892/19784","line","Player","8","bcbd2e7ea97bc93c614496f6143543ebfa5a1c0f74bd7777f71ca4a18a1d89af","!"
+"12892/19861 12892/22683","line","Player","10","79ff2ac018cc6fd2e1f50d53d291737f0640ebde2ce14cde232eeabd761d9f68",": Whoa!"
+"12892/20450","line","Serika","39","03a631df16ad088fafbfb67014462d634d7446f181a3853f06b7e89a45515b00","Idiot... I told you to run..."
+"12892/20498","line","Player","17","dbe72b117ef2ca9a1ee43863120a0d607d6d086af0eef90bcdfb6a524be3f293",": No way, "
+"12892/20520","line","Player","29","ab56f924368c684d06b49ace7976bbddbd7a0543a6f87bda5ebbea83e6260dcf","!
+I can't leave you here!"
+"12892/20760","line","Serika","20","93cbe0fbef689c7ff6d314fa362cf31674a3dd1b12532e79e95ecaf039c051ac","You're such an idiot..."
+"12892/20865","line","Serika","42","7fb1a34255f0286a6cb20534be493f344588a14198925e1f1111f9e94fc7c967","But... I'm glad you're here.
+Thanks..."
+"12892/20916","line","Player","48","7ff22622a9365f185af2d9140631167ee5e9a694cfed1d9649619eff68306bfc",": Isn't there something...
+anything I can do?"
+"12892/20991","line","Serika","66","356011a1b78e70e0ac8fa109fa64d2a4b04cffdf0a629dc946c327a8f508ba32","Then... buy me some time,
+will you? Just a little..."
+"12892/21326","line","Serika","82","8b8035a6c01b6f87738d84e09400848d33e31911e558490d23e222cc67383a03","There's a split second when
+he sheds his flesh and blood and
+goes back to being pure spirit."
+"12892/21435","line","Serika","78","1e84721ae338687ceae8a3038595fc0139607830eb97b5c5d5322bd61c5f2bb2","That's when I'll hit
+him with all I've got.
+But I can't just yet."
+"12892/21689","line","Serika","88","3535041ccec2c94aa301d716ff6788a223461d36555e05a4c1fee64c26129d94","I need time to build up
+my power. Just keep that thing's
+attention on you for a bit."
+"12892/21862","line","Serika","12","6e342322b8c2a391336ef9eb4b958ee9afbe8f3b66fe54bf1d537658ac8505a7","Can you?"
+"12892/21883","line","Player","26","d5ac458189c36ad3092dc6b6d6ed21fe31eb6531c5246f1095544ae52583dc36",": Okay... I'll try!"
+"12892/22230","line","Player","29","129a62a865cafdaa4157e4a37ca54bef6e8a42bf14e813da41d05e7a61038850",": Hey, monster! Try me!"
+"12892/22302","line","Guest","47","28719ba400161574e2ec7db9135cba0a801abaa15a18aaf574c51f1d87600559","How touching. Such beautiful
+friendship... Or is it love?"
+"12892/22392","line","Guest","58","0987bf24206e75c65f297e4c0bc3731b80a41e09bd4c1af87ee86ca3a403d6f2","Very well. I'll do you the honor
+of devouring you first!"
+"12892/24116","line","Player","34","45bbd5cdd0917387a1f0f0186ffa5917dc4e9293e6b48f84c975f622fdf0ad47",": (N-No... I'm blacking out...)"
+"12892/25177 12892/27366","line","Player","14","e36533f262dc57af5d0c8880f6c49981d32205f6e28aaf253a3cf60989bf8eff","...
+I'm sorry!)"
+"12892/25666 12892/26121 12892/26472","line","Guest","41","5a7e5dec3962478fe8adabfabe8658c3c1d9dcdd7bdbb80855ad349495e0f284","Sweet pain, seeping
+through you..."
+"12892/25723","line","Player","18","2e895045a04bea9c436bcf328153c8c2dc533b8ae043f6ec646ed2e4dd79dc6a",": Th-That's nothing!"
+"12892/25784","line","Guest","27","3b97657b88eac91a72143604f55cc020fba7b0c9e953fc0a24647f3af4a7c0f8","Oh, very brave of you."
+"12892/25827 12892/26178","line","Player","8","89d912c4836b73de478d3283739317abc09a9340a7e14089901a35a0d5141ea9",": Ngh!"
+"12892/25851 12892/26202","line","Player","8","052be0a10e0d1fe14c6ee5c9660edc206fca89b2f0b4579af831c624a5df2255",": Gah!"
+"12892/25902 12892/26253","line","Guest","58","db0bbfdc46c42391c93c46354d2ee0586f1579d96e24280dc16b135d63b47d86","Well, well, you're good.
+But playtime is over..."
+"12892/26529","line","Player","6","579598f6daaeca51103a91dcb995d15f8ec1b0ebeccc001a363abcab78b434b6",": Ah!"
+"12892/26551","line","Player","10","0c6c6fa3f061476d59213dc4d13676bb1bd12ac23142e2abf15557434bd87ccd",": Ugh!"
+"12892/26611","line","Guest","72","482743197bf8819295e816e066c6661baacd7b93962e3ce24337f791de3c02fd","My, you can barely stand...
+Shall I take pity
+on you and end it here?"
+"12892/26835","line","Player","24","e35364dd6f8fd03dae1503af9b749f49f23bb3cef7aa7882cf1fdb15a8286c6d",": Aaaaaaah!"
+"12892/26994","line","Player","33","0496aa1363eb2ed922e54bea9a99daff02ca7d4b9d1f62c4b8589def9f1527c5",": No... I can't move
+anymore...!"
+"12892/27200","line","Guest","54","34305cf97e774592da7aef81c083fe9715b3e4d34f4e62e76ebb18c8cd403fa8","Too easy... But you did well.
+For an ordinary human."
+"12892/27297","line","Guest","53","89658666a471a821a37b89c4ed39b044a436522ac7f87e92d0d97414822444b1","For your trouble,
+I'll grant you one last,
+merciful blow."
+"12892/27829","addressed","Serika","14","77353a1edf7c28fa1904d9c26b941d3dc4ab3ae44ced135d69059176c270d994","Sorry for the wait!"
+"12892/27852","line","Player","6","3f70e764578a4d719d6ec1e5de52068f72499dd5199b89543f3e055326d93593",": ...!"
+"12892/28499","line","Serika","60","f1da9485974ed9697a5316cbf8e5aa7f550a8ee418f631da2f187eef7ff9a3d2","Hey, monster! You answer
+to me now. You've had your fun!"
+"12892/28602","line","Guest","43","9a67ed2a78cbfa8db62170173724a1c9e0424d963dfffce3a710ec890ddcc914","You're half dead.
+One blow will finish you!"
+"12892/29212","line","Serika","29","d9f0170e84f8eca288942ef69525f15e676204831ee301d369771bfb16844df9","You're right. This is the end."
+"12892/29283","line","Serika","33","8e51e2a58496e92f3132173f700e9553be0736779854a8ee1c2d5aea6bc9b56a","This is... the last
+of my power!"
+"12892/29374","line","Guest","18","835f640bc031facc8ba6d1070cb12341b635abf2879079b91f47d6eb57414b26","Silence, human!"
+"12892/29562","line","Serika","18","6e3ac4f8bea31eeaeaa4457eba5d0d1f36762f82a164fafd79d05ae161ea637b","GOOOOO!"
+"12892/29711","line","Guest","39","b009c4e78266853c24a0b2360edc7a1dbc3d9e5e3d45ebdfcae4cd5ee76269cb","Im-Impossible!
+How can you have such power...?"
+"12892/30122","line","Serika","37","a6f63ada16b58a2b482eb71c6458d63903c2d3f6af1503bf0e85f94c501dc11c","I'll never let you hurt
+him again... NEVER!"
+"12892/30498","line","Guest","22","981774c738f706cdf8bd3e0a0df4e549b2303442343bf13f1b0eafed3fd1070e","Gaaaaaagh!!!"
+"12892/31440","line","Player","10","46efc2eb46c5ab3779e5538a2f26f1dba8d2090f907736239af9c19c05ecf83c",": Mmm..."
+"12892/31487","line","Serika","14","2ed327c2342a6d6d8aef0d0b41cf6777d72adfbf6f2717a4a68caf4eddf11100","You're awake."
+"12892/31517","line","Player","18","67689759f720bee732953e95ce25f5c79bc03dd2028d574f9a9239d31d80dbe0","... Are
+you hurt?"
+"12892/31562","line","Serika","66","173b4ee1204df66c5653b00b936a9f3f367ce2437f82209cc4dfa379c4129f8e","Worry about yourself, you idiot...
+You really are an idiot,
+you know..."
+"12892/31655","line","Serika","37","28b8fd99bbf088d22a4c4c67a5684c371ef8e8ebd82272d2c138e19fa9ee3df3","An idiot... but you looked
+so cool..."
+"12892/31719","line","Serika","29","a016273b10a4d6cd85cf39965168665b06e8ab8763f1b00285d02fa56a146254","So damn cool..."
+"12892/31757","line","Player","26","409f9f7d72f3e69adeab4d334ebedd2c68631a65a4d6ad2a6e04ef46a5e87a65",": N-No, I didn't..."
+"12892/32202","addressed","Serika","50","e67e0bce182477838270b39717a01c544e6aa6a7ee5aac7ccdc1cedb5cd2197f","Um...
+mind getting up soon?"
+"12892/32261","line","Player","22","bdcfc7dcd22f71ded9a4e525d498c9bdc905d93be3d3c3c166307245616286c2",": Get up...?"
+"12892/32573","line","Serika","47","df7f359ed3bff1d316f745e22938c0632ed88aec1c3c6f21b2f3094a03a38ddc","I can't exactly move
+like this, y'know."
+"12892/32629","line","Player","27","c68d81b4a5c35236f7fe4cea9161b744fbdcfac5d008768164a642b22147b225",": W-Wait... Your lap"
+"12892/32667","line","Player","14","50b80f6f1ab052b042fd180b2571d4a352fd4b2af0f4fe026fa5bcc7026b5f45",": Sorry!"
+"12892/32961","line","Player","35","7809657c8b90f6dae349b0f99e9c04bedc751961308d11dc4e6e5934773740e4",": Sorry, I didn't realize!"
+"12892/33116","line","Serika","58","e36ad8283615f6f875088a88af46d97f52e7994ec373083fc0f10990d819f40e","Hey, second time we've done this.
+No big deal."
+"12892/33201","line","Serika","54","f30049f0c4ec54d104583d4207b30c11ba426eb271a4c23658d1c954b62889af","Besides, didn't I tell you to
+quit saying sorry all the time?"
+"12892/33289","line","Serika","39","f8c4785ff49365c805010106914178bbd9500d87d34c41862f1780140bfe5bdd","Hey, quit apologizing
+over and over."
+"12892/33413","line","Serika","53","4e808764dabd1bb31c94b46f9a2aa4999bcb87addcd6525e68604084403f4ed3","I'm the one who should
+be saying sorry."
+"12892/33475","line","Player","10","a73803dcf7e01371c72d4d2925818966f42dfc3fe47850516826b126a8b5017a",": Huh...?"
+"12892/33621","line","Serika","45","dc98ef384b51e282bba13e24346c63f53112c5e9ef5c5ce9dd34d4a2a81dee9d","No point hiding
+who I am anymore..."
+"12892/33693","line","Serika","49","a53f2829621411f7297b00cc697e9325039cedbabe44aa0db8e566cbe5a8f88e","I oughta tell you... No, I
+WANT to tell you. You, at least."
+"12892/33784","line","Serika","80","39b0ddbd8cd2d9edc86087f78ac581cf49e5390557ab60e14ee279b15ed0a36e","Guess you could call me a civil
+servant. A demon hunter.
+They send me to haunted schools."
+"12892/33891","line","Serika","26","536c07c4978af5ced3cea58f70f3919bc976fddbae5677335350e208bfabb23f","That's who I really am."
+"12892/33959","line","Serika","49","84b6a9c4fda5b437439fe558b48d5c2a7f3faa65f12b37113bcc25ac30c307f6","A demon hunter. Ha!
+Like I'm some kind of hero."
+"12892/34035","line","Serika","39","9085e6bd8b201d2a42678b64bed9ac515b771507b4220eb73cd9d5929f9198a9","...It's not even funny."
+"12892/34088","line","Player","21","045210e8c1379582d6e3177fd2eab736010f85c3430d68e881b1587d42976d16",": But... Why you, "
+"12892/34114","line","Player","16","2a38759e05142e7f8ffbeadb3790095dde0fb2fc6ccc965f2d2126e9c2c006a9","?"
+"12892/34225","line","Serika","39","6f7563ace768c09daf6cfff8470d2405bb28b72e47f06f0837706f53c5c6af63","Easy. 'Cause I can."
+"12892/34291","line","Serika","78","a1fead07a195ffb469b1a02a0ddbade81500dc151aeabd4851f88107ee893a4c","Since I was little,
+I could see things other people
+couldn't. Touch 'em, too."
+"12892/34396","line","Serika","98","4016b508fb35a2803d70a8e811777d39411f416a95cf10f499493c9dd7c4560c","Mom and Dad told me...
+Don't look. Don't touch.
+Never, ever use that power."
+"12892/34615","line","Serika","96","f2509b629135cc5fd0b62839296229c312cefb4ec6082967f1011aa78e1e56f2","But back then I didn't
+understand why. I thought
+everybody was just like me."
+"12892/34738","line","Serika","92","c3e34e81710efbed85ae2e1f23f2b6eb8a435c7d724e56e3889c3588ec016f92","So I kept using it. Right
+in front of everybody. Didn't
+have a clue what that meant..."
+"12892/34920","line","Serika","49","35f09129f8cd762eb62b7567034fe99172b9efc9b61972d7895f662c05e89ed4","Yeah... By the time I figured
+it out, it was too late."
+"12892/34996","line","Serika","86","16f150104bf98875bdc6511cc9aa04d82b2f80fed463b120c57598e9d7b147ef","One day, Mom and Dad were
+just gone. And a man I'd never
+seen before came and told me..."
+"12892/35109","line","Serika","90","50ccf149b9b89c7e1ee6d682f26bc667ce0162c3f828a890cef520e7b5af4080","""Want your folks back? Use that
+power to kill demons."" Some big
+shot in the government, I think."
+"12892/35315","line","Serika","88","b0f9ac818fc5697cf244a8bfb36748a7f32e226eac0a81b4d532b70e0168a36f","Who he was didn't matter.
+I'd have done anything
+to get them back."
+"12892/35452","line","Serika","62","f9838c330b2115abc8694208ae8d8895c469a61c80da7e5eb7de69620233f03e","So I fought. Long before
+I came here. One school
+after another..."
+"12892/35630","line","Serika","90","1cf0a4452dc97a79567b2ea420ab6aba3de78718a557df19ef7b828b1224d440","How many schools was it?
+All I ever did was fight. Not one
+good memory to take with me..."
+"12892/35747","line","Serika","74","f87438e2ec4eb9fd16b81b3d99fc90506a7a7108b62ef516c1cc50ade1c3d9fa","School life, friends...
+I figured that stuff
+was for other people."
+"12892/35906","line","Serika","74","29fa8d1380673f1298b3f267d2d4763a747fe2cc98a099559a6e70a311c4526e","Then I came here.
+And I met you.
+And I think I finally got it..."
+"12892/36007","line","Serika","104","8d17a3f072acaa6f3f08c2a6ac6af94f8a3ab72b32a95be5a38a647efb65480c","School could be this much fun.
+I wanted to stay here...
+just be a regular kid, for good."
+"12892/36211","line","Serika","90","3cc55e9328b4101e13e35f6ccca70e6d473188b07369e344df392ce3cb588983","But it was never gonna work.
+Everybody gets hurt. Everybody
+who gets close to me..."
+"12892/36348","line","Serika","70","4867e29ee8e119eced85f4ac4728ce0e961c3f2fca8726053bc9b0a8d1298e99","You too. All this happened
+to you 'cause you got
+mixed up with me..."
+"12892/36470","line","Serika","82","aec36d5605c45d2377a1e9481e80f29348d3522b1a0b1f2b6ca15d33e3fef65e","I'm sorry... You're better
+off staying away from me now.
+It's all my fault..."
+"12892/36561","line","Player","22","72ece8744e02899747691d6ee24a940970147eb19f8d1af635a6a4d07efd08be",": No, it isn't."
+"12892/36741","line","Serika","8","6757eb84fe11ccbf3faef95aee516a930ca496dbe54c8591abe22da62658060a","Oh..."
+"12892/36758","line","Player","40","7fabf2d548f4d33f25ccf0566ac5570f042feb1294f35e4f7ef6551bfc7f6867",": I came here because
+I wanted to, "
+"12892/36803","line","Player","30","f466a564b3365144d7bc17543c8fe3c6ff25fac8bb61f4f6ba04d04052e9b888",".
+I wanted to help you..."
+"12892/36842","line","Player","10","f3f4f3ea050f9a8b303efa9cd3d1a6bdf2f54970b25ac3406bd530c80caf1282",": And, "
+"12892/36857","line","Player","31","2f0a2ea97f52853e39f08c947f6f81f455097acd50867007dbcc2b5ee6a924da","...
+you saved my life, too."
+"12892/37206","line","Player","35","1d4451dd6f57f78bf9ee3abf0af70c93d41a59fd2300c3840c22aa155cd372cb",": So... don't beat yourself
+up over it."
+"12892/37453","line","Serika","14","bf57f3a554b154cf7550a7e9fd6c558f93b7f672fb0a913e59f6d78eb396a231","Ha... Ha ha..."
+"12892/37494","line","Serika","62","faf76f96d808e794621f1d57943097899e5b13dfe4531acc71006c885a77d37b","Man... You're a hopeless
+softie, you know that?"
+"12892/37583","line","Serika","51","8eabd37fdeecc6ea888f6e8f8b11bc42cba421e0a6280af049c28fb58d1371ed","But... nobody's ever
+said that to me before..."
+"12892/37894","line","Serika","18","05e0d593c457015a4de921ee9e582f5cb54c0c0a9ec3331e6ee203af593fbc38","Nobody. Ever..."
+"12892/38002","line","Serika","60","eee22d094c29b7a9f9878178839fb9e2fb1cbb57d8d27ef70173d83cc3b4bc4e","I'm sorry... And thanks.
+For doing all that for someone
+like me..."
+"12892/38089","line","Serika","16","60bf61b448b684f0873f51e1d39bdf86beef31ce3632674ddba05493e324e4fa","Thank you..."
+"12892/38204","line","Player","10","c5a81a6c656942154684c45f26528cefec9acbc67a9d02ea5a71e58c43ce13b7","... Sorry!"
+"12892/38462","line","Player","22","53d350f5f41746912ef9e5cf9fa8ab7c970225b44bb73fd33ca5ba3db344cb95",": I'm back at school...?"
+"12892/38493","line","Player","49","33c89b1710f5b02464d5df71d12097653cecc142151feb595b0eb891356eac9f",": It was a dream. Yeah...
+Had to be."
+"12892/38551","line","Player","53","6f88264bcec52b87990e54cb3d837881904e86e17d192bf95ebbd6132f12ae41",": Stuff like that can't
+really happen... I'll go home."
+"12892/38675","line","Player","41","54ba7e767b9d3e445f86ee0f8ccc2a59b7b827308669e303b17dedb21587a950",": Well, no point worrying
+about it."
+"12898/211","line","Serika","6","3e44af9d33aa4ac62ffed8dd8cbb6ce81398933eaf11c240b6f265de6f8b907e","Hey, "
+"12898/350","line","Serika","31","81d69f0b64dffcdfacf69817c9193c91b25c6a9aead5f381a55fcb9fa631f007","Been a while. How've you been?"
+"12898/390","line","Player","61","a64bc3d97bd7a28d9a233fe5fd09e94f492773c0db8ead51a13cfc9ce91b779b",": Where've you been? I
+couldn't get in touch with you..."
+"12898/488","line","Serika","37","11c33ecc40d7285f3b9bf7dace54d5a54ab5fea3e17edfd6a430d188ced505ea","Well, uh... In the hospital
+for a bit."
+"12898/534","line","Player","24","d4445d7f2656738528bfc6dd1fe7b66485d00af65e123fac6a3519ceb2fec850",": Hospital? Were you hurt"
+"12898/587","line","Serika","92","2ec52217a71b2997faff50d47d1a5e619d8c90e8afec66f9531d9029c3ff418e","Yeah. I kinda... fell
+down some stairs. Banged
+myself up pretty bad, too..."
+"12898/764","line","Serika","84","fe146128693adc6790f5560432f1a0632c259da66e3265b9ac86949c200bcd0c","But I'm fine now. Always
+amazes me what a klutz
+I can be..."
+"12898/857","choice","Menu","40","d882057d6c356a6dd2205cc9e6fd1539a6cbb3ddee266040b10d8b5941338000","I'm so glad you're okay."
+"12898/900","choice","Menu","26","bc1f5938994f78c68c073b1ffc24b029a58597cb97c105967550e0f9c4609b6a","Oh, that's all?"
+"12898/929","direct","Menu","31","b0377913f333958fa16dc97fe7eb763b5769d2d59a68810ffdb91dee7b4ce70d","You? A klutz?"
+"12898/1039","line","Serika","84","be1d4ffc10c18ddfbedce59cd46cf7512d41fbed679b36709d467b45bdb3fd7c","Hey, don't make a big deal
+of it! Still... feels kinda nice
+to have you worry about me."
+"12898/1275","addressed","Serika","14","a9e81e904613e399b25c5e307644ba67afb08051e08e1eb0c4bdbe727ceaac44","Thanks."
+"12898/1354","line","Serika","47","ffb0acfa3c7bff083bc7ab5a9260711ec41b2582a7d45a37c9366a8850fd581a","Yeah, that's it.
+Sorry I worried you."
+"12898/1466","line","Serika","72","79cf22b123ad7cfe0338e3950a679ab32a6176643420dc7d7c33bbb3ef3deddd","Well, excuse me! I figured
+you'd know that about me by now."
+"12898/1606","line","Serika","72","9e2c2098178cc8eb71272eaa6b224db6614383ea1676adc94b73f76889d8cce1","Anyway, got a lot
+of catching up to do.
+My beloved rooftop's calling!"
+"12898/1845","line","Player","69","4ce6ca2329812c26885ef9bd7f70c7c24250cdb222d16b2ebd5d13431778e239",": (So she was hurt...
+I'm glad it doesn't seem serious.)"
+"12902/7","line","Player","21","96a660a25b40b8099fb1a5080e85e8a0963ae9d1f613d3f724774d7772398b7d",": What's up? "
+"12902/33","line","Player","12","00e37a82267963a353841e206a82f280dcfee3773d6bfa8648660e0b9d93cd04","
+is late..."
+"12902/156","addressed","Serika","8","3e53314c4556a1c3e27fb1f35e8654f54a2b69eaad97c496667b56b5ec12d8ff","Hey!"
+"12902/252","line","Serika","22","d911ad025a5ae840b2d2d5e6a819acc8c42ec27eb8a0cb0474a983199c36d9ea","Sorry. Wait long?"
+"12902/283","line","Player","43","b0368ab5ac682b619da2ee57c10d8b6547f2a24878a16e894909f5dd05d7312c",": No, I'm fine. Ready to go?"
+"12902/432","line","Serika","29","aca0d8dd755483792bf3084c8864d690cf1d134a1f9fc79a156326f50c99678a","Ah... About that..."
+"12902/519","line","Serika","8","a09f66391524a63248ecbadee9544f1bc07092d53b6c630544c9a3647b3079ce","Sorry."
+"12902/602","line","Serika","35","1bc1052eb09a17e6963d5ba71e9c1fa3a00d09049614766ad184a9d23c4c4027","See, a job just came up..."
+"12902/691","line","Serika","37","c8b51e025a0e4b893ab5cb8afd5069357e99abfffcc4edb5cc7c63d13d29e416","I mean... some stuff came up."
+"12902/755","line","Serika","45","e17d1ef6ce97e7282983d8f41f0d9d6bc5de2f174e4a858a16401838f3e9b191","So I can't make it today..."
+"12902/827","line","Serika","41","83ff96f94abce26717954783b65e4824504f7b15481c09c7e36c82e54a092f31","Sorry, can I take a rain check?"
+"12902/877","choice","Menu","22","2997a8bd9f1cae240fac8ec9cf2fd249e7464518eed5819bb8600978cd61f433","If it's urgent, sure."
+"12902/902","choice","Menu","30","13f409444b4176a7b9d5fbd220a097b3012be7f9ebdeb5b50d2bc8075cb19713","I came all this way..."
+"12902/1012","line","Serika","53","64e0aadd63a176d0341ea33c9963b3063c3736d4e31171b78222453c39688171","Thanks. I swear I'll make
+it up to you someday."
+"12902/1135","line","Serika","49","62edb26ca42238bee088420d1f560378176bb8928fa89341662b716ded929ed3","Sorry. I swear I'll make
+it up to you someday."
+"12902/1193","line","Player","49","15a2df539fc4b10aa7d771466463fa00ac06f7966526cde587b8abe11784b2bd",": Hey, it's okay. There'll
+be other times."
+"12902/1300","line","Serika","35","066e8e5448bb509d50b7fb28256e189c968767378e1f219f4a5cdf6da8cf94d1","I'm really sorry. Catch
+you... later."
+"12902/1344","line","Player","20","ef136b2bedc8e32ff6aad5998d41f87028348655e2cbc7ec1c5baeb8d710dea7",": Okay. See you..."
+"12902/1393","line","Player","37","10b4cc3fc7099bb7f338b7f8f43e8937c1d1820888462ff6094d0099446ce7ee",": Guess I've got the whole
+day free now..."
