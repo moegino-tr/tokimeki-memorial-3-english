@@ -1,6 +1,14 @@
 # Translating Tokimeki Memorial 3 by hand
 
-You can suggest one line, review a scene or take on a whole character. The English in *Where We Promised to Meet* (Preview 19) is an AI draft. Feel free to start from the Japanese and write your own version. **Story spoilers follow.**
+If you want to make your own translation, I’d love for you to [fork this project](https://github.com/moegino-tr/tokimeki-memorial-3-english/fork). A fork is your own copy on GitHub. You can keep the parts of the Preview 19 AI draft you like, rewrite every line from the Japanese or just use the tools. You’re welcome to publish your own patch without asking me first or sending changes back.
+
+## Start your own translation
+
+1. Follow the fork link, choose the account that will own your copy and select **Create fork**.
+2. On your copy, select **Code → Download ZIP** and unzip it, or clone your fork with Git. If you use the ZIP, save your edited files back to your fork when you want to share them.
+3. [Pick a scene](#find-a-scene) and [compare it with the Japanese](#read-the-japanese-alongside-the-draft). When you’re ready, [make a patch](#making-a-standard-xdelta-patch) and share it from your fork. Give it a distinct name so players know which version they’re using.
+
+**Story spoilers follow.**
 
 ## Suggest a line without installing anything
 
@@ -29,13 +37,13 @@ Browse the [chapter files](tm3/story/chapters) or search the downloaded `tm3/sto
 
 ### Taking over a character or route
 
-For a longer project, [check open issues](https://github.com/moegino-tr/tokimeki-memorial-3-english/issues) and post the scenes you plan to cover. Keep a short note of names, recurring jokes and changes in how the characters address each other. When handing off, list what you reviewed, which choices you followed, what still needs a second reading and the next location to pick up.
+If you want to coordinate with other translators here, [check open issues](https://github.com/moegino-tr/tokimeki-memorial-3-english/issues) and post the scenes you plan to cover. Keep a short note of names, recurring jokes and changes in how the characters address each other. When handing off, list what you reviewed, which choices you followed, what still needs a second reading and the next location to pick up.
 
 For example, a handoff could read “Yukiko, April Fools' Day, `1797`. Reviewed the station prank through `1797/1343` on the ‘Say hi’ path. Check how annoyed she sounds, then pick up at `1797/1378`. ‘Leave her be’ still needs a pass.”
 
 ## Read the Japanese alongside the draft
 
-1. [Download the source](https://github.com/moegino-tr/tokimeki-memorial-3-english/archive/refs/heads/main.zip) and unzip it, or use your own fork. Open a terminal in the `tm3` folder that contains `story.py`. Use Python 3.9 or later. On Windows you can substitute `py -3` for `python3`.
+1. Use the files from your fork or [download and unzip the original project](https://github.com/moegino-tr/tokimeki-memorial-3-english/archive/refs/heads/main.zip). Open a terminal in the `tm3` folder that contains `story.py`. Use Python 3.9 or later. On Windows you can substitute `py -3` for `python3`.
 2. Use your own uncompressed Japanese PS2 disc image (SLPM-65080 v1.03). Replace the example paths below with yours. Choose an existing private folder outside the project and a fresh filename. This reads the disc and writes likely Japanese text fragments to a table (CSV).
 
 ```sh
@@ -68,7 +76,7 @@ python3 -B -m unittest test_story.StoryTest.test_chapter_index
 
 Look for `OK`. For `Check line wrapping`, shorten or rebreak the line. For `Need at least two spare bytes`, try different wording. The text must fill the slot exactly or leave at least two bytes free.
 
-You can stop here and submit the English changes from your fork as a pull request, or paste a suggestion in an issue. Include your reasoning and any checks still needed. Keep disc images, Japanese exports, saves and firmware private and outside the repository.
+Save your changes in your fork. If you’d also like them included here, you can open a pull request or paste a suggestion in an issue. Include your reasoning and any checks still needed. Keep disc images, Japanese exports, saves and firmware private and outside the repository.
 
 ### Optional game test
 
