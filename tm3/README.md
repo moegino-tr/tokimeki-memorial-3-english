@@ -1,5 +1,9 @@
 # Tokimeki Memorial 3 · English preview and translation drafts
 
+**Translating by hand?** [Start with one scene](../START-HERE.md). The guide walks through a real exchange, matching Japanese to English, editing a line and handing it off for review.
+
+## Preview history
+
 Use the [preview instructions](PREVIEW.md) to build a separate playable ISO. Preview 19 finishes the remaining English graphics, captions and script passes: 184 more illustrated backgrounds, 210 labels on 162 three-dimensional models, the remaining minigame sprite sheets, 88 redrawn Latin glyphs with tighter punctuation spacing, English subtitles for spoken audio (opening song lyrics, Legend Hill narrations, Free Talk interviews, school ceremonies, planetarium shows, Sports Day announcements, overheard scenes and 228 minigame voice triggers), spoken noun phrases for all 232 items, 217 credit labels (including 122 romanized staff names), the development and early-walk scripts, and over 9,000 dialogue and diary revisions checked against the original Japanese voices and playtests.
 
 Preview 18 revised 67 choices and 10 lines of zoo dialogue, translated 25 more backgrounds and fixed capitalization after optional names that end a line. The text on the handwritten note matches all nine scenes that quote it.
