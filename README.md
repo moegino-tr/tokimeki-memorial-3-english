@@ -11,6 +11,4 @@ what's translated here:
 
 there may be mistranslations, bugs, and the occasional technical issue. this is a big game and not all potential issues could be tested
 
-any and all attempts to translate this by hand are welcome and encouraged!
-
-[Start with one scene](START-HERE.md) or [suggest a line on GitHub](https://github.com/moegino-tr/tokimeki-memorial-3-english/issues/new?body=%2A%2AScene%20and%20choice%2A%2A%0A%0A%2A%2AFile%20and%20location%20%28if%20known%29%2A%2A%0A%0A%2A%2ACurrent%20English%2A%2A%0A%0A%2A%2ASuggested%20English%2A%2A%0A%0A%2A%2AWhy%2A%2A%0A%0A%2A%2AWhat%20I%20checked%20%28Japanese%20text%2C%20audio%2C%20English%20only%2C%20in%20game%29%2A%2A%0A%0A). You can help without building the patch.
+want to translate it by hand? i'd love for you to [fork this project](https://github.com/moegino-tr/tokimeki-memorial-3-english/fork) and make it your own! use as much or as little of the draft as you like. you're welcome to release your own patch without asking me first or sending changes back. glhf!!!

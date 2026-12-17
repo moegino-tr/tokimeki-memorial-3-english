@@ -1,12 +1,18 @@
 # Translating Tokimeki Memorial 3 by hand
 
-You can suggest one line, review a scene or take on a whole character. The English in *Where We Promised to Meet* (Preview 19) is an AI draft. Feel free to start from the Japanese and write your own version. **Story spoilers follow.**
+If you want to make your own translation, I’d love for you to [fork this project](https://github.com/moegino-tr/tokimeki-memorial-3-english/fork). A fork is your own copy on GitHub. You can keep the parts of the Preview 19 AI draft you like, rewrite every line from the Japanese or just use the tools. You’re welcome to publish your own patch without asking me first or sending changes back.
 
-## Suggest a line without installing anything
+## Start your own translation
 
-[Open an issue](https://github.com/moegino-tr/tokimeki-memorial-3-english/issues/new?body=%2A%2AScene%20and%20choice%2A%2A%0A%0A%2A%2AFile%20and%20location%20%28if%20known%29%2A%2A%0A%0A%2A%2ACurrent%20English%2A%2A%0A%0A%2A%2ASuggested%20English%2A%2A%0A%0A%2A%2AWhy%2A%2A%0A%0A%2A%2AWhat%20I%20checked%20%28Japanese%20text%2C%20audio%2C%20English%20only%2C%20in%20game%29%2A%2A%0A%0A) with the scene, the current English, your version and why you prefer it. If you only remember what you saw in the game, give the character, date or place and the choice you picked. English-only feedback on voice and flow helps too. Say whether you checked the Japanese, heard the audio or played the scene.
+1. Follow the fork link, choose the account that will own your copy and select **Create fork**.
+2. On your copy, select **Code → Download ZIP** and unzip it, or clone your fork with Git. If you use the ZIP, save your edited files back to your fork when you want to share them.
+3. [Pick a scene](#find-a-scene) and [compare it with the Japanese](#read-the-japanese-alongside-the-draft). When you’re ready, [make a patch](#making-a-standard-xdelta-patch) and share it from your fork. Give it a distinct name so players know which version they’re using.
 
-Here's an example you can copy and adapt. The proposed wording is just one reading.
+**Story spoilers follow.**
+
+## Review a line in your own translation
+
+Keep a note of the scene, the wording you chose and what you still want to check. Here’s an example from Yukiko’s April Fools’ Day scene.
 
 > **Scene** — Yukiko, April Fools' Day, after the station prank.<br>
 > **File and location** — `story/chapters/yukiko.csv`, `1797/1343`<br>
@@ -29,13 +35,13 @@ Browse the [chapter files](tm3/story/chapters) or search the downloaded `tm3/sto
 
 ### Taking over a character or route
 
-For a longer project, [check open issues](https://github.com/moegino-tr/tokimeki-memorial-3-english/issues) and post the scenes you plan to cover. Keep a short note of names, recurring jokes and changes in how the characters address each other. When handing off, list what you reviewed, which choices you followed, what still needs a second reading and the next location to pick up.
+If you’re working with a team, track who’s covering each scene in your fork. Keep a short note of names, recurring jokes and changes in how the characters address each other. When handing off, list what you reviewed, which choices you followed, what still needs a second reading and the next location to pick up.
 
 For example, a handoff could read “Yukiko, April Fools' Day, `1797`. Reviewed the station prank through `1797/1343` on the ‘Say hi’ path. Check how annoyed she sounds, then pick up at `1797/1378`. ‘Leave her be’ still needs a pass.”
 
 ## Read the Japanese alongside the draft
 
-1. [Download the source](https://github.com/moegino-tr/tokimeki-memorial-3-english/archive/refs/heads/main.zip) and unzip it, or use your own fork. Open a terminal in the `tm3` folder that contains `story.py`. Use Python 3.9 or later. On Windows you can substitute `py -3` for `python3`.
+1. Use the files from your fork or [download and unzip the original project](https://github.com/moegino-tr/tokimeki-memorial-3-english/archive/refs/heads/main.zip). Open a terminal in the `tm3` folder that contains `story.py`. Use Python 3.9 or later. On Windows you can substitute `py -3` for `python3`.
 2. Use your own uncompressed Japanese PS2 disc image (SLPM-65080 v1.03). Replace the example paths below with yours. Choose an existing private folder outside the project and a fresh filename. This reads the disc and writes likely Japanese text fragments to a table (CSV).
 
 ```sh
@@ -54,7 +60,7 @@ In a text editor, find `1797/1343` in `tm3/story/chapters/yukiko.csv`. Change on
 
 - **Keep the row intact.** Leave the other five fields, including the speaker and byte count, alone. Keep the outer quotes. Write a double quote inside the text twice, as in `"He said ""yes""."`. Use real line breaks inside the quotes.
 - **Read across names.** In the same file, `1797/108` ends in `that ` and `1797/137` begins with `? Let's`. The game inserts the name between them. Keep the trailing space. Preserve leading `: `, intentional spaces and `{family} {given}`. Leave rows marked `speaker` alone.
-- **Check for repeats.** The row starting with `1797/415` also contains `1797/2222` and `2105/3188`. One edit changes all three. If your wording only works in one scene, mention that location in an issue.
+- **Check for repeats.** The row starting with `1797/415` also contains `1797/2222` and `2105/3188`. One edit changes all three. If your wording only works in one scene, note the location in your draft and leave the shared line unchanged.
 - **Check the space.** A dialogue box holds up to three lines of 36 characters each. Fragments joined by a name share those three lines. Use straight quotes and apostrophes. The game packs common phrases into fewer bytes, so even a short line can exceed its slot. Try rephrasing if it won't fit.
 - **Keep choices short.** Allow at most 24 visible characters including expanded names. Preserve each `@` in order in a `choice`. Keep `direct` replies free of `@`. See the [chapter rules](tm3/README.md#editing-the-new-chapters) for special cases.
 
@@ -68,7 +74,7 @@ python3 -B -m unittest test_story.StoryTest.test_chapter_index
 
 Look for `OK`. For `Check line wrapping`, shorten or rebreak the line. For `Need at least two spare bytes`, try different wording. The text must fill the slot exactly or leave at least two bytes free.
 
-You can stop here and submit the English changes from your fork as a pull request, or paste a suggestion in an issue. Include your reasoning and any checks still needed. Keep disc images, Japanese exports, saves and firmware private and outside the repository.
+Save your changes in your fork. Keep disc images, Japanese exports, saves and firmware private and outside the repository.
 
 ### Optional game test
 
