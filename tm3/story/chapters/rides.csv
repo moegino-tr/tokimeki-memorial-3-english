@@ -100,8 +100,9 @@ that animal...? I kinda
 wanna try it...)"
 "1762/8215 12645/8183","line","Player","47","0bdd05e71ff29f14f1c07cc1a1afef93dfb9e01062c67e64c678dd01af8b10ad",": (Oh, right, they opened
 a Ghost House.)"
-"24/7900 24/41313 24/52016 398/2725 398/7669 398/33856 722/9826 1762/8271 1762/12314 2132/43934 2132/54631 12645/8239 12645/37678 12645/51193 12944/7612","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
-"1762/8278","line","Player","26","50208fb70f0f80b55c5b7ed7c89ea55b78d315ed6844eb15a565038dff14c339"," into ghosts?)"
+"24/41313 24/52016 398/2725 398/33856 1762/12314 2132/43934 2132/54631 12645/37678 12645/51193","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
+"24/7900 398/7669 722/9826 1762/8271 12645/8239 12944/7612","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": (Is "
+"1762/8278","line","Player","26","50208fb70f0f80b55c5b7ed7c89ea55b78d315ed6844eb15a565038dff14c339"," up for that?)"
 "1762/8583","line","Player","96","e240d1f70a804d4e204900ece2c67074aa0fe355d475019319ffa04233b4cc33",": (There's a crowd gathering
 by the stage. Looks like a mascot
 show is about to start.)"
@@ -886,7 +887,7 @@ soon? Hurry!"
 "722/9139","line","Rika","14","a50095919a35c4d8c79fc0d6a082af238ccd4668a907422d5aea555f9ff56255","Can't wait!"
 "722/9764","line","Player","53","53bcf735c2a0e9f9332362e44bb2e90b7e3103e4f97df8a964237b3eb4dd6acd",": (Oh, right. They opened
 a new Ghost House.)"
-"24/7907 722/9833","line","Player","26","294b404841789bf2ce26aba7040a35aa57fb1eb7b2b0d9285d155bc1f37282bd"," into ghosts?)"
+"24/7907 722/9833","line","Player","26","294b404841789bf2ce26aba7040a35aa57fb1eb7b2b0d9285d155bc1f37282bd"," up for that?)"
 "24/8212 398/7967 722/10138 2132/7810 12645/8537 12944/7910","line","Player","94","06b18ee2aaae211862513910b5dea95539038d60deac88813454db8816ee7604",": (A crowd's gathering
 by the stage. Looks like a mascot
 show is about to start.)"
@@ -1757,8 +1758,8 @@ we head straight in?"
 "398/46122 2132/6835 12944/49799","line","Mari, Emi, Hotaru","6","003fcf74661e17c5deac22708dca5ceb36880722365ced02824c6488e9b35f33","Yes."
 "2132/7452","line","Player","48","626fdf11d750c65d1bc992320e703cbc68d01e130995bb729631c227673960bb",": (Oh, right.
 They opened a Ghost House.
-"
-"2132/7505 12645/8246","line","Player","26","bccaa66fe3100a5c77ed7d10084ac2c1a13b8a9e8dc9e2c53398ad1afb966a9a"," into ghosts?)"
+Is "
+"2132/7505 12645/8246","line","Player","26","bccaa66fe3100a5c77ed7d10084ac2c1a13b8a9e8dc9e2c53398ad1afb966a9a"," up for that?)"
 "2132/8048","line","Mari","20","74b9693df0ca957280c739f656366d0e0e7d56c963fc3df8107d7ff5aa0fd04a","Where are we going?"
 "2132/8490","line","Mari","16","da54915c6d5f1279cc32e5d15633af3bff8771130c5b5e691ebb96e2fe739bbb","What, that?"
 "2132/8772","line","Mari","45","766642e796764e73a2ffdc3c6b0916aeb97560ee5c9e52eb543524274ed26750","By all means, go alone.
@@ -2621,7 +2622,7 @@ Ferris wheel's prettier
 at sunset or at night, huh?"
 "24/13591","choice","Menu","30","48ec98aea5350cc9cdc86cae15a1b22f983edc61a51f7ae8132c15842a27fc90","Bet it's romantic."
 "24/13624","choice","Menu","42","dc629c9069bbb6c11f2f76f59187978a2f98c73a075b73f1398a06d10f80295e","Closed at night?"
-"24/13669","choice","Menu","32","f9951a44a169bc83902e63f0640343f9ae765ba50995ea7f7cc650a16e001637","Dark inside too..."
+"24/13669","choice","Menu","32","f9951a44a169bc83902e63f0640343f9ae765ba50995ea7f7cc650a16e001637","It gets dark inside too."
 "24/13749","line","Chitose","64","2d16a3d19ff46303e8a039982c4caef6f1b7a9d54c209d6b14c4c9587e62985c","Hehehe... Right? Gotta hand
 it to myself, I've got taste!"
 "24/13991","line","Chitose","49","f93b2a5819512edb46e3393f013cc8a8a944fb43e615985234771c12dda0207d","What a waste. Such a great
@@ -2751,7 +2752,7 @@ Like gettin' a bonus!"
 Went right down to the ground.
 Didn't it get yer heart pounding?"
 "24/23269","choice","Menu","24","67ee0d081bc6d10eda12862e4300fee8d85a0fe7a9942e95beb0b70c6ff53c4f","Clever design."
-"24/23296","choice","Menu","46","a5effa5eb7a3308a913f7d2bf652dd3a905118705d0a3e0656537c47c1807234","6.5 G, after all!"
+"24/23296","choice","Menu","46","a5effa5eb7a3308a913f7d2bf652dd3a905118705d0a3e0656537c47c1807234","We hit 6.5 Gs!"
 "24/23345","choice","Menu","34","39df506b12fea3502770ac54796afe50d1f8488c67d31506291917ffafc716fb","Huh? Was there a loop?"
 "24/23427","line","Chitose","104","45f0188dccb57c4fbbce874ceaabc599ddb934c550924dfb9cfb12f7b14c6fb4","Same motion, different view,
 whole different thrill!
@@ -3323,8 +3324,7 @@ fresh about your look today."
 "12944/6896","line","Emi","20","c85cba5a3a142990842d603d78b9ce5927f728eb98443ec99d7922d55f3e4e26","Let's be off, then."
 "12944/7554","line","Player","49","6aa0c140d6b5bfc651975dee20577e27d3b37f36ec2a45badeea42a74b0909df",": (Oh, right. They opened
 a Ghost House.)"
-"12944/7619","line","Player","26","5c90499494ebedf53825e427b32173ba296d40cda4140e729fa5c411846d3777"," into
-ghosts?)"
+"12944/7619","line","Player","26","5c90499494ebedf53825e427b32173ba296d40cda4140e729fa5c411846d3777"," up for that?)"
 "12944/8141","line","Emi","28","004a1e3bda271431bd6bd782ec624c87e16658219b3da8b91958373eae2a5d46","Where shall we go today?"
 "12944/8571","line","Emi","80","2e86c04c5fa78fa0962af9665bc397e0c0ae72ef79f744fa5e8ffd89d2210c3d","Um... Do you mean
 that animal ride the little
@@ -4732,8 +4732,7 @@ Don't worry about it."
 "398/7162","line","Hotaru","8","0bc3605544cb99c2751d8f33035aa36282dcffe2a38be2b8a07997cf39bb2abd","Yes."
 "398/7613","line","Player","47","2ecd0090c77f4371363077bcb314b3c3e1e786dcdd6baa8a45e6bf1c97e1a6e0",": (Oh, right, they opened
 a Ghost House.)"
-"398/7676","line","Player","26","294b404841789bf2ce26aba7040a35aa57fb1eb7b2b0d9285d155bc1f37282bd"," into
-ghosts?)"
+"398/7676","line","Player","26","294b404841789bf2ce26aba7040a35aa57fb1eb7b2b0d9285d155bc1f37282bd"," up for that?)"
 "398/8229","line","Hotaru","28","e6e1f5735425f9ea513788ea9f6e3df714355f9b157a343bd415d585e42292a0","So, where shall we go?"
 "398/8645","line","Hotaru","12","c3739f6d76f0fdfea256affa3e6e0cee3c3662f330e3a26b1c04b6974fd2279c","What, that?"
 "398/8925","line","Hotaru","43","5ee730cd0ad2241419b80f16e5b4fe956ff7a0268bd01499688ad6f045395a09","I-I'm sorry. I'll pass."

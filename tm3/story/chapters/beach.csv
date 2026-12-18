@@ -195,7 +195,8 @@ I'll pay for it, of course.
 "1773/14427","line","Yukiko","20","042f5b2e5619b41247e533f9202bf3f63eac2b327c825569757e930033a09456","Hot again today..."
 "1773/14456","line","Player","43","1c669ff19933c2f07cd3a4d96a15f1dfbd0efc1fa3b8b32eebebed16942adaf9",": Just about right for a swim."
 "1773/14557","line","Yukiko","20","0e77306de227c20f63a665a1709489624598bf9849222d36702e6a9ae6c155a9","Yeah. Let's go."
-"36/14027 407/2725 407/12001 734/19680 1773/14766 2144/13508 2144/13931 2144/34883 2144/37251 12655/12622 12655/33745 12955/12276 12955/13198","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
+"407/2725 407/12001 1773/14766 2144/13508 2144/13931 2144/34883 2144/37251 12655/12622 12655/33745 12955/12276 12955/13198","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
+"36/14027 734/19680","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": (Is "
 "407/12008 1773/14773 2144/13938 2144/37258 12655/12629 12955/13205","line","Player","14","b2f21d407df3ca5ee7e05e9ab91c2115bdc408e7eb286af118e73035ce81cd24","'s not out yet...)"
 "1773/14814","line","Yukiko","14","df501328b67791364337a2a90b59bc12b9e6d677915f00f93b754ce3a7fef1de","Here I am!"
 "1773/15029","line","Yukiko","22","8f5a8a15a40bb7da81480736301b526db62a0edf9899710be4a81417e7de35c3","Does this look okay on me?"
@@ -796,7 +797,7 @@ feeling when I listen to it."
 "734/16922","line","Rika","67","db65aac2e91845b7fb570efbcc04fa43769b47bf80f7a1a3f43c190ab1cb775f","Hey, hey, why's everyone
 working so hard digging
 for clams?"
-"36/10307 734/16998","choice","Menu","30","cfc9672a40cea4cc2755f97b470a45fcd7088fb76b46d14d3f107f47b05c17c3","Fun if you try."
+"36/10307 734/16998","choice","Menu","30","cfc9672a40cea4cc2755f97b470a45fcd7088fb76b46d14d3f107f47b05c17c3","It's fun. Give it a try!"
 "734/17031 12655/7956","choice","Menu","30","a45f8c31c8da853a97275d00c83b2adbc5a6231ad8ce5b1f5cd0c9be83c534b6","Like a treasure hunt!"
 "734/17064","choice","Menu","40","d81ddcda7fa31bea28e3f6eaa87a36011ef1830c06faaef2ac3466b2acf73ac3","Muddy for nothing!"
 "734/17291","line","Rika","72","9e412283b0774427dfadab3417f28a9a88fb3d4ca6c1aab19be3b3858198497b","Whaaat? I don't need to try
@@ -820,7 +821,7 @@ like that."
 "36/13628 734/19150","line","Player","28","41dfa0b91aa2666cb02e98977a8b694d1d6ff6c1910baf63ab09735f1bc5de54",": Let's hit the beach."
 "734/19328","line","Rika","26","809b350d82adfd38a1eaf8decc427c6467af6ed89eab65b64c21c13fba30ea78","Yeah! Hehe, can't wait!"
 "734/19388","line","Rika","16","3c862bcb62c9223406d4909ffc6735e50c376a1a9844f671d0618ed01ac0c81e","Yeah, sure."
-"36/14034 734/19687","line","Player","16","3a28cd2bfadf882fd14cd25e24e382616a3b12efbc488d18ce76ef901a1e9708",", ready yet?)"
+"36/14034 734/19687","line","Player","16","3a28cd2bfadf882fd14cd25e24e382616a3b12efbc488d18ce76ef901a1e9708"," ready yet?)"
 "734/20086","line","Rika","86","f0d3dcd80ca4b19db050c8e8785e7058db38f7ace5adfac95721759402f1e03c","Hmm, so that's your reaction
 to a swimsuit? Not what I
 expected... More research needed."
@@ -1019,7 +1020,7 @@ and prickly inside. It's weird.
 But I like it. How come?"
 "734/37197","line","Rika","53","016074757bb8a1f412621ac97ba5160008132fedf3c1f6e63df6d2e3d8f613d6","So quiet. You'd never guess
 there was such a crowd earlier."
-"407/22979 734/37259 12955/22797","choice","Menu","42","1292dffb189f514ec87bc9e53f83933cffab441b59be81dc93ff08be36f5a83f","Just us in the world."
+"407/22979 734/37259 12955/22797","choice","Menu","42","1292dffb189f514ec87bc9e53f83933cffab441b59be81dc93ff08be36f5a83f","Feels like it's just us."
 "734/37304","choice","Menu","38","e1c11aba8fe451cddffc8bf18f2a6dc5dd935b29e3e97dac30021411e86098f7","Too quiet. Unsettling."
 "734/37345","choice","Menu","34","0ea56714b8c9b95853964f0eb542dadb900d08813af3e77d5f517671ff751552","Like a dream."
 "734/37427","line","Rika","47","0ac039c0806502dde6783e4c5b083691ef68904ce4ee4aeab59bd01e7ba65e26","Hmm, yeah...
@@ -2056,8 +2057,8 @@ Hey, "
 "36/17190","line","Chitose","33","d349261cde8b940367b98340512b3532f5ec16f60cd76b699cf49c3a033a393b","sea or pool? Which d'ya like
 better?"
 "36/17232","choice","Menu","36","2fa3df168ef12b7f077eff4eeaef186b59608b4e8c048af15f7b132da2f2c7d9","Hmm, love both."
-"36/17271","choice","Menu","40","23a62d6c65c650fc68282812eaac8bc3ac7f29db98b03d8fc316b1e337bd1849","Sea. Great food!"
-"36/17314","choice","Menu","48","7bd0b351b2c04ff2abcb334870ad4ef4b592795fa3d2ba0b579ea1cdd3dddd11","Pool. More to do."
+"36/17271","choice","Menu","40","23a62d6c65c650fc68282812eaac8bc3ac7f29db98b03d8fc316b1e337bd1849","The beach. Better food!"
+"36/17314","choice","Menu","48","7bd0b351b2c04ff2abcb334870ad4ef4b592795fa3d2ba0b579ea1cdd3dddd11","The pool. More to do!"
 "36/17410","line","Chitose","80","9540d54652ff238d840a4402ec2355e444527e1ad25aaafbe8070652a50f44e8","Ahaha! Just like me! Can't
 decide, so ya go to both, right?"
 "36/17598","line","Chitose","70","2c94d6f93a35b4443512e3c14826456763cfbc36d87a778f4d606414aacec3e4","Ahaha! That's got nothin'
@@ -2282,7 +2283,7 @@ Gotta stay sharp!"
 "36/31645","line","Chitose","69","0830ef0ad17956f564c72aa3a0c32d769084b7fde35a33a6094c1dc21ba68eee","Hey, doesn't puttin'
 those wormy things on the hook
 gross ya out?"
-"36/31723","choice","Menu","32","c7b35a6ce42afc541c9b340ae497866c95a455c99bf86c3a109ee0cf470a911c","Call me for that."
+"36/31723","choice","Menu","32","c7b35a6ce42afc541c9b340ae497866c95a455c99bf86c3a109ee0cf470a911c","I'll bait yours for you."
 "36/31758","choice","Menu","30","d5ae4964f7100fcb5b4968ad7c870e7f48b0a92efe2ef84ca6417ef9acb1f268","You get used to it."
 "36/31791","choice","Menu","38","2debf63c8d2228da4651b00fee07b7f7c2710bb6c9aba95cd209a141fb6e8150","You could use a lure."
 "36/31985","line","Chitose","49","01b0e2107b2208c84f7eb7c8db80c0b6b705f6c2a32e810bc5c7e8270f6db5db","True. You look good
