@@ -897,9 +897,9 @@ in and dive, y'know!"
 and ya get hooked!"
 "4/17182","line","Chitose","45","9eb7f075b268e6cb8554c3153eea00ac304b67f4440602d925bfdbac64f2820c","So pretty... Maybe I'll get
 some tropical fish!"
-"4/17236","choice","Menu","26","9b1d86a7c50b05f129c1c854ce6c195242f40084f450bbd2dc8c2d5213703aa9","Lots of work."
+"4/17236","choice","Menu","26","9b1d86a7c50b05f129c1c854ce6c195242f40084f450bbd2dc8c2d5213703aa9","They're a lot of work."
 "4/17265","choice","Menu","24","0b24ff14ab2d641eede39561c85f6fc85c8a32115d84a020a70afb9d10b1eca0","Maybe I'll try too."
-"4/17292","choice","Menu","40","821cd697ddfc798e72fbf9af7edaf8feee5061419ae48e9947b4d6e9a1ad360d","Awful if they all die."
+"4/17292","choice","Menu","40","821cd697ddfc798e72fbf9af7edaf8feee5061419ae48e9947b4d6e9a1ad360d","What if they all die?"
 "4/17517","line","Chitose","60","5cceb3eb662d1f36ab9ee86bb58a77e33aeca5f6616bdcb7739ae642342fce01","Geez! Worry about that kind of
 stuff and ya can't do anything!"
 "4/17718","line","Chitose","41","24fe1e4ec78d5963e76eee164bc0e151108bcb5c2c66e0deba8ed6dba32418f2","No problem! With two of us,
@@ -1024,7 +1024,7 @@ best to comfort it."
 the sea lions those tricks."
 "12927/9901","choice","Menu","42","b864a245b27f0ee47b653139a86b20349452ee96f8c17c69fe0637c132b10581","Trust goes both ways."
 "12927/9946","choice","Menu","36","fc76ec9b170d6dbe599d36aedb477569eed4800d7d7b1708c5462067a4a45352","No shared language."
-"12927/9985","choice","Menu","40","182938de36cd6dd9e60d1b6971b7deff29706bdf264dc573548c2647c7ee45cb","They get food for it."
+"12927/9985","choice","Menu","40","182938de36cd6dd9e60d1b6971b7deff29706bdf264dc573548c2647c7ee45cb","They do it for the fish."
 "12927/10073","line","Emi","88","fa31a8d28b98510bb9da74fc823e5c5a616834a7c7be67adb91e3fa15d95e428","Yes. They must practice
 over and over until they
 understand how the other feels."
@@ -1543,7 +1543,7 @@ Whaaat? Are you mad at me?"
 in the last tank?
 I've caught one that big before!"
 "13332/18695","choice","Menu","40","8d49858073337c56f544bca2f74cbf3d5e6ea6e3e3b78677e801d59a8b2cca44","I've caught bigger."
-"13332/18738","choice","Menu","26","762c51a1e895285d0e579655477d6b7a121468f1164cdfb6beaa97e42df0236a","Liar."
+"13332/18738","choice","Menu","26","762c51a1e895285d0e579655477d6b7a121468f1164cdfb6beaa97e42df0236a","You're making that up."
 "13332/18767","choice","Menu","20","d02efd3b5645259c7a15f9f2f1d90bd406b71771651f9f807a46a5aaa557c3e8","Wow, impressive."
 "13332/18835","line","Kazumi","8","924b78eb50ea897c267c6399977938c2d864a7c1d27b30651252709dc0d1c2c1","Hmm."
 "13332/18881","line","Player","28","aa09cc1ebbb0dfb5c9e757770862a83f613b02c43bec5e7259eba25005196cb8",": (Was that tactless?)"

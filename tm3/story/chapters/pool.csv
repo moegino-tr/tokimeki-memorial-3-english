@@ -106,8 +106,10 @@ They have bodyboarding now.)"
 a water slide and bodyboarding.)"
 "1749/9039 1749/14811","line","Player","4","b53b62aafdee92b0e388b67caa37646ed83ebe383369671d35ac5b32d5f82822",": (..."
 "1749/9048 1749/9104","line","Player","12","9619aa9ab10365b6c0f88ebae0805cefa992196e5a7055f9b512ac5207681fca","'s not out yet.)"
-"8/8542 384/8238 705/10655 1749/9076 2120/8263 12633/9226 12931/8170 13337/9872","line","Player","23","276a74c6273e09d7ad2fc0b3a3469fb2ebb502e1d797844753b77c1820e797cc",": (Hmm...
+"1749/9076 2120/8263 12633/9226 12931/8170 13337/9872","line","Player","23","276a74c6273e09d7ad2fc0b3a3469fb2ebb502e1d797844753b77c1820e797cc",": (Hmm...
 "
+"8/8542 384/8238 705/10655","line","Player","23","276a74c6273e09d7ad2fc0b3a3469fb2ebb502e1d797844753b77c1820e797cc",": (Hmm...
+Is "
 "384/8399 1749/9143","line","Yukiko, Hotaru","10","697f5db7249f07993e3f069a41524475fa5051d1d114e051a374eececdf8032c","Here I am!"
 "1749/9442","line","Yukiko","22","8f5a8a15a40bb7da81480736301b526db62a0edf9899710be4a81417e7de35c3","Does this look okay on me?"
 "1749/9498","line","Yukiko","26","29a30c1c78e6a30d0dd30630600e0bbedbe296c0ce2c06904f9380f79b8198aa","H-How do I look in this...?"
@@ -206,7 +208,8 @@ Actually, "
 "1749/16836","line","Yukiko","47","2990a900c5913cb7f32717947974f0bc8f51aa3cfa4c9e0d81ce347e7355aa79","It's a little scary,
 but it's lots of fun, huh?"
 "1749/17200","line","Yukiko","32","2e10aa07bfbcae424dbbf63ee7f3cba105daf6a0f92fe7f349821b99c6d194c4","It's fun every single time!"
-"8/8503 8/22211 384/2725 384/8201 705/10616 705/25733 1749/17241 2120/8226 12633/9189 12931/8133 13337/8262 13337/9837","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
+"8/22211 384/2725 705/25733 1749/17241 2120/8226 12633/9189 12931/8133 13337/8262 13337/9837","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": ("
+"8/8503 384/8201 705/10616","line","Player","2","94039c9883867a50fdac1544dcddfc379630e0fbb07fbfd7530bb650e01e254b",": (Is "
 "1749/17248","line","Player","28","e09fe132c5d99fb4ef459bd66de87f4ba88bcd59835077ab2b21575b2d65b17b","'s having
 fun. Good.)"
 "1749/17439","line","Yukiko","76","94d0f7b5f708a462a6cad1f4f6dd2bdc8684a6299b066cc033a6982cc6dbc133","Oh... The water slide has
@@ -431,8 +434,8 @@ but "
 "705/9178","line","Player","35","49f0a2090c82009fc9453127d18a8653108a40ab9e5236797efd3553c010df77",": Can't wait. Shall we go in?"
 "705/9415","line","Rika","16","d7d35e50839b659f0970ac8591f5ff044e1f8bccc62ce4ab4e6281bda034335f","Well, let's go."
 "705/9465","line","Rika","12","7426001911cbdcd4a272c2f86ff9337f271589b836c7c8aa73303b6151ba15cf","Hurry up!"
-"8/8510 8/8570 705/10623","line","Player","16","3a28cd2bfadf882fd14cd25e24e382616a3b12efbc488d18ce76ef901a1e9708",", ready yet?)"
-"705/10683","line","Player","14","f795ced0a65153c7e2ebd322714f0ec786ab73dc0ce7f7f7214bfae42ee5e707",", ready yet?)"
+"8/8510 8/8570 705/10623","line","Player","16","3a28cd2bfadf882fd14cd25e24e382616a3b12efbc488d18ce76ef901a1e9708"," ready yet?)"
+"705/10683","line","Player","14","f795ced0a65153c7e2ebd322714f0ec786ab73dc0ce7f7f7214bfae42ee5e707"," ready yet?)"
 "705/10724 13337/9939","line","Rika, Kazumi","12","a30029ea1dded5c73c32858dd1ee8d3b99a3b080b0803fa9d4e459e2ad53a4b0","I'm back!"
 "705/11168","line","Rika","86","f0d3dcd80ca4b19db050c8e8785e7058db38f7ace5adfac95721759402f1e03c","Hmm, so that's your reaction
 to a swimsuit? Not what I
@@ -1117,7 +1120,7 @@ Just like a beach shack."
 "8/14646","addressed","Chitose","18","efe1a301375bbd99b3c687ef54f32317aa3526ac8c3d33edab5169958f0d96fd","Can ya swim?"
 "8/14673","choice","Menu","28","e256d858f1216a5c4d2752332f4cda2e2ee4e03f77a1e59ee11abc8d5398836d","Leave it to me!"
 "8/14704","choice","Menu","20","c39ddddcd8ad7ee70c4bba7572a5a6499051ef3ab1fb8f8f9ec21ca4c46e33b9","About average."
-"8/14727","choice","Menu","30","4804811f219a85df35a473bb9352237d096690b42a8611769c56ee63af0442e5","I used to sink."
+"8/14727","choice","Menu","30","4804811f219a85df35a473bb9352237d096690b42a8611769c56ee63af0442e5","I used to be hopeless."
 "8/14953","line","Chitose","70","8585eb4cbec799c3dc0ea23c2933174aef6345096ffc9f19f34ed31d1aadd7ee","Ooh, confident!
 I'm a pretty good swimmer too.
 Let's race later!"
@@ -1152,7 +1155,7 @@ You're makin' me blush."
 are starin' at me. Just me?"
 "8/17832","direct","Menu","31","71ba9f578eac4b4bf5561d81913859342e4ba1c4ca391592e833b93d06d66c02","All eyes on you."
 "8/17866","choice","Menu","26","8af6246608baeeeae6c50bb775e0aacb61e3c6f5bf1cb54b775f414bfeab1070","Careful. It's risky."
-"8/17895","choice","Menu","36","b9aad6e12608274f3902280616ca57bc30799dd0bfed28ad5000fa8a816a12da","Maybe it's me..."
+"8/17895","choice","Menu","36","b9aad6e12608274f3902280616ca57bc30799dd0bfed28ad5000fa8a816a12da","Maybe they're eyeing me."
 "8/17979","line","Chitose","58","df64dc4e69d85ecbf9dd482157c022d6fe4c4c6fec2689605e7c09407fd03cab","Hehe... Am I THAT irresistible?
 What a heartbreaker!"
 "8/18145","line","Chitose","27","cb3e46234415bff990d0395cb5d6809a27b9de251602c641a7f8bb31cd95ec86","No problem! "
@@ -1241,7 +1244,7 @@ but obviously we're takin'
 the Rapids!"
 "8/24322","choice","Menu","14","9a2abc650c22364e440fc817371d2fd51864f76a6d946d3f477791dd64224383","Okay!"
 "8/24339","choice","Menu","36","35219173e177f8dcc2d79ab3553777a830d8aa72e2b93c0846fdda150bcf992b","Why not the Easy one?"
-"8/24378","choice","Menu","34","73bc021a7227c4ce720b85a8ac8ec496fe7d8a6f210b2a6851c8a26d389e2be1","No fear together!"
+"8/24378","choice","Menu","34","73bc021a7227c4ce720b85a8ac8ec496fe7d8a6f210b2a6851c8a26d389e2be1","It's less scary with me!"
 "8/24460","line","Chitose","37","f2b7efb7dafdc7d20395ac98bd20ff4a41b9e0de4def1f2ca9ea1b1f383ad1c4","More thrills, more fun!"
 "8/24605","line","Chitose","33","1abb7b35353ad596c56b92ce22a6b29d8334d03d7a21f495ba7c31244bf0259d","Whaaat? That one's for kids!"
 "8/24750","line","Chitose","35","c770b6a12e69b779383ba2e4f4df51463bb38d27df1369c9ab8256da7d250af3","...I'd be fine on my own,
@@ -2376,7 +2379,7 @@ Don't worry about it."
 "384/6758","line","Player","34","9768f78dc765dafd71d34f11bc8d62f661ca24f750de57fee188b2013a62a0be",": Let's go get changed."
 "384/6952 384/7000","line","Hotaru","14","a5cd63561cf7072e521bd9c807906104bd2e5bdc737445535371c693eb1e4d4d","Yes, quite."
 "384/7048","line","Hotaru","14","d4f3867337ab33e03be82d834a0e0030bbf9b149276b98ffa89c614804bbbdde","Yes... OK."
-"384/8208 384/8266","line","Player","14","58bce8e7dece679693a4034973deee2e773791549317ecf670c4b649aa873298",", ready yet?)"
+"384/8208 384/8266","line","Player","14","58bce8e7dece679693a4034973deee2e773791549317ecf670c4b649aa873298"," ready yet?)"
 "384/8621 384/10420","line","Hotaru","49","c8e9d0d2a95230013df9b626b6de4b3b56d5b13f2bde4f1608069d22ec0e2163","I'm sorry. It took
 me a while to change..."
 "384/8932 384/11262","line","Hotaru","64","83bdd93e34e2715b192a7085b8043af72e97614f9d7a481d0f02b01616f3746d","Oh, r-really? Thank you...
