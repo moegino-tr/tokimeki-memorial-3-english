@@ -44,7 +44,7 @@ import webart
 INPUT, SCRIPT, STATE = 0x1000000, 0x1040000, 0x1140000
 # Independently reviewed SLPM-65080 setup block, including the selection
 # buttons, prompts, birthday tables, padding and checksum. No precedes Yes.
-SETUP_SHA256 = 'c7a6ccf6205a154e19ccf1e5e83bee1875ba5d03f3a24b227a5582a3fc8f9151'
+SETUP_SHA256 = '405124693d164a3cc13e639d43ce2e8c8393b236326d8bc0f44cb0203a9b39db'
 SYSTEM_SHA256 = '455fe5eef93c0368aab9e230040ecb7df779d2c5c1241a37586abec9b8c41ccb'
 CLUB_HEADERS = (4, 3, 4, 13, 2, 15, 15, 15, 6, 13, 3, 3, 4, 3, 3, 15, 15, 15, 4, 3)
 WALK_HEADERS = (150, 150, 137, 166, 166, 158, 142, 142, 134, 143, 143, 133,
@@ -113,6 +113,68 @@ def check_setup(preview):
     preview.seek(3770064)
     check(hashlib.sha256(preview.read(24576)).hexdigest() == SYSTEM_SHA256,
           "System menu differs from the reviewed preview")
+    check_birthday_layout(preview, block)
+
+
+def check_birthday_layout(preview, block):
+    """Compare the setup overlay's actual text, hit areas and selection frames."""
+    machine = Machine(preview)
+    cpu = machine.cpu
+    cpu.mem_write(0x100000, block)
+    labels, areas, frames, tiles, cells = [], [], [], [], []
+
+    def get(name):
+        return cpu.reg_read(getattr(reg, 'UC_MIPS_REG_' + name)) & 0xffffffff
+
+    def position():
+        return struct.unpack('<ff', struct.pack('<II', get('F12'), get('F13')))
+
+    def record(cpu, pc, *_):
+        if pc == 0x10c530:
+            text = bytes(cpu.mem_read(get('A2'), 8)).split(b'\0')[0].decode('cp932')
+            labels.append((get('A0'), get('A1'), text))
+        elif pc == 0x2ff1a8:
+            areas.append((get('A1'), get('A2'), get('A3')))
+        elif pc == 0x10c170:
+            frames.append((*position(), 23 * get('A2')))
+        elif pc == 0x10bcc8:
+            tiles.append(int.from_bytes(cpu.mem_read(get('A0'), 2), 'little'))
+        elif pc == 0x10c368:
+            cells.append(position())
+
+    # Isolate the two drawing loops in this private machine. Run the
+    # cursor routine itself, capturing the sprite it asks the game to draw.
+    for pc in (0x10c530, 0x2ff1a8, 0x10bcc8, 0x10c368, 0x2fed40, 0x2ff430,
+               0x20a2a0, 0x2aecc0, 0x10c478, 0x103268, 0x2d5620):
+        cpu.mem_write(pc, struct.pack('<II', 0x03e00008, 0))
+    cpu.mem_write(0x103268+4, struct.pack('<I', 0x24020002))  # return a valid sign
+    for pc in (0x10c530, 0x2ff1a8, 0x10c170, 0x10bcc8, 0x10c368):
+        cpu.hook_add(uc.UC_HOOK_CODE, record, begin=pc, end=pc)
+    # The name keyboard and confirmation buttons share the sprite selector.
+    for mode, width in ((0, 1), (2, 1), (0, 3)):
+        machine.run(0x10c170, A0=STATE, A1=mode, A2=width)
+    check(tiles == [11, 11, 13], "Changed name or confirmation cursor")
+
+    # The list starts in April. Its entries are months, blood types, days.
+    for month, days in enumerate((30, 31, 30, 31, 31, 30, 31, 30, 31, 31, 28, 31)):
+        for day in range(days):
+            for rows in (labels, areas, frames, tiles, cells):
+                rows.clear()
+            cpu.mem_write(STATE, bytes(0x100))
+            cpu.mem_write(STATE+0xf0, bytes([day % 4, month, day]))
+            cpu.mem_write(STATE+0x62, bytes([11, 17+day]))
+            machine.run(0x10efd8, A0=STATE)
+            check(len(labels) == len(areas) == 16+days, "Wrong birthday grid length")
+            for (x, y, text), area in zip(labels, areas):
+                pad = len(text) - len(text.lstrip())
+                check(area == (x+23*pad, y, 23*len(text.strip())), f"Wrong hit area for {text}")
+            expected = [areas[i] for i in (month, 12+day%4, 16+day)]
+            check(frames == expected, "Birthday highlights disagree with hit areas")
+            check(tiles == [{23: 11, 46: 29, 69: 30}[w] for x, y, w in expected],
+                  "Wrong birthday outline sprite")
+            machine.run(0x10c990, A0=STATE)
+            check(sorted(cells) == [(x, 20) for x in (144, 168, 192, 240, 264, 302, 326, 350, 515, 539)],
+                  "Birthday readout cells are misaligned")
 
 
 def graduation_results():

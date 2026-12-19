@@ -435,8 +435,53 @@ CELLS = {
     **{0x3b9468+8*i: v for i, v in enumerate(('AB', 'O', 'B', 'A'))},
     **{0x3b9488+8*i: v for i, v in enumerate(
         'Mar Feb Jan Dec Nov Oct Sep Aug Jul Jun May Apr'.split())},
-    **{0x3b94e8+8*i: str(31-i) for i in range(31)},
+    **{0x3b94e8+8*i: f'{31-i:2d}' for i in range(31)},
 }
+
+
+def birthday_layout(data):
+    """Align the setup overlay's text, selectable areas and cursor sprites."""
+    routines = data[0xc170:0xc2b0] + data[0xc990:0xcc38] + data[0xefd8:0xf5b0]
+    if (hashlib.sha256(routines).hexdigest() !=
+            '7bb88d8d54d5fced50db43788f20f33964beca47020060a3e71b6983a1dba159'
+            or data[0x77a60:0x77a68] != b'%s%s\0\0\0\0'):
+        raise ValueError("Unexpected birthday selection layout")
+
+    # Month names always occupy three cells. Blood types lost the 型
+    # suffix, leaving one letter for A/B/O and two for AB.
+    data[0xf0d0] = 3
+    struct.pack_into('<I', data, 0xf294, 0x24100002)  # s0 = 2 for AB
+    data[0xf268] = 1
+
+    # Right-align the day in two cells. Inset by half a 23-pixel cell
+    # in the old three-cell column for text, hit area and both outlines.
+    data[0xf3d8] = 2
+    data[0xf40c] = 1
+    for pos in (0xf3f8, 0xf450, 0xf4cc, 0xf524):
+        data[pos] = 56 + 11
+
+    # The birthday sprite bank has a solid tile at width 1. Reuse the
+    # keyboard's one-cell outline there. Compute the pulse in v0 so t0
+    # can hold (width < 2). Keep the keyboard and wider frames intact.
+    struct.pack_into('<4I', data, 0xc1dc, 0x000310c0, 0x2e480002, 0x24443fff, 0x28430000)
+    struct.pack_into('<I', data, 0xc200, 0x11000002)  # beqz t0, 0xc20c
+
+    # The live readout advances in 24-pixel cells. Separate month and
+    # day by a full-width space and drop the indent for short Japanese
+    # zodiac names now that all twelve abbreviations are three letters.
+    data[0x77a60:0x77a68] = b'%s\x81@%s\0\0'
+    struct.pack_into('<I', data, 0xca78, 0x1000000b)
+
+    # Draw three background cells for month and sign, two for day and
+    # blood. Count down in s1 and skip both shorter fields on pass 3.
+    struct.pack_into('<2I', data, 0xcb54, 0x24110002, 0x0000802d)
+    struct.pack_into('<3I', data, 0xcb64, 0, 0x2631ffff, 0)
+    struct.pack_into('<5I', data, 0xcb94, 0x06200009, 0x260200f0, 0x44826000,
+                     0x0240202d, 0x46806320)
+    struct.pack_into('<4I', data, 0xcbe8, 0x0620000b, 0x44906000, 0x0240202d, 0x46806320)
+    # s0 includes the blood field's x origin (515). Advance to the
+    # next column by adding 24 - 515 in the branch delay slot.
+    struct.pack_into('<3I', data, 0xcc0c, 0, 0x1000ffd3, 0x2610fe15)
 
 
 def string(data, text, wide=False):
@@ -615,6 +660,7 @@ def replacements(iso, elf, data5, setup, checksum):
         if offset in sources and hashlib.sha256(data).hexdigest() != sources[offset]:
             raise ValueError(f"Unexpected source for menu at {offset}")
         if offset == setup[0]:
+            birthday_layout(data)
             for address, text in (PROFILE | CELLS).items():
                 i = data5 + address - offset
                 value = string(data[i:i+80], text, address in CELLS)
