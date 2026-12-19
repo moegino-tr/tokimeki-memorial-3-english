@@ -80,6 +80,8 @@ Save your changes in your fork. Keep disc images, Japanese exports, saves and fi
 
 Use a fresh output path with at least 4.7 GB free. For Play! only, add `--play` to the build command. See [build details](tm3/PREVIEW.md#building-a-new-iso) for disc verification and drive requirements.
 
+The standard PS2 and PCSX2 build includes the v0.7.1 fix for the 100 m dash freeze on original hardware. The dash keeps its Japanese audio and English button prompt. Only the `--play` build adds captions during the dash. The three-legged race and tug-of-war keep their captions in both builds.
+
 ```sh
 python3 -B story.py "/path/to/Japan.iso" --output "/private/path/English-test.iso"
 ```

@@ -1,14 +1,17 @@
 import csv
+import hashlib
 import io
 import struct
 import unittest
 from unittest.mock import patch
 
+import activities
 import captions
 import cinema
 import fieldday
 import schoolhall
 import minivoices
+import story
 
 
 class CaptionTest(unittest.TestCase):
@@ -108,6 +111,37 @@ class CaptionTest(unittest.TestCase):
                 for off, delay in voices:
                     op = 0x08000000 if off in (0x4774, 0x49c8) else 0x0c000000
                     self.assertEqual(struct.unpack_from('<II', data, off), (op | 0x432e0, delay))
+
+    def test_dash_keeps_retail_calls_on_ps2(self):
+        # A synthetic dash overlay with the original call and delay instructions.
+        sector = 2108
+        size = activities.SOURCES[sector][0]
+        source = bytearray(size * story.SECTOR)
+        source[0x17e08:0x17e28] = b'Original 100 m dash prompt'.ljust(32, b'\0')
+        frame, voices = fieldday.EVENTS[sector]
+        struct.pack_into('<II', source, frame, 0x0c04096a, 0x2404002f)
+        for site, delay in (*voices, *minivoices.CALLS[sector]):
+            call = 0x0807bf54 if site in (0x4774, 0x6954) else 0x0c07bf54
+            struct.pack_into('<II', source, site, call, delay)
+        source[-4:] = story.checksum(source[:-4])
+        iso = io.BytesIO()
+        pos = sector * story.SECTOR
+        iso.seek(pos)
+        iso.write(source)
+        sources = {sector: (size, hashlib.sha256(source).hexdigest())}
+        with patch.object(activities, 'SOURCES', sources):
+            args = (iso, 0, story.checksum, story.lettering)
+            console = activities.replacements(*args)[pos]
+            play = activities.replacements(*args, dash_captions=True)[pos]
+
+        expected = source.copy()
+        expected[0x17e08:0x17e28] = b'Press Circle.'.ljust(32, b'\0')
+        expected[-4:] = story.checksum(expected[:-4])
+        self.assertEqual(console, expected)
+        self.assertEqual(play[-4:], story.checksum(play[:-4]))
+        changed = {p for p in range(0, len(play)-4, 4) if play[p:p+4] != console[p:p+4]}
+        self.assertEqual(changed, {0x3554, 0x3644, 0x3768, 0x3800, 0x3c88, 0x3f18,
+                                   0x41b0, 0x4774, 0x6954})
 
     def test_tracks(self):
         shows = captions.read_cues('planetarium.csv', captions.SHOWS, captions.DURATIONS)

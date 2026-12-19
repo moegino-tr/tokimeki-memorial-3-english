@@ -1534,7 +1534,7 @@ class Machine:
             table[28*i:28*i+8] = before[28*i:28*i+8]
         check(table == before, "Changed item flags, gift values or empty records")
 
-    def check_fieldday(self, preview):
+    def check_fieldday(self, preview, *, dash_captions=False):
         """Run the announcer and starter through all three event overlays."""
         cpu = self.cpu
         preview.seek(3890696192+2082*2048)
@@ -1599,6 +1599,16 @@ class Machine:
                 cpu.mem_write(0x110000, preview.read(0x5000))
                 cpu.ctl_remove_cache(0x110000, 0x115000)
                 frame()
+                if sector == 2108 and not dash_captions:
+                    # The PS2 build plays the original sounds without a caption panel.
+                    for site, sound in ((announce, 0xa1011c), (skip, 0x1516),
+                                        (stop, 0xffffffff), (0x3c88, 0xffffffff),
+                                        (0x3f18, 0xa10118), (call, 0xa10119)):
+                        start(site, sound)
+                        frame()
+                    start(0x4774, 0xa10118, tail=48)
+                    frame()
+                    continue
                 play(announce, 0xa1011c+i, tracks[i])
                 for address, sound in ((skip, 0x1516), (stop, 0xffffffff)):
                     start(announce, 0xa1011c+i)
@@ -1615,13 +1625,14 @@ class Machine:
             for h in hooks:
                 cpu.hook_del(h)
 
-    def check_cheers(self, original, preview):
+    def check_cheers(self, original, preview, *, dash_captions=False):
         """Exercise each ID from the retail reaction lists, including repeats."""
         cpu = self.cpu
         preview.seek(3890696192+2082*2048)
         cpu.mem_write(0x100000, preview.read(26*2048))
         clips = minivoices.lines()
         seen = set()
+        audio_only = set()
         panels, lines, draws = [], [], []
 
         def observe(cpu, pc, *_):
@@ -1678,6 +1689,10 @@ class Machine:
                   f"Minigame audio {sector}/{site:x}/{sound:x}")
 
         def verify(sound):
+            if sector == 2108 and not dash_captions:
+                audio_only.add(sound)
+                frame()
+                return
             seen.add(sound)
             ticks, text = clips[sound]
             frame(text)
@@ -1744,13 +1759,13 @@ class Machine:
                             verify(sound)
                 choose(callers[0], 0x110001)
                 frame()
-            check(seen == clips.keys(), 'Minigame voice list changed')
+            check(seen | audio_only == clips.keys(), 'Minigame voice list changed')
             return len(seen)
         finally:
             for hook in hooks:
                 cpu.hook_del(hook)
 
-    def check_activities(self, original, preview):
+    def check_activities(self, original, preview, *, dash_captions=False):
         # Read pointer lists from the overlays. Bowling shares one line
         # between the timing prompts and the pillow tutorial has pauses.
         tables = {3093: (0xe4e8, 11, 4), 3364: (0xc6e0, 24, 8),
@@ -1807,6 +1822,10 @@ class Machine:
                     label = wide(inventory.ITEMS[item-1][0])
                     check(new[p:p+32] == label.ljust(32, b'\0'), f"Prize {i} in {sector}")
                     restored[p:p+32] = old[p:p+32]
+            if sector == 2108 and not dash_captions:
+                # After restoring the prompt, the whole dash overlay must match Japan.
+                check(restored == old[:-4], "Changed 100 m dash code on PS2")
+                continue
             if sector == 2082:
                 check(not any(old[0xcb80:-4]), "Sports Day program storage")
                 restored[0xcb80:] = old[0xcb80:-4]
@@ -4595,7 +4614,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('original', type=Path)
     parser.add_argument('preview', type=Path)
-    parser.add_argument('--play', action='store_true', help='verify the Play! controller option')
+    parser.add_argument('--play', action='store_true', help='verify Play! input and dash captions')
     args = parser.parse_args()
     with args.original.open('rb') as original, args.preview.open('rb') as preview:
         check(story.sha256(original) == story.SHA256, "Wrong disc")
@@ -4681,11 +4700,11 @@ def main():
         print("Graduation scroll passed 1,061 branch targets and 1,537 simulated results.")
         Machine(preview).check_diaries(original, preview)
         print("The page reader and line counter passed all 1,620 entries and 311 titles.")
-        Machine(preview).check_fieldday(preview)
+        Machine(preview).check_fieldday(preview, dash_captions=args.play)
         print("Sports Day announcements, starter, skips and restarts passed.")
-        count = Machine(preview).check_cheers(original, preview)
+        count = Machine(preview).check_cheers(original, preview, dash_captions=args.play)
         print(f"{count} minigame voice captions, timers and sound calls passed.")
-        machine.check_activities(original, preview)
+        machine.check_activities(original, preview, dash_captions=args.play)
         print("Four minigame tutorials, three prompts and both 21-prize lists passed.")
         machine.check_stars(original, preview)
         print("The game printed 34 dialogue spans, 10 sample names and 17 horoscopes with cursor.")
