@@ -671,6 +671,7 @@ class Machine:
             codes = {' ': 32, '/': 96, **{str(i): 84+i for i in range(10)}}
             check(self.cpu.mem_read(STATE+0x74, 12) == bytes(codes[c] for c in text),
                   f"Invalid date display for {text}")
+        self.check_activity_labels()
         self.check_event_labels()
         self.check_calendar_names(original)
         preview.seek(3891685376)
@@ -678,6 +679,23 @@ class Machine:
         check(story.checksum(block[:-4]) == block[-4:], "Outfit overlay checksum")
         for pos, word in ((0x36b58, 'None'), (0x36b68, 'Off')):
             check(block[pos:pos+16] == wide(word).ljust(16, b'\0'), "Wrong equipment option")
+
+    def check_activity_labels(self):
+        # Read both icon lists. Skip the draw call between measuring the
+        # string and sizing the box, which preserves s0 and s3.
+        cpu = self.cpu
+        for table, count in ((0x426a28, 10), (0x426ad0, 9)):
+            for i in range(count):
+                addr, = struct.unpack('<I', cpu.mem_read(table + 12*i, 4))
+                label = menu.COMMANDS[addr].encode('ascii')
+                check(cpu.mem_read(addr, len(label)+1) == label + b'\0',
+                      f"Bad activity name at {addr:x}")
+                for scale in (0.5, 1.0):
+                    cpu.mem_write(STATE+16, struct.pack('<f', scale))
+                    self.run(0x25a080, stop_before=0x25a090, V0=len(label))
+                    width = self.run(0x25a0b4, stop_before=0x25a140, S2=STATE)
+                    expected = round(len(label) * 12 * 0.8 * scale) - 4
+                    check(width == expected, f"Wrong box width for {label!r} at {scale}")
 
     def check_event_labels(self):
         self.scalar_strings()

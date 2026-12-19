@@ -104,6 +104,23 @@ class StoryTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "calendar data"):
             menu.calendar_names(io.BytesIO(), menu.BIAS)
 
+    def test_activity_label_width(self):
+        source = io.BytesIO()
+        start = 0x25a084 - 0x1d7ec0
+        step = 0x25a0f8 - 0x1d7ec0
+        source.seek(start)
+        source.write(bytes.fromhex('42801300'))
+        source.seek(step)
+        source.write(bytes.fromhex('c041013c'))
+        self.assertEqual(menu.activity_labels(source, 0),
+                         {start: bytes.fromhex('00801300'), step: bytes.fromhex('4041013c')})
+        for offset in (start, step):
+            damaged = io.BytesIO(source.getvalue())
+            damaged.seek(offset)
+            damaged.write(b'!')
+            with self.assertRaisesRegex(ValueError, "activity label"):
+                menu.activity_labels(damaged, 0)
+
     def test_break_labels(self):
         titles = [menu.COMMANDS[a] for a in range(0x604a30, 0x604a80, 16)]
         self.assertEqual([t.strip() for t in titles],

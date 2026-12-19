@@ -526,6 +526,21 @@ def event_labels(iso, elf):
             table+4: struct.pack('<I', 0x607b10)}
 
 
+def activity_labels(iso, elf):
+    # The box above a highlighted icon used floor(bytes / 2) * 24.
+    # Count 12 pixels per byte so the last half-width letter fits too.
+    # The game's scale, opening animation and border stay the same.
+    patches = {}
+    for pc, old, new in ((0x25a084, 0x00138042, 0x00138000),   # srl s0,s3,1 -> sll s0,s3,0
+                         (0x25a0f8, 0x3c0141c0, 0x3c014140)):  # 24.0 -> 12.0
+        offset = elf + pc - 0x1d7ec0
+        iso.seek(offset)
+        if iso.read(4) != struct.pack('<I', old):
+            raise ValueError(f"Unexpected activity label instruction at {pc:x}")
+        patches[offset] = struct.pack('<I', new)
+    return patches
+
+
 def break_label(raw):
     # This banner has a 16-byte stack buffer. Its colour prefix takes
     # three bytes and the terminator takes one. A 14-letter label such
@@ -550,6 +565,7 @@ def replacements(iso, elf, data5, setup, checksum):
     iso.seek(offset)
     patches[offset] = break_label(iso.read(80))
     patches.update(event_labels(iso, elf))
+    patches.update(activity_labels(iso, elf))
     # The running date is built separately from sprite 49. Its byte codes
     # are sprite IDs + 0x30, except 0x20 (space). Leave the weekday lookup
     # intact and only change the three literal suffixes to show YYYY  M/D.
