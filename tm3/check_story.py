@@ -1,5 +1,6 @@
 """Test the preview with routines from the user's disc (optional Unicorn 2.1.4)."""
 import argparse
+import datetime
 import hashlib
 import re
 import struct
@@ -724,15 +725,6 @@ class Machine:
                 gap = -(start+size) % 16
                 check(original.read(gap) == preview.read(gap),
                       f"Changed padding after texture at {base+start}")
-        # Feed packed calendar values to the running date formatter. Stop
-        # just before the call which looks up the weekday in the save data.
-        for value, text in ((0x07d20408, '2002   4/ 8 '), (0x07d20c1f, '2002  12/31 ')):
-            self.cpu.mem_write(STATE+0x74, b' '*12)
-            self.run(0x27b568, stop_before=0x27b628, S1=STATE, S0=STATE+0x74,
-                     S2=STATE+0x7a, S4=32, V0=value)
-            codes = {' ': 32, '/': 96, **{str(i): 84+i for i in range(10)}}
-            check(self.cpu.mem_read(STATE+0x74, 12) == bytes(codes[c] for c in text),
-                  f"Invalid date display for {text}")
         self.check_activity_labels()
         self.check_event_labels()
         self.check_calendar_names(original)
@@ -795,6 +787,24 @@ class Machine:
 
         days = read(0x413858, 1096*4)
         check(cpu.mem_read(0x413858, len(days)) == days, 'Calendar dates changed')
+        # Run the entire date formatter, including weekday and holiday lookup.
+        # The S sprites are separate even though the letters look identical.
+        codes = {' ': 32, '/': 96, **{str(i): 84+i for i in range(10)}}
+        cpu.mem_write(STATE+0x5c, struct.pack('<I', INPUT))
+        for day, (word,) in enumerate(struct.iter_unpack('<I', days)):
+            date = datetime.date(2002, 4, 1) + datetime.timedelta(days=day)
+            text = f'{date.year}  {date.month:2}/{date.day:2} '
+            weekday = date.isoweekday() % 7
+            palette = 2 if weekday == 6 else (word >> 6) & 1
+            cpu.mem_write(INPUT, struct.pack('<H', day))
+            cpu.mem_write(STATE+0x74, b' '*12)
+            cpu.mem_write(STATE+0x81, b'\xff')
+            cpu.mem_write(STATE+0xc1, b'\xff')
+            self.run(0x27b550, 0x27b74c, S1=STATE)
+            check(cpu.mem_read(STATE+0x74, 12) == bytes(codes[c] for c in text)
+                  and cpu.mem_read(STATE+0x81, 1)[0] == 0x62 + weekday
+                  and cpu.mem_read(STATE+0xc1, 1)[0] == palette,
+                  f'Invalid date display or weekday color for {date}')
         names = struct.unpack('<18I', read(0x413810, 72))
         holidays = 0
         for day, (word,) in enumerate(struct.iter_unpack('<I', days)):

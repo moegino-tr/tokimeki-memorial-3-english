@@ -604,6 +604,46 @@ def break_label(raw):
     return bytes(result)
 
 
+def running_date(iso, elf):
+    # The running date is built separately from sprite 49. Its byte codes
+    # are sprite IDs + 0x30, except 0x20 (space).
+    patches = {}
+    for pc, old, new in ((0x27b580, 0x60, 0x20), (0x27b5dc, 0x63, 0x60)):
+        offset = elf + pc - 0x1d7ec0
+        iso.seek(offset)
+        if iso.read(4) != struct.pack('<I', 0x24020000 | old):
+            raise ValueError(f"Unexpected date instruction at {pc:x}")
+        patches[offset] = bytes([new])
+    # Both weekend initials are S. Use the HUD's blue palette on Saturday
+    # and the game's normal day-off flag (red or white) on every other day.
+    # Reuse s4 for the trailing space and keep the date pointer in s2.
+    offset = elf + 0x27b614 - 0x1d7ec0
+    iso.seek(offset)
+    if iso.read(60) != struct.pack(
+            '<15I', 0x24020062, 0xa222007f, 0x24630024, 0x8e22005c, 0xa223007e,
+            0x0c08bbea, 0x84440000, 0x8e23005c, 0x24420062, 0xa2220081,
+            0x0c08c34a, 0x94640000, 0x10000041, 0xa22200c1, 0):
+        raise ValueError("Unexpected running date formatter")
+    patches[offset] = struct.pack(
+        '<15I',
+        0x24130006,  # li s3,6 (Saturday)
+        0xa234007f,  # sb s4,0x7f(s1)
+        0x24630024,  # addiu v1,v1,0x24
+        0x8e32005c,  # lw s2,0x5c(s1)
+        0xa223007e,  # sb v1,0x7e(s1)
+        0x0c08bbea,  # jal 0x22efa8 (weekday)
+        0x86440000,  # lh a0,0(s2)
+        0x24430062,  # addiu v1,v0,0x62
+        0xa2230081,  # sb v1,0x81(s1)
+        0x10530003,  # beq v0,s3,0x27b648
+        0x24020002,  # li v0,2 (blue)
+        0x0c08c34a,  # jal 0x230d28 (day off)
+        0x96440000,  # lhu a0,0(s2)
+        0x10000040,  # b 0x27b74c
+        0xa22200c1)  # sb v0,0xc1(s1)
+    return patches
+
+
 def replacements(iso, elf, data5, setup, checksum):
     patches = {}
     offset = elf + 0x27e7ac - 0x1d7ec0
@@ -611,16 +651,7 @@ def replacements(iso, elf, data5, setup, checksum):
     patches[offset] = break_label(iso.read(80))
     patches.update(event_labels(iso, elf))
     patches.update(activity_labels(iso, elf))
-    # The running date is built separately from sprite 49. Its byte codes
-    # are sprite IDs + 0x30, except 0x20 (space). Leave the weekday lookup
-    # intact and only change the three literal suffixes to show YYYY  M/D.
-    for pc, old, new in ((0x27b580, 0x60, 0x20), (0x27b5dc, 0x63, 0x60),
-                         (0x27b614, 0x62, 0x20)):
-        offset = elf + pc - 0x1d7ec0
-        iso.seek(offset)
-        if iso.read(4) != struct.pack('<I', 0x24020000 | old):
-            raise ValueError(f"Unexpected date instruction at {pc:x}")
-        patches[offset] = bytes([new])
+    patches.update(running_date(iso, elf))
     patches.update(calendar_names(iso, elf))
     for address, text in COMMANDS.items():
         if any(lo <= address < hi for lo, hi in (HOLIDAYS, SCHEDULE)):
