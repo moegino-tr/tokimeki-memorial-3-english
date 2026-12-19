@@ -45,7 +45,7 @@ import webart
 INPUT, SCRIPT, STATE = 0x1000000, 0x1040000, 0x1140000
 # Independently reviewed SLPM-65080 setup block, including the selection
 # buttons, prompts, birthday tables, padding and checksum. No precedes Yes.
-SETUP_SHA256 = '405124693d164a3cc13e639d43ce2e8c8393b236326d8bc0f44cb0203a9b39db'
+SETUP_SHA256 = '1ab250904f0f430746f498eab2f8757083cb379283241137a816beff13b09d5f'
 SYSTEM_SHA256 = '455fe5eef93c0368aab9e230040ecb7df779d2c5c1241a37586abec9b8c41ccb'
 CLUB_HEADERS = (4, 3, 4, 13, 2, 15, 15, 15, 6, 13, 3, 3, 4, 3, 3, 15, 15, 15, 4, 3)
 WALK_HEADERS = (150, 150, 137, 166, 166, 158, 142, 142, 134, 143, 143, 133,
@@ -114,7 +114,30 @@ def check_setup(preview):
     preview.seek(3770064)
     check(hashlib.sha256(preview.read(24576)).hexdigest() == SYSTEM_SHA256,
           "System menu differs from the reviewed preview")
+    check_file_layout(preview, block)
     check_birthday_layout(preview, block)
+
+
+def check_file_layout(preview, block):
+    """Run the Data Select button setup for pad and mouse in both menus."""
+    machine = Machine(preview)
+    cpu = machine.cpu
+    cpu.mem_write(0x100000, block)
+    for mouse in (0, 1):
+        left, right, width = (92, 147, 92) if mouse else (72, 161, 78)
+        for playing in (0, 1):
+            cpu.mem_write(0x945ff4, bytes([mouse]))
+            cpu.mem_write(0x13269a, struct.pack('<H', playing))
+            cpu.mem_write(0x907068, bytes(40))
+            machine.run(0x1004ec, stop_before=0x100580)
+            areas = [struct.unpack('<4hB', cpu.mem_read(0x907068+i*10, 9))
+                     for i in range(4)]
+            expected = [(43, 34, left, 12, 1+playing)]
+            if not playing:
+                expected.extend([(43, 48, left, 12, 4), (right, 48, width, 12, 5)])
+            expected.append((right, 34, width, 12, 3))
+            check([area for area in areas if area[-1]] == expected,
+                  f"Data Select hit areas changed (mouse={mouse}, playing={playing})")
 
 
 def check_birthday_layout(preview, block):

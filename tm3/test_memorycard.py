@@ -79,6 +79,14 @@ class CardTest(unittest.TestCase):
             memorycard.voice(bytearray(1424), bytes(72), None)
         memorycard.verify(b'card', hashlib.sha256(b'card').hexdigest())
 
+    def test_file_labels_centered(self):
+        s = sheet(3, 5)
+        menu.files(s)
+        for i, width in enumerate((46, 46, 46, 58, 34)):  # SAVE, COPY, LOAD, CLEAR, NEW
+            band = s.tiles[3][i*25:i*25+24]
+            ink = [x for row in band for x, pixel in enumerate(row) if pixel == 1]
+            self.assertEqual((min(ink), max(ink)), (66-width//2, 65+width//2))
+
     def test_file_cursor(self):
         s = sheet(3, 5)
         for row in s.tiles[5][73:87]:
@@ -88,10 +96,6 @@ class CardTest(unittest.TestCase):
             self.assertEqual(row[54:73], bytes(19))
             self.assertEqual(row[73:120], bytes(range(1, 48)))
             self.assertEqual(len(row), 128)
-        for i in (2, 3):
-            band = s.tiles[3][i*25+2:i*25+22]
-            self.assertFalse(any(any(row[:67]) for row in band))
-            self.assertTrue(any(1 in row[67:102] for row in band))
         s = sheet(2, 4, 5)
         s.strip = Mock()
         options.evs(s)
