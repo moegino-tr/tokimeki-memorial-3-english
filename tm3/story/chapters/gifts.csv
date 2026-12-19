@@ -535,9 +535,9 @@ house? Since you're here and all."
 "2168/10779","line","Mari","33","7f0f53d0fed75c307080191770938f1d246c8a51feb83b6bb7c0f19ff487a315","Oh, wonderful. Let's go."
 "2168/10960","line","Player","40","56d9bd86f81f486226856f6cd975b41b7ff97fde601a233b814eeead8a5e3606",": (That mansion still
 blows me away...)"
-"2168/11016","line","Player","26","88cd5897199db409ad2d39ab1c5c986df7cb12226ce95436c5d796f4d8a02eb7",": (Wh-what a mansion...)"
+"2168/11016","line","Player","26","88cd5897199db409ad2d39ab1c5c986df7cb12226ce95436c5d796f4d8a02eb7",": (Wh-What a mansion...)"
 "2168/11099","line","Mari","24","25091e5d33edf9b596ee3aa6b9808b215b466f8a397d20f1e9ab6b4c2b8307ad","Please, do come in."
-"2168/11132","line","Player","12","8d0b22e74ce924ce5ef62333e9705e184c834065c9b24d4736632245d08de856",": Y-yeah."
+"2168/11132","line","Player","12","8d0b22e74ce924ce5ef62333e9705e184c834065c9b24d4736632245d08de856",": Y-Yeah."
 "2168/11354","line","Player","23","4cb68d9fc6f57fe83e1bd10fdce31ff15dbaf832f9bbe878a9be3b02f928270c",": (Just as I thought.
 So "
 "2168/11382 12980/10341 12980/10407","line","Player","14","60e490ec262d3fdbe534c0de3bae2e6dbc32754a2bf5c83e409142574bc95773",".)"
@@ -712,7 +712,7 @@ you a present too."
 I'd feel bad gettin'
 all the presents."
 "60/16224 60/16628 60/17460 60/17856 64/15802 64/16206 64/17038 64/17434","line","Chitose","43","45a258cb3012083c01def9ea27a788e26f70a42c8b845c19964d2f55c5ccd726","Here, somethin' for you too."
-"60/16276 60/16680 60/17512 60/17908 64/15854 64/16258 64/17090 64/17486","line","Player","28","7c08ff93efec44fbac1daf2f338d08b177f0469386168bec2b0f53444551f849",": Th-this... A present?"
+"60/16276 60/16680 60/17512 60/17908 64/15854 64/16258 64/17090 64/17486","line","Player","28","7c08ff93efec44fbac1daf2f338d08b177f0469386168bec2b0f53444551f849",": Th-This... A present?"
 "60/16362 60/16766 64/15940 64/16344","line","Chitose","59","0b739d1957d9dd9ea53b2381217bcbf3f3ddbd489e7906509f613c4ca167f77a","It's your birthday too,
 right? It's not much, mind you."
 "60/17098 64/16676","line","Chitose","45","6d3e5327adc1654090e3f3a8b3f65e54090d365d3e8141a52e57e9ba9dd48801","Here, a birthday
@@ -800,7 +800,7 @@ Ya came all this way.
 I wanna thank you properly."
 "64/10601","line","Chitose","31","90fe6c4cd4702da68b3c62f09b36e404446557b6d077daf856a4d5f226e763da","Settled, then. Let's go!"
 "64/10771","line","Chitose","22","9a514db95274c3e9cd849c7a0e96ad3526add64de7d4eecf4e9b2549bf5045d7","C'mon in!"
-"64/10802","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"64/10802","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "64/11028","line","Player","23","2fecf8af4135537eb402b79803284cfa96c15982b39c6d2f6d393c3b502f0dbe",": (What a lively room! That's
 "
 "64/11056","line","Player","18","d5774fe1368ac1208cc4c7705a11d3e7fdac4c4cdc827a0374b9e62d03e85d7d"," for you.)"
@@ -932,9 +932,9 @@ today. Would you accept this?"
 "12980/1886","line","Emi","63","48ec26d2d119d655b35ffb307a076bc391554e894d9e10950456a837b1fd27c2","Happy birthday. I hope
 you'll accept this."
 "12980/1975","line","Player","32","cd3062f2a6b26b9c298c1eef005318def1f8eaa5bc369d1538911438fd85093f",": Thanks! I'm really happy!"
-"12980/2525","line","Player","19","c6a4fcb30f56674e7eb622d355cdf1714e4a7f9aa778cf4b501b76868fed543d",": It's "
-"12980/2549","line","Player","51","72db77096b3783cb8fc490b2939718ef70967da123e97a5a653f1139ff0b3d38","'s
-birthday! Here's your present."
+"12980/2525","line","Player","19","c6a4fcb30f56674e7eb622d355cdf1714e4a7f9aa778cf4b501b76868fed543d",": Happy birthday, "
+"12980/2549","line","Player","51","72db77096b3783cb8fc490b2939718ef70967da123e97a5a653f1139ff0b3d38","!
+Here's your present."
 "12980/6763","line","Player","19","4da55ff8916d916d8f22d07a2d934467db17567a6dc32aa953fe26fcaa8421e1",": (But I don't know
 "
 "12980/6787","line","Player","28","a119c84131b7fae94b52104809c446e2fa676156274c932c9f4379658cf3a9f0","'s number...)"
@@ -978,7 +978,7 @@ to keep you standing here."
 "12980/9781","line","Emi","28","a091d4ec9d00acaa5d886db062545cd8cdaedf84c708592c3955cdf8dd603a3d","Yes. Shall we go?"
 "12980/9975","line","Player","36","8a1bc2fb42966d91713a65006af29ef871ec8979570d513312e3c87b503c429c",": (Wow... What a stately house.)"
 "12980/10038","line","Emi","26","727103e481a0b9f19c5f435945f85ea1f0bacd3c3e5ab967bcf315c79aa21a76","Please, come in."
-"12980/10073","line","Player","26","4addc7b02754cd227b8681cc5011ac1c8be899b2b393d51c4ada5273b1dcdb34",": Y-yeah. Thanks."
+"12980/10073","line","Player","26","4addc7b02754cd227b8681cc5011ac1c8be899b2b393d51c4ada5273b1dcdb34",": Y-Yeah. Thanks."
 "12980/10309","line","Player","27","5dca985c14f0b81c4040a7ca549272ee2e99ea49908ce72e22016868f91c5685",": (As expected. This is
 so "
 "12980/10371","line","Player","31","c6caa76e82df8aed4a0f9973840abb8997b62908ae2b6fafee99f81467c0f855",": (So traditional. This

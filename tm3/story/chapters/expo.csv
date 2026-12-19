@@ -435,7 +435,7 @@ me to hear you say it."
 you test my game for me."
 "750/14447","line","Rika","88","cf3bd20c5752269f5605f624eaa3cc36fab7b1e17dd4f251f0e03a112f1b9b96","That new game we saw was kinda
 low-res. Slow scrolling, too."
-"750/14544","choice","Menu","38","6d7d21fac1fdcd4ccc9166aa8559ae55d04b4a9a1f9bdb004d24b4374a700d08","They'll fix it by then."
+"750/14544","choice","Menu","38","6d7d21fac1fdcd4ccc9166aa8559ae55d04b4a9a1f9bdb004d24b4374a700d08","They'll fix it in time."
 "750/14585","choice","Menu","36","8abf2b18e8dbd3bd55a4798ea88accf851395e113f5cf6b61ab4f9e2e9c3b660","What can you do?"
 "750/14624","choice","Menu","46","e8c190c79d7e9a430d493e9ecc07f4665cd28c075ff106a2f25d6dcb50f5f7ae","No hacking, okay?"
 "750/14718","line","Rika","96","8dad25363808d2b535b600fb26631b548b210c115c133681dbe3a1c78e6b116e","I can't wait for release!
@@ -712,7 +712,7 @@ insensitive."
 "2159/7971","line","Mari","64","71b92f4dc12325f29d6dd07e2aa627a8f278e1c741c1ab76acc784c02a4e97d1","An hour's wait to get
 in back there. What on earth
 is the meaning of this?"
-"2159/8044","choice","Menu","34","855d8b4744e0a541d9c11887649ef67b3d61d1a714ab313abba3968126497846","A booth with no line?"
+"2159/8044","choice","Menu","34","855d8b4744e0a541d9c11887649ef67b3d61d1a714ab313abba3968126497846","Try a quieter booth?"
 "2159/8081","choice","Menu","36","9d7c125a6d5fc3aac75dd407aa3b21df6fbf6f12518509d1458ba5463e215931","Must be good. Line up?"
 "51/8551 2159/8120","choice","Menu","26","68949a0dd82816e8cba687dedc0538a5a5de44e48f5993ebbd9e5b0c5fd807d5","Take turns waiting."
 "2159/8194","line","Mari","80","e2129719b45c613d77c4aedaf4cd84f186fcefc3be617a321c0c75d74098af43","Yes, that would be a help.
@@ -856,7 +856,7 @@ and the design."
 "2159/16639","line","Mari","82","dbe1d85fa37e2753f1f5ac5508d94824722fed149d40adb242dd4c145180b09c","What...? She did move
 a little stiffly... S-Still,
 remarkable technology."
-"2159/16777","line","Player","24","9bf4b73e6c23f6aad75c0cb983aa5b501abbd76b8cc9bd0f2b21642e5338b59e",": (Don't believe me...)"
+"2159/16777","line","Player","24","9bf4b73e6c23f6aad75c0cb983aa5b501abbd76b8cc9bd0f2b21642e5338b59e",": (She bought it?!)"
 "2159/16835","line","Mari","82","94595e2b82ca21f1bb60b01e869e55c64b9c5fe2b2073258e690f148ce702d2b","I merely gave my honest
 opinion. Surely the substance
 matters more than the atmosphere."
@@ -1358,7 +1358,7 @@ Did she go home?"
 Next time, be on time."
 "12669/4332","line","Player","26","b4455f6d7c215be3484a535ecfd545af7aa60bc82fe1ef149061734daa936290",": (This is awkward...)"
 "12669/4582","line","Serika","16","7311e3764e2f563b5b6db93d36662e7abc1c54413271e2b53837aeae10e2ebfe","...Let's get going."
-"12669/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12669/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "12669/4845","line","Serika","20","57b3f3b5cfe978e1ee7219f7c5bf4ab1a193c3dff8b19fb95a983490011d9b91","Right on time, huh?"
 "12669/5106","line","Serika","32","08f91fac7cf881faf422bb3d3f6dbcbebd043af0b300f7c5edc3a495c13a95f0","Ha! Same time! We're in sync."
 "12669/5373","line","Serika","34","b152a69f9b6a0f8aa60c74045792cc37dbfe1abae9de577f128b517ee4c81a04","What are you wearing?

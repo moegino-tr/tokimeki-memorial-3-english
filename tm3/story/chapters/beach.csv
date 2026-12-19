@@ -94,7 +94,7 @@ since I was little!"
 "1773/7592","line","Player","43","17d7969641f0dea74f1a918842e6bb8b2109035c52eb8ad2458d7e154a6ef3fd",": Oh, really? Let's head
 down to the beach."
 "1773/7669","line","Yukiko","32","379056e21bd61fc3779d98dbaf12da544df866d957a20909a32a9e90e91f0e1f","It's easy to get hooked on this!"
-"1773/7710","line","Player","28","91550d4d09c989a0ba17160d28b3809d43bd3dd07221a10a39cd09a0c2ee5e6e",": How many today?"
+"1773/7710","line","Player","28","91550d4d09c989a0ba17160d28b3809d43bd3dd07221a10a39cd09a0c2ee5e6e",": How many can we dig up?"
 "1773/7796","line","Yukiko","35","a0eb136daa3019b702268faca566a5c0de80a6f3bda74ebf8398ed72ac2fc1ec","Hehe. Well, let's get going."
 "1773/8057","line","Yukiko","38","d794d793ca56df3064e3aeafeec56685cbfa1dc2fdba16032ba6fb6331113510","It's been years since
 I went clamming..."
@@ -175,7 +175,7 @@ digging over there."
 "1773/13181","line","Yukiko","45","a579596113dd48894cea27c358aeb73b3fb2dbb98820d23e863e01c4f8934153","Oww... I fell on my bottom...
 This is awful..."
 "1773/13235","choice","Menu","24","d853694581e1752bd44abd93da0a1492e3242034cecdd8c5ab4370bdef0ade6d","Tough it out."
-"1773/13262","choice","Menu","38","80d51bf689378ea51f58c76f17b26c35ca229480e0a8ba697a95a6a88df2e919","Take them off to dry!"
+"1773/13262","choice","Menu","38","80d51bf689378ea51f58c76f17b26c35ca229480e0a8ba697a95a6a88df2e919","Change and dry off!"
 "1773/13303","choice","Menu","34","3e100e2286ba39204f87e055d719f9307ce4aa38e1dd463adee983fb68913a25","I'll buy you a towel."
 "1773/13395","line","Yukiko","53","37cd2ea8ecd72b5bc788869962614c0b893ea98127b2f7c7aa79c3366c852160","You're right... It's my own
 fault. I'll put up with it..."
@@ -260,7 +260,7 @@ I bet I'd burn my feet
 if I went barefoot."
 "1773/19967","choice","Menu","16","b333273e0295199b530d5480fa1e13304436b20e5248f0aa71d1601da13f9765","Scaredy-cat."
 "1773/19986","choice","Menu","30","6a2749833108353c94c63a3bcc704d3fdf6a108fafd184b219efc86ac0aedaf6","I'll carry you!"
-"1773/20019","choice","Menu","40","19ad4e6b331cc99b2c031247e68fdbc7d42269896932e026cb9d590f7e99b879","Take a dip. It'll cool."
+"1773/20019","choice","Menu","40","19ad4e6b331cc99b2c031247e68fdbc7d42269896932e026cb9d590f7e99b879","Cool your feet first."
 "1773/20225","line","Yukiko","24","e194891ac10a0822b501c4e059c28089a9da9085d8021a3630b333baeaeb449a","I-I'm not!"
 "1773/20300 12955/4795","line","Yukiko, Emi","8","e57d4644d919f5a2d226bfb280d8b9fef1a122097c982543472b2fdbc7b45478","..."
 "1773/20345","line","Yukiko","24","8c9669d23776e03dc068b60f51156ff64620aec897c19a96b7e48ee280b3874a","You think so too, huh..."
@@ -758,8 +758,9 @@ in digging that many.
 Clams aren't that good!"
 "734/13530","line","Rika","49","0ab5c5eda243246a86dad738e0f8e6484718b4b11132982d0b0e36d08037fcaf","Aww, I fell over!
 My bottom's soaked!"
-"36/12173 734/13588","choice","Menu","34","534533e233c652b406d2ad3e760fee1f58689eb70ac1696186fc6c0b1fcaee4b","Take 'em off to dry!"
-"734/13625","choice","Menu","32","637132f43fff1fe037a6ff4f03c5f2e74151ffe7a3bc2600bddab917ce8e7e97","I'll buy you dry things."
+"36/12173","choice","Menu","34","534533e233c652b406d2ad3e760fee1f58689eb70ac1696186fc6c0b1fcaee4b","Take 'em off to dry!"
+"734/13588","choice","Menu","34","534533e233c652b406d2ad3e760fee1f58689eb70ac1696186fc6c0b1fcaee4b","Change and dry off!"
+"734/13625","choice","Menu","32","637132f43fff1fe037a6ff4f03c5f2e74151ffe7a3bc2600bddab917ce8e7e97","I'll get you a change!"
 "734/13660","choice","Menu","28","45dbdbd95248e4381d87a73cfea8375edfb6463a28f1900fa9455ea51a151725","Clumsy! Be careful."
 "734/13873","line","Rika","43","92cd7b6ccc2aae4421dd1f799738f985c946a1601bd53a35507b2c34673fdab2","Yeah! I'll go over
 by the rocks, then."
@@ -2004,14 +2005,14 @@ for somethin' interesting."
 than just diggin' for clams."
 "36/12109","line","Chitose","55","825178220f51561bd7380b29aff2014dd9b27354e93f001ec0d671057d134a12","Slipped and fell back there.
 Aw, my clothes are wet."
-"36/12210","choice","Menu","22","4d0810ab582b8c23d3063ead81c0dae12f42804a40901703fd4be91f8d53c98c","I'll buy clothes!"
+"36/12210","choice","Menu","22","4d0810ab582b8c23d3063ead81c0dae12f42804a40901703fd4be91f8d53c98c","I'll buy you clothes!"
 "36/12235","choice","Menu","30","e1d95addb5597e70cdf28d6d45c637e17c7702bf22bb69a895bf98b6a966354e","I'll get a big towel."
 "36/12452","line","Chitose","49","1d9599b71e29d48da743ffc7f87bef2f60dce04882080811798a0c2a1f76aac5","Take 'em off? Where's
 yer mind goin'?"
 "36/12539","line","Player","26","d11d22c2bd715581e05245491c1bfc60d4aaf48deb9ebe587d7bace38c09afad",": (Th-That's not what I...)"
 "36/12630","line","Chitose","61","75cfabd1d84c17d3c91acefe9ce21ffdc0b0f187263fa8e2a41726ba4eb04995","Idiot! What're ya thinking?
 This isn't a swimsuit underneath!"
-"36/12729","line","Player","18","cb112d50f343a6c2fd088e8e1cfb77a9c39730588fe2439484da46188ab87c86",": (I-Is it?)"
+"36/12729","line","Player","18","cb112d50f343a6c2fd088e8e1cfb77a9c39730588fe2439484da46188ab87c86",": (I-It's not?)"
 "36/12920 36/13129","line","Chitose","66","09d80d668722020d6a0235b5a5e4cc10d9a719e31fd22cf001c5657b3f8ef5cd","A-A change of clothes?
 You'd buy 'em for me?
 Thanks, but I'll pass."
@@ -2288,7 +2289,7 @@ gross ya out?"
 "36/31791","choice","Menu","38","2debf63c8d2228da4651b00fee07b7f7c2710bb6c9aba95cd209a141fb6e8150","You could use a lure."
 "36/31985","line","Chitose","49","01b0e2107b2208c84f7eb7c8db80c0b6b705f6c2a32e810bc5c7e8270f6db5db","True. You look good
 at gross stuff."
-"36/32072","line","Player","26","355d9104242df55132fdd1208d1b70ace040eb00346e5b675f0e2756957ff2a5",": (Wouldn't say good at it...)"
+"36/32072","line","Player","26","355d9104242df55132fdd1208d1b70ace040eb00346e5b675f0e2756957ff2a5",": (Good? Not really...)"
 "36/32163","line","Chitose","68","be366f438077d7941c896162869f5b3d84c250aa4e5f0330076f6d22684b0af0","N-No, that's okay. I'm not
 THAT eager to try fishing."
 "36/32335","line","Chitose","74","34d19f1a4b29175b624d84d6c6ce9430a31101eed81d9abf06b79381c067a6af","Ya think...? They're gross
@@ -3007,7 +3008,7 @@ Did she go home?"
 Next time, be on time."
 "12655/4332","line","Player","26","b4455f6d7c215be3484a535ecfd545af7aa60bc82fe1ef149061734daa936290",": (This is awkward...)"
 "12655/4582","line","Serika","16","7311e3764e2f563b5b6db93d36662e7abc1c54413271e2b53837aeae10e2ebfe","...Let's get going."
-"12655/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12655/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "12655/4845","line","Serika","20","57b3f3b5cfe978e1ee7219f7c5bf4ab1a193c3dff8b19fb95a983490011d9b91","Right on time, huh?"
 "12655/5106","line","Serika","32","08f91fac7cf881faf422bb3d3f6dbcbebd043af0b300f7c5edc3a495c13a95f0","Ha! Same time! We're in sync."
 "12655/5147","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": We sure are."
@@ -3045,7 +3046,7 @@ not my thing."
 all day could put me to sleep."
 "12655/8604","choice","Menu","22","500f069507496835d09ca870d8931b87f9c4918a5d7d241e64a41f9220552b1e","The waves are soothing."
 "12655/8629","choice","Menu","40","44690c563ef4f925bcea23c991794a774845ad15bd2d87c922221d0b0289b019","Dig a few to wake up?"
-"12655/8672","choice","Menu","36","ed661e754bf831a2234d5e4c56c614efe6b26753f7b3ce847e27c6c3d5019fb4","Any sight tires you."
+"12655/8672","choice","Menu","36","ed661e754bf831a2234d5e4c56c614efe6b26753f7b3ce847e27c6c3d5019fb4","You'd nap anywhere."
 "12655/8756","line","Serika","49","a3d3de4fdf213ec75faff6fbdf55fbff82a644ba767f7b12fd39ee6b7852166b","Yeah. A little too soothing.
 Makes it that much harder
 to stay awake."
@@ -3128,7 +3129,7 @@ but... I'm kinda happy."
 "12655/15097","line","Serika","49","148858752cae58095678e93fb8cda3694be191a498ddc7bb655595e85e7012f5","Swimming, huh... Me and the ocean
 don't exactly get along."
 "12655/15155","choice","Menu","24","bfa45d80dc8f15d04d254a97cf7af229838f4d24bc804b1ff2a68b092e5ee7ac","Nice and cool!"
-"12655/15182","direct","Menu","25","9c2de659e9d608442f8456a1e93245a63c792af63dee28cc2040ee9b17408b34","Hate sea swims?"
+"12655/15182","direct","Menu","25","9c2de659e9d608442f8456a1e93245a63c792af63dee28cc2040ee9b17408b34","Hate swimming here?"
 "12655/15210","choice","Menu","26","df9091ba781dd366ae5795f559fdee1b77960fec50ec50e3a3c8ade32d1c966c","Can't swim?"
 "12655/15284","line","Serika","65","c7808a59fa2945c7e070b72ae842cd9feb17df5069b786ac70c9a240fb3b8133","Yeah, maybe... I'm...
 fine just watching."
@@ -3272,7 +3273,7 @@ in it forever..."
 "12655/23823","line","Serika","94","4110a62309830197904ac25e4ed2c842e14ea2cefac998da6297fdfbb56c533a","Tide's coming in... All those
 footprints have vanished. And
 there were so many people here..."
-"12655/23926","choice","Menu","28","7d6c015cd9d60e2a517864903e5ef428f80b94669a505745b9f38909261ef86f","The sea washed them off."
+"12655/23926","choice","Menu","28","7d6c015cd9d60e2a517864903e5ef428f80b94669a505745b9f38909261ef86f","The tide left no trace."
 "12655/23957","choice","Menu","32","739c9ae624765b44d9a41480b1b216a3066577b3b0ccc0bca480e47d3880c349","Maybe we'll vanish, too."
 "12655/23992","choice","Menu","34","8e9d0252772b2d2d7ce20c27ae85af55d7e6929061851f33e0613a0e1deff2ef","Let's make fresh ones!"
 "12655/24074","line","Serika","58","06f4250ce5676adc637cb40936cd35f0ffb57b82234f4a30001de3d89986df17","Oh... Maybe that's why the beach
@@ -3422,7 +3423,7 @@ Feels kinda nice."
 "12655/32908","line","Serika","82","005cf4a08698f6746959d91cf89fa28f7abaeb84c5c2ff54cbc02514ef5364f5","Hey, I'd catch more than a cold.
 Fall in here and odds
 are you're not coming back."
-"12655/33028","line","Player","20","e3ff86ba03adbdba92b40a875fe79a18738f0798da7c7db22aff2d7968e01362",": (Y-You do?)"
+"12655/33028","line","Player","20","e3ff86ba03adbdba92b40a875fe79a18738f0798da7c7db22aff2d7968e01362",": (R-Really...?)"
 "12655/33082","line","Serika","34","a20eb80ede8ccd87aaa0dee2d9de71192f165d8b976bd2585c05e89cc4ac9aea","That sea breeze feels great!"
 "12655/33125","choice","Menu","42","e331f78bab21c402c0453a4df8ac61dc4b640930ad0185be2b1e185c55e06bad","Love that biting cold!"
 "12655/33170","choice","Menu","24","8a680252cf7de3c1cb843070e2f930db314b58346e887705499df310f94949d0","A bit cold, though."
@@ -3696,7 +3697,7 @@ gift they've given us..."
 such a lovely shade of pink..."
 "407/21263","choice","Menu","34","885c298abe3342bb9b2c69455a7b7f64b890df7df3d6c6eac81e1ff752824dbc","It crossed the sea."
 "407/21300","choice","Menu","40","6f7076dbb5ac7d7fd1dff04b1fc0ca16b63f454ec89c9c8ff6804d173bcac50d","Make it into jewelry?"
-"407/21343","choice","Menu","30","b59aa9871d53bde10df9de607c2eb94f8813b26ef1928b56ae56aa8caca7acc7","One squeeze and it'd go."
+"407/21343","choice","Menu","30","b59aa9871d53bde10df9de607c2eb94f8813b26ef1928b56ae56aa8caca7acc7","It'd break in my hand."
 "407/21421","line","Hotaru","84","3d047cc96a20188a2a011a68569c62e246ede7fb9380dfe03ed34dc9f21e8f8b","Yes, I was so surprised.
 It's still perfectly intact.
 What do you think the odds are?"

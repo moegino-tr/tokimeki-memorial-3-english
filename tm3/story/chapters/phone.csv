@@ -194,8 +194,10 @@ to tell you right now."
 "1811/14809","line","Yukiko","14","8ac38813fba511cfafdfc63433b7333e93ef01c5427abcf8ee36fa551d145ebd","See you!"
 "1811/14964","line","Yukiko","61","a3a1eb94133590fdb0f08b34da86c54d31d9be44c6e2252d3c7622ed97b9c7a2","I can't just tell you that!
 It wouldn't be fair to them."
-"1811/15034 1811/15263 770/20494 2177/19955 73/22500 12689/17723 13369/16967 439/15653","line","Player","36","26e42e9c0cd5c161e8e447d05859ddcfe950f6523bdd0e74fc60f8a4102a8185",": O-Oh. Sorry. Weird
+"770/20494 2177/19955 73/22500 12689/17723 13369/16967 439/15653","line","Player","36","26e42e9c0cd5c161e8e447d05859ddcfe950f6523bdd0e74fc60f8a4102a8185",": O-Oh. Sorry. Weird
 question."
+"1811/15034","line","Player","36","26e42e9c0cd5c161e8e447d05859ddcfe950f6523bdd0e74fc60f8a4102a8185",": I guess you're right..."
+"1811/15263","line","Player","36","26e42e9c0cd5c161e8e447d05859ddcfe950f6523bdd0e74fc60f8a4102a8185",": Sorry. That was a weird question."
 "1811/15104","line","Yukiko","41","51f5f0cbf008d16a4e78599277f0082146413ffe42a84c24a348903c0847a32e","Sorry. I really don't know."
 "1811/15172","line","Yukiko","82","1b923c79ce9055b828c1b29e0905f5e0cd01169b9cbad00f5eaa6ad47f062756","And even if I did,
 I couldn't just tell you.
@@ -227,7 +229,9 @@ festival to get ready for!"
 "770/2396 770/2814","line","Rika","12","a0b0411c42570627dc58ec230e2898b1ad80bd580a9294f1b5ddda4ec0a3318c","Oh, right! "
 "770/2509","addressed","Rika","28","9c04a16f86a683d6c94d23270e95690526f0163593f31f98271e19f62183576b","How's prep
 going? Doing your bit?"
-"770/2546 770/2964 770/4286 770/4653 2177/2598 2177/3024 2177/4144 2177/4459 73/5239 73/6795 73/7231","line","Player","25","21b338ce6fbb5904de44efd3b376c8264c994d5486c51894882cff66501a4534",": Uh, yeah. I guess."
+"770/2546 770/2964 770/4286 770/4653 2177/2598 2177/4144 2177/4459 73/6795 73/7231","line","Player","25","21b338ce6fbb5904de44efd3b376c8264c994d5486c51894882cff66501a4534",": Uh, yeah. I guess."
+"2177/3024","line","Player","25","21b338ce6fbb5904de44efd3b376c8264c994d5486c51894882cff66501a4534",": Pretty well, I guess."
+"73/5239","line","Player","25","21b338ce6fbb5904de44efd3b376c8264c994d5486c51894882cff66501a4534",": Uh, I'm working on it."
 "770/2598","line","Rika","31","3f63f5bb7458d295b9bc2a21d219d68a62ff18e81670bbd2fe0f9d4e331a9778","Well, okay then. Byeee!"
 "770/2663","line","Rika","84","f5a44a56aeff886425b1dd5c2f0fffcc0dfc3280976d1a693625cbf0ad8227fc","Aww, I wanna go! But I've got
 festival stuff to do...
@@ -237,8 +241,10 @@ Let's go another time!"
 festival?"
 "770/3016","line","Rika","45","c4c2b740a5da1ee89e89fd2d5ee2c5836c54a8a94645451db17397796d0d4327","Well, okay then.
 So that's why I can't. Sorry!"
-"770/3077 12988/2183 439/2156","line","Player","49","222d4ada8a43430536c68dc84c564cfbb8f2b71a5238d7452aca1f427585b252",": (I should probably take
+"12988/2183 439/2156","line","Player","49","222d4ada8a43430536c68dc84c564cfbb8f2b71a5238d7452aca1f427585b252",": (I should probably take
 practice seriously.)"
+"770/3077","line","Player","49","222d4ada8a43430536c68dc84c564cfbb8f2b71a5238d7452aca1f427585b252",": (I'd better do my part
+for the festival.)"
 "770/3279","line","Rika","82","b1cd74c7df52c0e5046a63cacb606fb73d47c7fa8cec9357aaf1da7c286ca8e3","No way! I've got the school
 festival to get ready for.
 Quit bugging me!"
@@ -357,8 +363,7 @@ Gotta go!"
 "770/15616","line","Rika","20","762c15d42217d2122866329bbe0cf6dacc7648c27124c2c58c9d8b97b2e0516c","Some other time!"
 "770/15670","line","Rika","24","362fb3a3f7b0579bcae103f2a9d5f21245686a2170aa3ac0e331adf233286546","Promise you'll ask me again!"
 "770/15771","line","Rika","43","b459e4fe285617dff1cce2746fc826650a90b355338552f0289b19f654f1e18a","Huh? We're booked already!"
-"770/15823","line","Player","34","7064f6300602c1733e1eb0f30737f9dc257037b747fc45dcecd74ccdcfba07fa",": Oh, right. We do,
-don't we?"
+"770/15823","line","Player","34","7064f6300602c1733e1eb0f30737f9dc257037b747fc45dcecd74ccdcfba07fa",": Oh, right! We are, aren't we?"
 "770/15884","line","Rika","24","13294e122095f87b2f8fe2c327d5dd422f02fb56947fbbcc2107366b68905172","Don't forget this time!"
 "770/15991","line","Rika","43","50bb79558abfe32a579040bc44a54b1830127d208f15092d43dcd30f374274f6","Not there...
 It's so far away."
@@ -655,7 +660,7 @@ ya. Get cracking, okay?"
 "73/5383","line","Chitose","86","9c19e12cc9fb29a7236591878b917cdbbae9258419fcc64ba82f53ba300a0dc7","Hey, sounds good! But are we
 gonna be ready for the festival?
 I'm getting worried."
-"73/5478","line","Player","20","2b578578ece2335ce771e491ea4db13555b39df18faf66a9cf55ded778f59cbc",": Come to think..."
+"73/5478","line","Player","20","2b578578ece2335ce771e491ea4db13555b39df18faf66a9cf55ded778f59cbc",": Oh, r-right..."
 "73/5525","line","Chitose","55","d1d43ede8e62a13606c31fa197e5a12de3aa9982ed00f9d5d6f240ad62b49099","Can't be helped.
 We'll hang out another time."
 "73/5596","line","Player","38","81300bbe2568f7e2442a64e8c20e7567329c6bed793a25d24969275aa9962391",": (Maybe I should pitch
@@ -1105,7 +1110,7 @@ My gut says..."
 I know that'd do you any good."
 "12689/16502","line","Player","12","55c4fa5a769c3b3aa040700100b64740a8b72208d1252ad260bf108d1bef3e0f",": Oh, okay..."
 "12689/16541","line","Serika","26","d9c95fdb0f8eaed0d6811e04a104bca4af5a6a4eb9a58e5278a6dae76484f55f","Sorry I couldn't help."
-"12689/16576","line","Player","20","ea8460e91a07b3708d65adad4d65fdeffdfdb1d5ef0312fa1e8b5f32a6540280",": No, thanks."
+"12689/16576","line","Player","20","ea8460e91a07b3708d65adad4d65fdeffdfdb1d5ef0312fa1e8b5f32a6540280",": Thanks anyway."
 "12689/16623","line","Serika","14","907fdea6714f44263beb99cf2257635fe4c0882861d3be7da4ef4fa398f45481","See ya!"
 "12689/16778","line","Serika","43","9d6e4994bc9725b5dc9dbc7b3d89feb36defd5499af3f6f65303b9b4bc4839c1","Oh, is that all? Hang
 on a sec."
@@ -1287,8 +1292,7 @@ Won't you be, too?"
 "439/2573","line","Player","32","eb27320ad8cbe11ee1cf178704ee7183e36f15105cc3f4462b7657bd5159ae51",": Oh, right. I forgot."
 "439/2632","line","Hotaru","54","9b12e604a4bdc2b20698180397444b521fb67ba18ded71a03f8b3b4be21a17bf","That's why I can't go out
 that day. I'm sorry."
-"439/2702","line","Player","30","85a7bce00aa32c02139fbd13f75c0cff97892026766175a360e2237aef140a99",": (I'd better work hard
-at practice.)"
+"439/2702","line","Player","30","85a7bce00aa32c02139fbd13f75c0cff97892026766175a360e2237aef140a99",": (I'd better help my club, too.)"
 "439/2885","line","Hotaru","58","f6d09deac9769c9b41fb10c6656e134a96749ac842e1167b21ef7ab7f65f468f","I'm sorry... I'll be busy
 getting the festival ready."
 "439/2977","line","Hotaru","80","cdd871cff1e0fb619d9d92cf4a94427ddd3729c6b6ec0898f2297830519182db","I'd love to, but I have to help
@@ -1545,7 +1549,7 @@ forgiven me...)"
 "
 "78/299","line","Chitose","16","b8267f0a63442103097d84161457b78735a6240b99dc87a25a3ef6b5259f477e","Why call me now?"
 "78/338 12694/311 13373/205 443/176","line","Player","24","db9852beca58180ea49a4b61f2d70a5dc585710fd45827e6521cb7c581136e52"," sounds furious.)"
-"78/371 443/339","line","Player","12","c58882ab957374c1ad5076b191dc9dfb2648a014b1f5f18b78ac9f0c39fcf546",": Um, I..."
+"78/371 443/339","line","Player","12","c58882ab957374c1ad5076b191dc9dfb2648a014b1f5f18b78ac9f0c39fcf546",": Um... "
 "78/419","line","Chitose","47","70d8c017a837e14c2ba21ec9ee6a5d8a2eeaae9a4f54cf87807984eb62a11cde","I'm hanging up, y'know.
 I haven't got all day."
 "78/551","line","Chitose","32","6934c26e5e81b06e185e557f726b4b4aff3fbbf7cdc254447a1e82ca411f9f53","...I'm really mad at you,
@@ -2074,7 +2078,8 @@ the cafe, then?"
 "767/529","line","Rika","82","76867891d32df7696a3d0ea43ef675aad1b2414a8ad7f859819ac58fab4eed87","Hey, we can't go out
 in this weather, right? Let's
 meet at the coffee shop instead!"
-"767/620 768/587","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, I guess so."
+"768/587","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, I guess so."
+"767/620","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, let's do that."
 "767/665","line","Rika","43","1061304bd5b0fad0592f23fe53be67a227a1a9c13a5c662e97460eb1d274407c","Yay! Wait out front
 for me, okay?"
 "767/939 768/1018","line","Rika","49","9a2fa42dd92ae52d1dbb9d00dc32e3deaf17165e4f847feebd67a9a31315534c","Hey, it's gross out today.
@@ -2089,7 +2094,7 @@ else! Umm... Outside the cafe!
 Be there, okay?"
 "768/727","line","Player","10","8df0213785370aefcf3f4efecc42f93b6c6e13f670d58d2d0556bc3d571c14fa",": Sure."
 "768/764","line","Rika","33","eefe3826397fd1ed196011838412bfd4864a9b952558ea32970476b9890debd9","Yay! You'd better show up!"
-"768/1076","line","Player","31","732df1083ba3171a08a7fd2288543d38f783c98161fe7324d64f1b5250c633c6",": Y-Yeah... I guess so."
+"768/1076","line","Player","31","732df1083ba3171a08a7fd2288543d38f783c98161fe7324d64f1b5250c633c6",": Y-Yeah... Can't blame you."
 "768/1134","line","Rika","24","1e455376cf284bb16bd24ad6610b8636a3a4aa2e5e51676b05690bfc8fd02e6d","Some other time, then!"
 "2174/415 2175/415","line","Mari","24","52a323689a4d024c9c48657bc102b90ae1290b3c64d638c8f91ce3c04a6ea9f6","Hello, it's me..."
 "2174/459 2175/459 12686/453 12686/1101 12687/453 12687/1081","line","Player","41","9364fcf510b2f2f673dd3b329e91c65b8f3b0bc30b1a44fada173a60464a68f0",", good timing.
@@ -2373,7 +2378,7 @@ tomorrow... Want to go together?"
 "444/355","line","Hotaru","63","5bdb815a5341029c2518722d44681def520bfa47450512379d348737974349dc","Tomorrow's the mikoshi
 festival... Want to go together?"
 "444/516","line","Hotaru","21","510240374ff244888b4b55f2a45fa5720fe620a0e9f63a9cbf08091d7456999a","Really? Thank you..."
-"444/546","line","Player","26","a55bbbae388d220cd125382a4e10180a7a19010639713cec99ba4272653c92ff",": N-No, thank you."
+"444/546","line","Player","26","a55bbbae388d220cd125382a4e10180a7a19010639713cec99ba4272653c92ff",": Th-Thanks for asking!"
 "444/648","line","Hotaru","36","ed348d3bba9d9881301ab82c630c2d6bcb0554d0162c4391c847f6f0930c863d","Let's see...
 By the shrine gate."
 "444/746","line","Hotaru","29","931a28cea52b05986c856d6557b1ff92b6890193bfa623b72abc2efc4fc957b3","Yes. It's a promise. Bye..."

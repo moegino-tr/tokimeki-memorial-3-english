@@ -496,7 +496,7 @@ they take a big leap of faith?"
 "1586/28024","line","Yukiko","47","9fe72ab8b0d787ec2b0427416538594420aa02fcdccb7c573852d3600dffc2a6","Standing here, I'm so
 scared my legs won't move."
 "1586/28080","choice","Menu","40","0da1ec3b5ac53232b33ca00c1ffc3a91f86be4b94b528e16ff7753024e818a63","That leap takes guts."
-"1586/28123","direct","Menu","19","b068fbeff01bf3864601e0a29eb6f7104fcd4a2012c984adb7ae825e029bf151","You could!"
+"1586/28123","direct","Menu","19","b068fbeff01bf3864601e0a29eb6f7104fcd4a2012c984adb7ae825e029bf151","You'd be fine!"
 "1586/28145","choice","Menu","20","93d2e6ca1fc6419ccad499675d6fe98303c0b4fb5139df067a464768ac8775e5","I could do it!"
 "1586/28292","line","Yukiko","53","9e2df65a36cd0bdc3e6a563b0316cd65702773de8dea802202d48b6ed6449af3","Yes, I guess so.
 I won't say it so lightly anymore."
@@ -647,7 +647,7 @@ of making animals fight..."
 Boring! Don't they have any
 cool machines?"
 "1586/42735","choice","Menu","34","a3b8c60824c5e0869bfc383ff74b1b8721715a03abac86db0643e256de9fd750","How about a robo-ox?"
-"1586/42772","choice","Menu","44","34aa69289052b91605b24325e4ea5d9f0f8bd3e1aedcf86234a0429ceab44364","It's cute up close."
+"1586/42772","choice","Menu","44","34aa69289052b91605b24325e4ea5d9f0f8bd3e1aedcf86234a0429ceab44364","The ox is cute up close."
 "1586/42819","choice","Menu","30","a2072f9314fa3b9821c92c77adf4740f953be84b11eec436eb6857aef7f1fd70","An old-fashioned method."
 "1586/43032","addressed","Rika","70","4f8c3a05792a7c71cdf3a337c5ad828e3506fce224e126882b8e3cd0684fc2a2","Now you're
 talking! Yep, that'd have WAY
@@ -1170,7 +1170,7 @@ coming from him...)"
 look at those big round eyes!"
 "1598/20376","choice","Menu","22","e28c9f93d378f38a8b2fb472206e6ee0f47fc5d6f831707b32ff07aa23de2daa","You love animals!"
 "1598/20401","choice","Menu","28","72baa004cb21e497a32d460a479e45294a9eca12a4ea055388529d7af59d7ea8","Let's feed them!"
-"1598/20432","choice","Menu","34","39da8724ec4238aa3ded85acdf7af8bc8f727757e59780b2f08bfbae46595c86","Begging for food is all."
+"1598/20432","choice","Menu","34","39da8724ec4238aa3ded85acdf7af8bc8f727757e59780b2f08bfbae46595c86","They just want food."
 "1598/20545","line","Yukiko","38","d45435408d57f57a050478af82a3ccb115ca8dcd3b553d92cc1aa88be13e979d","Of course!
 They're all so cute!"
 "1598/20712","line","Yukiko","51","3c9460a62fc08946538c48fb9e94e26e0e03ad32ed595c7d61e848137fdccb19","Yes, let's! Come on,
@@ -1195,7 +1195,7 @@ feeling so great..."
 "1598/22888","addressed","Mari","35","069676e917f15416df7864ec2596f3d18544c572a347e526e4419440e4237e0d","Won't you protect
 me?"
 "1598/22932","direct","Menu","29","0e665442bb08e1828261bf53245bf2a93b35b685fb3d06f6edccc195fa25c2e2","I'll protect you!"
-"1598/22964","choice","Menu","28","faa63abecbd413c205a815d111abf1639d2f4759b484fca6860763c3bb5d8a14","Me neither. Ugh, deer."
+"1598/22964","choice","Menu","28","faa63abecbd413c205a815d111abf1639d2f4759b484fca6860763c3bb5d8a14","Deer scare me too!"
 "1598/22995","choice","Menu","38","3219092eeb7862d4843258e35211b90d3e652f2d2dcbb8712982863fe43536b5","Show you've got no food."
 "1598/23150","line","Mari","80","d3a28b276df7451b81f1485c397cdba60d97476ed72ce9f58fa9d6002869f0b3","My, you're quite dependable
 in a crisis. I had no idea
@@ -1243,7 +1243,7 @@ everyone would quit being scared
 and just make friends with 'em."
 "1598/26558","direct","Menu","43","f812793a186aa8100305ca6aff58706d121ae35dd2d364cdfd4faaa94f899074","Animals love you!"
 "1598/26604","choice","Menu","34","b79b4862d1f5ac091f71717654374e67936786417b7bc1716f1e26b68860d3de","Maybe I'll pet one."
-"1598/26641","choice","Menu","34","d5198ed59329bb3d88474fec82217fbb64a51ca4f81c0eda1ec174db50fd7512","Kinda scared to touch..."
+"1598/26641","choice","Menu","34","d5198ed59329bb3d88474fec82217fbb64a51ca4f81c0eda1ec174db50fd7512","I'm scared to pet one."
 "1598/26792","line","Serika","86","205274083983f11063805062aa43b71354d9d50338decefce92c944ff58ba4db","Hey, it's not like I'm anything
 special. Anyone should be able
 to make friends with 'em."
@@ -1501,7 +1501,7 @@ the floor with you!"
 "1598/46079 1598/47298 1598/48471 1598/49711 1598/51042 1598/52228 1598/53507 1598/54728 1598/56630 1598/57849 1598/59022 1598/60262 1598/61593 1598/62779 1598/64058 1598/65279","line","Player","20","ff14d5424e7ba13cfd369070e348cc2ab9f756e9f55933eb6032a214a8ba63dd",", with Yabe?"
 "1598/46157 1598/56708","line","Yukiko","49","16bccb98e14750c6048fcd39b3c7946352439602a9f0cf33afc312d75964a3e9","Mm-hm, let's play fair.
 Hehe, I'm not going to lose!"
-"1598/46215 1598/56766","line","Player","14","a2d6203c7c55c877ade2f0f76670a7f57f7e4f7d522ac3483acd6e90f6a16b6c",": Me either!"
+"1598/46215 1598/56766","line","Player","14","a2d6203c7c55c877ade2f0f76670a7f57f7e4f7d522ac3483acd6e90f6a16b6c",": Neither am I!"
 "1598/46386 1598/47559 1598/48799 1598/50132 1598/51316 1598/52603 1598/53816 1598/55183 1598/56937 1598/58110 1598/59350 1598/60683 1598/61867 1598/63154 1598/64367 1598/65734 1598/66342","line","Masaki","24","a3ec09e825d5d20097a1c5c46d0c57fb6cc8539e51623490ddc2bf04e3d801ab","No mercy! En garde!"
 "1598/46598 1598/47771 1598/49011 1598/50344 1598/51528 1598/52815 1598/54028 1598/55395 1598/55801 1598/57149 1598/58322 1598/59562 1598/60895 1598/62079 1598/63366 1598/64579 1598/65946","line","Takuo","8","7506d49ee99454557c878834a1c66a5a6e8a2b0f533635549321241cef644ec8","Let's go!"
 "1598/47376 1598/57927","line","Rika","26","814a43637ada4f1ac2031de5396843f8323bdcc6503325cf67e12c912042ddcd","Hehe, I'm gonna win!"
@@ -1564,8 +1564,10 @@ but it was fun, wasn't it?"
 "1598/68882","line","Yukiko","72","04afa2b66324c43f4292b2eef8c38b5223a6f0e8d109d40dc378654e7931433f","It was no trouble.
 A shame we lost, but...
 it was pretty fun, wasn't it?"
-"1598/68995 1598/71744 1598/74514 1598/76916 1598/79015 1598/81384 1598/82949 1598/86638 1598/88117","line","Player","49","5ec50e3cceea4f752e2a059e2e928cf297a58239e8f91faf85a4360a52613de9",": (Wait a second...
+"1598/68995 1598/71744 1598/74514 1598/76916 1598/79015 1598/81384 1598/82949 1598/86638","line","Player","49","5ec50e3cceea4f752e2a059e2e928cf297a58239e8f91faf85a4360a52613de9",": (Wait a second...
 When did she change?)"
+"1598/88117","line","Player","49","5ec50e3cceea4f752e2a059e2e928cf297a58239e8f91faf85a4360a52613de9",": (Wait a second...
+When did he change?)"
 "1598/69503","line","Rika","27","8a0501baa42ad106ae1bb490d357f8038c0e855754b46bde8d5ec9106d05e990","Yay! We won! We won!"
 "1598/69588","line","Rika","12","1c94e54e77e4fe67ecd368c866c6442bcebc4d729078d4abfbdd217d168c08a2","Whew! "
 "1598/69701","addressed","Rika","59","3eb58ff362a2711c9d286055f5c2412c821a6569d6246b2ea9a7b5c560048899","You hit me out of nowhere!
@@ -1942,7 +1944,7 @@ like going to that kind of place."
 Think it's 'cause
 of the rooster up on the roof?"
 "1612/17252 1612/75989","choice","Menu","32","31cbc358f7bf7570f96837d4655b5b9bf263aa5fae370d137a28ac2911712ae9","It's got charm."
-"1612/17287","choice","Menu","48","3165a0a10e7113c258b3f026de8f123369f4c6e5843386acb559ca94a93a73f1","A cooler design?"
+"1612/17287","choice","Menu","48","3165a0a10e7113c258b3f026de8f123369f4c6e5843386acb559ca94a93a73f1","Why not a cooler design?"
 "1612/17338","choice","Menu","40","38bb2b81635b576984483bb7a1f2c69c16af3dbe05271a554100f3d8074c5148","Must've been rare once."
 "1612/17613","line","Rika","68","b893133cc7e8888099f1d252640083f4ea99346f21880568c4b1000c285cee74","Huh, you think so?
 It's so lame! I mean,
@@ -1996,7 +1998,7 @@ right here."
 "1612/23485","line","Rika","66","8880d09454e37d09a839f6691f8472b1155cefabaef350d0b8f7b3917380ffeb","Hehe, I'm acting all funny today.
 Wonder why...
 Maybe 'cause... it's just us?"
-"1612/23560 1612/35497 1612/70094 1612/81160","line","Player","4","b53b62aafdee92b0e388b67caa37646ed83ebe383369671d35ac5b32d5f82822",":(..."
+"1612/23560 1612/35497 1612/70094 1612/81160","line","Player","4","b53b62aafdee92b0e388b67caa37646ed83ebe383369671d35ac5b32d5f82822",": (... "
 "1612/23569 1612/35506 1612/70103 1612/81169","line","Player","2","4f4b3db09de98c3abc5b671e116f867a6020f9d18adc8bcaa20aaa6e0d0d880a",")"
 "1612/23711","line","Rika","37","7f3ccf092dce11df0ed29928fa796be479e312f22e31cad29b17b0f4604f1b04","Aww... Okay. You're no fun."
 "1612/24130","addressed","Mari","31","4b6ba6b82fd409eed66591fef3ca255443a891eef896400faf699b803d15c9e4","Good morning. Have I kept
@@ -2244,7 +2246,7 @@ like this would be lovely..."
 "1612/50487","line","Emi","31","634b19896a306291c56a9d7b0515b295cc22cab6d0549148519ddeb6f3b6b62c","It really is lively here."
 "1612/50689","line","Emi","76","f85d987c0dceac74f215adcdb2ec9d6b78da984527b5655b393c981d4d69d61c","Oh, I meant to buy a souvenir
 here. What would you recommend?"
-"1612/50774","choice","Menu","38","6dd3063508e9473baba75ac8d60378774fadc32ba2d01e82017508f65ff50510","A wood sword and a flag."
+"1612/50774","choice","Menu","38","6dd3063508e9473baba75ac8d60378774fadc32ba2d01e82017508f65ff50510","A wooden sword and flag."
 "1612/50815","choice","Menu","36","786fc4402b9519cc4225517db844b075cd6a28dad5fbf4fa3e3e1b0983a88345","Crepes. What else?"
 "1612/50854","choice","Menu","36","032e8306ca60e62bd15e4f65eba9b51cdbf0efb47f9fb6063b748fb61a7343c7","Take home stories."
 "1612/51082","line","Emi","72","06c6eb2106729b2576e86b150df482a736eb9e9c00d967835b83defbae4a0a2e","A wooden sword...?
@@ -2443,7 +2445,8 @@ like this... a long time ago."
 Sorry I pushed it... See ya."
 "1612/70326","line","Player","28","f7f1eb0198d6af599780a0a066c93b8cdbcad2fba912e56ad101e3af25c41d68",": (Did I hurt her feelings?)"
 "1612/70549","line","Kazumi","12","b24163782dde986ec741f84a4f51d36d0cd52c840f080138e4d7543a87c6c261","Morning!"
-"1612/70577","line","Player","18","7ee44ea690b4dccc8190e926ad01619f290ae86d4976685704802656cf429c53",", all fired up!"
+"1612/70577","line","Player","18","7ee44ea690b4dccc8190e926ad01619f290ae86d4976685704802656cf429c53",", you're
+all fired up!"
 "1612/70622","line","Kazumi","72","b51a6c7db0f263c5ff09ba47c321b505e087355fed6c77c7b1282de6aaff4105","Yeah! I'm ready to go!
 I've been looking forward
 to this all week. Let's move!"
@@ -2619,10 +2622,10 @@ right, "
 "1612/92644","line","Hotaru","70","451917bddcdbbc6df4b1bd5d8a364468c8e70de58366329a08649add47f96df3","I wish we could stay
 and watch forever...
 Just like this, together..."
-"1612/92723","line","Player","18","3707238922b64eb2c49d2bfd06fd834e4a973d43f35cad5563efd2acffb61cd9",": I really do."
+"1612/92723","line","Player","18","3707238922b64eb2c49d2bfd06fd834e4a973d43f35cad5563efd2acffb61cd9",": Me too."
 "1612/92847","line","Hotaru","57","838d5e9be4c03d91420e47d6cc4c64408279a6fc2143f82dcb96abeb52f8611c","But it's time to go back,
 isn't it? Shall we?"
-"1612/92913","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"1612/92913","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "1612/93077","line","Hotaru","25","be652d1cd924025b007dfbfa467aa36483d3897b1862b78dc8be1f87e3e91c97","Oh... All right, then."
 "1612/93227","line","Player","44","2f0570f50a3201bac6b06bb1281149ea6cb9c5dde0f1e3e416cc1123e4783f52",": It'll be lonely on my own.
 I'll ask someone."

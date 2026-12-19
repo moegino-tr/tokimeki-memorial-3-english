@@ -129,7 +129,7 @@ present from yours truly!"
 "1085/9443 1085/23141 1085/36844 1085/48020","line","Chitose","84","858faec0fd2b59b4c475dd8f4899bdf8bbcf357370b98764a676eec3e6975eaa","That dark chocolate everyone's
 after! Took me all mornin' and
 every shop in town to find it."
-"1085/9536 1085/23234 1085/29433 1085/36937 1085/48113 1085/53324","line","Player","16","eed3c5425bf9dc5e28718d1ec40e5f7c9b928ced6d91deff0b420cf40d763b82",": You do...?"
+"1085/9536 1085/23234 1085/29433 1085/36937 1085/48113 1085/53324","line","Player","16","eed3c5425bf9dc5e28718d1ec40e5f7c9b928ced6d91deff0b420cf40d763b82",": Really...?"
 "1085/9610 1085/23308 1085/37011 1085/48187","line","Chitose","51","d7d2cd00cbdf1ba849eb421e11d0b2ee9c2e9fbe6f3fe165458a89c86f45f601","Went to a lot of trouble
 for that. Savor every bite!"
 "1085/9670 1085/23368 1085/37071 1085/48247","line","Player","49","59c6f6818b226692c71d332124ac46674ff538b9b6da4a35d9eb057b4a1d204c",": Thanks. Did you do all
@@ -165,7 +165,7 @@ either. Here! Happy birthday!"
 "1085/11881 1085/12442 1101/5959","line","Player","26","cd881035a8c792aa0a23002a87eea0c5e36b5e15f59afc9e2f41a62992a38466",": Is this... chocolate?"
 "1085/12014 1085/39037 1085/49791","line","Emi","63","03c5743f0112f2e610e2d3f65f0b7d1f99492fc60fda4d6289cb872dab44fe6c","Yes. I made it myself.
 I do hope it's to your liking..."
-"1085/12086 1085/25280 1085/39109 1085/49863","line","Player","32","f57c32fc391a5836f4fd61247b1f5f9a884bf8e3d4f86d7876129bb4dc5f7b33",": I'm sure it is. Thanks."
+"1085/12086 1085/25280 1085/39109 1085/49863","line","Player","32","f57c32fc391a5836f4fd61247b1f5f9a884bf8e3d4f86d7876129bb4dc5f7b33",": I'm sure I'll like it. Thanks."
 "1085/12198 1085/25392 1085/39221 1085/49975","line","Emi","30","e09c893216e72b7041d2b054acbe8b9c0949bfec7a252dc80bd9136e5518812c","Oh, thank you..."
 "1085/12237 1085/25431 1085/39260 1085/50014","line","Player","45","1aed75e552cf3f8ad37e8afc2c12d1657561aeee5d69b961084625a2d3307884",": (She made chocolates
 just for me... I'm touched.)"
@@ -182,7 +182,7 @@ this as well."
 my birthday too...)"
 "1085/13227 1085/39967","line","Serika","22","09b7b4f1d1fcab4a7c1b933ec072384f2ad7268e219eca988b677d66e6cdf9c4","Here. Take it."
 "1085/13258 1085/39998 1101/7334","line","Player","51","9ee292867559af709f223b9982d9ff4d001d2fd97f83a8652c00d0773d983d1c",": Oh, thanks. Hey,
-heart-shaped chocolates..."
+a heart-shaped chocolate..."
 "1085/13372 1085/40112","line","Serika","74","6e875c566b8245c3dc4c464b759bfecf5aa8fb980cc17f9cbb97857606b2b88f","Y-Yeah. Buying it was
 embarrassing, you know.
 This really isn't my style..."
@@ -205,16 +205,18 @@ kind isn't this rare...)"
 Here, I got you a present."
 "1085/14612 1085/28550 1085/52441","line","Kazumi","10","b26544d37f775f2d0f55b89bdb37753b0c6348861ec161382fdb1d28eefb991e","H-hey, "
 "1085/14723 1085/28661 1085/41038 1085/52552","line","Kazumi","33","c32439e43c3f06cba95f1e5210dbda2a0d7a7a686872d68cff1a7e48109da4d7","c-could you take this?"
-"1085/14765","line","Player","45","65c39bd81cc354a960fcd540816ce1213d4804a52b9aa432fe22e87e91ee3c34",": Chocolates...
-Did you make them?"
+"1085/14765","line","Player","45","65c39bd81cc354a960fcd540816ce1213d4804a52b9aa432fe22e87e91ee3c34",": Chocolate...
+Did you make it?"
 "1085/14913 1085/28855 1085/41232 1085/52746","line","Kazumi","76","f91902023d68111aa3027e973b8e2212382fda1431edbe21276f240f217b1b89","Yeah... Y-Yeah! Haha,
 I'm a good cook. You'll love it!"
 "1085/14998 1085/28940 1085/41317 1085/52831 1101/8955","line","Player","32","6d2a8979d24e62b1f0a3e70504df41d03c6d38b1b94607823da14e335c9a7d03",": Thanks, that means a lot."
 "1085/15233 1085/29175 1085/41552 1085/53066","addressed","Kazumi","44","f42fd3f05d5ac086733528b7ba9da9b339ab630b36c19b046aa7855c5287a4d9","Here, chocolate for you!
 Just as friends, okay?"
-"1085/15286 1085/20516 1085/29228 1085/34879 1085/41605 1085/45993 1085/53119","line","Player","51","0c6ca20c7c686ec0b7721df53d52bbc3ed2eddac2928c78af764d21e87618a6b",": Oh, thanks...
+"1085/15286 1085/29228 1085/41605 1085/53119","line","Player","51","0c6ca20c7c686ec0b7721df53d52bbc3ed2eddac2928c78af764d21e87618a6b",": Oh, thanks...
 (She really stressed
 ""just as friends""...)"
+"1085/20516 1085/34879 1085/45993","line","Player","51","0c6ca20c7c686ec0b7721df53d52bbc3ed2eddac2928c78af764d21e87618a6b",": Oh, thanks... (She said
+""obligatory"" right out loud...)"
 "1085/15470 1085/41789","line","Kazumi","100","a102f7e0434b3f423ca31544764e20d7ce4ec634881bf2221d60ba0acbf25db8","Made it with leftovers
 from the fridge. Pretty good,
 I think! Haha, I'm a great cook."
@@ -232,11 +234,11 @@ me so happy...)"
 "1085/16295 1085/30535 1085/42289 1085/53822 1708/25936","line","Hotaru","5","f66acdfd94fc95d0706a439bb83a69f60d5b51d813315121dce09daa753e110f","...
 "
 "1085/16316 1085/42310","line","Hotaru","24","79cc60997fd2b0a01beafc8d267b572fc64341852eec3f7814de7683b0ece7d5","Will you take this?"
-"1085/16349 1085/42343 1085/54373","line","Player","31","512d5d18c9d9c152cafe29abe140ee310c4aafea3e2ed804f96fe106d3cef3a4",": Huh? For me? Th-thanks..."
+"1085/16349 1085/42343 1085/54373","line","Player","31","512d5d18c9d9c152cafe29abe140ee310c4aafea3e2ed804f96fe106d3cef3a4",": Huh? For me? Th-Thanks..."
 "1085/16389 1085/42383","line","Player","41","2af02aad54167260e118c3324fb8cddb84ae2b6912a0774c1f800e8d35978baa",": Are these... homemade
 chocolates"
 "1085/16565 1085/42559","line","Hotaru","16","64e16693c275f054cba414109844465efbf1e22ad2b8046d761e787791dfe808","My secret."
-"1085/16590 1085/42584","line","Player","28","ae71924e8300cbddfbaeb2929e14fc5063eaf3701146fab7467bd2661960f580",": (She didn't make it?)"
+"1085/16590 1085/42584","line","Player","28","ae71924e8300cbddfbaeb2929e14fc5063eaf3701146fab7467bd2661960f580",": (She didn't make them?)"
 "1085/16821 1085/31055 1085/42815 1085/54344","addressed","Hotaru","20","34c2cbfccaeffb8959f1e4b2268c9e38c6dd239832842e3978cce7f8140dc997","This is for you."
 "1085/16850","line","Player","28","3e1ebc7cd0cf88a92764612b08106b1549bc65d618b26303c62e17a1c9dec395",": What, chocolates for me"
 "1085/16880","line","Player","15","e9afa5de35426b955708232aebbbfa09e1a58c56537daf7ba304f41644acc6d7","
@@ -451,7 +453,7 @@ got that? No sense letting
 it go to waste."
 "1085/53880","line","Player","24","c8193c8381e09cad01f708ba5e7deece2046c718ad69d8fa2f48e1fd2b05b4b3",": Chocolate? For me"
 "1085/53906","line","Player","34","9aaee64bf2cdc75497d40003d848ee45ae1056ec4e0f1cca08bb3aa2dc5c4c65","
-Thanks! You made these, right"
+Thanks! You made this, right"
 "1085/54520","line","Player","72","4648248394ee306a8d13e3eb32a511493896a951c4b0b0f8fb77213030afe965",": O-Oh...
 (Pretty blunt, but better
 than nothing.)"
@@ -473,7 +475,7 @@ but it tastes good. I checked!"
 for going to all that trouble."
 "1101/1085","line","Yukiko","90","5eada015b2197cc22224a376f7c100320b3cbf70f3bbf48800b3552106b81060","Hehe... Oh, you're making
 me blush... Um, I hope you'll
-like my chocolates..."
+like my chocolate..."
 "1101/1184","line","Player","59","a4f091f54eba07fc7344b822b5d0e09ac112552db9b0de68e55432cab064d6e2",": (She came all the way
 here to give it to me... Wow.)"
 "1101/1360","line","Yukiko","12","fa4e5cf77e29688597b6eac3a86339dd111f290c37e590eb3562e7f110bf6b9d","Oh, and, "
@@ -502,7 +504,7 @@ too? Thank you, I'm so happy!"
 "1101/3591","line","Player","30","07dd18feeedf9f377392de971bf0849a95ed531beb55e3295cc5d6cd4ba78e1c",": Wait, is this chocolate"
 "1101/3623","line","Player","37","b1aaa3774e860fa439e7eaacbdec27f837321bfd9f8b8d63643b38bb750b648c","
 Looks awfully expensive..."
-"1101/3935","line","Player","26","dda59402e847c05e30d3d234b4ed7f8b0cb17a518d326ac7bcfebf0742db963f",": Thanks. I'd love it."
+"1101/3935","line","Player","26","dda59402e847c05e30d3d234b4ed7f8b0cb17a518d326ac7bcfebf0742db963f",": Thanks. I'm sure I will."
 "1101/3977","line","Player","35","fe69f2fa804b0684d7551d5f0fa3f0af75c069efd1cfbf9304dcf996145d4070"," went to all
 this trouble just for me...)"
 "1101/4129","line","Mari","10","65f90f04389c89fd64fe39c224426f988f5afeea05d2930cab500e9cc2e27882","And, "
@@ -558,8 +560,8 @@ Could you take this?"
 Did you make them yourself?"
 "1101/8872","line","Kazumi","74","f28625d50f907c9fc3b7fa357588b1ef72bb52974c6ffc071ccacd4f628e9b3f","Yeah... Yep! Haha, I'm a great
 cook. I know they'll taste good."
-"1101/8996","line","Player","40","8963a99c3eaabed1cf5ee6d7e4ffad0cbb582c4e096e081b998491051d06d1b1",": (She came all the way
-here to deliver it...)"
+"1101/8996","line","Player","40","8963a99c3eaabed1cf5ee6d7e4ffad0cbb582c4e096e081b998491051d06d1b1",": (She came all this way
+to bring them to me...)"
 "1101/9153","line","Kazumi","47","a1c3826859a25d6b93bdd762e001c142ed3d0ecb9928cd501700bae5368c1c88","Oh, and I've got something
 else for you."
 "1101/9273","line","Kazumi","12","33a8956725159893f5ab666785af1b84cf8b2ef573023cb2c3b8a822b9fceba4","Hey, "

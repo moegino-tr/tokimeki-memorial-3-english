@@ -171,7 +171,7 @@ the cherries are still in bloom!"
 love cherry blossoms so much?"
 "1891/12778","choice","Menu","28","0a994267879570c65199f23b401368ffa755296e362455c5c8408137dbde9947","Really? I hate them."
 "1891/12809","choice","Menu","42","c2c61acd553d7077e37a0d59a386e52c9fa5d6b4ac7d70b1464a159423f6c5e1","Our national flower!"
-"1891/12854","direct","Menu","31","5efce9dc2295617c08cfc7942bc9543e7c17656749cccef141c97901e106ea81","You like it too!"
+"1891/12854","direct","Menu","31","5efce9dc2295617c08cfc7942bc9543e7c17656749cccef141c97901e106ea81","You like them too!"
 "1891/13052","line","Yukiko","59","75f5e06f1d1d2c89ec2d926418c28344988c01fb5414fe38e5230f78faf57787","Why do you say things
 like that?
 I wish you'd just be honest..."
@@ -287,7 +287,8 @@ than all by yourself!"
 "1891/22406","line","Yukiko","59","1121215d4991c3a57af037d89aa2ad530a705e5d038888ab99c852f441cef109","A big open space like this
 makes your heart open up too,
 doesn't it?"
-"1891/22474 12744/21365","choice","Menu","30","188e265787eac6b7404bfe11388a761e10b740b867f270c7d15e7e2e9edf46a3","Mine's wide open."
+"1891/22474","choice","Menu","30","188e265787eac6b7404bfe11388a761e10b740b867f270c7d15e7e2e9edf46a3","Mine's wide open."
+"12744/21365","choice","Menu","30","188e265787eac6b7404bfe11388a761e10b740b867f270c7d15e7e2e9edf46a3","I'm generous as it is."
 "1891/22507","choice","Menu","20","4bf0be304fb38caf4dd72989782db7c095c8257b573cbf8786b23249f5b8b8e3","No way!"
 "1891/22530","choice","Menu","34","0bbd3a1416cbbb97a64387779a25397367659a76100a8d4b00405cb0aab84d46","Let's sing together!"
 "1891/22612","line","Yukiko","26","bfa93164834cdff6c40ba8a2d52169db4f71bedc57bfb5c5399233eb9cc63139","Hehe... I know that!"
@@ -427,7 +428,7 @@ though. Hehe."
 "1891/33219","line","Yukiko","88","0169750c3ac367542ecc7bb8ce4b4d2214274704f7a2ae31fc005caaa6a0c6b1","Oh, that's mean!
 Being the team manager
 has its hard parts too, you know."
-"1891/33419","line","Yukiko","68","3034aff22d70e95027559d889d20cbfee7dae5f12245dca38086aafbff6cefd8","My club runs up here a lot. Hey,
+"1891/33419","line","Yukiko","68","3034aff22d70e95027559d889d20cbfee7dae5f12245dca38086aafbff6cefd8","My club does roadwork here a lot.
 "
 "1891/33587","addressed","Yukiko","16","96f360cbd87b7cd6a1d7f294de9f0521f1332ae7a09d76a9c339b8cc4b746e20","Do you like to run?"
 "1891/33612","choice","Menu","28","0fcae2f7ba14a287489afd19a7789a678d366199948206cbae2bad8db00fc881","Actually, I hate it."
@@ -505,12 +506,12 @@ gone quite like today."
 "1891/40219","addressed","Yukiko","65","b314a671daf51ca2a78cdbd8968a5f2bb14f1d654df231f6b76fe7c651aa6269","Today is Valentine's Day, isn't
 it...? Would you, um, take this?"
 "1891/40303","line","Player","51","a3bf6d30260715e6779e6c4973544fc92f0ebc212daac1fb2c74d5945fec283c",": Huh? For me? Thanks.
-Did you make this yourself?"
+Did you make these yourself?"
 "1891/40461","line","Yukiko","118","ed7f1102064076b67b3a7441b093381e2780e80935bf9e704194c6aed9e1ca8d","Mm. They look a little funny,
 but they taste good! I checked.
 I hope you like them..."
-"1891/40588","line","Player","34","ae012cc7419a22ccf55ccc5ddd8abf4ddffb13c31f426c93b4c3e58880049e8f",": (She made this just
-for me... Wow.)"
+"1891/40588","line","Player","34","ae012cc7419a22ccf55ccc5ddd8abf4ddffb13c31f426c93b4c3e58880049e8f",": (She made them just for me...
+Wow.)"
 "1891/40783","line","Yukiko","33","e6e4302231cb24326d11b73fa51f851adb8f72607a0b8a03d4828ee469b53954","Oh, and here's your
 present. "
 "1891/40916","addressed","Yukiko","35","8f56603f07e8bb32fd1f6bae822df88538f53da409671844a889a72ed1afb308","It's
@@ -1648,7 +1649,7 @@ I kinda get that."
 Don't say creepy stuff like that."
 "139/8750","line","Chitose","49","af469fab2a064b8536779fa898eb6b1bdfd864fd3b65104069922a5799310b89","This weather's gonna knock
 all the blossoms off..."
-"139/8808","choice","Menu","34","fa398120af48054dfd12ae15d20ba6c2e843cdd023c6c2621c821db98fab050a","Then it's just litter."
+"139/8808","choice","Menu","34","fa398120af48054dfd12ae15d20ba6c2e843cdd023c6c2621c821db98fab050a","Then they're litter."
 "139/8845","choice","Menu","38","7b72aa2ed7dd981f549c6caf8a38b2f60835b9ed5e6cf4150bb696d3a07f6fe7","Not in this light rain."
 "139/8886","choice","Menu","38","b1453c3865cdfc808a264f4909bef88be7dceb214efcba02e7cf4a0b58933986","That's the beauty of it."
 "139/8972","line","Chitose","106","610d6a8befc685267ac0927d87732c12093d839be7ce1448e9b7e8833b1cfc9c","Yep, brief is the life of
@@ -2631,7 +2632,7 @@ Did she go home?"
 Next time, be on time."
 "12744/4332","line","Player","26","b4455f6d7c215be3484a535ecfd545af7aa60bc82fe1ef149061734daa936290",": (This is awkward...)"
 "12744/4582","line","Serika","16","7311e3764e2f563b5b6db93d36662e7abc1c54413271e2b53837aeae10e2ebfe","...Let's get going."
-"12744/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12744/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "12744/4845","line","Serika","20","57b3f3b5cfe978e1ee7219f7c5bf4ab1a193c3dff8b19fb95a983490011d9b91","Right on time, huh?"
 "12744/5106","line","Serika","32","08f91fac7cf881faf422bb3d3f6dbcbebd043af0b300f7c5edc3a495c13a95f0","Ha! Same time! We're in sync."
 "12744/5373","line","Serika","34","b152a69f9b6a0f8aa60c74045792cc37dbfe1abae9de577f128b517ee4c81a04","What are you wearing?
@@ -2773,7 +2774,7 @@ Can't help it if I can see it!"
 "12744/18087","line","Serika","47","3cb081da9976573a53a75896d6ef5746dadebf2221f2d15d1007f706541e739f","Just rain clouds.
 Can't see through the mist."
 "12744/18143","choice","Menu","36","80f45d38f830ee537019d900fe570c737a005e0efe7f3c6b849be0a99e5e640c","Next time, in the sun?"
-"12744/18182","choice","Menu","40","c3be57ea3a73c481f6b8d9a000397e32ee9a4ec59973a29f4ff2fb68859358ad","Wish we could share it."
+"12744/18182","choice","Menu","40","c3be57ea3a73c481f6b8d9a000397e32ee9a4ec59973a29f4ff2fb68859358ad","Wish we'd seen it all."
 "12744/18225","choice","Menu","38","989894d74fb0450a4c4d618c2f59ac240409dcdf92861cf8d4291d9b94883a65","Not much to see anyway."
 "12744/18311","line","Serika","26","5944e734e8b5a17e03dc5aa3fcef970e80b38dbc9c8868cfd812a87f0ab975a2","Yeah. If we get another chance."
 "12744/18435","line","Serika","34","540a58d512921f41686c0d4ebf51f1684b52e95bddc3fed2ffe0226ba75efb24","It's okay. It's enough
@@ -3031,7 +3032,7 @@ I've got something to do.
 Gotta run. See ya!"
 "13409/4346","line","Player","47","db26ea53c1038f054a9b17c6396c0683105a8c27fc80676456d61b264e31f192",": (She left... She must be mad.)"
 "13409/4714","line","Kazumi","22","8b3eb21cbbbc25d2cfd69d2187cdcfbba130ed30e3de63dc27ea5dc1b081d911","Hey, you! You're late!"
-"13409/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-sorry."
+"13409/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-Sorry."
 "13409/4786","line","Kazumi","30","d037409525ed2aebf1f13faf36e279e57a3fc1dd877255ebe99b589aefbd445d","If this was work, they'd dock
 your pay!"
 "13409/4825","line","Player","16","c72675e45fcfb299b497665c19d0a10c616c4ade9fe68e3cf60b3bb25370a7f1",": I'm really sorry."
@@ -3068,7 +3069,7 @@ you off today."
 "13409/8337","line","Player","26","e811cd362da82387bd507907659ac6eb2fef7ee2a228b5ff8d9d47d74755ddfc",": Well, some days are
 like that."
 "13409/8428","line","Kazumi","16","d33d3254360a4454ce1b7cbca55ea5d9e0bedc7cba3495d13c64d0e22c088beb","Pretty snow!"
-"13409/8453","line","Player","14","64c2d201a62495c610c863e3aee4739fd16ff32eb500f1e44cbb42f4411138c7",": Will it?"
+"13409/8453","line","Player","14","64c2d201a62495c610c863e3aee4739fd16ff32eb500f1e44cbb42f4411138c7",": Gonna stick?"
 "13409/8525","line","Kazumi","32","c1b1091f7a6202970b8a47cb45712d5cb4744d8fd563556c6383f27dea297d17","You bet. A whole
 mountain of it!"
 "13409/8566","line","Player","34","b2b6a760e0208423fe6e5b81fe7d7314420c9e299daaa1730ab9e603ca6aac8d",": So, where to today?"
@@ -3159,7 +3160,7 @@ Bet it'll be this quiet
 again once the blossoms fall."
 "13409/16133 13409/18518","choice","Menu","34","9b7e78352a2a9dbc8ce7c8ba4311679966e443fdf048f8e666d59b065de5055a","Picnics all year round!"
 "13409/16170 13409/18555","choice","Menu","24","073a6f6c761628cbcc5c1e9900b6498f66fedbbf2744453a3a21ea348d78599e","Wish they'd stay."
-"13409/16197 13409/18582","choice","Menu","34","9a797607679b33a51b8801cad8c9d6b40986c9cc0cb838c7dc8b6078dead7d11","Too noisy to relax."
+"13409/16197 13409/18582","choice","Menu","34","9a797607679b33a51b8801cad8c9d6b40986c9cc0cb838c7dc8b6078dead7d11","Crowds wear me out."
 "13409/16279 13409/18664","line","Kazumi","70","045dcbd7249d39dca440197d2aa9dfbda2460959f226b7dfc11b0bed0a37c7a0","Haha, I'd love that! Imagine
 making a lunch and going out
 for a picnic every single day!"
@@ -3980,7 +3981,7 @@ you see... Would you accept this?"
 Homemade, "
 "493/56543","line","Player","14","348dcbc8c47311ae2f2081b88a955e56449b9cffafada707082bd9ac19fb49a3","?"
 "493/56659","line","Hotaru","16","64e16693c275f054cba414109844465efbf1e22ad2b8046d761e787791dfe808","My secret."
-"493/56684","line","Player","28","ae71924e8300cbddfbaeb2929e14fc5063eaf3701146fab7467bd2661960f580",": (She didn't make it?)"
+"493/56684","line","Player","28","ae71924e8300cbddfbaeb2929e14fc5063eaf3701146fab7467bd2661960f580",": (She didn't make them?)"
 "493/56795","line","Hotaru","51","c147e73577aa5eef768d419fdb29a14ff5da793663aa64c371c1935a5bd8f746","It's Valentine's Day,
 so... Here, for you."
 "493/56865","line","Player","62","26614fc9c8b04ca48f7f9766865cf18062e92392fd115cb50141e7ea7ef78a2c",": Chocolates? For me? Thanks!
@@ -3998,9 +3999,9 @@ This is for you, too."
 It's Valentine's
 Day. "
 "493/57988","addressed","Hotaru","10","b101b316ccc9d0ae79e0463fcfe18b5f5950af94c7df52f4f621cccf5812770b","You knew?"
-"493/58007","line","Player","20","1a79764cd42458a3309efac411e67808f3d6afa783fe24130036bad15fb34b39",": Y-yeah. Sort of."
+"493/58007","line","Player","20","1a79764cd42458a3309efac411e67808f3d6afa783fe24130036bad15fb34b39",": Y-Yeah. Sort of."
 "493/58134","line","Hotaru","33","b03860b225ccf9608098dc756f576e71eb0694eb306a94e48316628b2af48a28","Well, then... Here, for you."
-"493/58176","line","Player","31","512d5d18c9d9c152cafe29abe140ee310c4aafea3e2ed804f96fe106d3cef3a4",": Huh? For me? Th-thanks..."
+"493/58176","line","Player","31","512d5d18c9d9c152cafe29abe140ee310c4aafea3e2ed804f96fe106d3cef3a4",": Huh? For me? Th-Thanks..."
 "493/58309","line","Hotaru","40","12751266c0103fa636ba661ce6ac12a96e5dfe05b9de8b46fbfe91d3b12d0f26","Oh, don't worry.
 There's no special meaning to it."
 "493/58358","line","Player","55","36987b23d890dd3d5767d070a36fbab6a164a110ddfe18e50a5e28e765649c1d",": Ouch. That's blunt...

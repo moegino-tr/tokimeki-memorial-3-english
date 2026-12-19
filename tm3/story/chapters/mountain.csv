@@ -224,7 +224,7 @@ who live here must be so happy."
 "44/16154 44/24488 44/30578 44/30889 743/12511 743/15228 743/16474 743/17399 743/18828 743/21879 743/29819 743/35270 743/37991 743/39430 743/41591 1781/16434 1781/18040 1781/23288 1781/29199 2152/7721 2152/28444 12662/29824 12662/37128 12962/26030 12962/29591 12962/30407","line","Yukiko, Rika, Mari, Chitose, Emi, Serika","3","0f1162e5d07d6ce6f390bb67a8dbe153876af963010fb63d7b88a3e1000faf5b",",
 "
 "1781/16453","addressed","Yukiko","16","be92271992bab6ae4d97e17b51c7e96565086d7dc4bd42dfff880614914e1961","Got a swimsuit?"
-"1781/16507","line","Player","26","554bb3df9b24fe34f253fb535a7097e1370fb644786a5a9683614594be3c45db",": (Oh. I didn't...)"
+"1781/16507","line","Player","26","554bb3df9b24fe34f253fb535a7097e1370fb644786a5a9683614594be3c45db",": (Oops. Forgot mine...)"
 "1781/16567","line","Yukiko","47","bbfa6bcf9da809208fd2c0d548daa3e9706d9afe0fd96b51e264d1b50d73636f","S-Sorry. I got a little
 carried away..."
 "1781/16726","line","Yukiko","78","481bc80d58401387a9832eb70448b082ae2f76cdeb84544031dcfe263ef18ea2","Hey, doesn't that mess
@@ -1128,7 +1128,7 @@ it doesn't turn into a blizzard."
 "2152/6721","line","Player","40","bc4f0e99f56b5d978351dd5acdd40326ed9bb1dd25ca576f8ad2743c69562b83",": Good skiing weather
 for now, anyway."
 "2152/6795","line","Mari","28","a1561027c9e4d24dd7c6843c5eb18e596d24115dc2be63f7f23fc1a10d84baee","I'm glad the sun is out today."
-"2152/6832","line","Player","12","f67b9d9aa881a755fa760fd9218cbfdcbcdd817870a6c3e1b8a0e94d9d315c58",": It sure is."
+"2152/6832","line","Player","12","f67b9d9aa881a755fa760fd9218cbfdcbcdd817870a6c3e1b8a0e94d9d315c58",": Me too."
 "2152/6956","line","Mari","45","901eda6625ec406d57bc4a3f8e4bbaa932c6f84cc1064fbba61b90e9d33edd19","I'd like to visit the ranch
 over there."
 "2152/7010","line","Player","18","440303e1d823e20021402e0cfe2fd709e6590ad9085f3101646735818515a447",": Sounds good. Let's go."
@@ -1161,7 +1161,7 @@ into a sloth in your company..."
 "2152/9106","line","Mari","57","034f197d9651a971951400ef17b314d842762bcb01052477b0b8737af968b440","How lovely the grass
 smells. It makes one
 want to breathe deeply."
-"2152/9172","choice","Menu","40","f4a099d1c2cd11da79d05a4bf050af299fde0dae6d034584fccef472037fdd6e","Our roots in grasslands."
+"2152/9172","choice","Menu","40","f4a099d1c2cd11da79d05a4bf050af299fde0dae6d034584fccef472037fdd6e","We evolved on grassland."
 "2152/9215","choice","Menu","36","31eee51f4d021af00f9ee59c7548be1f5771f06bccea93d8151437b22a64d1f6","Must be the scenery."
 "2152/9254","choice","Menu","32","289012120d293b2c46f2bfe49aae816f043a25889a831f4dad24ef359032c8c6","Other smells, too..."
 "2152/9473","line","Mari","60","ca108345d76d7506d5c03d5cfaf8cdb1b7d21be94c50256b8ebc8657e55c16bc","How clever of you.
@@ -1433,7 +1433,7 @@ a world of silver and white."
 "2152/26233","line","Mari","41","d77b8e18d86f6d079da0dab1f40d7cfa0d2b8afcf518c3e0fa418721852bc668","Well? Isn't my ski suit
 splendid?"
 "2152/26283","choice","Menu","26","efbef16d8a98228f4eb8f2f0b37c6501a233bcbba47bcfca57c4b510ec0232bb","Very stylish."
-"2152/26312","direct","Menu","37","cf09e43cb84d98bddd10d4fe860ec0e60427f49d2aeac1b55e26f06f941604b6","You'd suit anything."
+"2152/26312","direct","Menu","37","cf09e43cb84d98bddd10d4fe860ec0e60427f49d2aeac1b55e26f06f941604b6","Anything suits you."
 "2152/26352","choice","Menu","32","737c4c15e219ee495c98ea7235cc0df7614cd06b0c6322b835364fbb2f18834c","Hmm... Hard to say."
 "2152/26432","line","Mari","69","c1e0d12378e0d2984c16eb39ec2be00e1662fa5fb95255929b38849e59cdfa3d","My, to recognize
 such good taste!
@@ -1629,7 +1629,7 @@ fight a horse for its food?"
 "44/9401","line","Chitose","70","86bf206e4ea982264d056178adec4c95e7887442e680e2c956e6d9b227934847","What a view. Aw, I should've
 brought a camera. What a shame."
 "44/9480","choice","Menu","34","41521f001cb5d4813c678432c452552a7fa8ee5a6d90377d8f4e7a5ecc195975","Try psychic photos!"
-"44/9517","direct","Menu","41","eaae0a39111f3347e94a08be4e2d4e1e90f78e5c372c94ef563afe15d919db0b","Wish I had one with you."
+"44/9517","direct","Menu","41","eaae0a39111f3347e94a08be4e2d4e1e90f78e5c372c94ef563afe15d919db0b","I wanted a pic of us."
 "44/9561","choice","Menu","34","841fc16338c6488b2a80bb469619a961fd9be5ee28d7e6d84c56118eac98fddd","Buy a disposable?"
 "44/9643","line","Chitose","82","48f37861a57983ba7cd2a0c0df8e7d8e85d5982ae9c49093f6b682e871261aa4","Oh, ya got that kinda talent?
 Pull it off and I'll get ya
@@ -2265,7 +2265,7 @@ irresponsible."
 this view earlier. I do envy
 people with a gift for art."
 "12962/18555","choice","Menu","34","c442bf5581eec82c225828ec696b416d0c80947ceef0abf3310566ceaec4fe69","There are better views."
-"12962/18592","direct","Menu","29","cd59cda20bda81aa4e23ce97201bc4760302d65d3fc38e7f1c348d4c3ea3933a","Why not draw one?"
+"12962/18592","direct","Menu","29","cd59cda20bda81aa4e23ce97201bc4760302d65d3fc38e7f1c348d4c3ea3933a","Why not try sketching?"
 "12962/18624","choice","Menu","24","0cc6c31d5639df39f0b89609524f34ffccc462a5563b4611d8f4eff6bb10de25","Lovely view, too."
 "12962/18696","line","Emi","84","559e05081b596fe1e8ed8af255b7d858d986cf50e39d021fd8f4026cbb7de0af","Perhaps, but maybe this was
 the view that left the deepest
@@ -2329,7 +2329,7 @@ Isn't it lovely?"
 "12962/22841","line","Emi","74","44f325019050213fe95ff5aeaccf4d014dc4f29ecd5333392078233efe923296","In town they're treated
 as a nuisance, but here they
 lend such charm to the place."
-"12962/22924","choice","Menu","34","cc2a1bbed019f050d6417c59bf7c23787019dd153f0c293c6c9d6135310d6b46","I'd sleep well on that."
+"12962/22924","choice","Menu","34","cc2a1bbed019f050d6417c59bf7c23787019dd153f0c293c6c9d6135310d6b46","They'd make a great bed."
 "12962/22961","choice","Menu","34","249191431ec82c6fa67fa4f0f71b35b3bc249a1ade28ec178352e34bae9fde65","They feed the trees."
 "12962/22998","choice","Menu","32","d3910e8a6712ccc6117cd22d8ff37162bfb9abb10d4c6a7302b23e7005de652b","A nuisance here, too."
 "12962/23078","line","Emi","57","c5f6caac94c5b92e2696c60d4662233fad700824bd7233aff7203cf9cda5b388","Hehe, true. We could
@@ -2548,7 +2548,7 @@ Did she go home?"
 Next time, be on time."
 "12662/4397","line","Player","26","b4455f6d7c215be3484a535ecfd545af7aa60bc82fe1ef149061734daa936290",": (This is awkward...)"
 "12662/4647","line","Serika","16","7311e3764e2f563b5b6db93d36662e7abc1c54413271e2b53837aeae10e2ebfe","...Let's get going."
-"12662/4672","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12662/4672","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "12662/4910","line","Serika","20","57b3f3b5cfe978e1ee7219f7c5bf4ab1a193c3dff8b19fb95a983490011d9b91","Right on time, huh?"
 "12662/5171","line","Serika","32","08f91fac7cf881faf422bb3d3f6dbcbebd043af0b300f7c5edc3a495c13a95f0","Ha! Same time! We're in sync."
 "12662/5438","line","Serika","34","b152a69f9b6a0f8aa60c74045792cc37dbfe1abae9de577f128b517ee4c81a04","What are you wearing?
@@ -2738,7 +2738,7 @@ never actually do that."
 "12662/19076","line","Serika","67","84cd5d42de93a273acb37280bddb7b4a93a2df7adb1c00431e55ca21f0306446","Sun out, lake shining,
 you can see for miles...
 I love days like this."
-"12662/19152","choice","Menu","38","5c962cfe0895967a23adf0b7c5e2e1b7b96fcd03ea950aed633af0f7aad27c89","Yeah. I love it, too."
+"12662/19152","choice","Menu","38","5c962cfe0895967a23adf0b7c5e2e1b7b96fcd03ea950aed633af0f7aad27c89","Yeah. I love them too."
 "12662/19193","choice","Menu","36","5858c2974aa1daa30abf08e8ae5553b1a110c03135b6def3efae38620254a17b","Nice, but still hot."
 "12662/19232","choice","Menu","32","fcbd0499c2756f43eaf0e29b99e6baf7dd6c0d031e49ca9d060bb533fef98b52","Too hot to care."
 "12662/19312","line","Serika","60","93897c5880bbbc76e1d1d0548cce402a7e4d0116a1440205eeebda57ed0a573f","Right? Picture perfect...
@@ -2981,7 +2981,7 @@ to toughen up a little, though."
 something nice about watching
 it fall on the slopes. Pretty."
 "12662/36254","choice","Menu","20","5648655c99c7d0d0b3ad79e07a29ccda24531c3c45e7fbd784ee1e1d5611d080","Like a dream."
-"12662/36277","choice","Menu","26","a83fd0d7d372e4b19e410bf75508fc2be68b455e29e44247b34ff3d1d90a0afc","Hope no blizzard."
+"12662/36277","choice","Menu","26","a83fd0d7d372e4b19e410bf75508fc2be68b455e29e44247b34ff3d1d90a0afc","Hope it stays this calm."
 "12662/36306","choice","Menu","36","105f8a8ba11993a1172733c36e195d14a20e942e6286dac212dd9f12481aeb84","Too cold to care."
 "12662/36390","line","Serika","74","84ed02888b19dcd2dd6af5cf97364ba8a58ea9a6c6f49b984af0b006c697591a","Right? Skiing in this isn't bad,
 either. As long as it doesn't turn
@@ -3325,7 +3325,7 @@ I'll take one home with me."
 "414/25108","line","Hotaru","37","e74a1a6812cc9ba37f09c59195103ce7e2f8d963a49a9037668c1daab08c2f00","To remember this lovely view by."
 "414/25154","choice","Menu","28","03151d318594e4b9bbabec01ea602e2de742b79c2858b2f7c953f514a62632b3","I'll take one, too."
 "414/25185","choice","Menu","36","5cc3e07889bf5bca1d333a790b8d125de411ab488f598d65f6e85fc9ce795af4","Remember our date, too."
-"414/25224","choice","Menu","30","fe2f5655c7f0ca1ba58a920567d9b53e28bb28a6ff2cec525c6247644199e834","What for?"
+"414/25224","choice","Menu","30","fe2f5655c7f0ca1ba58a920567d9b53e28bb28a6ff2cec525c6247644199e834","What'll you do with it?"
 "414/25410","line","Hotaru","12","e0704a9674c82dad6469599bfc6b32e0e2867fad3299d7d181ec7034d23ac9f5","We'll match."
 "414/25526","line","Hotaru","18","6045687a909118ce531597a29b8f768c7645231a276a3c4557b2359a019e054c","Hehe, we'll match."
 "414/25648","line","Hotaru","39","7f57977a548acb60ae58226cbe699c7a8c6bfde764ed3a9e1e5d25febc3b36df","Hehe, we'll match.

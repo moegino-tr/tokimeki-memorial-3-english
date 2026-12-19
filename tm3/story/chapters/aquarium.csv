@@ -126,7 +126,7 @@ Oh, I can't believe you!"
 move is cute, but...
 it's all part of the act, right?"
 "1745/9705","choice","Menu","38","fa7e355c0093159455cbce67ebdd80478bfa2f1b231b39e7f09e176572f01f14","They trust the trainer."
-"1745/9746","choice","Menu","38","f31d1eaf11f1156f9e84342391b3a32fa2b732a81448e2015d8fa610e70ab62f","Poor things. For fish?"
+"1745/9746","choice","Menu","38","f31d1eaf11f1156f9e84342391b3a32fa2b732a81448e2015d8fa610e70ab62f","Poor guys. All for fish."
 "1745/9787","choice","Menu","42","9a5347fc4aa1a26288141bce88882c405833be7a73762ae838faf474f7757e38","We came for the tricks."
 "1745/9877","line","Yukiko","72","9690a2b6a696d3dfb5a2ee7f9ef9419df650488afebd6066316a1c1092af10b0","Right! They can only
 do all that because they
@@ -410,7 +410,7 @@ lions, but they sure are smart!"
 like shows like this."
 "701/13631","choice","Menu","38","ba71a13a137a85b984f2f2b3145365f585b8e8db06e7710e46db3412b6f583e7","Animal cruelty, right?"
 "701/13672","choice","Menu","30","8fc24ffa2b7819bf969941b27e4531e10e8a7d340f9752945c63585d4a6d634c","Why? It's fun."
-"701/13705","choice","Menu","16","e8fab3571a4291f098d3377dc5cbe555b4458a159d07784459476e6b457daa88","Bores me too."
+"701/13705","choice","Menu","16","e8fab3571a4291f098d3377dc5cbe555b4458a159d07784459476e6b457daa88","They bore me too."
 "701/13769","line","Rika","39","97222d1b191560d94b72270e66094204fa3bcb7a435a1c087e3ba7d8cc81ea46","Um... I guess that's
 part of it."
 "701/13906","line","Rika","39","a74343c9975ea0b6391b69d4c50ec3554404fc393bced0f12f938d0369f259eb","You think? I don't get it..."
@@ -462,7 +462,8 @@ That'd be so cool"
 "701/17482","line","Player","34","ea9bbc17780efb87b962f2f73323ee7aedcf007cd8e28681a438594872dc5e7c",": (...That's not quite...)"
 "701/17581","line","Rika","38","3e649754c660b6fa5d2eed4415801c5f4dea2c4d34841389ee0e6f2a237b6f49","Hmm, don't really care
 about the fish themselves."
-"4/16871 701/17657","line","Player","18","cb112d50f343a6c2fd088e8e1cfb77a9c39730588fe2439484da46188ab87c86",": (Y-You don't?)"
+"701/17657","line","Player","18","cb112d50f343a6c2fd088e8e1cfb77a9c39730588fe2439484da46188ab87c86",": (Y-You don't?)"
+"4/16871","line","Player","18","cb112d50f343a6c2fd088e8e1cfb77a9c39730588fe2439484da46188ab87c86",": (Y-You can't?)"
 "701/17793","addressed","Rika","70","623182198a146380beea492489084059be5bb1e32bedd1d57b500570c62c2f49","You're missing
 the point! A sub could help
 them maintain the tanks!"
@@ -640,7 +641,7 @@ bring her here... How lovely."
 "2116/11948","line","Mari","16","8f315a3e521abfb9b59446ebff61b3772d01c14b3976d7fc71f034d7505e1127","Yes, let's."
 "2116/12298","line","Mari","49","843454fbc8965f966b5d18d384e2f6ed4813f31ac8cb97a2bc08817ea4594fa6","Do you suppose the fish
 know they're being watched?"
-"2116/12356","choice","Menu","34","3ae502f489519c477a6fc1504d93f29da2238ce0a6580904219431a32239df60","""She's beautiful""?"
+"2116/12356","choice","Menu","34","3ae502f489519c477a6fc1504d93f29da2238ce0a6580904219431a32239df60","They think you're cute."
 "2116/12393","choice","Menu","34","07a395f19700340dc41be0a61b5884df12aefb35e9004ce86c29aafe91c7d686","I doubt it."
 "2116/12430","choice","Menu","22","a84df5bdafb3f0d4c91c1606228271cde261f1d685f40d69d9fdd7f405d65e5c","Of course they know."
 "2116/12500","line","Mari","26","ba8876beed8eccae177a77464996b77a05f0922b3c01c6c6addc304275ab177c","Why, you think so too?"
@@ -811,7 +812,7 @@ the head. Why not a comedy act?"
 "4/11444","line","Player","18","05b5d67264e0c838422913cdf5c903dc5663b16f84fbc4a62db42d21ef0cc304",": (That's asking a lot...)"
 "4/11496","line","Chitose","49","d4feaaf2f87751d453810261248552085b52b1b1f3202278302fe58222ea3ff4","Think sea lions can
 understand what the trainer says?"
-"4/11554","choice","Menu","36","fa370fcc518ed28a48d3da362f2e5fd9a3e1c5db851958dc67cf6a6ddb291f53","Practice together."
+"4/11554","choice","Menu","36","fa370fcc518ed28a48d3da362f2e5fd9a3e1c5db851958dc67cf6a6ddb291f53","It's all that practice."
 "4/11593","choice","Menu","42","64e52146c11043c239ce63154c91ba3a8821319f3e6eb32a328e927ae5d76d60","Trainer speaks sea lion."
 "4/11638","choice","Menu","36","7800e282a6d0f4adc972312f6d167c11a190ce60af61159302f2d1b4d6dc97d5","Let's ask one later."
 "4/11722","line","Chitose","47","3b0469046063ff80397591c7a78acebec1758950eb3c06ec072288a5d5b8e0ca","Hmm... A real pro.
@@ -880,7 +881,7 @@ Got ya flustered, huh?"
 "4/16234","line","Chitose","57","beb9c0f106fb9177f81ab4344b157020659fd190e586e703adcddbc2e015816e","Doesn't watchin'
 these fish make ya
 wanna go divin' in the ocean?"
-"4/16300","choice","Menu","30","35b690fdd3bfa8aa82a3e4407eee2930332e9b8f6b9d2a4122a3c23b8bb4ce8e","Like the sea floor here."
+"4/16300","choice","Menu","30","35b690fdd3bfa8aa82a3e4407eee2930332e9b8f6b9d2a4122a3c23b8bb4ce8e","It's like diving here."
 "4/16333","choice","Menu","24","10118f9f49a6bdeb0458a0ba54d2bef47a32821b6919016afc3717806e6e2e3c","I'd love to go with you."
 "4/16360","choice","Menu","22","97173d5d000a7462a925f64be9680d47b8f60127657664af92da8589ad42b9fc","Sounds nice."
 "4/16430","line","Chitose","72","02ff3bbd98ad4bda77344ca4dcb1dd1c8084a7c5394438bf4a18a6cc9b387f67","Tsk, tsk, tsk...
@@ -1127,7 +1128,7 @@ the fish in that big tank just
 now. Wouldn't that be lovely?"
 "12927/16048","choice","Menu","28","2a7247ae4aaa046808d74a20b49f3cd2f06367e212b79b4cf9e209aecf3c2a4f","Like a fish in there?"
 "12927/16079","choice","Menu","30","a1b116ff71753dcab1d8d606522b8bcf3bd7a22b5ae5a63b1b8c973e0fd9aec0","Is the diver scared?"
-"12927/16112","choice","Menu","28","706e463824782b2f0a01369ca91920ed4396feb7820d9cbf886ac01f12940fc5","Eat the diver, maybe?"
+"12927/16112","choice","Menu","28","706e463824782b2f0a01369ca91920ed4396feb7820d9cbf886ac01f12940fc5","What if they eat him?"
 "12927/16188","line","Emi","86","03eb0df7fa96572f10922ba3a74ce638943032d6d926237a9d07734e460f9f7b","I wonder. The suit and the air
 tank might get in the way
 of feeling like a fish."
@@ -1198,7 +1199,7 @@ Did she go home?"
 Next time, be on time."
 "12630/4332","line","Player","26","b4455f6d7c215be3484a535ecfd545af7aa60bc82fe1ef149061734daa936290",": (This is awkward...)"
 "12630/4582","line","Serika","16","7311e3764e2f563b5b6db93d36662e7abc1c54413271e2b53837aeae10e2ebfe","...Let's get going."
-"12630/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12630/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "12630/4845","line","Serika","20","57b3f3b5cfe978e1ee7219f7c5bf4ab1a193c3dff8b19fb95a983490011d9b91","Right on time, huh?"
 "12630/5106","line","Serika","32","08f91fac7cf881faf422bb3d3f6dbcbebd043af0b300f7c5edc3a495c13a95f0","Ha! Same time! We're in sync."
 "12630/5373","line","Serika","34","b152a69f9b6a0f8aa60c74045792cc37dbfe1abae9de577f128b517ee4c81a04","What are you wearing?
@@ -1322,7 +1323,7 @@ credit for being beautiful."
 together... So tiny, and still
 fighting so hard to stay alive."
 "12630/15904","choice","Menu","32","257ba0d926ca68dcc083c367157710ec800f8702c88e7bf63eb26d892ca7198a","Tough little things."
-"12630/15939","choice","Menu","44","3c92e6c1920fe2caeafdc141463e2703689ea1d595e8f540e03b268386e99c31","Every living thing does."
+"12630/15939","choice","Menu","44","3c92e6c1920fe2caeafdc141463e2703689ea1d595e8f540e03b268386e99c31","All life fights to live."
 "12630/15986","choice","Menu","36","c8c44f11a60d5f81747876b4993fd9db8537c77baa26798cb19bcd9f62e6bc1f","Most will get eaten."
 "12630/16070","line","Serika","32","855867f4b1f00ca008d2a500abdd7f1d2f7fa7c618c43d0ddabe6e13457f13bf","Yeah, every last one."
 "12630/16210","line","Serika","50","79fe69d269607460e2c1f9d72268a9850c2d062fd5abc24612613c93db70b1c9","Yeah. We could learn a thing
@@ -1372,7 +1373,7 @@ I've got something to do.
 Gotta run. See ya!"
 "13332/4346","line","Player","47","db26ea53c1038f054a9b17c6396c0683105a8c27fc80676456d61b264e31f192",": (She left... She must be mad.)"
 "13332/4714","line","Kazumi","22","8b3eb21cbbbc25d2cfd69d2187cdcfbba130ed30e3de63dc27ea5dc1b081d911","Hey, you! You're late!"
-"13332/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-sorry."
+"13332/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-Sorry."
 "13332/4786","line","Kazumi","30","d037409525ed2aebf1f13faf36e279e57a3fc1dd877255ebe99b589aefbd445d","If this was work, they'd dock
 your pay!"
 "13332/4825","line","Player","16","c72675e45fcfb299b497665c19d0a10c616c4ade9fe68e3cf60b3bb25370a7f1",": I'm really sorry."

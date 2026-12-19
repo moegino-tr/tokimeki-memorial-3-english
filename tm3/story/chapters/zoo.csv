@@ -336,7 +336,7 @@ having people staring at you."
 if they had koalas here?"
 "1792/23204","choice","Menu","36","bcfce14446091d83235005edd9753ba944abe2ee4716efe034208730cfa37416","Popular ones cost more."
 "1792/23243","choice","Menu","24","3e72fbb2d8e14bc0372a25929ebbe8b1637c2c48525ca8936bbcd968fd505c6d","Yeah, so cute."
-"1792/23270","choice","Menu","40","2fab32fb18283113bdcc618bde976e7f0dd344d56441a349aa3f410293ac1bbd","Escape and attack us?"
+"1792/23270","choice","Menu","40","2fab32fb18283113bdcc618bde976e7f0dd344d56441a349aa3f410293ac1bbd","What if they attack us?"
 "1792/23358","line","Yukiko","55","c0295f2feaad8e1a754db1b432fcde254dfac92560ec89e3a0d6baf7ff071d05","Oh... Really...? I just
 learned a sad fact of life..."
 "1792/23525","line","Yukiko","70","a668782480a21eb27a64c5c158a16ec632eab6adaf197304a21c02c6dbee57f9","Right? I'd love to see
@@ -444,7 +444,7 @@ to spare for animals..."
 "2163/8845","line","Mari","72","43dae5b8559af14c5bae16130bdb7b3188e995a6563591af2a07da0ab6af7df0","Dogs never interested me much
 before... But it is soothing
 to have one take to you."
-"2163/8926","direct","Menu","23","5c951cdde7cca8413613410ac6e640a64c7a5e094c7ffc27707664947fc17fe5","Unlike you."
+"2163/8926","direct","Menu","23","5c951cdde7cca8413613410ac6e640a64c7a5e094c7ffc27707664947fc17fe5","That's not like you."
 "2163/8952","choice","Menu","36","51c2a9fa4665b8420f31390d0a032e383edca38f5756a78882b5915b834e2483","Nice place, huh?"
 "2163/8991","choice","Menu","34","8953341ea831963e77de366325bc56d54d85a50d171fe59d60ca0e601c722347","Animals can do that."
 "2163/9073","line","Mari","80","6a1cd5de82399ffd5bdfda8deac25bfcdb607f8950db616eb45af18ef35eb23e","What's that supposed to mean?
@@ -1149,7 +1149,7 @@ Did she go home?"
 Next time, be on time."
 "12672/4332","line","Player","26","b4455f6d7c215be3484a535ecfd545af7aa60bc82fe1ef149061734daa936290",": (This is awkward...)"
 "12672/4582","line","Serika","16","7311e3764e2f563b5b6db93d36662e7abc1c54413271e2b53837aeae10e2ebfe","...Let's get going."
-"12672/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12672/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "12672/4845","line","Serika","20","57b3f3b5cfe978e1ee7219f7c5bf4ab1a193c3dff8b19fb95a983490011d9b91","Right on time, huh?"
 "12672/5106","line","Serika","32","08f91fac7cf881faf422bb3d3f6dbcbebd043af0b300f7c5edc3a495c13a95f0","Ha! Same time! We're in sync."
 "12672/5373","line","Serika","34","b152a69f9b6a0f8aa60c74045792cc37dbfe1abae9de577f128b517ee4c81a04","What are you wearing?
@@ -1688,7 +1688,7 @@ ones, too..."
 "422/24741","line","Hotaru","60","61ae3ab8878a22e8fc7be1c119b100b32f4c199f11d58ac5c984e0badd68bade","Hot today... All the animals
 are curled up in the shade."
 "422/24810","choice","Menu","34","08f3912dfba58d7513599d37766df68b279f630795194a000fbf6a8e07660889","Hot in all that fur!"
-"422/24847","choice","Menu","36","a55c363c38130c5fe749b81c9f9700a07dccac89bd02caefc2cd56552fe2bbb0","Wish I could swim, too."
+"422/24847","choice","Menu","36","a55c363c38130c5fe749b81c9f9700a07dccac89bd02caefc2cd56552fe2bbb0","Lucky they get to swim!"
 "422/24886","choice","Menu","32","5940f3602e40abe6a21e7766ad840995414df377c029e9bc76c1cd151deeee8b","Let's walk in the shade."
 "422/24966","line","Hotaru","66","44151d8d4ff369bb7ef6347d1528c3f672f7f05d1ba38bd404160eef1e2da165","Yes... But that's just
 how they are. I suppose

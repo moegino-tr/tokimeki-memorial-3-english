@@ -168,7 +168,8 @@ I've already got plans..."
 "1330/11237 1330/36195 1340/13771 1340/35491 1349/14130 1355/14371 1361/12623 1367/12968","line","Player","20","f7b21f4ae24eb5daceff8c33735bc4efcbb633384801fdbe18b06e7902984fe8",": Oh... That's too bad."
 "1330/11301 1340/35555","line","Yukiko","47","3cf0bdec408dac8dca10569b3ed12fa75fd6af25e9273e128bebbd82e7ab2cf2","Huh? Aren't we already
 going out that day?"
-"1330/11357 1330/36377 1340/13989 1340/14330 1340/35611 1367/13186 1367/13527","line","Player","34","88f0a7785847a44b16c20bbe71a8dccd51cec089f367e1a24a2d357567c6a2ed",": Oh, right. We are, aren't we?"
+"1330/11357 1340/35611","line","Player","34","88f0a7785847a44b16c20bbe71a8dccd51cec089f367e1a24a2d357567c6a2ed",": Oh, right. We are, aren't we?"
+"1330/36377 1340/13989 1340/14330 1367/13186 1367/13527","line","Player","34","88f0a7785847a44b16c20bbe71a8dccd51cec089f367e1a24a2d357567c6a2ed",": Oh, right. We do, don't we?"
 "1330/11491 1340/35745","line","Yukiko","24","d9b6a2f120273a684eab2f64461c2e3d7c81f920ef2cb4dfa6e72cb5d4fd7828","Forget it. Let's go."
 "1330/11549 1340/35803","line","Yukiko","16","295d8de7fa24ecf996b3bb584fddd56353ca4f619c7b9b071cc2e0272460e1fa","...Let's go."
 "1330/11574 1340/14498 1340/35828 1349/14388 1355/14629 1367/13695","line","Player","22","8d045b69f9bd441a16d00d40541c09757c4ec33575ac250debffb3d9b3a4289f",": (I forgot...)"
@@ -316,7 +317,7 @@ I shouldn't have asked. Sorry."
 "1330/22211 1330/44943 1340/24376 1340/46465 1349/26196 1355/26437 1361/21795 1367/23573","line","Player","37","945a73f8ad8af9aa0f13fb637a7332c0634c84e428ada591550fb8b777134f49",", can
 I have your number?"
 "1330/22392 1340/46646","line","Yukiko","39","af87d52154b4181614b9b53e00e5991e74c0d66e5a7c42dcf7110c9006734c57","Oh... I'd rather not. Sorry."
-"1330/22451 1330/29844 1340/46705 1349/17333 1349/31442 1355/17574 1355/28865 1355/31143","line","Player","20","3872db844c4cfe168fb082deab4bccd5c918347e7b36858c4dbbe7cd3c5a50a2",": O-oh, I see..."
+"1330/22451 1330/29844 1340/46705 1349/17333 1349/31442 1355/17574 1355/28865 1355/31143","line","Player","20","3872db844c4cfe168fb082deab4bccd5c918347e7b36858c4dbbe7cd3c5a50a2",": O-Oh, I see..."
 "1330/22480 1340/46734","line","Player","12","454c2ac902ced68ac01fc21845aee8a3e441deeb84cb6074f7ba03c984704211",": (Ouch.)"
 "1330/22526 1340/46780","line","Yukiko","22","3714f28111b37a60b177dc3b657075ee550a430cbf86fe2cf228049b9fc329a4","Well... I guess so."
 "1330/22575 1330/45358 1340/25011 1340/46829 1349/26546 1355/26787 1361/22328 1367/24208","line","Player","16","ebbf7449a72ad3d6ad7adac67850bfda0cd1a6a4cc636b92c794ba468572b629",": (Yes!)"
@@ -387,11 +388,11 @@ gettin' ready for the festival."
 "1330/28698","line","Player","16","6e31c517ddf3c5d65c50d6e6a886feeb5c5acb4dd683088753fc5fdb3eacbae2",": Oh, right..."
 "1330/28741","line","Chitose","63","0027a3eb2bf7667a36bde23583fa1527487c3c41696c8d6116d2883f4e63316f","You keeping up? Start now
 or you'll never finish in time."
-"1330/28813 1340/7463 1340/7770 1367/6660 1367/6967","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"1330/28813 1340/7463 1340/7770 1367/6660 1367/6967","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "1330/28871 1330/29125","line","Chitose","86","fd919af7ddc4e4fdc79d2d932a17e6fba47fc5041bb1d5e6d857b21fc0e68581","Sounds good!
 But what about the festival?
 Now you've got me worried."
-"1330/28966 1330/29220","line","Player","20","2b578578ece2335ce771e491ea4db13555b39df18faf66a9cf55ded778f59cbc",": Come to think..."
+"1330/28966 1330/29220","line","Player","20","2b578578ece2335ce771e491ea4db13555b39df18faf66a9cf55ded778f59cbc",": Oh, r-right..."
 "1330/29023","line","Chitose","58","512e36bec4e97bdc0d2fce9582d06ac7d95e47cf278ec564027f025861972f0a","Some help you are! See ya.
 Get cracking, okay?"
 "1330/29277","line","Chitose","55","d1d43ede8e62a13606c31fa197e5a12de3aa9982ed00f9d5d6f240ad62b49099","Can't be helped. We'll hang
@@ -657,7 +658,7 @@ close...)"
 "1330/60690 1330/60842 1330/60994 1330/61146 1330/61296 1330/61448 1330/61600 1330/61752 1340/55414 1340/55566 1340/55718 1340/55870 1340/56020 1340/56172 1340/56324 1340/56476 1349/40536 1349/40688 1349/40840 1349/40992 1349/41142 1349/41294 1349/41446 1349/41598 1355/39947 1355/40099 1355/40251 1355/40403 1355/40553 1355/40705 1355/40857 1355/41009 1361/35709 1361/35861 1361/36013 1361/36165 1361/36315 1361/36467 1361/36619 1361/36771 1367/37338 1367/37490 1367/37642 1367/37794 1367/37944 1367/38096 1367/38248 1367/38400","contact","Contact","20","0aa6452b6843664079c4dec2ce19a60dd832793f8e0fa74949e2c34f219adb14",": Saved!"
 "1340/526 1367/519","addressed","Kazumi","35","31d16cb3d713de3946aa78a66134e58e6f7bd19a9f19cd53721d831e93b8d2e5","Haha,
 ahahaha... H-Hey there!"
-"1367/29401","line","Kazumi","12","a4db8c739e74846db50a817c8785f4ad28ca3c69542db710f27ba43ae3ce9282","Hey there!"
+"1367/29401","line","Kazumi","12","a4db8c739e74846db50a817c8785f4ad28ca3c69542db710f27ba43ae3ce9282","See ya!"
 "1340/732 1367/725 1367/25380 1367/26795 1367/28299","addressed","Kazumi","12","a4db8c739e74846db50a817c8785f4ad28ca3c69542db710f27ba43ae3ce9282","Hey there!"
 "1340/1068 1340/50733 1373/2021 1373/2604 1373/12946 1373/13748 1373/14285 1373/18392 1373/19261","line","Yukiko, Emi, Kazumi","3","d1fb4dbb779b195a22156f3472af0b516fc069f38baf1726482ff126643dbb6b",".
 "
@@ -674,7 +675,7 @@ we're getting monja. My treat!"
 nice to you, take it!"
 "1340/1911","line","Kazumi","4","e627e50ffc929333f190e7b618cc4764911fecd55559b8ef31d7fe56322a877d","So, "
 "1340/2015","addressed","Kazumi","12","ff4b1406be29b957f6f6d3f8bf49bec4bd18d6111d080a7de3f453d4324ee473","Right?"
-"1340/2036 1349/6259 1355/6500","line","Player","18","22aeaa6e1a42d3b55dc21d9fd6d87f87ab1787dbaedfeb5105f774079ebb9155",": Y-yeah..."
+"1340/2036 1349/6259 1355/6500","line","Player","18","22aeaa6e1a42d3b55dc21d9fd6d87f87ab1787dbaedfeb5105f774079ebb9155",": Y-Yeah..."
 "1340/2112","line","Yukiko","22","7684dda14b8bcbb64b5c255af5c258a906d5a41100a6745848391a77ee256478","Oh, Kazumi..."
 "1340/2143","line","Player","12","adc7deffd30b8bb1977418e2450a6c7ba0be44ead5ff65b2b7016b1a8ed13a22",": ("
 "1340/2160","line","Player","25","4621d275ec7ac8a575d59202f0fc335e95a10b6ba72270ad428897777565b5bb"," has energy
@@ -914,7 +915,7 @@ Forget I asked. Ahaha."
 "1340/24719 1367/23916","line","Kazumi","10","f67efbae7aa543df96b23b713c2af239826b93878f7e2fdaf2c69dc5753ee2a7","No way!"
 "1340/24763 1367/23960","line","Kazumi","86","daa9a3f1f50356b4dd9c7f3c05c675c679e8e1a459cd44eb1e026969f3374928","Why would I give you my number?
 We barely know each other!"
-"1340/24858 1340/47806 1367/24055","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-sorry."
+"1340/24858 1340/47806 1367/24055","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-Sorry."
 "1340/24881 1367/24078","line","Player","12","6031b32e90ef5c03cfb1fc9ad62854903d0f981beeda5bb6578a09b14c017194",": (Sigh...)"
 "1340/24958 1367/24155","line","Kazumi","37","ff22906274c0ccb0a933c5f936edd36e6eaa96152676950f9f64d40de8a64313","Sure! Here's my home number."
 "1340/25139 1349/26759 1355/27000 1367/24336","line","Kazumi, Rika","8","924b78eb50ea897c267c6399977938c2d864a7c1d27b30651252709dc0d1c2c1","Hmm. "
@@ -975,7 +976,7 @@ my mind like you, Kazumi..."
 "1340/52044","line","Yukiko","12","5a19d942fd5816c914daabcb92ee2457b0521125d9e9614db6f6ba1e148f2cc0","Y-yeah... "
 "1340/52156","addressed","Yukiko","14","8ac38813fba511cfafdfc63433b7333e93ef01c5427abcf8ee36fa551d145ebd","See
 you!"
-"1340/52179","line","Player","22","b161900eb4b7c351f7cb20855fd0264ebd48138cd04792db2f1f79c6ac31c15a",": Y-yeah, bye."
+"1340/52179","line","Player","22","b161900eb4b7c351f7cb20855fd0264ebd48138cd04792db2f1f79c6ac31c15a",": Y-Yeah, bye."
 "1340/52245","line","Player","26","35c246c70e3ee9c9acd5e8fd42b093944a5c89e98e1810f92f0575b348da4307",": (They're close, huh?)"
 "1340/53329","line","Player","23","09a6cf446038ce83e2d5c8cae7ac061c3b89c4422d8321eefdcd58c4324d56c6",".
 Together today?"
@@ -1092,7 +1093,7 @@ doesn't like places like that.)"
 "1349/10008 1355/10249","line","Rika","82","774b9595e69e890ed0f812e17b694e965bf6a3afde76e3861100b3a3e1e1fed2","Aww, we just went there!
 I'd rather stay home
 and work on my research."
-"1349/10099 1349/10332 1355/10340 1355/10573","line","Player","60","b22c23258e630bd2b6d1c63876fdd9ab8940d4df87ccf120983060e7f10d726e",": R-really?
+"1349/10099 1349/10332 1355/10340 1355/10573","line","Player","60","b22c23258e630bd2b6d1c63876fdd9ab8940d4df87ccf120983060e7f10d726e",": R-Really?
 (I should've put more thought
 into where to go.)"
 "1349/10241 1355/10482","line","Rika","82","af31bf621aa9fce3cc80d352effb195a63c6e5651cbbad82b6120900e3a8b9a9","But we just went there!
@@ -1249,10 +1250,10 @@ wavelength!"
 "1349/30372","line","Rika","76","b394294608173bf73e1fceca7616d9a8a67b67a58a4df394374b8fb6a66ddfe8","Yeah! I was just telling
 Mari about the control system
 for my new mech."
-"1349/30457","line","Player","8","a63208a8d5c50683997fda7039f5ac08147c7a6b17ca2b02006c5572241b5377",": What?!"
+"1349/30457","line","Player","8","a63208a8d5c50683997fda7039f5ac08147c7a6b17ca2b02006c5572241b5377",": What!"
 "1349/30467","line","Player","3","c7cf7f823fc79f2408b19e6bf5d957be3b7a57e3d88e5ee3052d99b2a31cd956","
 ("
-"1349/30475","line","Player","20","50cff0300efeadc04adeed93c96a3282cb01429e210d04393bdbb2fcabb937a1"," gets all that?"
+"1349/30475","line","Player","20","50cff0300efeadc04adeed93c96a3282cb01429e210d04393bdbb2fcabb937a1"," gets all that"
 "1349/30497","line","Player","2","4f4b3db09de98c3abc5b671e116f867a6020f9d18adc8bcaa20aaa6e0d0d880a",")"
 "1349/30557","line","Mari","41","18f05f4ecc373674e89e23e415c97d207d3dcb7994501707fa6d9dc4f8debca9","Now, where were we?"
 "1349/30656","line","Rika","81","e40eb2404ee54533b3dda723a4a27325937af405584fa6cefa7f801fe256fc02","Right! See, with the current
@@ -1658,7 +1659,7 @@ together."
 "1367/1775","addressed","Kazumi","16","b7c897e515db271556c805739be2ac3c4960a4be542e9b6a98419bfb0cc4f9f6","H-hey
 there..."
 "1367/1891","line","Emi","12","ce032b7cd872a229fdb129f09fb7bde0244aa95bf19b13e9e9b54c1c011c0755","Hi, "
-"1367/2029","line","Player","28","8e4241534c1531e25d133e784e87062f4fb9c82d7ac90e98b3512bd1081b2678",": Yeah. You two too?"
+"1367/2029","line","Player","28","8e4241534c1531e25d133e784e87062f4fb9c82d7ac90e98b3512bd1081b2678",": Yeah. How about you two?"
 "1367/2115","line","Emi","22","607a5dff94b9c2155ff38d513e92c3a3817447d55789b871076488e1a4313663","Yes, we are, but..."
 "1367/2195","line","Emi","88","3e7ecaa42de557bd92cb620532d157af8aa6f30c17e0382e8bafa06b0f059d8b","Oh, dear, I just remembered
 an errand. My apologies,
@@ -1679,7 +1680,7 @@ to you both, then."
 Ha, hahaha... Well,
 this is awkward..."
 "1367/3332","line","Kazumi","42","a07715c7a96669a240e252277f1f81fbf14c274b4ca86c213c16dd4c3439d490","Y-yeah... Right. Hahaha..."
-"1367/24991","line","Player","22","1b7daba828741ebe3bdc35946c0cd5e68093a29ee24b049fdb008fb048558db9",": Y-yeah... Sorry."
+"1367/24991","line","Player","22","1b7daba828741ebe3bdc35946c0cd5e68093a29ee24b049fdb008fb048558db9",": Y-Yeah... Sorry."
 "1367/25624 1367/27039 1367/28542","line","Player","30","d72c07b074068ebffbfc109d4238eece930347003f52a28ae5535e2a001c35fb",": Yeah. Heading home too?"
 "1367/25712","line","Kazumi","47","4be61649d15c931b05e833bbb04d60be45a757a7661741d913c80642292747d3","Yep! Come on, Tachibana-san!
 Hurry up!"
@@ -1761,7 +1762,9 @@ candy on Halloween too.)"
 Would you like some?"
 "1373/2194 1373/8099 1373/23516","line","Player","41","9debd5baf811c9b226dc92d91634762a4de3f396b948dd51913d0ca5c2af74d7",": Oh, right. It's Halloween."
 "1373/2368","line","Yukiko","26","373940f13b7246754b11de4d4963cb94bd8137e3a99cfa426d9aa3dfc0c8f36f","Enjoy it, okay? Hehe."
-"1373/2403 1373/2913 1373/5308 1373/5813 1373/8227 1373/8720 1373/11119 1373/14104 1373/14609 1373/16791 1373/17435 1373/17890 1373/20458 1373/20980 1373/23653 1373/24125","line","Player","26","f248d85d0ab9584b989a3eb0d8d3273d65a4dffd6520742849db0ec7f33648a9",": I will! Thanks!"
+"1373/2403 1373/5308 1373/8227 1373/8720 1373/11119 1373/14104 1373/16791 1373/17435 1373/20458 1373/20980 1373/23653 1373/24125","line","Player","26","f248d85d0ab9584b989a3eb0d8d3273d65a4dffd6520742849db0ec7f33648a9",": I will! Thanks!"
+"1373/2913 1373/5813 1373/17890","line","Player","26","f248d85d0ab9584b989a3eb0d8d3273d65a4dffd6520742849db0ec7f33648a9",": Sure! Thanks!"
+"1373/14609","line","Player","26","f248d85d0ab9584b989a3eb0d8d3273d65a4dffd6520742849db0ec7f33648a9",": I'm sure they will be! Thanks!"
 "1373/2623","line","Yukiko, Hotaru","38","2a29c78de6183ba7866f2ee098c1eaf169b510b838ef71de62b1cfa52d17ebd9","This is... Halloween candy..."
 "1373/23851","line","Yukiko, Hotaru","38","2a29c78de6183ba7866f2ee098c1eaf169b510b838ef71de62b1cfa52d17ebd9","this is... Halloween candy..."
 "1373/2758 1373/8572 1373/23986","line","Player","43","ff0d619f96d6eded01f30c215ad78683ef443165e07e819c8db6241dbdb25ff1",": Oh, that's right.
