@@ -1,6 +1,6 @@
 """English menu lettering for the Japanese SLPM-65080 disc.
 
-Artwork is drawn at build time into the existing 4-bit textures. Palette,
+Artwork is drawn at build time into the existing 4-bit textures. Palette layout,
 sprite ordering, end flags, compression slots and address tables stay put.
 """
 import hashlib
@@ -149,6 +149,12 @@ def status(sheet):
     sheet.strip(49, 1, 76, 100, 14, 25, 1, 98, 0, first=2, last=False)
     for i, word in enumerate('SMTWTFS', 4):
         paste(date, i%9*14, i//9*25+25, label(word, 14, 25))
+    # Palette 2, ink 15. Match the calendar's light blue SAT heading
+    # without changing the dark outline, alpha or the Sunday palette.
+    ink = sheet.base + 0x1b8c
+    if sheet.data[ink:ink+4] != bytes.fromhex('4050b880'):
+        raise ValueError("Unexpected Saturday palette")
+    sheet.data[ink:ink+3] = bytes.fromhex('50c0d4')
 
 
 def plan(sheet):

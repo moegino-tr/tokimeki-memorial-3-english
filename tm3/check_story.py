@@ -725,6 +725,12 @@ class Machine:
                 gap = -(start+size) % 16
                 check(original.read(gap) == preview.read(gap),
                       f"Changed padding after texture at {base+start}")
+        # Only Saturday's foreground RGB should differ in the HUD palettes.
+        for disc in (original, preview):
+            disc.seek(2626048 + 0x1ad0)
+        palettes = bytearray(original.read(13*64))
+        palettes[2*64+60:2*64+63] = bytes.fromhex('50c0d4')
+        check(preview.read(len(palettes)) == palettes, "Unexpected date palette")
         self.check_activity_labels()
         self.check_event_labels()
         self.check_calendar_names(original)
