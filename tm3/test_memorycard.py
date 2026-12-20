@@ -79,6 +79,22 @@ class CardTest(unittest.TestCase):
             memorycard.voice(bytearray(1424), bytes(72), None)
         memorycard.verify(b'card', hashlib.sha256(b'card').hexdigest())
 
+    def test_file_columns(self):
+        data = bytearray(0x31000)
+        for i, x in enumerate((47, 47, 143, 143)):
+            struct.pack_into('<3h', data, 0x2d258+16*i, 92, 24 if i == 0 else 25, x)
+        bad = data.copy()
+        bad[0x2d28c] = 0
+        with self.assertRaisesRegex(ValueError, 'Data Select background'):
+            menu.file_columns(bad)
+        menu.file_columns(data)
+        self.assertEqual(struct.unpack_from('<h14xh14xh14xh', data, 0x2d25c),
+                         (43, 43, 147, 147))
+        self.assertEqual(struct.unpack_from('<f8xf8xf8xf', data, 0x30d04),
+                         (89, 193, 89, 193))
+        self.assertEqual(struct.unpack_from('<f4xf4xf4xf4xf', data, 0x30f38),
+                         (89, 89, 193, 89, 193))
+
     def test_file_labels_centered(self):
         s = sheet(3, 5)
         menu.files(s)

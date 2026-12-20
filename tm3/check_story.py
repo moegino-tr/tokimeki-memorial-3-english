@@ -45,7 +45,7 @@ import webart
 INPUT, SCRIPT, STATE = 0x1000000, 0x1040000, 0x1140000
 # Independently reviewed SLPM-65080 setup block, including the selection
 # buttons, prompts, birthday tables, padding and checksum. No precedes Yes.
-SETUP_SHA256 = '1ab250904f0f430746f498eab2f8757083cb379283241137a816beff13b09d5f'
+SETUP_SHA256 = '80f0cbd182b9e5714573bfbc3e46b899476b1a160530a313613edcecbcfad38a'
 SYSTEM_SHA256 = '455fe5eef93c0368aab9e230040ecb7df779d2c5c1241a37586abec9b8c41ccb'
 CLUB_HEADERS = (4, 3, 4, 13, 2, 15, 15, 15, 6, 13, 3, 3, 4, 3, 3, 15, 15, 15, 4, 3)
 WALK_HEADERS = (150, 150, 137, 166, 166, 158, 142, 142, 134, 143, 143, 133,
@@ -120,6 +120,16 @@ def check_setup(preview):
 
 def check_file_layout(preview, block):
     """Run the Data Select button setup for pad and mouse in both menus."""
+    # The game draws the background under the buttons even during play.
+    # Match each button to its background rectangle by texture row.
+    sheet = 0x2ca50
+    background = sheet + struct.unpack_from('<I', block, sheet+20)[0]
+    for part, button, row in ((103, 2, 0), (104, 4, 24), (105, 3, 49), (106, 5, 74)):
+        _, v, width, _, left = struct.unpack_from('<5h', block, background+16*part)
+        x, = struct.unpack_from('<f', block, 0x30d04+12*(button-2))
+        frame, = struct.unpack_from('<f', block, 0x30f30+8*button)
+        check(v == row and width == 92 and left+width/2 == x == frame,
+              f"Data Select button {button} does not line up with its background")
     machine = Machine(preview)
     cpu = machine.cpu
     cpu.mem_write(0x100000, block)

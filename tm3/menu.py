@@ -230,18 +230,33 @@ def title(sheet):
         sheet.strip(9+i, 0, 0, 20*i, 108, 20, letters, -54, -10)
 
 
+def file_columns(data):
+    """Move the button artwork, its dim background and the selection frames together."""
+    # The background uses left edges in SAVE, COPY, LOAD, CLEAR order.
+    # Disabled buttons are translucent, so a misplaced copy shows through.
+    for i, left in enumerate((47, 47, 143, 143)):
+        width, _, x = struct.unpack_from('<3h', data, 0x2d258 + 16*i)
+        if (width, x) != (92, left):
+            raise ValueError("Unexpected Data Select background")
+
+    # The foreground and pink frames use centers. NEW shares SAVE's
+    # position but has a separate frame.
+    for center, background, positions in (
+            (89, 0x2d25c, (0x30d04, 0x30d1c, 0x30f38, 0x30f40, 0x30f50)),
+            (193, 0x2d27c, (0x30d10, 0x30d28, 0x30f48, 0x30f58))):
+        for offset in (background, background+16):
+            struct.pack_into('<h', data, offset, center-46)
+        for offset in positions:
+            struct.pack_into('<f', data, offset, center)
+
+
 def file_layout(data):
     """Keep the hand between the centered labels on Data Select."""
     if hashlib.sha256(data[0x4ec:0x580]).hexdigest() != (
             '59f5357bce7696e02af14b558730ff6dc97d9e7045a50d2d7fbdc06075671e1c'):
         raise ValueError("Unexpected Data Select controls")
 
-    # Move each column four pixels out, including the pink selection
-    # frame. NEW and SAVE have separate frames and share the same button.
-    for offset in (0x30d04, 0x30d1c, 0x30f38, 0x30f40, 0x30f50):
-        struct.pack_into('<f', data, offset, 89)
-    for offset in (0x30d10, 0x30d28, 0x30f48, 0x30f58):
-        struct.pack_into('<f', data, offset, 193)
+    file_columns(data)
 
     # The pad snaps to the inner edge of a selection when pointing
     # across the gap. Leave 48 pixels for the hand in either direction.
