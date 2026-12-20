@@ -206,11 +206,11 @@ and the wedding bell rings..."""
 "483/3444","line","Hotaru","67","4af01e87340b3663b2448628f30a111d3b924dac2ba11fa34e93e96d13fa0066","""...it means the two
 of you are a perfect match."""
 "483/3586","line","Hotaru","10","c7baf3aed6ae17d5147c25fd1cf6a7fec035d3dc888219024d3173693321efc1","...Oh."
-"483/3607","line","Player","8","a63208a8d5c50683997fda7039f5ac08147c7a6b17ca2b02006c5572241b5377",": What?!"
+"483/3607","line","Player","8","a63208a8d5c50683997fda7039f5ac08147c7a6b17ca2b02006c5572241b5377",": What!"
 "483/3742 483/3810 483/4239 483/4555","line","Hotaru","10","0a0a39a23d968038b6135eb7825a35667f28ef942d728f4925e6018672732e6b","..."
 "483/3761","line","Player","22","dabb36bc9ccbe17190cc055cebaedc58c640c3a5b79b557cd5cc9a273d638aaa",": (Does that mean...?)"
 "483/4426","line","Hotaru","14","2030a89fa35d022623cc086685cb4acd0d8aae588897e9df2c551f62b3c9e6d1","...Oh. Snow."
-"483/4449","line","Player","10","15dd713e2104985d0ee904eaf35824b3bda5fed6a61b4232b19dd6ff4da78241",": It is."
+"483/4449","line","Player","10","15dd713e2104985d0ee904eaf35824b3bda5fed6a61b4232b19dd6ff4da78241",": Snow..."
 "483/4486","line","Hotaru","32","309889c9e6ebf575733853e0c5763a57a0eee8429bf8f8dff365568e3dc10426","How lovely... A white
 Christmas."
 "483/4710","line","Hotaru","49","93b854a6169cc408ab90e786bcaa6ff5dce16d9c930a0c271e9d260ba621f7cb","I'll never forget
@@ -768,7 +768,7 @@ What do I say?"
 "671/484","choice","Menu","24","fe1640c9220c384c8a35c21b7901aa157bae9cd300e26cd52a1d51cfcb12260d","Seen a vet?"
 "671/511","choice","Menu","28","e81afdad3fd2ef396d2f1c12b3a0926d9c0ccb28960fa97c3c07a8bb38512dd4","Is he okay?"
 "671/565","line","Player","63","fb977efa2ed2ac5ea6b33fca2b78d12000785f2093be4b2485313452d33b9f9f",": ""I'd take him to the vet
-as soon as you can."" There."
+as soon as possible."" There."
 "671/652","line","Player","69","6076e1542725782ed80ddb41b652fe05e320ac67b2db2c59e642459c2430cd75",": ""Dogs can be surprisingly
 sensitive. Is he okay?"" There."
 "672/143","line","Hotaru","62","48b4e06004f65ce03c0c1eefd091cea88a1a0a9ebfbd8f55914775d66970dcee",", I'm sorry
@@ -1176,7 +1176,7 @@ Chitose Aizawa, first year. Hi!"
 "13311/1474","line","Chitose","90","c768aa125cd6f0d822aa25a70d7cf19e473c9b862f51f8227a2262a14bbbe474","Oh, a newbie!
 No wonder I didn't know ya.
 Chitose Aizawa, second year. Hi!"
-"13311/1591","line","Player","26","5c1dc182ba72c944f9184beff1fe0ebbfb7f986ebaf5ddbf8411dc15680e9a76",": Uh, you too!"
+"13311/1591","line","Player","26","5c1dc182ba72c944f9184beff1fe0ebbfb7f986ebaf5ddbf8411dc15680e9a76",": Uh, nice to meet you!"
 "13311/1626","line","Player","53","29ebb15b0f5a767c418af7b001e38ebd1311a83f8c339640d7c6f456f3a5a5fc",": (Wait a minute. Haven't
 I seen her somewhere?)"
 "13311/1688","line","Player","12","9d08f4147a58e0b894b64518763c9d8b8e71358ded128408c5e090d09d8b4444",": Uh, "

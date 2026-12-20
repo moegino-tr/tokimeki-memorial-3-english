@@ -282,7 +282,7 @@ every time... "
 "194/13535 194/19186 194/23308 544/14642 544/22796 902/18155 902/19206 902/19438 902/21555 902/22863 902/23123 902/25162 1943/19815 1943/22860 1943/25724 2285/20930 2285/24868 13100/16743 13100/19148 13100/19654 13459/15653 13459/24271","line","Yukiko, Rika, Mari, Chitose, Emi, Kazumi, Hotaru","3","0f1162e5d07d6ce6f390bb67a8dbe153876af963010fb63d7b88a3e1000faf5b",",
 "
 "1943/19834","addressed","Yukiko","24","8da8a5bb0be7039e2a70129dd10572cbe22157a9332192df062bb41e9861e5e6","What did you think?"
-"1943/19867","choice","Menu","40","f93a2b22d952a39761963dc17ccd52a3c5355270706a5f5d750c8d097b50e213","I felt for the laid-off."
+"1943/19867","choice","Menu","40","f93a2b22d952a39761963dc17ccd52a3c5355270706a5f5d750c8d097b50e213","I felt for the poor guy."
 "1943/19910","choice","Menu","26","f3e03d3c4d798353a66670c12efd483cd8d6c4cc5f44b5177774d567ddf0d19b","Like a school play."
 "1943/19939","choice","Menu","46","b50d39469d2d9402d21513c9c90bee2e95972b03aa72181fbd38ded872d217ad","Less hassle solo."
 "1943/20033","line","Yukiko","88","15c30a274d02cd38bc854c50cd483db6c8a545c05956410bb14ab77d16a431b5","And he played everyone
@@ -347,12 +347,12 @@ gone quite like today."
 "1943/25743","addressed","Yukiko","65","b314a671daf51ca2a78cdbd8968a5f2bb14f1d654df231f6b76fe7c651aa6269","Today is Valentine's Day, isn't
 it...? Would you, um, take this?"
 "1943/25827","line","Player","51","a3bf6d30260715e6779e6c4973544fc92f0ebc212daac1fb2c74d5945fec283c",": Huh? For me? Thanks.
-Did you make this yourself?"
+Did you make these yourself?"
 "1943/25985","line","Yukiko","118","ed7f1102064076b67b3a7441b093381e2780e80935bf9e704194c6aed9e1ca8d","Mm. They look a little funny,
 but they taste good! I checked.
 I hope you like them..."
-"1943/26112","line","Player","34","ae012cc7419a22ccf55ccc5ddd8abf4ddffb13c31f426c93b4c3e58880049e8f",": (She made this just
-for me... Wow.)"
+"1943/26112","line","Player","34","ae012cc7419a22ccf55ccc5ddd8abf4ddffb13c31f426c93b4c3e58880049e8f",": (She made them just for me...
+Wow.)"
 "1943/26307","line","Yukiko","33","e6e4302231cb24326d11b73fa51f851adb8f72607a0b8a03d4828ee469b53954","Oh, and here's your
 present. "
 "1943/26440","addressed","Yukiko","35","8f56603f07e8bb32fd1f6bae822df88538f53da409671844a889a72ed1afb308","It's
@@ -608,8 +608,8 @@ Especially the fireworks!"
 "902/16089","choice","Menu","24","7601c3fdbcfb080682f95be480636b97a408b043747b861f6ef6eb8a932e6c63","Great poses, too."
 "902/16300","line","Rika","57","5d79aec5cbee93edb46d2f215f76d7dcef2c7ec55d2b416a045099404808693c","Hypersensitive to chemical
 reactions. Hmm. Past trauma?"
-"902/16413","line","Player","40","5ba117a0da1eae1c8fe4367faff28e749bbaa48154570ae4b39e9a1a8a910c38",": (She likes me, but...
-wrong idea.)"
+"902/16413","line","Player","40","5ba117a0da1eae1c8fe4367faff28e749bbaa48154570ae4b39e9a1a8a910c38",": (She liked that, but
+she got the wrong idea.)"
 "902/16518","line","Rika","45","e2d271d52d1ca6a889ddf0efae3a2e04eec364a6f68dc2d1c744420f37db756c","Really? But it's way
 cooler that way!"
 "902/16675","line","Rika","39","35b7a04e2485729cc8fef6e2eabe1088891398e0d89358f2893d2c0bd262a32a","Oh, good idea! Maybe
@@ -669,7 +669,7 @@ behavior model."
 is he the only one in the play?"
 "544/19863 902/20738 13100/17431 13459/18884","choice","Menu","36","d8d5853b017687bfa4dba5d6409f1bec254b420b5bd52186ce3e85435f3c46c1","Can't afford actors."
 "544/19902 902/20777 13100/17470 13459/18923","choice","Menu","44","5b1c68d10cac153c775cf7bd4471834d4657cb5e9544c9612392ab24a071f94d","More fun with one actor."
-"194/18053 544/19949 902/20824 13100/17517 13459/18970","choice","Menu","46","03b42ba760a538c97db70c2d8c7695697d2511be221d3c5eba72e68febf8e86d","Alone, like he got axed."
+"194/18053 544/19949 902/20824 13100/17517 13459/18970","choice","Menu","46","03b42ba760a538c97db70c2d8c7695697d2511be221d3c5eba72e68febf8e86d","Shows how layoffs feel."
 "902/20918","line","Rika","73","27049a794aafc121e8955a40903f7ccd588f434395754de1133460a75fc3047a","Huh, think so? They could
 at least get one more guy."
 "902/21089 902/21908","line","Rika","64","ac4390e05d8863fe5d55e7709455236375eea27186760976d22f55b98fd84d5b","Really? I didn't think it
@@ -919,7 +919,7 @@ was impeccable."
 "2285/5719","line","Mari","42","061c45129ebb0221d85535b2332fa7c818eb5ed76004b0f7d68ab59df358b605","Perhaps your taste is
 getting a little more refined."
 "2285/6543","line","Mari","33","b40bc1d81919fb87d63ff6e898319784550ecb4b3bd9c0aa8216e35de9cc69bd","Comedy? A lesson in acting?"
-"2285/6585","line","Player","30","bd5fd9e1dedb930f1ff1f36c6d2324d47d088b47ba694588bb1f6d73780a1b74",": I suppose you could..."
+"2285/6585","line","Player","30","bd5fd9e1dedb930f1ff1f36c6d2324d47d088b47ba694588bb1f6d73780a1b74",": We might learn something..."
 "2285/6680","line","Mari","56","a49f8b626f7ac56617ebe99137a0ee4c8445f235ae51066406131582649c9fd2","Yuko and Yukari
 are quite the rising stars,
 I hear. I look forward to it."
@@ -941,8 +941,7 @@ and cast brings fresh delights."
 "2285/8007","line","Mari","64","3c9cbd6765ea8152028f9223088bde441a14f448890ca59eebe216d53613a0d9","A one-man show requires
 tremendous range. I wonder
 how this one fares?"
-"2285/8080","line","Player","33","ea374de77fca278a0ede0d513dc86c9595d4ae9c7332395986b8d802e0eba3af",": So I hear.
-I can't wait either."
+"2285/8080","line","Player","33","ea374de77fca278a0ede0d513dc86c9595d4ae9c7332395986b8d802e0eba3af",": Yeah. Can't wait to find out."
 "2285/8147","line","Mari","55","d369d9dfc7352cf9dbb5533ee69979f38c8f92a6917a7026bcbd40eb88a2d7a5","It takes considerable talent
 to carry a play like this."
 "2285/8211","line","Player","45","a04d1ccbc36ecd4f3e0f2139f7ae755e1bf5c40e0efebd301ba1fe851c8b1f65",": Yeah. Theater buffs
@@ -1885,7 +1884,7 @@ Did she go home?"
 Next time, be on time."
 "12788/4332","line","Player","26","b4455f6d7c215be3484a535ecfd545af7aa60bc82fe1ef149061734daa936290",": (This is awkward...)"
 "12788/4582","line","Serika","16","7311e3764e2f563b5b6db93d36662e7abc1c54413271e2b53837aeae10e2ebfe","...Let's get going."
-"12788/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12788/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "12788/4845","line","Serika","20","57b3f3b5cfe978e1ee7219f7c5bf4ab1a193c3dff8b19fb95a983490011d9b91","Right on time, huh?"
 "12788/5106","line","Serika","32","08f91fac7cf881faf422bb3d3f6dbcbebd043af0b300f7c5edc3a495c13a95f0","Ha! Same time! We're in sync."
 "12788/5373","line","Serika","34","b152a69f9b6a0f8aa60c74045792cc37dbfe1abae9de577f128b517ee4c81a04","What are you wearing?
@@ -2194,7 +2193,7 @@ I've got something to do.
 Gotta run. See ya!"
 "13459/4346","line","Player","47","db26ea53c1038f054a9b17c6396c0683105a8c27fc80676456d61b264e31f192",": (She left... She must be mad.)"
 "13459/4714","line","Kazumi","22","8b3eb21cbbbc25d2cfd69d2187cdcfbba130ed30e3de63dc27ea5dc1b081d911","Hey, you! You're late!"
-"13459/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-sorry."
+"13459/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-Sorry."
 "13459/4786","line","Kazumi","30","d037409525ed2aebf1f13faf36e279e57a3fc1dd877255ebe99b589aefbd445d","If this was work, they'd dock
 your pay!"
 "13459/4825","line","Player","16","c72675e45fcfb299b497665c19d0a10c616c4ade9fe68e3cf60b3bb25370a7f1",": I'm really sorry."
@@ -2545,7 +2544,7 @@ I see..."
 "544/8186","line","Hotaru","76","30e93414644f6e98b1eae7600ac583e7a1db4e385d0690bf9f55b560e6991323","I'm an only child...
 I like to imagine that's what it
 would be like to have sisters..."
-"544/8271","line","Player","32","a7105c7b799bba62be17538d25fb7f2aed742d9fea91dc4651b32983d428e10b",": Oh, good. Can't wait."
+"544/8271","line","Player","32","a7105c7b799bba62be17538d25fb7f2aed742d9fea91dc4651b32983d428e10b",": I see. Should be fun, then."
 "544/8337","line","Hotaru","47","ae8ecec82ead096ab1b3b7a913bb9c4f844fb8730f61010fa94c946e06b7a303","The lovely thing about a classic
 is you never tire of it."
 "544/8632","line","Hotaru","43","7fa1a9fbb796181e0831a6cb46d7948fa52f4b374ad78215672299152565b6f2","I've never seen a one-man
@@ -2699,7 +2698,7 @@ you see... Would you accept this?"
 Homemade, "
 "544/25990","line","Player","14","348dcbc8c47311ae2f2081b88a955e56449b9cffafada707082bd9ac19fb49a3","?"
 "544/26106","line","Hotaru","16","64e16693c275f054cba414109844465efbf1e22ad2b8046d761e787791dfe808","My secret."
-"544/26131","line","Player","28","ae71924e8300cbddfbaeb2929e14fc5063eaf3701146fab7467bd2661960f580",": (She didn't make it?)"
+"544/26131","line","Player","28","ae71924e8300cbddfbaeb2929e14fc5063eaf3701146fab7467bd2661960f580",": (She didn't make them?)"
 "544/26242","line","Hotaru","51","c147e73577aa5eef768d419fdb29a14ff5da793663aa64c371c1935a5bd8f746","It's Valentine's Day,
 so... Here, for you."
 "544/26312","line","Player","62","26614fc9c8b04ca48f7f9766865cf18062e92392fd115cb50141e7ea7ef78a2c",": Chocolates? For me? Thanks!
@@ -2717,9 +2716,9 @@ This is for you, too."
 It's Valentine's
 Day. "
 "544/27435","addressed","Hotaru","10","b101b316ccc9d0ae79e0463fcfe18b5f5950af94c7df52f4f621cccf5812770b","You knew?"
-"544/27454","line","Player","20","1a79764cd42458a3309efac411e67808f3d6afa783fe24130036bad15fb34b39",": Y-yeah. Sort of."
+"544/27454","line","Player","20","1a79764cd42458a3309efac411e67808f3d6afa783fe24130036bad15fb34b39",": Y-Yeah. Sort of."
 "544/27581","line","Hotaru","33","b03860b225ccf9608098dc756f576e71eb0694eb306a94e48316628b2af48a28","Well, then... Here, for you."
-"544/27623","line","Player","31","512d5d18c9d9c152cafe29abe140ee310c4aafea3e2ed804f96fe106d3cef3a4",": Huh? For me? Th-thanks..."
+"544/27623","line","Player","31","512d5d18c9d9c152cafe29abe140ee310c4aafea3e2ed804f96fe106d3cef3a4",": Huh? For me? Th-Thanks..."
 "544/27756","line","Hotaru","40","12751266c0103fa636ba661ce6ac12a96e5dfe05b9de8b46fbfe91d3b12d0f26","Oh, don't worry.
 There's no special meaning to it."
 "544/27805","line","Player","55","36987b23d890dd3d5767d070a36fbab6a164a110ddfe18e50a5e28e765649c1d",": Ouch. That's blunt...

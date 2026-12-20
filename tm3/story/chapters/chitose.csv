@@ -10,7 +10,7 @@ What's up?"
 "59/482","line","Chitose","61","0cde088c3ee918260b00063ed31fda005986bb523bf5ed180250569074966e8f","Glad I found ya. There's...
 somethin' important I need
 to tell you."
-"59/552","line","Player","16","3b4c2ef4d2c813d97f46288c5648c2dbc397ca304be21dcbcc62bd54bc5b7d3b",": Wh-what is it?"
+"59/552","line","Player","16","3b4c2ef4d2c813d97f46288c5648c2dbc397ca304be21dcbcc62bd54bc5b7d3b",": Wh-What is it?"
 "59/694","line","Chitose","55","860126f752029634dcfc0f97bed82fe73b9a364b3a0a842280af1cd44e28a063","Well, thing is...
 I've gone and fallen for you."
 "59/758","line","Player","8","bc8011921e443d109917aa8ccd19eeedf3fb92fdfbc41dc414bf5b7ac4f13a7f",": (What"
@@ -22,12 +22,12 @@ Never even noticed till now."
 will you go out with me?"
 "59/1067","line","Player","30","92c6e7679dabc303cbf2164869d8f812fdfc592cdc31b89f8fe5a7e0769349c3",": (Whoa, this is sudden...)"
 "59/1270","line","Chitose","20","951d75ba582cf2e6222e8b7578e47694f1b9d6299c07c3f0721bfd0fbf8570af","...That a no?"
-"59/1299","line","Player","32","1f1093aeca863f88854ff62784f1f1902f65e274a4ed4e6f06fef0438f07d9a0",": (Wh-what do I do?!)"
+"59/1299","line","Player","32","1f1093aeca863f88854ff62784f1f1902f65e274a4ed4e6f06fef0438f07d9a0",": (Wh-What do I do?!)"
 "59/1687","line","Chitose","39","4f4bef53528a3caba2b98e2fa683adb85f329fc2dc84e70b4fb07bbb89f79847","Ahahaha! Oh, you are too easy!"
 "59/1735","line","Player","10","08ae9f2f1869bb0c2f717a52810d31e8d68eb4c179962ab4b1b0b9451214f0b3",": Huh...?"
 "59/1869","line","Chitose","65","ba8df1b0544880e0801fcc34b04786d49a615d38dfc543ed8651982bdd600fa8","You fell for it so fast,
 I couldn't keep a straight face!"
-"59/1943","line","Player","35","285f94c75f6225f3044e9667e4eb208d5af883c1a8fc7f3bf192340640a37925",": What? Wh-what do you mean?"
+"59/1943","line","Player","35","285f94c75f6225f3044e9667e4eb208d5af883c1a8fc7f3bf192340640a37925",": What? Wh-What do you mean?"
 "59/2036","line","Chitose","47","889eae7693b5c9224e9971631eb85ca3ce585561ec82f3fcbbe1c088e96fe059","Still don't get it?
 It's April first today!"
 "59/2092","line","Player","16","28fd0572e1c2d7b91d80a257a99eade364db73592a7b5ec8c07b14a62fe43bef",": April first...?"
@@ -71,8 +71,7 @@ smells good...)"
 "88/204","line","Chitose","82","61878bd28e767cbd7245482c4af62d436605d8fd01bbb751b8f90a3b837b3def","Oh, great timin'! Want a bite?
 Takoyaki, Osaka's specialty!"
 "88/295","line","Player","8","a3cdb68d6122691adb9c4a7bbc4278f221fdf1744d0706837279e359ac28405d",": Wow, "
-"88/308","line","Player","12","8b393d6e2a573066b04c2db72c749791f2de9f369b0ab33bacc9b5774b3c2d53",",
-your work?"
+"88/308","line","Player","12","8b393d6e2a573066b04c2db72c749791f2de9f369b0ab33bacc9b5774b3c2d53","! Homemade?"
 "88/378","line","Chitose","28","7982d62d209d259ef52663bc1d26c0ccbd4985defeb3a20603d07f2a0193fbad","My own special recipe"
 "88/408","line","Chitose","41","d19c720b2c386299197bea6141534e519005c13fe805aebf24868c1815cba0ce","
 Found a pan, so I made a batch!"
@@ -90,17 +89,17 @@ about yourself...)"
 They're gettin' cold!"
 "88/1166","line","Chitose","72","db3b0a05c1656c9a8aaf6c37625053b25bdaac116ef9399d324d47457a262958","Hey! Bet ya just think
 my cookin' stinks!"
-"88/1247","line","Player","26","ac0e9cea603823f9c4219c0807c3927b591241b2d74b91da5fd31b9a1b1a87ca",": N-no, it's just..."
+"88/1247","line","Player","26","ac0e9cea603823f9c4219c0807c3927b591241b2d74b91da5fd31b9a1b1a87ca",": N-No, it's just..."
 "88/1358","line","Chitose","61","ae0c8c6cdf9bc0d31ba8b8eb2a9f60ab85bfea0adb04a3b37791264efd91d90b","Well, try one at least.
 Fresh off the griddle!"
 "88/1428","line","Player","28","a953e44e61c6845e3f7f6049b451631b2ae5cab9ba86f302ebea5cc0130f494a",": (Guess I have to...)"
 "88/1465","line","Player","20","fdca93b3256976f8fc024512a9053ebbb3180fb867906043f1f10ef2246eb0c3",": Here goes!"
 "88/1494","line","Player","22","4fffb05538afe6f139cc03a4612678c7f5686734e56b948a76d6ef884fd19c99",": Hot, hot, hot..."
 "88/1564","line","Player","10","b31220454099529b81315935a6790a3abf6e344023059151a095bcbb6c895873",": ...Mm"
-"88/1607","line","Player","63","24a8fcc3da9894f69bf884ae4406bb958c8b8ae68b312cee79f7231229e66053",": W-what IS this?!
+"88/1607","line","Player","63","24a8fcc3da9894f69bf884ae4406bb958c8b8ae68b312cee79f7231229e66053",": W-What IS this?!
 It's TERRIBLE"
 "88/1784","line","Chitose","40","7758491fba778b26c975b82406fd9ce7fd9c28a69819515e9b6c5798a67e803b","Aw, shoot... Knew it!"
-"88/1833","line","Player","34","f0ace5d473747c24260bf2f35e11213acc9e08ee2e61c10f12f083f66723807d",": D-did you taste
+"88/1833","line","Player","34","f0ace5d473747c24260bf2f35e11213acc9e08ee2e61c10f12f083f66723807d",": D-Did you taste
 this yourself?"
 "88/1935","line","Chitose","12","29b22f8decb80e2a6ba27065ada205969f949626e9fe2f540393dfcc4aad5605","Ha, c'mon, "
 "88/2048","line","Chitose","57","5b6a58dd5703d2e6727d255475817620b4c7dbfb8d1e4947ddd24b3ebe4ce3d4","that's what I was afraid of!
@@ -153,7 +152,7 @@ that "
 "122/142 352/2251 357/5163","line","Player, Chitose","2","51825c32bf188d6f7e7aca4c6d8608a9a7298c2b0d02cf8c262e96e8580b9533","!"
 "122/348","line","Chitose","73","db2a8919e16577bd24b7010a4417cf380c62862f48c5aaea51faee49ed119183","Quit callin' me that,
 will ya? We ain't that close!"
-"122/450","line","Player","34","c0e8fda60ad05763dc2d49e1b5082f49460b3fca9d7250dfaf221dfba318c96b",": (Wh-what's gotten into her?)"
+"122/450","line","Player","34","c0e8fda60ad05763dc2d49e1b5082f49460b3fca9d7250dfaf221dfba318c96b",": (Wh-What's gotten into her?)"
 "123/78","line","Player","14","01c2afca0991e8072ec1bec16affe59b14cb9f5e51787898112f9b6c1f99945d",": What was that?"
 "123/567 123/639","line","Chitose","4","55becc2251447df16bb5fcd0e98fd15d6418cea758eb3161fc96691a9a9a8d93","Ugh!"
 "123/603","line","Chitose","4","e36cf06d44bf490fe0a6a012a7909095d72cb910148b996407505116c2de8ced","...!"
@@ -263,7 +262,7 @@ ya a favor! Just say yes!
 "128/1666","line","Player","40","d4542dd9b6071fd67ff1929ec0f842b0ec6247a4b1eec3444690bc121f14fde3",": No, it's not that..."
 "128/1733","line","Chitose","76","b3629bf9f7d71b4abc4d793351bca22588899debaafb8fe26b552a49dc7532d6","Really? Phew! Settled, then.
 Outside the station, okay?"
-"128/1818","line","Player","16","357320f52726bf4bdd1025a3698f5e5510386b07326b36b1f4ea9b8a023222d2",": Y-yeah..."
+"128/1818","line","Player","16","357320f52726bf4bdd1025a3698f5e5510386b07326b36b1f4ea9b8a023222d2",": Y-Yeah..."
 "128/1861","line","Chitose","53","089158242d5427e21869c302a978c8960ca724bfab468ea233c1a85d9940e989","Um, there's... somethin'
 I wanna show you."
 "128/2056","line","Player","53","4fb0ac637aee53ed20c791e50da1b4245b8e662b9502ba49556d441a4106ba82",": (She sure is pushy.
@@ -292,9 +291,8 @@ It's me!"
 "129/933","line","Chitose","14","5dcbf675d8bda3a199616e272f0eb98568b1dbee9041d0f19b598819bdb6ddf1","Oh, well."
 "129/1104","line","Chitose","53","375381f2a2b911130c8dda93ecafa5679852d54d863caa928c31f669206b6455","Ding ding! Right on the money!
 That was quick."
-"129/1166","line","Player","19","7c6b8568746b6db13d90cc774cdf41f0ce6a88d0a93f66f270ac9ca01b235794",": It's so like "
-"129/1190","line","Player","14","4d3189ab9a81cfc9367fdb9b47c431d00ad412f61fef496a8b270f2a456715d5",",
-that's why."
+"129/1166","line","Player","19","7c6b8568746b6db13d90cc774cdf41f0ce6a88d0a93f66f270ac9ca01b235794",": That's so you, "
+"129/1190","line","Player","14","4d3189ab9a81cfc9367fdb9b47c431d00ad412f61fef496a8b270f2a456715d5","!"
 "129/1339","line","Chitose","59","c974c219a40636195f27c625d678fa14e7b914ca415b1743ce3100ad40aa2224","Ha! Santa's up to his ears
 in presents right about now."
 "129/1407","line","Player","10","8fe99e211962f0e970dd076cadcaf391feb61335c801f32338f6a2047c03a15b",": Ah, "
@@ -382,7 +380,7 @@ You're good, just like I heard!"
 would've been nice. See ya!"
 "338/1885 338/2897","line","Player","20","48de66fad66097aa90407a97863fa841f02c180c5c92a0f37760f28435e96bd5",": Oh... Uh, sure."
 "338/2255 339/1622","spoken","Chitose","44","042aa323ff7b7ed3847ca6233b47a42f8f88a2292e4d3a7d33807f6654c98e7c","Have you ever been to "
-"338/2312 339/1679","spoken","Chitose","32","7f5804d2cf2d2317274f244c7fcbf281f31e81c0b409c76f50d62fb79b0cc799"," another country"
+"338/2312 339/1679","spoken","Chitose","32","7f5804d2cf2d2317274f244c7fcbf281f31e81c0b409c76f50d62fb79b0cc799","foreign country "
 "338/2361 339/1728","lesson","Menu","40","84e65b3c023518bd73e4cba9bd63f700e108fb21c19eaa72f512b88dcd611ccf","Yes, I have."
 "338/2404 339/1771","lesson","Menu","44","e4773246ad37d13a83111d617031eec55ebce7a77db9ee3d6b43cd6d746e13e1","No, I haven't."
 "338/2492 339/1859 342/2434","line","Chitose","24","8c9a9cefb477a839d9424db39a955067959a8ea46ff8f85143929c9ca2d42a88","Oh, yeah? "
@@ -415,7 +413,7 @@ at English...)"
 "339/1283","line","Player","16","44f36c5603eb3f49fb943bd355e16b5ff6036716aa6a352a0f3098d15e92291b",": ...Sort of."
 "339/1423","line","Player","26","a3b30cc996bbc246d947e0c6fc8a6ff6b81eb3f45be69d82be4d51e8d4db3d62",": Uh... Yeah, sorry."
 "339/2064","line","Player","28","011f9071b7873a74cd0fbf5fefb432e5fb4708511923e38ab6e3854e3a2a5184",": Oh, OK. See you."
-"339/2465","line","Player","16","20ff5a11ac5656550a3768cd08ee85bcae9f01870bb2a1481a057eed2bbf0b69",": Y-yeah..."
+"339/2465","line","Player","16","20ff5a11ac5656550a3768cd08ee85bcae9f01870bb2a1481a057eed2bbf0b69",": Y-Yeah..."
 "339/2543","line","Player","26","b88d78c81f713d194e582618755de4a545dbee7a51ae68bfa7d3909ac811f66b",": (What was THAT about?)"
 "339/2607","line","Player","17","298abcdba71539ed94db36a465d8eca9126adf33f28561b1894660018e0f622c",": (Still, "
 "339/2629","line","Player","24","317f9ff5dcd1e9b1e89c9cef92bb922197f34f7d20242734cd4a393dc43f9215","'s
@@ -483,11 +481,11 @@ Can't leave her alone a minute."
 let you copy my homework again!"
 "342/2066 344/1963","line","Chitose","41","bd87d4a0c89adbe197aa36005b75e02e5341d6fa896911969b7a76c30b06cbd1","Ha ha, I'm kiddin'!
 Forgive me, Yukko?"
-"342/2132","choice","Menu","38","fcbeedb9423422d7cdb876b905b9fb8a21d23b7f553f92f8d3960ccf0b382f73","Wait, my school?"
-"342/2173 344/2058","choice","Menu","36","0f7f0aaadbf1c0fe2a734fa8ce256f8f8db0c8031ee071cbe9b866c37e41093c","Comedy duo!"
+"342/2132","choice","Menu","38","fcbeedb9423422d7cdb876b905b9fb8a21d23b7f553f92f8d3960ccf0b382f73","Same junior high as me?"
+"342/2173 344/2058","choice","Menu","36","0f7f0aaadbf1c0fe2a734fa8ce256f8f8db0c8031ee071cbe9b866c37e41093c","What a comedy duo!"
 "342/2212 344/2097","choice","Menu","33","5a45a793b0dadadad183baaa46f6d76b44d2c5693075decd499427e60716c184","Be nice to @"
-"342/2303","line","Yukiko","16","62ab427569f99973521fef8f0511c6053c4b38bf15f75013728722e41d0802e4","Yeah, we did."
-"342/2364","line","Player","33","1fc92ecae5b5e09b752b2f371d6b6c229727bd09de756536ea3adc68881cae20",": (Oh, man. We did?!)"
+"342/2303","line","Yukiko","16","62ab427569f99973521fef8f0511c6053c4b38bf15f75013728722e41d0802e4","Uh-huh."
+"342/2364","line","Player","33","1fc92ecae5b5e09b752b2f371d6b6c229727bd09de756536ea3adc68881cae20",": (Oh, man. Seriously?!)"
 "342/2473","line","Player","10","96ab1cc1216543822b68539c727434383092a24e6e43718d82c3db72b2e57a4b",": (Oh, "
 "342/2488","line","Player","10","8e45c4e6d45909686140d334f6ef28b1edbb4507427f85a9dbe018dbed160367"," too?)"
 "342/2562 344/2428","line","Chitose","51","844387511ad95598e1c1bb8f85c88a3fc86b842e982e592cfed7b1c7c6676946","Ha! That's us, all right.
@@ -536,7 +534,7 @@ Chitose Aizawa, first year. Hi!"
 "343/2161","line","Chitose","90","c768aa125cd6f0d822aa25a70d7cf19e473c9b862f51f8227a2262a14bbbe474","Oh, a newbie!
 No wonder I didn't know ya.
 Chitose Aizawa, second year. Hi!"
-"343/2278","line","Player","26","5c1dc182ba72c944f9184beff1fe0ebbfb7f986ebaf5ddbf8411dc15680e9a76",": Uh, nice to meet you, too!"
+"343/2278","line","Player","26","5c1dc182ba72c944f9184beff1fe0ebbfb7f986ebaf5ddbf8411dc15680e9a76",": Uh, nice to meet you!"
 "343/2313","line","Player","27","7dc87b5f8b04f55507b60d94d99929620ee2139dc70cea0023c46d5b7c46907b",": First time I've seen you
 here, "
 "343/2345","line","Player","20","99d1d2587ab18e0439207acab377d21709b43367c4958d42c2dd3da3c1e955b9",", isn't it?"
@@ -592,7 +590,8 @@ the guy on the poster was..."
 "345/1828","line","Chitose","55","70a3def9ad85c7433b62243ccfa182b6dabea7b888c1d55fc9ea0f262464a593","G-Gotta go. Don't get
 any funny ideas, okay?"
 "345/1912","line","Player","12","899e8c5a04f2b70baaa7c3f8a96a6dd510d647a61944e9c7010ac4d548b4c695",": (Hmm...)"
-"346/47 352/1030","line","Player","12","2146046e58868bfdf2c931098873da495bc85ab83eeba90c9dcb66837ceb9a2a",": (Hmm, "
+"346/47","line","Player","12","2146046e58868bfdf2c931098873da495bc85ab83eeba90c9dcb66837ceb9a2a",": (Hmm, "
+"352/1030","line","Player","12","2146046e58868bfdf2c931098873da495bc85ab83eeba90c9dcb66837ceb9a2a",": (Isn't "
 "346/64","line","Player","16","85aecc7707556477c0c2d0f6e04ec954ff4deab3a66078a1e33837dc50652b2b","'s
 due soon.)"
 "346/95 352/1084","line","Player","22","9ccad261314876e1c689e2fcfa0409d1d58b7c602f516232b192cce9cf73d530",": (Is that her?)"
@@ -605,7 +604,7 @@ Come to think of it,
 I've never been in here before."
 "346/947","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": That's right."
 "346/1012","line","Chitose","45","27066f987ff4f839673ba6db3c3acf927b4119b768e9f95bbb99af69120409bf","Ooh, look! Dirty magazines!"
-"346/1066 367/1967 368/678","line","Player","8","a63208a8d5c50683997fda7039f5ac08147c7a6b17ca2b02006c5572241b5377",": What?!"
+"346/1066 367/1967 368/678","line","Player","8","a63208a8d5c50683997fda7039f5ac08147c7a6b17ca2b02006c5572241b5377",": What!"
 "346/1186","line","Chitose","40","f6b7bbf813e952fe042a06189c69730c183841ec2f48afd2aa53cf2c52dda957","Kiddin'! Just kiddin'."
 "346/1235","line","Player","14","e28e3b2dd09035d5a7c9bc2c364e8583c5b6ca65f26bf89a9ec938e4e4ac35f8",": (Whew...)"
 "346/1351","line","Chitose","69","0d7710a9e93199e7929af3f34fcd9281191e871b36eba47259eca12cfa7b2fa8","Though, the way ya
@@ -625,7 +624,7 @@ your English so good?"
 "346/2585","line","Chitose","84","ff195041cc3fe63c38a13215f8ff0631db23d9245fc6a5a1547350717fb1d515","Hm? Sheer hard work! Day in,
 day out, from dawn till dusk.
 Why, I barely sleep..."
-"346/2678","choice","Menu","26","d7d40099e24c5ab22a85ff16a348a6b79f4e739c67073fdd5bac4d09459b3ce5","Who's that?"
+"346/2678","choice","Menu","26","d7d40099e24c5ab22a85ff16a348a6b79f4e739c67073fdd5bac4d09459b3ce5","Who are you describing?"
 "346/2707","choice","Menu","20","ba5c164439330456cbdbf2b9c8265c0fae234d8d1e557ab2352ae070fb9a55ce","Impressive!"
 "346/2910","line","Chitose","26","ec25eab7e2a9f69d846df6a09b89d5bbbd0199d6506d775ab4fd89fb63408b93","Ha ha! I'm pullin' your leg."
 "346/3114","line","Chitose","67","76a02c1160fd7c2f88866d3b827075ff129e28e3d605b389812517d2275cfc17","Oh, c'mon, that's a joke!
@@ -793,7 +792,7 @@ this place is awful tidy."
 "352/1786","line","Player","14","1aaac1943d164ea20acd709ac1a84a08e12a92fc417b9963cea1dcb9a93be693",": W-Well, yeah."
 "352/1902","line","Chitose","55","741b6e330f52d760b339a4ba0a0749c65518bcacc9f6014090519eef271627d6","What's that stickin'
 outta your closet?"
-"352/2030","choice","Menu","36","e8546d655e4e8f77e6aef69cbfae6d9a08c32c8c4dcd9f215ef483aa67e79271","Don't open it!@"
+"352/2030","choice","Menu","36","e8546d655e4e8f77e6aef69cbfae6d9a08c32c8c4dcd9f215ef483aa67e79271","Don't open it@"
 "352/2069","choice","Menu","30","9245f399bb658d54392fd7aa0d1e457e21d035233e06b9f5bc734996948ce535","Like men's clothes?"
 "352/2102","choice","Menu","30","dec1f9df472baa38943b482ef5a5742e8dd54fc2cbb96d32cb7977cb18852c54","A sleeve got caught."
 "352/2180","line","Chitose","35","bbc955300ed6a57da96a9193bd750a0ad693fbff113021cd6c3a1203e3cf7633","Now I gotta open it!
@@ -1057,7 +1056,7 @@ find her!)"
 find her!)"
 "357/6498","line","Player","45","b7deef67bed561819f37a6e1ccfad84ba57af1383f2b69aec2384883a75280ba",": Not at school, either...
 Where could she be?"
-"357/6649","line","Player","8","d13051a8f3623c24a1328a5f149ff339d1235b82ef8136542f14ff12335118f4",": Hm?"
+"357/6649","line","Player","8","d13051a8f3623c24a1328a5f149ff339d1235b82ef8136542f14ff12335118f4",": Hm"
 "357/6668","line","Player","12","681f6d17ba5ef13af15f1095120f2ebee5c21fbe49e9c7d17e123aecc872960d",": There!"
 "357/7277","line","Player","6","5e5759b4a64bf9d71c41f97a8102e7fe892e0ba0150ac9e89d4b959f064d58e3",": ..."
 "357/7780","line","Chitose","24","4bbdda8f89d29b9b7db2383693ae843282d53d74a02c34eb3fbcb0f6c9697acd","You... How come...?"
@@ -1174,7 +1173,8 @@ to school over there!"
 "363/1040","line","Chitose","82","c9ab19e03f50a2e9ae5fa81e9c7dcc64c980180f8cdff8d2074281807c402797","Dad's gettin' transferred
 to America.
 Wants me to go with him if I can."
-"363/1131 364/2483","direct","Menu","29","4af52a100cce1ac6c3142126c77da3b44b5a9ab128fa0c84ca4d955bfbd12cdf","I'll miss you."
+"363/1131","direct","Menu","29","4af52a100cce1ac6c3142126c77da3b44b5a9ab128fa0c84ca4d955bfbd12cdf","I'll miss you."
+"364/2483","direct","Menu","29","4af52a100cce1ac6c3142126c77da3b44b5a9ab128fa0c84ca4d955bfbd12cdf","I'll miss her."
 "363/1163 364/2515","direct","Menu","27","3fb5269c2d99869ba99d9d24a49426370e79899304b5f87f927b1b83da14b406","That's great news!"
 "363/1282","line","Chitose","6","1f97643721411404f2dadf5eef87b008cd25f8aecf0e0d392bd947194e397b48","Huh?"
 "363/1394","line","Chitose","61","e75dc36eef5e1923b0e40cf4614769e7dbb42b201b9068c216642d4103feb885","Ha ha! What're ya talkin'
@@ -1203,7 +1203,7 @@ would fit in.)"
 "364/995","line","Player","24","3caadf6dc9affa10a1bdbd2677066036bd6548c9b8087eebcbe3931942578bc1",": And she's gone..."
 "364/1077","line","Yukiko","49","d9a81c56866010e450d85214de9f18a1bb9e0239153e22586f1c6ed7931239ea","Chitose says she's going
 to America."
-"364/1187","choice","Menu","28","b790f1dbc280ae48ac6db3cb997ceabc5e9cece23381201b52810e040751aed6","Get me a gift!"
+"364/1187","choice","Menu","28","b790f1dbc280ae48ac6db3cb997ceabc5e9cece23381201b52810e040751aed6","I want a souvenir!"
 "364/1406","line","Yukiko","45","f06a287d248aaf7a04f3b188e888600414c31a85ea9e72d975d4f78d90f8fc72","Mm-hm. She might get
 to study abroad."
 "364/1538","line","Yukiko","33","720e10473113211aa615e932960b75082ee10bc8990dee893fb09a1f1693913c","Oh? She didn't tell you?"
@@ -1219,7 +1219,7 @@ She's going there to study."
 "364/2358","line","Yukiko","94","e2ba7c313843948a85e827ad0dc5d412ee6564fbfa777251f996db43a4aa66e3","Her dad's going to work
 in America next year.
 He'd like Chitose to come along."
-"364/2545","choice","Menu","32","1161bc5dfb1dd53eaa537cc879df9cb9d1319f73d420d586c7897b912023b197","Can she pass?"
+"364/2545","choice","Menu","32","1161bc5dfb1dd53eaa537cc879df9cb9d1319f73d420d586c7897b912023b197","Can she pass the exam?"
 "364/2822","line","Yukiko","36","f395ec8e27067b2d410e8826d55d44ec6e81f0dface5342537096ffca92a6707","...Yeah. I'll miss her too."
 "364/2943","line","Yukiko","90","d914d152341449e510a9e9240b95029c8b03b193e384b84463e5a6555af52750","But it's such a good chance
 for her.
@@ -1327,7 +1327,7 @@ You get to study abroad...)"
 "368/291 368/527","line","Yukiko","4","e627e50ffc929333f190e7b618cc4764911fecd55559b8ef31d7fe56322a877d","Hey, "
 "368/396","line","Yukiko","39","f837324f220268484e38a2172b5439f7d1a61a8b78ccec66adc156b6e4fdb159","talked to Chitose
 about studying abroad?"
-"368/444","line","Player","18","6ef7d1885f3f853236763b02c63f6748cc5b9e8ec0cd454518434ec4600181ce",": No, nothing."
+"368/444","line","Player","18","6ef7d1885f3f853236763b02c63f6748cc5b9e8ec0cd454518434ec4600181ce",": No, I haven't."
 "368/632","line","Yukiko","37","26a0d7606ee51814149d9ac83c8f1268ba9c5f9cf6a6f18c64b03e129a2a38f3","hear Chitose may study abroad?"
 "368/688","line","Player","13","6c25412720b945312b392b5afb494f845c343384cf9122d739bf45bc9300d962"," What's that?"
 "368/728","line","Yukiko","86","0d78da581d28429fa3e432bc832b0eed3e2296b6bfff6e149836794164fe6314","Oh, you didn't know...

@@ -150,12 +150,12 @@ gone quite like today."
 "1970/13398","addressed","Yukiko","65","b314a671daf51ca2a78cdbd8968a5f2bb14f1d654df231f6b76fe7c651aa6269","Today is Valentine's Day, isn't
 it...? Would you, um, take this?"
 "1970/13482","line","Player","51","a3bf6d30260715e6779e6c4973544fc92f0ebc212daac1fb2c74d5945fec283c",": Huh? For me? Thanks.
-Did you make this yourself?"
+Did you make these yourself?"
 "1970/13640","line","Yukiko","118","ed7f1102064076b67b3a7441b093381e2780e80935bf9e704194c6aed9e1ca8d","Mm. They look a little funny,
 but they taste good! I checked.
 I hope you like them..."
-"1970/13767","line","Player","34","ae012cc7419a22ccf55ccc5ddd8abf4ddffb13c31f426c93b4c3e58880049e8f",": (She made this just
-for me... Wow.)"
+"1970/13767","line","Player","34","ae012cc7419a22ccf55ccc5ddd8abf4ddffb13c31f426c93b4c3e58880049e8f",": (She made them just for me...
+Wow.)"
 "1970/13962","line","Yukiko","33","e6e4302231cb24326d11b73fa51f851adb8f72607a0b8a03d4828ee469b53954","Oh, and here's your
 present. "
 "221/7536 221/8535 221/9400 221/13007 221/14631 570/14273 570/14826 570/15551 937/17101 937/18501 937/20047 937/23804 1970/14077 1970/15295 2312/18347 12814/13417 12814/13882 13126/8425 13126/8691 13126/9110 13126/11951 13126/13320 13485/13708 13485/14367 13485/15002","line","Yukiko, Rika, Mari, Chitose, Emi, Serika, Kazumi, Hotaru","2","0e482408b344ed30ceeebe40386ccd82956b39b30d828f4723ef91a918888a16",","
@@ -749,7 +749,7 @@ style! "
 "221/6646","line","Player","30","8b5e987fda520e49378418cc980a91aa803df8361e9d1c4028b771fc9a53c91d",": Our first time here
 together, huh?"
 "221/6734 221/6834","line","Chitose","8","264ded61c376259ce2720250648e229c99de18b309c673e10a2eed3c6f66a5f7","Yeah!"
-"221/6758","line","Player","18","ec00625abb19f5f458b045cdc5641e79b4820fa750ef7959f0fe17a1cd0d399a",": Come on in."
+"221/6758","line","Player","18","ec00625abb19f5f458b045cdc5641e79b4820fa750ef7959f0fe17a1cd0d399a",": Let's go in."
 "221/7287","line","Chitose","40","4f0b62f4df7f154bd928bbb101a3280caec97d67a2c6feb216188cd93b57a291","Aw, neither of us had
 it today."
 "221/7554","addressed","Chitose","16","cd4f6e92db6da86e7bc07b0b9cff6f41ad8e292bb655609d8a2ea9c93b477402","Ya need more
@@ -1071,7 +1071,7 @@ Did she go home?"
 Next time, be on time."
 "12814/4332","line","Player","26","b4455f6d7c215be3484a535ecfd545af7aa60bc82fe1ef149061734daa936290",": (This is awkward...)"
 "12814/4582","line","Serika","16","7311e3764e2f563b5b6db93d36662e7abc1c54413271e2b53837aeae10e2ebfe","...Let's get going."
-"12814/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12814/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "12814/4845","line","Serika","20","57b3f3b5cfe978e1ee7219f7c5bf4ab1a193c3dff8b19fb95a983490011d9b91","Right on time, huh?"
 "12814/5106","line","Serika","32","08f91fac7cf881faf422bb3d3f6dbcbebd043af0b300f7c5edc3a495c13a95f0","Ha! Same time! We're in sync."
 "12814/5373","line","Serika","34","b152a69f9b6a0f8aa60c74045792cc37dbfe1abae9de577f128b517ee4c81a04","What are you wearing?
@@ -1255,7 +1255,7 @@ I've got something to do.
 Gotta run. See ya!"
 "13485/4346","line","Player","47","db26ea53c1038f054a9b17c6396c0683105a8c27fc80676456d61b264e31f192",": (She left... She must be mad.)"
 "13485/4714","line","Kazumi","22","8b3eb21cbbbc25d2cfd69d2187cdcfbba130ed30e3de63dc27ea5dc1b081d911","Hey, you! You're late!"
-"13485/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-sorry."
+"13485/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-Sorry."
 "13485/4786","line","Kazumi","30","d037409525ed2aebf1f13faf36e279e57a3fc1dd877255ebe99b589aefbd445d","If this was work, they'd dock
 your pay!"
 "13485/4825","line","Player","16","c72675e45fcfb299b497665c19d0a10c616c4ade9fe68e3cf60b3bb25370a7f1",": I'm really sorry."
@@ -1507,7 +1507,7 @@ you see... Would you accept this?"
 Homemade, "
 "570/13399","line","Player","14","348dcbc8c47311ae2f2081b88a955e56449b9cffafada707082bd9ac19fb49a3","?"
 "570/13515","line","Hotaru","16","64e16693c275f054cba414109844465efbf1e22ad2b8046d761e787791dfe808","My secret."
-"570/13540","line","Player","28","ae71924e8300cbddfbaeb2929e14fc5063eaf3701146fab7467bd2661960f580",": (She didn't make it?)"
+"570/13540","line","Player","28","ae71924e8300cbddfbaeb2929e14fc5063eaf3701146fab7467bd2661960f580",": (She didn't make them?)"
 "570/13651","line","Hotaru","51","c147e73577aa5eef768d419fdb29a14ff5da793663aa64c371c1935a5bd8f746","It's Valentine's Day,
 so... Here, for you."
 "570/13721","line","Player","62","26614fc9c8b04ca48f7f9766865cf18062e92392fd115cb50141e7ea7ef78a2c",": Chocolates? For me? Thanks!
@@ -1525,9 +1525,9 @@ This is for you, too."
 It's Valentine's
 Day. "
 "570/14844","addressed","Hotaru","10","b101b316ccc9d0ae79e0463fcfe18b5f5950af94c7df52f4f621cccf5812770b","You knew?"
-"570/14863","line","Player","20","1a79764cd42458a3309efac411e67808f3d6afa783fe24130036bad15fb34b39",": Y-yeah. Sort of."
+"570/14863","line","Player","20","1a79764cd42458a3309efac411e67808f3d6afa783fe24130036bad15fb34b39",": Y-Yeah. Sort of."
 "570/14990","line","Hotaru","33","b03860b225ccf9608098dc756f576e71eb0694eb306a94e48316628b2af48a28","Well, then... Here, for you."
-"570/15032","line","Player","31","512d5d18c9d9c152cafe29abe140ee310c4aafea3e2ed804f96fe106d3cef3a4",": Huh? For me? Th-thanks..."
+"570/15032","line","Player","31","512d5d18c9d9c152cafe29abe140ee310c4aafea3e2ed804f96fe106d3cef3a4",": Huh? For me? Th-Thanks..."
 "570/15165","line","Hotaru","40","12751266c0103fa636ba661ce6ac12a96e5dfe05b9de8b46fbfe91d3b12d0f26","Oh, don't worry.
 There's no special meaning to it."
 "570/15214","line","Player","55","36987b23d890dd3d5767d070a36fbab6a164a110ddfe18e50a5e28e765649c1d",": Ouch. That's blunt...

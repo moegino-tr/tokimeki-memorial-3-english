@@ -1,5 +1,6 @@
 """Test the preview with routines from the user's disc (optional Unicorn 2.1.4)."""
 import argparse
+import datetime
 import hashlib
 import re
 import struct
@@ -44,7 +45,7 @@ import webart
 INPUT, SCRIPT, STATE = 0x1000000, 0x1040000, 0x1140000
 # Independently reviewed SLPM-65080 setup block, including the selection
 # buttons, prompts, birthday tables, padding and checksum. No precedes Yes.
-SETUP_SHA256 = 'c7a6ccf6205a154e19ccf1e5e83bee1875ba5d03f3a24b227a5582a3fc8f9151'
+SETUP_SHA256 = '405124693d164a3cc13e639d43ce2e8c8393b236326d8bc0f44cb0203a9b39db'
 SYSTEM_SHA256 = '455fe5eef93c0368aab9e230040ecb7df779d2c5c1241a37586abec9b8c41ccb'
 CLUB_HEADERS = (4, 3, 4, 13, 2, 15, 15, 15, 6, 13, 3, 3, 4, 3, 3, 15, 15, 15, 4, 3)
 WALK_HEADERS = (150, 150, 137, 166, 166, 158, 142, 142, 134, 143, 143, 133,
@@ -113,6 +114,68 @@ def check_setup(preview):
     preview.seek(3770064)
     check(hashlib.sha256(preview.read(24576)).hexdigest() == SYSTEM_SHA256,
           "System menu differs from the reviewed preview")
+    check_birthday_layout(preview, block)
+
+
+def check_birthday_layout(preview, block):
+    """Compare the setup overlay's actual text, hit areas and selection frames."""
+    machine = Machine(preview)
+    cpu = machine.cpu
+    cpu.mem_write(0x100000, block)
+    labels, areas, frames, tiles, cells = [], [], [], [], []
+
+    def get(name):
+        return cpu.reg_read(getattr(reg, 'UC_MIPS_REG_' + name)) & 0xffffffff
+
+    def position():
+        return struct.unpack('<ff', struct.pack('<II', get('F12'), get('F13')))
+
+    def record(cpu, pc, *_):
+        if pc == 0x10c530:
+            text = bytes(cpu.mem_read(get('A2'), 8)).split(b'\0')[0].decode('cp932')
+            labels.append((get('A0'), get('A1'), text))
+        elif pc == 0x2ff1a8:
+            areas.append((get('A1'), get('A2'), get('A3')))
+        elif pc == 0x10c170:
+            frames.append((*position(), 23 * get('A2')))
+        elif pc == 0x10bcc8:
+            tiles.append(int.from_bytes(cpu.mem_read(get('A0'), 2), 'little'))
+        elif pc == 0x10c368:
+            cells.append(position())
+
+    # Isolate the two drawing loops in this private machine. Run the
+    # cursor routine itself, capturing the sprite it asks the game to draw.
+    for pc in (0x10c530, 0x2ff1a8, 0x10bcc8, 0x10c368, 0x2fed40, 0x2ff430,
+               0x20a2a0, 0x2aecc0, 0x10c478, 0x103268, 0x2d5620):
+        cpu.mem_write(pc, struct.pack('<II', 0x03e00008, 0))
+    cpu.mem_write(0x103268+4, struct.pack('<I', 0x24020002))  # return a valid sign
+    for pc in (0x10c530, 0x2ff1a8, 0x10c170, 0x10bcc8, 0x10c368):
+        cpu.hook_add(uc.UC_HOOK_CODE, record, begin=pc, end=pc)
+    # The name keyboard and confirmation buttons share the sprite selector.
+    for mode, width in ((0, 1), (2, 1), (0, 3)):
+        machine.run(0x10c170, A0=STATE, A1=mode, A2=width)
+    check(tiles == [11, 11, 13], "Changed name or confirmation cursor")
+
+    # The list starts in April. Its entries are months, blood types, days.
+    for month, days in enumerate((30, 31, 30, 31, 31, 30, 31, 30, 31, 31, 28, 31)):
+        for day in range(days):
+            for rows in (labels, areas, frames, tiles, cells):
+                rows.clear()
+            cpu.mem_write(STATE, bytes(0x100))
+            cpu.mem_write(STATE+0xf0, bytes([day % 4, month, day]))
+            cpu.mem_write(STATE+0x62, bytes([11, 17+day]))
+            machine.run(0x10efd8, A0=STATE)
+            check(len(labels) == len(areas) == 16+days, "Wrong birthday grid length")
+            for (x, y, text), area in zip(labels, areas):
+                pad = len(text) - len(text.lstrip())
+                check(area == (x+23*pad, y, 23*len(text.strip())), f"Wrong hit area for {text}")
+            expected = [areas[i] for i in (month, 12+day%4, 16+day)]
+            check(frames == expected, "Birthday highlights disagree with hit areas")
+            check(tiles == [{23: 11, 46: 29, 69: 30}[w] for x, y, w in expected],
+                  "Wrong birthday outline sprite")
+            machine.run(0x10c990, A0=STATE)
+            check(sorted(cells) == [(x, 20) for x in (144, 168, 192, 240, 264, 302, 326, 350, 515, 539)],
+                  "Birthday readout cells are misaligned")
 
 
 def graduation_results():
@@ -662,15 +725,13 @@ class Machine:
                 gap = -(start+size) % 16
                 check(original.read(gap) == preview.read(gap),
                       f"Changed padding after texture at {base+start}")
-        # Feed packed calendar values to the running date formatter. Stop
-        # just before the call which looks up the weekday in the save data.
-        for value, text in ((0x07d20408, '2002   4/ 8 '), (0x07d20c1f, '2002  12/31 ')):
-            self.cpu.mem_write(STATE+0x74, b' '*12)
-            self.run(0x27b568, stop_before=0x27b628, S1=STATE, S0=STATE+0x74,
-                     S2=STATE+0x7a, S4=32, V0=value)
-            codes = {' ': 32, '/': 96, **{str(i): 84+i for i in range(10)}}
-            check(self.cpu.mem_read(STATE+0x74, 12) == bytes(codes[c] for c in text),
-                  f"Invalid date display for {text}")
+        # Only Saturday's foreground RGB should differ in the HUD palettes.
+        for disc in (original, preview):
+            disc.seek(2626048 + 0x1ad0)
+        palettes = bytearray(original.read(13*64))
+        palettes[2*64+60:2*64+63] = bytes.fromhex('50c0d4')
+        check(preview.read(len(palettes)) == palettes, "Unexpected date palette")
+        self.check_activity_labels()
         self.check_event_labels()
         self.check_calendar_names(original)
         preview.seek(3891685376)
@@ -678,6 +739,23 @@ class Machine:
         check(story.checksum(block[:-4]) == block[-4:], "Outfit overlay checksum")
         for pos, word in ((0x36b58, 'None'), (0x36b68, 'Off')):
             check(block[pos:pos+16] == wide(word).ljust(16, b'\0'), "Wrong equipment option")
+
+    def check_activity_labels(self):
+        # Read both icon lists. Skip the draw call between measuring the
+        # string and sizing the box, which preserves s0 and s3.
+        cpu = self.cpu
+        for table, count in ((0x426a28, 10), (0x426ad0, 9)):
+            for i in range(count):
+                addr, = struct.unpack('<I', cpu.mem_read(table + 12*i, 4))
+                label = menu.COMMANDS[addr].encode('ascii')
+                check(cpu.mem_read(addr, len(label)+1) == label + b'\0',
+                      f"Bad activity name at {addr:x}")
+                for scale in (0.5, 1.0):
+                    cpu.mem_write(STATE+16, struct.pack('<f', scale))
+                    self.run(0x25a080, stop_before=0x25a090, V0=len(label))
+                    width = self.run(0x25a0b4, stop_before=0x25a140, S2=STATE)
+                    expected = round(len(label) * 12 * 0.8 * scale) - 4
+                    check(width == expected, f"Wrong box width for {label!r} at {scale}")
 
     def check_event_labels(self):
         self.scalar_strings()
@@ -715,6 +793,24 @@ class Machine:
 
         days = read(0x413858, 1096*4)
         check(cpu.mem_read(0x413858, len(days)) == days, 'Calendar dates changed')
+        # Run the entire date formatter, including weekday and holiday lookup.
+        # The S sprites are separate even though the letters look identical.
+        codes = {' ': 32, '/': 96, **{str(i): 84+i for i in range(10)}}
+        cpu.mem_write(STATE+0x5c, struct.pack('<I', INPUT))
+        for day, (word,) in enumerate(struct.iter_unpack('<I', days)):
+            date = datetime.date(2002, 4, 1) + datetime.timedelta(days=day)
+            text = f'{date.year}  {date.month:2}/{date.day:2} '
+            weekday = date.isoweekday() % 7
+            palette = 2 if weekday == 6 else (word >> 6) & 1
+            cpu.mem_write(INPUT, struct.pack('<H', day))
+            cpu.mem_write(STATE+0x74, b' '*12)
+            cpu.mem_write(STATE+0x81, b'\xff')
+            cpu.mem_write(STATE+0xc1, b'\xff')
+            self.run(0x27b550, 0x27b74c, S1=STATE)
+            check(cpu.mem_read(STATE+0x74, 12) == bytes(codes[c] for c in text)
+                  and cpu.mem_read(STATE+0x81, 1)[0] == 0x62 + weekday
+                  and cpu.mem_read(STATE+0xc1, 1)[0] == palette,
+                  f'Invalid date display or weekday color for {date}')
         names = struct.unpack('<18I', read(0x413810, 72))
         holidays = 0
         for day, (word,) in enumerate(struct.iter_unpack('<I', days)):
@@ -1438,7 +1534,7 @@ class Machine:
             table[28*i:28*i+8] = before[28*i:28*i+8]
         check(table == before, "Changed item flags, gift values or empty records")
 
-    def check_fieldday(self, preview):
+    def check_fieldday(self, preview, *, dash_captions=False):
         """Run the announcer and starter through all three event overlays."""
         cpu = self.cpu
         preview.seek(3890696192+2082*2048)
@@ -1503,6 +1599,16 @@ class Machine:
                 cpu.mem_write(0x110000, preview.read(0x5000))
                 cpu.ctl_remove_cache(0x110000, 0x115000)
                 frame()
+                if sector == 2108 and not dash_captions:
+                    # The PS2 build plays the original sounds without a caption panel.
+                    for site, sound in ((announce, 0xa1011c), (skip, 0x1516),
+                                        (stop, 0xffffffff), (0x3c88, 0xffffffff),
+                                        (0x3f18, 0xa10118), (call, 0xa10119)):
+                        start(site, sound)
+                        frame()
+                    start(0x4774, 0xa10118, tail=48)
+                    frame()
+                    continue
                 play(announce, 0xa1011c+i, tracks[i])
                 for address, sound in ((skip, 0x1516), (stop, 0xffffffff)):
                     start(announce, 0xa1011c+i)
@@ -1519,13 +1625,14 @@ class Machine:
             for h in hooks:
                 cpu.hook_del(h)
 
-    def check_cheers(self, original, preview):
+    def check_cheers(self, original, preview, *, dash_captions=False):
         """Exercise each ID from the retail reaction lists, including repeats."""
         cpu = self.cpu
         preview.seek(3890696192+2082*2048)
         cpu.mem_write(0x100000, preview.read(26*2048))
         clips = minivoices.lines()
         seen = set()
+        audio_only = set()
         panels, lines, draws = [], [], []
 
         def observe(cpu, pc, *_):
@@ -1582,6 +1689,10 @@ class Machine:
                   f"Minigame audio {sector}/{site:x}/{sound:x}")
 
         def verify(sound):
+            if sector == 2108 and not dash_captions:
+                audio_only.add(sound)
+                frame()
+                return
             seen.add(sound)
             ticks, text = clips[sound]
             frame(text)
@@ -1648,13 +1759,13 @@ class Machine:
                             verify(sound)
                 choose(callers[0], 0x110001)
                 frame()
-            check(seen == clips.keys(), 'Minigame voice list changed')
+            check(seen | audio_only == clips.keys(), 'Minigame voice list changed')
             return len(seen)
         finally:
             for hook in hooks:
                 cpu.hook_del(hook)
 
-    def check_activities(self, original, preview):
+    def check_activities(self, original, preview, *, dash_captions=False):
         # Read pointer lists from the overlays. Bowling shares one line
         # between the timing prompts and the pillow tutorial has pauses.
         tables = {3093: (0xe4e8, 11, 4), 3364: (0xc6e0, 24, 8),
@@ -1711,6 +1822,10 @@ class Machine:
                     label = wide(inventory.ITEMS[item-1][0])
                     check(new[p:p+32] == label.ljust(32, b'\0'), f"Prize {i} in {sector}")
                     restored[p:p+32] = old[p:p+32]
+            if sector == 2108 and not dash_captions:
+                # After restoring the prompt, the whole dash overlay must match Japan.
+                check(restored == old[:-4], "Changed 100 m dash code on PS2")
+                continue
             if sector == 2082:
                 check(not any(old[0xcb80:-4]), "Sports Day program storage")
                 restored[0xcb80:] = old[0xcb80:-4]
@@ -4499,7 +4614,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('original', type=Path)
     parser.add_argument('preview', type=Path)
-    parser.add_argument('--play', action='store_true', help='verify the Play! controller option')
+    parser.add_argument('--play', action='store_true', help='verify Play! input and dash captions')
     args = parser.parse_args()
     with args.original.open('rb') as original, args.preview.open('rb') as preview:
         check(story.sha256(original) == story.SHA256, "Wrong disc")
@@ -4585,11 +4700,11 @@ def main():
         print("Graduation scroll passed 1,061 branch targets and 1,537 simulated results.")
         Machine(preview).check_diaries(original, preview)
         print("The page reader and line counter passed all 1,620 entries and 311 titles.")
-        Machine(preview).check_fieldday(preview)
+        Machine(preview).check_fieldday(preview, dash_captions=args.play)
         print("Sports Day announcements, starter, skips and restarts passed.")
-        count = Machine(preview).check_cheers(original, preview)
+        count = Machine(preview).check_cheers(original, preview, dash_captions=args.play)
         print(f"{count} minigame voice captions, timers and sound calls passed.")
-        machine.check_activities(original, preview)
+        machine.check_activities(original, preview, dash_captions=args.play)
         print("Four minigame tutorials, three prompts and both 21-prize lists passed.")
         machine.check_stars(original, preview)
         print("The game printed 34 dialogue spans, 10 sample names and 17 horoscopes with cursor.")

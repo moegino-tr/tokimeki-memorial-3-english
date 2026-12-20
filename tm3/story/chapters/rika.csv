@@ -22,7 +22,7 @@ a show in that empty lot today!"
 "755/1027","line","Rika","22","aaee6f1caeecf33ab6896f3486b50c3f643ca78d78767a59a0de06a785f66e14","Gotta go! Gotta see!"
 "755/1091","line","Player","45","5ab3e0ce9d08b10b93f2aa2c1e8a46fcc161901e8694214abd132272be7fd42a",": (There she goes.
 That was easy...)"
-"755/1286","line","Player","14","de8de1882a97e47b779143115e7ee3043c88f15a1914895ba3e391138aaf5134",": What the...?"
+"755/1286","line","Player","14","de8de1882a97e47b779143115e7ee3043c88f15a1914895ba3e391138aaf5134",": What the..."
 "755/1304","line","Guest","6","1ca19dd8beabc58b6668b8e9273623f918c93e6382bd6fc150fba588a2e47881","Guy"
 "755/1335","line","Guest","57","849da4df7c1251f272b277559910c5cc7064dd1336ab9240f38428f0c34b9235","Help! A giant robot's
 going berserk in that empty lot!"
@@ -31,7 +31,7 @@ me, "
 "755/1528 755/3812 785/1586 825/518 825/1644 827/896 827/1550 827/1978 827/2528 827/4521 1033/1457 1034/1762 1044/4333 1044/6628 1044/9509 1044/9721 1044/16405","line","Rika, Emi, Kazumi, Yukiko","2","0e482408b344ed30ceeebe40386ccd82956b39b30d828f4723ef91a918888a16",","
 "755/1546","addressed","Rika","51","5e45786d8163d7425f0d5adf57487f27a85e4e31ce5dbc80431791b6e76a6d5a","Liar! And
 I went and brought a REAL robot!"
-"755/1606","line","Player","12","ff5e3b74e4b4d225c4b654c22af9e97799a87d987bedd23c8cef4234b1eafb6f",": Wh-What?!"
+"755/1606","line","Player","12","ff5e3b74e4b4d225c4b654c22af9e97799a87d987bedd23c8cef4234b1eafb6f",": Wh-What!"
 "755/1620","line","Player","3","c7cf7f823fc79f2408b19e6bf5d957be3b7a57e3d88e5ee3052d99b2a31cd956","
 ("
 "755/1628","line","Player","22","f8af50ed7c24953ffad03527dd26cb07b33572a37624869a607d71cf8ac559c6","... Now what?)"
@@ -348,7 +348,7 @@ It's "
 "1030/761","line","Player","4","67c74f7f72e24b73f52875667e82171db36be8e936fac55161be1af11f61f1e4","?"
 "1030/781","line","Player","43","039402e91f8730c1569a22c5cf88644126b8fc25c8c9f67eca4339af9db46400",": (Oh! By the gate...
 It's that girl again.)"
-"1030/833","line","Player","14","bb8b445f421dbf62646d2f0e1551f9d8f606028f891846ce54dea56dd6ffe5d4",": Hey, uh, "
+"1030/833","line","Player","14","bb8b445f421dbf62646d2f0e1551f9d8f606028f891846ce54dea56dd6ffe5d4",": Excuse me!"
 "1030/990","line","Player","24","806a8ac5127b7d8d327a9a2d486234a7374c059437da8d9d50e78125e53ebb1e",": What's going on?"
 "1031/580","line","Player","23","c6242dc621eda997ecd0b07b95cee02d5abb6a5a804cca0174a313f6bf793289",": (End of the hall...
 It's "
@@ -795,9 +795,9 @@ it's a girl's room...)"
 time here?"
 "1047/2129","line","Player","26","d2466b7623b629c7bcff072a81cadee47e22595770663f02f6fb647b2984cb77",": Oh, right, it is."
 "1047/2253","line","Rika","30","943eb4ff8ec4125eaf2f2575d62dfbec1c91ef5c040f8bec3b78766c1838307a","Hee hee. I'm kinda shy now."
-"1047/2398","line","Player","27","feac64a3d9cb71ff621f15832f61b1538d0f6da3cafa1a69bbdd5618f90f06eb",": (This place is...
-well, "
-"1047/2430","line","Player","18","a695317b1db4959bbab63311e3a045b517f4c008a307c05179007d102913752d"," all over.)"
+"1047/2398","line","Player","27","feac64a3d9cb71ff621f15832f61b1538d0f6da3cafa1a69bbdd5618f90f06eb",": (This room is so
+"
+"1047/2430","line","Player","18","a695317b1db4959bbab63311e3a045b517f4c008a307c05179007d102913752d","...)"
 "1047/2894","line","Rika","12","a30029ea1dded5c73c32858dd1ee8d3b99a3b080b0803fa9d4e459e2ad53a4b0","I'm back!"
 "1047/2915","line","Player","30","460d7149316ab67c7e75b8c2e605197c8551d275bd174b6cbde55cddbfb9c504",": So... this neat thing?"
 "1047/3019","line","Rika","39","0513859632e1dd16c714f3826703e165af0c38a5c4f4697accd43df5eeefad2f","Ta-da! Get ready for a shock!"
@@ -1063,7 +1063,7 @@ it when..."
 I don't like it."
 "1055/2223 1056/4082 1062/1788 1063/1795","line","Player","4","2c6f9224cf8a4e8be15217c4d2077aae3fe29f8e011785d1bca1863b1decd36d","...)"
 "1055/2250","line","Player","33","f3c05cfcf35095696e0881dd22681af49282e7d5076d6aa2903ac585b38ce48f","...
-Poor little guy...)"
+Go easy on him...)"
 "1056/354","line","Rika","84","9850472a07a15aa35b01a11380bba449120d17c3cc243dccfcf15be9aefecc32","I've had it! That dog's been
 following me everywhere lately."
 "1056/581","line","Rika","66","9a70c92c0278993f22306fb6624b23b127144334686c6d5ff3e34a0a9b21dd72","And Frictor STILL won't do
@@ -1072,7 +1072,7 @@ a thing I say! This is the worst."
 "1056/695","choice","Menu","32","5d5bff258214057ab1fe92bf79212e6ed786063b90fb20959d877a62be649e24","Forget the past?"
 "1056/890","line","Rika","66","0d5a4e24bbb386440bd602d6bf510029ef813fc89ebe2da95767007bb0bcb0ed","Can't do what? Recreate
 Frictor's personality"
-"1056/967 1056/1312","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"1056/967 1056/1312","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "1056/1127","line","Rika","90","9e053f23cceccd04b09e8bcdda2ece90aa7714a0c3b549c02680eb0895da6a38","That's not true...
 I did everything right!
 The theory's sound!"

@@ -155,7 +155,7 @@ def fill(data, sector, lettering):
             put(data, PRIZE_TABLES[sector]+32*i, lettering(inventory.ITEMS[item-1][0]), 32)
 
 
-def replacements(iso, data5, checksum, lettering):
+def replacements(iso, data5, checksum, lettering, *, dash_captions=False):
     patches = {}
     for sector, (size, digest) in SOURCES.items():
         address = data5+sector*menu.SECTOR
@@ -164,8 +164,12 @@ def replacements(iso, data5, checksum, lettering):
         if hashlib.sha256(data).hexdigest() != digest or data[-4:] != checksum(data[:-4]):
             raise ValueError(f'Unknown minigame overlay {sector}')
         fill(data, sector, lettering)
-        fieldday.install(data, sector)
-        minivoices.install(data, sector)
+        # The 100 m dash can freeze on a PS2 as the first PA caption appears.
+        # Keep its original frame and audio calls, as in the v0.7.1 fix.
+        # The translated prompt above and the other events work in both builds.
+        if sector != 2108 or dash_captions:
+            fieldday.install(data, sector)
+            minivoices.install(data, sector)
         data[-4:] = checksum(data[:-4])
         patches[address] = data
     return patches

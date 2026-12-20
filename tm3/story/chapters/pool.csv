@@ -93,7 +93,8 @@ in clothes...?"
 "705/24793 705/36262 1749/7587 1749/7662 12931/9798 12931/25204 13337/12102 13337/17828","line","Player","12","27ec724bd4632e2e9928bb0664173d9e17ac8e4b1d19ce46cca50c9ef6da2974",": Yeah."
 "1749/7633","line","Yukiko","20","e3e9f69364e294e8b8e2da902f688cdd38e6abe36341c947053fa5beac29c582","Come on, let's go."
 "1749/7737","line","Yukiko","20","ea8db0de1dddc455d83871da7f9b9da2aba61946555df2ba3d10290426607dfb","Hurry, hurry!"
-"8/11109 1749/7766 12633/7252","line","Player","18","2ba0adb18f6abe106ec5b046e1ddd9087fd170fbae20649aa22e12b81679d52d",": Yeah, let's."
+"8/11109 12633/7252","line","Player","18","2ba0adb18f6abe106ec5b046e1ddd9087fd170fbae20649aa22e12b81679d52d",": Yeah, let's."
+"1749/7766","line","Player","18","2ba0adb18f6abe106ec5b046e1ddd9087fd170fbae20649aa22e12b81679d52d",": Okay, let's go!"
 "8/7921 8/8208 384/7619 384/7906 705/10034 705/10321 1749/8457 1749/8744 2120/7644 2120/7931 12633/8607 12633/8894 12931/7551 12931/7838 13337/9255 13337/9542","line","Player","65","1ae260cf2ae2499057ad00c37d6007fd00833773e7e262e9219721fd7148c603",": (Oh, right. They put
 in a water slide here.)"
 "8/8015 384/7713 705/10128 1749/8551 2120/7738 12633/8701 12931/7645 13337/9349","line","Player","55","f3e9447bf124e99d3f257c5a7e6257215ef0040b15346d2bc8082bad8c103cd2",": (Oh, right.
@@ -306,7 +307,7 @@ in its own way, wasn't it?"
 "1749/24342","line","Player","37","7143c4fd18f85c95a4e4125ca204ad8f96b9143d12a7a8414ded9d9756f42e99",": (Glad she liked it...)"
 "1749/24504","line","Yukiko","49","66d52f1285f18a4fb31a3dcf4b73c2a7fd100f405f807bf17535878171b64715","Oh... Bodyboarding's
 a lot like surfing."
-"1749/24562","choice","Menu","24","cf99d2085858e91ca1521b97504263754836a370fe9ce663cbcf3fb251e58378","Both ride waves."
+"1749/24562","choice","Menu","24","cf99d2085858e91ca1521b97504263754836a370fe9ce663cbcf3fb251e58378","You ride waves in both."
 "1749/24589","choice","Menu","20","83bf8d7339a3dc6d3d788328742eedc68cc2e7a3dc19aab4376e52fa9b790e28","Obviously."
 "1749/24612","choice","Menu","36","31f54200b4bab1465b9cb261f75da04e001220d56aa3239ada708759ba7190ab","Good for beginners."
 "1749/24696","line","Yukiko","29","81cab673f10c3a9202c5057b044710cf4af889718204a3151e818bee6dc999a8","Yeah, right. Let's go."
@@ -546,8 +547,8 @@ Want some juice?"
 "705/21098","choice","Menu","28","c6d24aaaddc0bec257e7d711f409a428289eb126ceb9db6cee42f2e2298bdc8e","Let's hit the stand."
 "705/21129","choice","Menu","36","b01c8301ca313962955a923dcdb66a57ade328e8ca70049915159f5dbfdced19","Play a little longer."
 "705/21213","line","Rika","54","f0e46def466ab5b4ed20b3cd1d19d05b4f87803f9c5b6b921cb670f126f27c46","But... It's boring here!"
-"705/21305","line","Player","32","bee04625ac904b82a2a4e88c154c7418a5922b4a75a72436be481f96ca359a7d",": (...That set against
-swimming?)"
+"705/21305","line","Player","32","bee04625ac904b82a2a4e88c154c7418a5922b4a75a72436be481f96ca359a7d",": (Does she hate swimming
+that much?)"
 "705/21371","line","Rika","49","915dfd44d4e4b89f3af76a603c04e156b808d8a71dced4054d9941a3a1b73fee","Yeah, let's go!
 My treat today!"
 "705/21904","line","Rika","47","b7ca8ec801832f585d3db322dc30b035f540d89cd66aac66c2859df9d4e5e7c3","What? More swimming?
@@ -794,7 +795,8 @@ without meaning to!"
 "2120/10484","line","Mari","31","d8d22e634eca493a25333068e102bd4c4382192fa13b69e6125aa09e3df1712a","That pool has waves."
 "2120/10524","line","Player","24","ee05500baec94865fcdee00d72dfdf156bf95f30a02c944f9e4265de9def2e9a",": Yeah, let's go see."
 "2120/10613","line","Mari","30","e5d44618d0ddb32b8bd42359c292379d0ef331ffa14bd0b6f24265715ec3ff33","Let's try the wave pool."
-"2120/10652 12633/11995","line","Player","20","dccb885d0e9ab9f218e716f8bf0047b9888ef2e56ee3042cf9289ef4ee5ed205",": Yeah, let's."
+"2120/10652","line","Player","20","dccb885d0e9ab9f218e716f8bf0047b9888ef2e56ee3042cf9289ef4ee5ed205",": Yeah, let's."
+"12633/11995","line","Player","20","dccb885d0e9ab9f218e716f8bf0047b9888ef2e56ee3042cf9289ef4ee5ed205",": Yeah, let's go!"
 "2120/10737","line","Mari","20","00aac878d9e9598e720cb43e33433e9cef4ddf91312965969950849bed527a6a","...Where shall we go?"
 "2120/10952","line","Mari","18","0229c1bfdf93a8119a24dd29dcc86e3d0d57f0b00cb6319f0bb5962b2e57d095","...Oh? ...Yes."
 "2120/11239","line","Mari","33","0eae7571a22252f3dd386e5701c59f0ba7e6b096442a20b1d36e02c2e493d9c2","This pool's tolerable."
@@ -872,7 +874,7 @@ specially made. Do you like it?"
 "2120/16839","line","Mari","74","4572da505e70ebda4ee6b5aa72d99203172f66ca6c2f7d863e96c6a84cbed24f","Don't concern yourself.
 I'm saving my very best
 swimsuit for the right occasion."
-"2120/16922","line","Player","20","709412100aa2403998e561f500fe2552e38920c7a938c9ab5f79c12212a0c96e",": ...Then today's?"
+"2120/16922","line","Player","20","709412100aa2403998e561f500fe2552e38920c7a938c9ab5f79c12212a0c96e",": What about this one?"
 "2120/17000","line","Mari","55","d68c48c60cc4491b8c4b60df5414519be2fcc2d0cba7b5a83fd3148d6fe76a9b","My second choice, naturally.
 I dress to suit my company."
 "2120/17093","line","Player","22","f06df5580ea661360e2241db41f9c3136460c140da6c01727b429967dfcceceb",": (O-Ouch!)"
@@ -983,7 +985,7 @@ understand my suffering..."
 with you for a little while."
 "2120/25786","line","Mari","41","8c9d8cf9c773c05e0689d49a09d6c0717ddc775f79e43a543681b287900ac4a0","If you stay beside
 me the whole time... I'll go."
-"2120/25836","line","Player","20","c83508496c503ab279be0bf374075943f732dad87faed5928245b1cfabbc22e3",": Sure, I will."
+"2120/25836","line","Player","20","c83508496c503ab279be0bf374075943f732dad87faed5928245b1cfabbc22e3",": I'll stay with you."
 "2120/26129","line","Mari","70","10b6e8a1f78f261e301368b8289214d668f85abc17b04be459a9b5e053561ec6","So that's bodyboarding.
 Well, I enjoyed it more
 than I expected."
@@ -1187,7 +1189,7 @@ try one like that next time."
 "8/20083","line","Player","20","b0b0dd01e466b98fc4e2cd5b74eeaa0b176baafb1f88d9bb46add648edb48499",": (Can't wait.)"
 "8/20137","line","Chitose","47","67903115a132ad5e982fa003dda0d405b0bc48cfd51e1196370301685d352587","Aw, why didn't ya say
 so sooner?"
-"8/20213","line","Player","12","ff5e3b74e4b4d225c4b654c22af9e97799a87d987bedd23c8cef4234b1eafb6f",": Wh-What?!"
+"8/20213","line","Player","12","ff5e3b74e4b4d225c4b654c22af9e97799a87d987bedd23c8cef4234b1eafb6f",": Wh-What!"
 "8/20313","line","Chitose","17","74dfedf91fd76477483834e0f27878ab0cbf3cdcea4dc6835fdd93b93e4e8d6d","Just kiddin'! "
 "8/20431","addressed","Chitose","18","a8847e816c3bff9e846821f4167260921aa032314a36f72367b8e942471fc4d9","Whatcha thinkin'?"
 "8/20487","line","Player","26","11a89f089b0929890ad2d116981f184f750264559133835672ac555545a0e972",": (C-Can't tell her...)"
@@ -1674,7 +1676,7 @@ Did she go home?"
 Next time, be on time."
 "12633/4332","line","Player","26","b4455f6d7c215be3484a535ecfd545af7aa60bc82fe1ef149061734daa936290",": (This is awkward...)"
 "12633/4582","line","Serika","16","7311e3764e2f563b5b6db93d36662e7abc1c54413271e2b53837aeae10e2ebfe","...Let's get going."
-"12633/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12633/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "12633/4845","line","Serika","20","57b3f3b5cfe978e1ee7219f7c5bf4ab1a193c3dff8b19fb95a983490011d9b91","Right on time, huh?"
 "12633/5106","line","Serika","32","08f91fac7cf881faf422bb3d3f6dbcbebd043af0b300f7c5edc3a495c13a95f0","Ha! Same time! We're in sync."
 "12633/5373","line","Serika","34","b152a69f9b6a0f8aa60c74045792cc37dbfe1abae9de577f128b517ee4c81a04","What are you wearing?
@@ -1782,7 +1784,7 @@ you still need practice...
 Just a hunch."
 "12633/16652","line","Serika","84","b81d33fd4540b1a7e5607a205db547d0927060703fc80811bad344fb79070cbb","Hey, don't be so modest. I've
 got a feeling you're pretty good."
-"12633/16774","line","Player","18","ffc112aba0c024f64969f232b8ce49b78b9885fb306d69587faede6ab54a2ca2",": (Do they...?)"
+"12633/16774","line","Player","18","ffc112aba0c024f64969f232b8ce49b78b9885fb306d69587faede6ab54a2ca2",": (Am I...?)"
 "12633/16826","line","Serika","66","1df25c4f0754a03fdd1ac1aac34e5026f0871ac473ec09fb66b43a37b9799f12","Really? I'd have thought
 you could swim all right..."
 "12633/16990","line","Serika","90","b848aa1b2c330ebcd36cb7eb209c2b01c45b155c20605714470d15ed871db90d","Nothing to be ashamed of.
@@ -1984,7 +1986,7 @@ I've got something to do.
 Gotta run. See ya!"
 "13337/4346","line","Player","47","db26ea53c1038f054a9b17c6396c0683105a8c27fc80676456d61b264e31f192",": (She left... She must be mad.)"
 "13337/4714","line","Kazumi","22","8b3eb21cbbbc25d2cfd69d2187cdcfbba130ed30e3de63dc27ea5dc1b081d911","Hey, you! You're late!"
-"13337/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-sorry."
+"13337/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-Sorry."
 "13337/4786","line","Kazumi","30","d037409525ed2aebf1f13faf36e279e57a3fc1dd877255ebe99b589aefbd445d","If this was work, they'd dock
 your pay!"
 "13337/4825","line","Player","16","c72675e45fcfb299b497665c19d0a10c616c4ade9fe68e3cf60b3bb25370a7f1",": I'm really sorry."
@@ -2129,7 +2131,7 @@ okay? I can't swim."
 "13337/20809","line","Kazumi","90","eef0c2e4f55b8a541f61ee87c762fe611c4ac37bbac49973f95ecee7763e0ff6","So much fun! It's the speed
 that makes the Rapids
 such a blast!"
-"13337/20908","choice","Menu","20","124dd4933929b5e9cc70c0314865717128e3d1c76a00b7a7ba17816c2236d9c9","Me too!"
+"13337/20908","choice","Menu","20","124dd4933929b5e9cc70c0314865717128e3d1c76a00b7a7ba17816c2236d9c9","Yeah, what a rush!"
 "13337/20931","choice","Menu","42","3b798a6ffa4efaa4e8a95890753222e3b01738276970d1982f40036bc71b697e","Don't push your luck."
 "13337/20976","direct","Menu","27","a52907e9af843011e9001f16c076118f2c8e76a011d9bc2b1f9a6d9a555bbd8b","You ride in front next."
 "13337/21051","line","Kazumi","66","ccf4392cb0374751d1a6101db6f44d305e15401d557392ea810960dd0b88dcd1","Right? I could ride

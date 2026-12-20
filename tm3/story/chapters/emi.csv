@@ -91,7 +91,7 @@ that'd be going too far."
 "13001/207","line","Emi","76","084d274b4ee0615acad9d93cb57e305542997dc7f8808103c36b74456f80c3c7","We're partners for tonight's
 test of courage. I'm pleased
 to be with you."
-"13001/292","line","Player","20","aee2c46dc4f4ace3c6226d1ecc9d2f0312a3bd9116345410cc9ef721495d1a0c",": Glad to be here!"
+"13001/292","line","Player","20","aee2c46dc4f4ace3c6226d1ecc9d2f0312a3bd9116345410cc9ef721495d1a0c",": Yeah, me too!"
 "13001/339","line","Emi","72","338905a58561aa068d3e7e0a7c8a8b7c97e1a27ce2f330732369e603d89be496","They say we go through
 the school and back.
 Let's give it our best!"
@@ -131,7 +131,7 @@ just now?"
 "13001/2546","line","Serika","36","4b3588d19bffa59c7e76f35addc1e51b79f96f5a4a10ba9c968c1459e0121c60","Wh-What're
 you doing here?"
 "13001/2591","line","Player","35","310b0de98a87e8848fdeb75ddac2f91eda1fbef21fde2d37b379331335cea87e",": Our test of courage.
-What about "
+What about you, "
 "13001/2631","line","Player","16","6ceca9c8c6b4323b69dfaf826dcf4ee2a674f9a5ccbbba54974c6c08e635d5b3","?"
 "13001/2728","line","Serika","18","411bd2e91ecda7c71c10c044537c01ec52be1537023be8d5cc5b13e1ab1471ac","Oh... Well..."
 "13001/2827","line","Emi","18","c974cba4b320f823412fb92c332b2ec76236dd0e7349f9a31276b4b0315fc5d2","I've got it!"
@@ -184,9 +184,10 @@ Off to the hospital?"
 "13026/364","line","Player","27","f60b4b0f523c888cc5ede98d1af25c8790a52a97c8019057f3d9c0ce2732c928",": Oh... Get well soon."
 "13026/418","line","Emi","29","03eea789b99e3b9db83bd49a3dcaf6e7383e0308b46b52cf55ba26c09f6a480e","Thank you very much.
 "
-"13026/463 13219/329","line","Emi","22","9f0a7aca467157be0520347c1e8afb30a91bb27e44f86ace216dbabadc21566e","Have a good evening."
-"13026/521","line","Player","24","cf7950bf0548b85e0da2cf00b2f6b0a1323cee24342e90f09e7d9fadce606d55"," gets
-well soon, I hope.)"
+"13026/463","line","Emi","22","9f0a7aca467157be0520347c1e8afb30a91bb27e44f86ace216dbabadc21566e","Have a good evening."
+"13219/329","line","Emi","22","9f0a7aca467157be0520347c1e8afb30a91bb27e44f86ace216dbabadc21566e","I'll be off, then."
+"13026/521","line","Player","24","cf7950bf0548b85e0da2cf00b2f6b0a1323cee24342e90f09e7d9fadce606d55","...
+I hope she gets better soon.)"
 "13027/283 13028/283 13224/170 13225/130 13234/406 13236/71","line","Emi","6","653d720179afa7e5665f07ce286790ae3ab3570bae211f25e594a0989b597546","Oh, "
 "13027/411 13028/411","line","Player","10","b4291185d0582d920c520e3331e3d0638acc5c306c3324bd10b22776959bd795",": "
 "13027/426","line","Player","2","d086e2064b64633c817d316eb86dd8af120b841142ee53362ed731a4dca104d2",","
@@ -367,7 +368,7 @@ it with someone dear to me..."
 "13043/3026","line","Player","6","1508751b8f2a253d1f3d4db67afabd2c4a5f7b8593cb34cd76fda02242608470",": Huh?"
 "13043/3168","line","Emi","12","2febc587e494c67710c37b597d6a7bcd016e1b101c3238edb7fc8fe803cc7b37","Oh... Snow."
 "13043/3349","addressed","Emi","8","b781d07092f280b40359d885c9459789b34fc0d796ade5371ee1e5bc2f8e0f9e","Snow..."
-"13043/3366","line","Player","12","aee133229a83128b26bc2012fce4db9b860180e8af9633487f289a7c758c7352",": It is..."
+"13043/3366","line","Player","12","aee133229a83128b26bc2012fce4db9b860180e8af9633487f289a7c758c7352",": It's snowing."
 "13043/3387","line","Player","43","9f7753845ac59a22f2406b7f3904a5a376da1a183da898a1eff34eb2bc4702cb",": Oh, great.
 I didn't bring an umbrella."
 "13043/3488","line","Emi","78","94c87e9d7d1a3817397cc4f30f595f6103cd29a01cc6fc0cbe788bd776c8d52a","I brought mine. If you don't mind,
@@ -433,7 +434,7 @@ feels good after a run."
 "13219/273 13222/316 13228/567 13228/1558 13232/2003 13232/2153","line","Player","6","0e3f9a344227f4ac3fdf969a36abee21fac3516491496ad9f58d8afeab397806",": Huh"
 "13219/281","line","Player","21","1d3fa91b61685908175f2ba704be8da3493e0b835a655ec9f30df82da219b75a","
 Oh! M-Morning..."
-"13219/360","line","Player","14","4cc312b8cb0f3974098c620a280f1deab09afcae2e54ce8d354b1acd17d69745",": Oh, yes!"
+"13219/360","line","Player","14","4cc312b8cb0f3974098c620a280f1deab09afcae2e54ce8d354b1acd17d69745",": Oh, bye!"
 "13219/427","line","Player","28","2abb0e97cd4856705dae69173b01f736a45efd5b681389a2c0bcb01aef2823d8",": (Who was that girl?)"
 "13219/464","line","Player","69","713caddfbc2fa6bd915fbc8f7265a175555b617562a10896dff2979bfaf9e31d",": (A ""good morning"" from her...
 What a way to start the day!)"
@@ -444,7 +445,7 @@ first thing in the morning."
 "13220/510","line","Emi","70","ee1b35b4d0045b90ba789afc60210cbe911f287f13fb756d2bb3d9627a10f2c5","On a fine morning like this,
 don't you feel ready to give
 the day your all?"
-"13220/589","line","Player","18","a3a340d6cfc02624857d494c4bada2b6ee0a7d02ddd880d462fecea346aec5b3",": You're right."
+"13220/589","line","Player","18","a3a340d6cfc02624857d494c4bada2b6ee0a7d02ddd880d462fecea346aec5b3",": I sure do."
 "13220/709","line","Emi","57","bcdf4c7c63d50b648c514dd28aad503ec61ee515db1a99458b3cb3f24d670930","Hehe. Let's make today count!
 If you'll excuse me."
 "13220/894","line","Player","24","5818306a3c76eb76af4b677b1b75213fb0b9a83d976cb2558bbd3ae443c49735",": (We meet a lot...)"
@@ -741,7 +742,7 @@ Everything I've done..."
 "13232/2546","line","Player","20","4a52e0803f7f5fb0d0a57f1a95ebbe703983e528801c265619bf7d79a0af337d",": What do you mean"
 "13232/2659","line","Emi","53","8349d4a21a1e1b2d451606aa9668973cbf64180e81072acaabce8c127f1e3f95","I thought I was doing
 my best for their sake, too..."
-"13232/2721","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"13232/2721","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "13232/2762","line","Emi","45","c0f1aeb17c7821df08d2d2f5ca465686a7ac3cc8d93c19e9c51e4e14228ab1f3","I thought we girls were
 so close. A team..."
 "13232/2971","line","Emi","92","fba0768edc42cb7cd07330f8c3b96499a98bbb081a3177eee92ec026c18bdab7","I thought we'd come this
@@ -761,7 +762,7 @@ so far apart?"
 "13232/3669","line","Player","12","5ee7236f09c78aac2bd03cf1f02136c8ec8a01eddb84e812541e996a69eb0d78",": I..."
 "13232/3811","line","Emi","47","160b46848d3448d2ce5c5eec12676b9e9ee494a95562730019f4769e8c54b2bb","I don't know if I can
 go on with aikido anymore..."
-"13232/3867","line","Player","16","a9db3db764b1a36c71e46d8436449c13a16f1b11f308f3d34cd19f3fd963fe64",": B-but..."
+"13232/3867","line","Player","16","a9db3db764b1a36c71e46d8436449c13a16f1b11f308f3d34cd19f3fd963fe64",": B-But..."
 "13232/3920","line","Emi","8","e57d4644d919f5a2d226bfb280d8b9fef1a122097c982543472b2fdbc7b45478","..."
 "13232/4193","line","Emi","47","94ad58ba59d15e6bd0aff26130c0c770c2d77d912a7b96d41a12c5dd23444fd7","I'm so sorry. Please forget
 what I just said."
@@ -834,7 +835,7 @@ I did before the injury."
 "13236/714","line","Emi","96","969225a78b67d93e1564ac2e527ca417694505f9a07d1ee083406ad0e573427c","It's thanks to you that I can
 take part in practice again.
 How can I ever thank you...?"
-"13236/819","line","Player","30","c98e7c24a4bee3e5dbc495cd9adb80a7e7ddb20026318c580d3109a534ffc75f",": Oh, no, I didn't..."
+"13236/819","line","Player","30","c98e7c24a4bee3e5dbc495cd9adb80a7e7ddb20026318c580d3109a534ffc75f",": You don't have to thank me..."
 "13236/908","line","Emi","78","ace409fbddd39989ca6552e8bcbe0b2ed525c0fa4a3938bc5e384c9c2177a267","With the courage you've
 given me, I won't lose again!
 No matter what happens...!"

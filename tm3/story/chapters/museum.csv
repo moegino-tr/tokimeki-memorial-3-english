@@ -233,7 +233,7 @@ it was trying to say?"
 "1741/16671","choice","Menu","32","6a84d052371d4d3be925828b1885ae51dabc2354909bf4c93717f7389342e7bb","How warped society is."
 "1741/16751","line","Yukiko","51","27263d2953f97c2a549008e79fd976f2263fa54c5a02b10c275d5e8df15442ed","You think so...? If it is,
 that's kind of sad..."
-"1741/16840","line","Player","26","a233487690d2bf4a71f984685cd1af8445415386c5634804835da55ba43f4551",": (I got her down...)"
+"1741/16840","line","Player","26","a233487690d2bf4a71f984685cd1af8445415386c5634804835da55ba43f4551",": (I made her sad...)"
 "1741/16900","line","Yukiko","38","9121d7d460d30cdf7f322d420d1b801473a66f78843b2d2f30f7ced9b9f0b7aa","Hehe. You stole that line
 from somewhere, didn't you?"
 "1741/17042","line","Yukiko","38","43c4eddbd6bfd6e1e21895b15f8b11d545aad61c8fc1a3839f9c20f0b238ba43","A spiral's not warped,
@@ -724,7 +724,7 @@ with our hands. A delicate
 people, perhaps?"
 "2112/11577","direct","Menu","29","4c74e4e938696fead638ac78f17d16ce16937e257e9be466f26e126459441829","Your acting's superb."
 "2112/11609","direct","Menu","25","1b88d4d85f8b2bc85697a0ad07c4c3a9d953d9b454624b0b77613d3f14cdf25b","Good at sewing?"
-"2112/11637","choice","Menu","40","831caa6eae05cb38916c56ce3ef60b218a604dc09f4ee100750344feee60e91a","I really admire them."
+"2112/11637","choice","Menu","40","831caa6eae05cb38916c56ce3ef60b218a604dc09f4ee100750344feee60e91a","I admire that skill."
 "2112/11725","line","Mari","43","d8320ec8d3d97373a0a6f4e47eab0271046e184e7dee4d6588a29de08e09e969","I'm glad, but I still
 lack expressiveness."
 "2112/11876","line","Mari","37","33602fee1a8cab7f0e74f2cbc0aaf8e86da1279afe28c84f2bb2dd981ffb4f2b","Sewing? You mean putting
@@ -750,7 +750,7 @@ I'm lying?"
 the most exquisite designs."
 "2112/12935","choice","Menu","30","37bbf0402ff023d5bad62a860fd886668e0c38da93d79eccd11c5aa4da6175c6","Oh... I wouldn't know."
 "2112/12968","choice","Menu","34","80e57cbc241f0bbbc60d9ee530e8acaf678d459274f618d14ea53bdb05fc2957","Did you say steak?"
-"2112/13005","choice","Menu","26","5a9d45a61b1d5327144d2ce3e4dd8a8c7f04a0a2766e57da2862645e4315b3ce","I'd love to see."
+"2112/13005","choice","Menu","26","5a9d45a61b1d5327144d2ce3e4dd8a8c7f04a0a2766e57da2862645e4315b3ce","I'd love to see one."
 "2112/13079","line","Mari","47","b5034fca80f79beaba9c95370c0ed82ba389b31858f79ab89ba378b9679a047b","You must see them
 to appreciate their beauty."
 "2112/13224","line","Mari","57","e2c63f0f3756c84466fc3942b4edd60ddff9a01035a8c293671d084b04d933f1","What's wrong with your ears?
@@ -890,9 +890,9 @@ Funny, though."
 "0/8110","line","Chitose","84","ad599640207cca171d0939afa7541848439e55c2bfc1a85b7785a0f2828a2435","Wow, what a crowd!
 Pretty rare for this place
 to fill up like this, huh?"
-"0/8203","choice","Menu","36","0cf8afa19a059b406f94b86f2a3e26e653a8d3967d7aca91f02da4fde52e0cd4","Easier to see it empty."
+"0/8203","choice","Menu","36","0cf8afa19a059b406f94b86f2a3e26e653a8d3967d7aca91f02da4fde52e0cd4","Hard to see in a crowd."
 "0/8242","choice","Menu","26","bc99864c532e8abb0119e1e6272caa32295c15de72d2348fa6f5a96fa70c3324","That's a bit rude."
-"0/8271","choice","Menu","34","0cb51aa8736a7cf981c1551a240da3a3ab09515731783855f550490a3d54c75d","That famous painting."
+"0/8271","choice","Menu","34","0cb51aa8736a7cf981c1551a240da3a3ab09515731783855f550490a3d54c75d","That painting's a draw."
 "0/8353","line","Chitose","53","8e76f623614493bc3faac0269ee35bb2ff59812817be4fbad4a4c6b31e53ac15","Ahaha... Yeah, can't
 have it all, can ya?"
 "0/8504","line","Chitose","64","4c1ff8fef03384a7fdb47a559c8241262947178d113397e71342df483edab814","Really? It's true, though.
@@ -1371,7 +1371,7 @@ Did she go home?"
 Next time, be on time."
 "12626/4332","line","Player","26","b4455f6d7c215be3484a535ecfd545af7aa60bc82fe1ef149061734daa936290",": (This is awkward...)"
 "12626/4582","line","Serika","16","7311e3764e2f563b5b6db93d36662e7abc1c54413271e2b53837aeae10e2ebfe","...Let's get going."
-"12626/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12626/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "12626/4845","line","Serika","20","57b3f3b5cfe978e1ee7219f7c5bf4ab1a193c3dff8b19fb95a983490011d9b91","Right on time, huh?"
 "12626/5106","line","Serika","32","08f91fac7cf881faf422bb3d3f6dbcbebd043af0b300f7c5edc3a495c13a95f0","Ha! Same time! We're in sync."
 "12626/5373","line","Serika","34","b152a69f9b6a0f8aa60c74045792cc37dbfe1abae9de577f128b517ee4c81a04","What are you wearing?
@@ -1513,7 +1513,7 @@ nothing here. Let's go. Might be
 more interesting than you think."
 "12626/15621","line","Serika","53","63053787e6c57e615efef2dfaeb140c57c64dcea61d0c8937b929719ed88ffb8","I don't get how they
 call that scribble art."
-"12626/15730","choice","Menu","32","cc356635f0cd81e34af2696ea7cfd9ccd8de54e815bbba126934c8da0a2670cc","Me too. Art's a mystery."
+"12626/15730","choice","Menu","32","cc356635f0cd81e34af2696ea7cfd9ccd8de54e815bbba126934c8da0a2670cc","Me neither. Art's weird."
 "12626/15765","choice","Menu","38","2a842c9a18254e5a81dfba85e436d0594fd88588f42a5250b2e09d39f11125d5","It's weird you don't."
 "12626/15851","line","Serika","43","56bc8a44b21115c10a5b798a1b1374eafa4a64e98991fd787af7eae93541c387","Is that so...? I don't see it."
 "12626/16024","line","Serika","36","1c29ffc307c9181e9c36c88d73c9bfe7f8e1f8cedcacd45800c75ab2524af368","Yeah. It's a whole
@@ -1625,7 +1625,7 @@ I've got something to do.
 Gotta run. See ya!"
 "13326/4346","line","Player","47","db26ea53c1038f054a9b17c6396c0683105a8c27fc80676456d61b264e31f192",": (She left... She must be mad.)"
 "13326/4714","line","Kazumi","22","8b3eb21cbbbc25d2cfd69d2187cdcfbba130ed30e3de63dc27ea5dc1b081d911","Hey, you! You're late!"
-"13326/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-sorry."
+"13326/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-Sorry."
 "13326/4786","line","Kazumi","30","d037409525ed2aebf1f13faf36e279e57a3fc1dd877255ebe99b589aefbd445d","If this was work, they'd dock
 your pay!"
 "13326/4825","line","Player","16","c72675e45fcfb299b497665c19d0a10c616c4ade9fe68e3cf60b3bb25370a7f1",": I'm really sorry."
@@ -1740,7 +1740,7 @@ Well, maybe I was a tiny
 bit serious."
 "13326/14823","line","Kazumi","20","77e36f4e0646ed24bf4593239444906f3a62b4a231f03ffb330cd615884ac970","Just a joke."
 "13326/14945","line","Kazumi","35","51e6dc90f5d530134b7e7f3c5c6468c89b91d5e18b60948d520b2a2c4dceedd7","Hey, of course I'm kidding!"
-"13326/15018","line","Player","18","cb112d50f343a6c2fd088e8e1cfb77a9c39730588fe2439484da46188ab87c86",": (I-Is it?)"
+"13326/15018","line","Player","18","cb112d50f343a6c2fd088e8e1cfb77a9c39730588fe2439484da46188ab87c86",": (Y-You are?)"
 "13326/15070","line","Kazumi","49","77396b1d5cadd991d1632d132a4d40b864ccc114c7f865b657e8f885889856e7","These old crafts really
 calm me down."
 "13326/15128","choice","Menu","28","4bd4e555d80600158d1b7e02f0eb07b2a52c9c7395d441397ff05c84190166a6","Soothes the soul."
@@ -1756,7 +1756,7 @@ differently."
 "13326/15738","line","Kazumi","98","622213a5140ac1ba057e0f2ab6bc2ff4c9ef89672963fcd47b0be2c880d1b4d4","These must've taken ages
 to make. I'm way too impatient
 to ever make anything like this."
-"13326/15845","choice","Menu","16","14344720d9de6ac805e6edc1a2cc7f42b8ebdb20fefb543f70b86ab043ef2cae","Me neither."
+"13326/15845","choice","Menu","16","14344720d9de6ac805e6edc1a2cc7f42b8ebdb20fefb543f70b86ab043ef2cae","Same here."
 "13326/15864","choice","Menu","16","c2e12f9c06dd4fbe43a0f20d9f73dab4c5b551e4d8277bc2334b179467a9c071","Obviously."
 "13326/15883","choice","Menu","20","22e627b20fd5c8f2cf1df3ddd6c81e887c6a4ecd9a376887d90128a406591aaf","I bet you could."
 "13326/15951","line","Kazumi","63","726f28205578bea6c4693c4430922f913d2ce61326b6db64a70e7569a43806d0","Still, it'd be nice to make
@@ -1773,7 +1773,7 @@ if I tried hard enough."
 to bring me here all the time
 when I was little, though."
 "13326/17378","choice","Menu","34","2823a52f674eb6d19d4771f98d795d4b2dfe4c10cb5269634563d6cd384bcde3","You might learn today."
-"13326/17415","choice","Menu","34","8ea9d880b7346406a382a2e2311bb40eab6582d6f3b4d9097554af92a18ee131","Honestly, me neither."
+"13326/17415","choice","Menu","34","8ea9d880b7346406a382a2e2311bb40eab6582d6f3b4d9097554af92a18ee131","I don't get art either."
 "13326/17452","choice","Menu","32","b6535dae45f9c332bd202b11eab8466732d9686c9b0d0042c73bf17149cd0817","Isn't that a problem?"
 "13326/17532","line","Kazumi","70","c7b99bf06cc93d544bfad4fdc990d1d96ca0b3f2161fef8204f2ea7dd12b64bf","Yeah. Well, since we're here,
 let's savor this thing

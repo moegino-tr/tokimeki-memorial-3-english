@@ -155,8 +155,8 @@ gift for a gentleman...?"
 "1720/12954 1724/74893","line","Serika","40","e61a36c76d4ad592a779acf5c8ff60f005fc73dfbf96a99e1298b81f8b1b3ad0","so you're the one who got
 my gift."
 "1720/13127 1724/75066","line","Player","35","7e8993dc94ad9e36bd0fd0b1487a6c18f76cb9b489f071f90272ec9df3976abc",": Handmade gloves!
-"
-"1720/13167 1724/75106","line","Player","12","8b393d6e2a573066b04c2db72c749791f2de9f369b0ab33bacc9b5774b3c2d53",", your work?"
+Did you make them, "
+"1720/13167 1724/75106","line","Player","12","8b393d6e2a573066b04c2db72c749791f2de9f369b0ab33bacc9b5774b3c2d53","?"
 "1720/13266 1724/75205","line","Serika","69","d115baf1468b4ae8a98b2cbc5642606fa6e40cfab2214e1e9fa412c25693be0d","Yeah. Pretty proud of 'em,
 actually. Dunno if they'll
 suit you, though..."
@@ -329,7 +329,7 @@ Merry Christmas, "
 "1724/6844 1724/15875 1724/21975 1724/22433 1724/36580 1724/47171 1724/49387 1724/51864 1724/52379 1724/55047 1724/84285","line","Player, Emi, Serika","2","3420e8cfecc1fac671a6338ded49d4259808687840e47f302bb0d3c3a18531c7","."
 "1724/6944","line","Yukiko","51","77854c1bd9a125a9953de347eb527558ca207ca7cc5b34cd70954fb6c4f6233f","Hehe... Merry Christmas!
 It's as fancy as ever, huh?"
-"1724/18089","line","Player","12","27ec724bd4632e2e9928bb0664173d9e17ac8e4b1d19ce46cca50c9ef6da2974",": Me too."
+"1724/18089","line","Player","12","27ec724bd4632e2e9928bb0664173d9e17ac8e4b1d19ce46cca50c9ef6da2974",": I think so too."
 "1724/20118","line","Player","12","27ec724bd4632e2e9928bb0664173d9e17ac8e4b1d19ce46cca50c9ef6da2974",": Yeah!"
 "1724/29042 1724/29702","line","Player","12","27ec724bd4632e2e9928bb0664173d9e17ac8e4b1d19ce46cca50c9ef6da2974",": Sure is!"
 "1724/41512","line","Player","12","27ec724bd4632e2e9928bb0664173d9e17ac8e4b1d19ce46cca50c9ef6da2974",": Good idea."
@@ -379,7 +379,12 @@ You get tons of presents
 and lots of yummy food!"
 "1724/11384 1724/11875 1724/13744 1724/16373 1724/18819 1724/20847","line","Rika, Mari","10","79e56cbbf7d07c3c65bfdb23bc9806b99480e4084df623095a82d30a5dd03992","you came?"
 "1724/11517 1724/13877 1724/16506","line","Rika","34","afe10bbcc36a2a04ca23f06ec4b63b5ce4868e75ef3ecf78488fbbb092a582fa","Parties really are fun, huh?"
-"1724/11560 1724/13920 1724/16549 1724/18972 1724/22102 1724/23122 1724/58117 1724/90893","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, they are."
+"1724/11560 1724/13920 1724/16549","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, they are."
+"1724/58117","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, it is."
+"1724/90893","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, let's!"
+"1724/18972","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, me too."
+"1724/22102","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": It sure is."
+"1724/23122","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, I do."
 "1724/11986","line","Rika","59","73d14d9ca3a8366e8dc2deec6a149739b93ddb9b1f70b25eaaf8736fc2d508eb","Huh, so you go to parties
 too. Whatever."
 "1724/12054 1724/19459","line","Player","12","518f30439cbe04f999eacd68683c4e6e0747d40e31479ef1fc336b5fbf5488f6",": Well, yeah."
@@ -412,45 +417,44 @@ even more!"
 "1724/15935","line","Rika","100","f28f8fdd753ed7861e807ff0ca559b61dbc02071f834f6fb3522b89243e44c72","Christmas is so much fun!
 Everything's all sparkly,
 and there are presents too!"
-"1724/16044 1724/23606 1511/10424","line","Player","18","22aeaa6e1a42d3b55dc21d9fd6d87f87ab1787dbaedfeb5105f774079ebb9155",": Y-Yeah, it is."
+"1724/16044","line","Player","18","22aeaa6e1a42d3b55dc21d9fd6d87f87ab1787dbaedfeb5105f774079ebb9155",": Y-Yeah, it is."
+"1511/10424","line","Player","18","22aeaa6e1a42d3b55dc21d9fd6d87f87ab1787dbaedfeb5105f774079ebb9155",": Y-Yeah, it does."
+"1724/23606","line","Player","18","22aeaa6e1a42d3b55dc21d9fd6d87f87ab1787dbaedfeb5105f774079ebb9155",": Y-Yeah, they are."
 "1724/16142","line","Rika","61","931f9fa0ca9818e14ccb3242c65c61dffb6ca5e7a1fa0ff2d6dfc541cd5455de","Hope I get something good
 in the exchange! See you later!"
 "1724/16981","line","Rika","51","dc90b6b9c11c81b208acfdef347a38869f6d161fe2fa18f3acf8ee493d546981","Hmm, can't blame you,
 I guess. Parties are fun."
 "1724/17041","line","Player","28","93ac7503ce9eb40445592630e8afe000e600689001af85e3a6a9ce21a4ae0a1e",": (She looks a bit put out...)"
 "1724/17625 1724/18712 1724/19160 1724/19735 1724/20740 1724/21222 1724/21789 1724/22288 1724/22858 1724/23312","line","Mari","6","68e0955710a3e640c82c2248700a780b7e4342dd3d1fc7f00404113ebb1dc8a4","Why, "
-"1724/17732","line","Mari","39","115ab3161ca1611274c712cfb192ebfedb57d91ce14cd3ee37299b3addd98e97","you're here. How glad I am
-I came."
-"1724/17877","line","Mari","86","fc913da4714d3625f0fe4bfb47612c5804802d47aed98d14e860b595a0249ca1","Yes, Merry Christmas.
-I'm rather fond of Christmas.
-It's so romantic, isn't it?"
+"1724/17732","line","Mari","39","115ab3161ca1611274c712cfb192ebfedb57d91ce14cd3ee37299b3addd98e97","you're here! I'm so glad I came."
+"1724/17877","line","Mari","86","fc913da4714d3625f0fe4bfb47612c5804802d47aed98d14e860b595a0249ca1","Merry Christmas. I do love
+this time of year. It's so
+romantic, isn't it?"
 "1724/18043","line","Mari","37","37ba152e2010b1d22386c2af7504b5b384dc554fb3e757c9fe8d14b75449ca4a","I think this will be
 a lovely Christmas."
-"1724/18164 1724/18625 1724/20193 1724/20653 1724/22183","line","Mari","22","dd29d7517958902f693f35c009ae0e37d3c88a754fcc424946c820af8ebcf6f2","Until later, then."
-"1724/18473","line","Mari","73","a9ea14f92c35adf6d2ddc0b3ad9165d584c39a6aeedd2c297fc9e54953d7db54","What fun Christmas is!
-Such an abundance of presents
-and fine food."
+"1724/18164 1724/18625 1724/20193 1724/20653 1724/22183","line","Mari","22","dd29d7517958902f693f35c009ae0e37d3c88a754fcc424946c820af8ebcf6f2","I'll see you later."
+"1724/18473","line","Mari","73","a9ea14f92c35adf6d2ddc0b3ad9165d584c39a6aeedd2c297fc9e54953d7db54","I do love Christmas!
+All these presents, and
+such wonderful food!"
 "1724/18930","line","Mari","33","e4d3bcfe9310e6ad32fced3000c0d7f3b1c4284f59dc8d781fed3658f5d88a74","I do enjoy a party."
-"1724/19048","line","Mari","37","9c3a14f9dccd0cccaf0b36dba2c79e675af0482ee2ba4aa0bdef89011654aa5b","Well, I'm here
-with friends, so..."
-"1724/19267 1724/21329 1724/23419","line","Mari","18","9f6146e0980abbfe5b76fb15554a9f391ab3cbff0f0a0d4bd69f70d491c7d0cb","is something the matter?"
+"1724/19048","line","Mari","37","9c3a14f9dccd0cccaf0b36dba2c79e675af0482ee2ba4aa0bdef89011654aa5b","I must get back to my friends."
+"1724/19267 1724/21329 1724/23419","line","Mari","18","9f6146e0980abbfe5b76fb15554a9f391ab3cbff0f0a0d4bd69f70d491c7d0cb","did you want something?"
 "1724/19386","line","Mari","64","246db1449065e44621e34e5c9e19625a5d6bbbdf5eadbbb22533e772582045be","Even you go to parties,
 I see. Not that it matters."
 "1724/19529","line","Mari","33","2f0b1f50b8f2ba2dbf32aca4eef4f0ebebe04792525e2818e085f08d9aad55dc","I'm here with friends.
 Excuse me."
-"1724/19842","line","Mari","41","2e5f2d61e7da7126a0ddc34f0a46b6404d51e6ec04862142380afce39bea9601","you came. I'm pleased to see you."
-"1724/19984","line","Mari","74","8a54069bc88c191743eb920c1c2ca57e4b533e283ae945ed2820c3bae2c5c359","Merry Christmas. I do love
-Christmas. Such a lovely day."
-"1724/20085","line","Mari","24","0f1fef02131f3c27f1742b4682a10dec0b685e8f1465125149524b07b72edf01","Let's both enjoy ourselves."
-"1724/20502","line","Mari","72","6ad8f66b786a3c77c5d1864577abe2bde4321585d9283af66e9e976b675c4833","What fun Christmas is.
-I've had any number of gifts
-and quite a feast."
-"1724/20583","line","Player","12","e1a505d962483675ad607ad57a25f6b9bbe096de1a5511bc53e47408dc89d315",": Oh, yeah?"
+"1724/19842","line","Mari","41","2e5f2d61e7da7126a0ddc34f0a46b6404d51e6ec04862142380afce39bea9601","you came! How lovely to see you."
+"1724/19984","line","Mari","74","8a54069bc88c191743eb920c1c2ca57e4b533e283ae945ed2820c3bae2c5c359","Merry Christmas! I always
+look forward to this day."
+"1724/20085","line","Mari","24","0f1fef02131f3c27f1742b4682a10dec0b685e8f1465125149524b07b72edf01","Let's enjoy the party."
+"1724/20502","line","Mari","72","6ad8f66b786a3c77c5d1864577abe2bde4321585d9283af66e9e976b675c4833","Isn't Christmas fun? I've had
+a feast and so many presents!"
+"1724/20583","line","Player","12","e1a505d962483675ad607ad57a25f6b9bbe096de1a5511bc53e47408dc89d315",": R-Really?"
 "1724/20958","line","Mari","65","8059f087a0e6b6d582f7881b75835cebc12d90910c49b15794f519722264a3e3","Parties are such fun. And you?
 Are you enjoying yourself?"
 "1724/21032","line","Player","16","816974baa36390d2b4c81c776629d215d778c9e76bfd2534a726aabee596f086",": Yeah, I guess."
-"1724/21106","line","Mari","41","612686bc91b2eaf802e5802f451d50d03ed79d9024aaf779c295ead64a5eb139","Well then, I'm here
-with friends, so..."
+"1724/21106","line","Mari","41","612686bc91b2eaf802e5802f451d50d03ed79d9024aaf779c295ead64a5eb139","Well, I should get back
+to my friends."
 "1724/21448","line","Mari","53","812f872bc31bd24b7691e6eac7c635d385800d16af2d3f9d5ccc65e54dbb573b","Goodness, I'm surprised
 they let someone like you in."
 "1724/21559","line","Mari","35","ca43a300d87622fa5f161939388ac1f5af85c3e52a1b1b5af1b8dde55d48741f","I'm with friends, you see.
@@ -467,13 +471,12 @@ like Christmas."
 is delightful, but Christmas
 abroad is simply wonderful."
 "1724/22647","line","Player","16","bc2905d8394d3e560dc1f96de284f0190681e43c9856fb794459704ced50c0d5",": R-Really?"
-"1724/22721","line","Mari","72","75b055526c5a26c99125a3ae660a1120cdfc48009067d2a4639213f17ff58006","Perhaps another time
-I'll treat you to the full
-story. Until later, then."
+"1724/22721","line","Mari","72","75b055526c5a26c99125a3ae660a1120cdfc48009067d2a4639213f17ff58006","I'll tell you all about it
+some other time. See you later!"
 "1724/22965","line","Mari","12","e791e5bf1a9fcda0a0b07db68c4d035b3786be2283350e0d8218ea50f0474f0f","you came?"
 "1724/23078","line","Mari","35","3792b89306d5f0ed2f56a57b55923ff1a8bfa15f2dfd1519eda454aee05f7879","I do love a party, don't you?"
-"1724/23198","line","Mari","39","2a7cc2e80bade5c0aa651b1b03342e2733660691354a1bf7d9993f20c9e60db0","Well, as I'm here
-with friends..."
+"1724/23198","line","Mari","39","2a7cc2e80bade5c0aa651b1b03342e2733660691354a1bf7d9993f20c9e60db0","If you'll excuse me,
+my friends are waiting."
 "1724/23538","line","Mari","59","6dfa8aab29f6d5b66cebcacf613d72e27ebaef337a8b9723babf5d9aff07b516","Do try to enjoy yourself.
 Parties are lovely, aren't they?"
 "1724/23682","line","Mari","35","a81791f155808b2470fe44a1dfff1b3ba3c9c2dcd8217c8e3a5112c180ff8428","I'm here with friends.
@@ -486,7 +489,7 @@ Pass me that glass, would you?"
 "1724/24078","line","Player","16","4498109fbb5c7504fc206187cef2a7671f781821c79f56a5ba068130c54c27f7",": Huh? Which one?"
 "1724/24211","line","Mari","55","94c666db22a1069418baf822b59e8f54df34da3cd3d7977dc4be10203cdc53a5","Do hurry.
 I detest being kept waiting."
-"1724/24275","line","Player","16","2730e7b2235db86d7415520fad9bd26e537cf3d491d8ca5d65b19d61c9152b63",": S-sorry..."
+"1724/24275","line","Player","16","2730e7b2235db86d7415520fad9bd26e537cf3d491d8ca5d65b19d61c9152b63",": S-Sorry..."
 "1724/24338","line","Mari","18","37fd75711de409aaa8c92127019222b845dbb2df42ee7743e694ace2d8fddf44","Your name?"
 "1724/24365","line","Player","8","c4146b89f9d84aceae94cba01ce1debd7d38083cfec76a89eb5adb1cefd6f384",": Uh, "
 "1724/24383","line","Player","8","709e19fa8f5cf8d8f8664a4c622e9e6b0344560d5feadaa70f2c76d57019c6f3",".
@@ -702,7 +705,7 @@ clean it up.)"
 "1724/43399 1724/44661 1724/87242","line","Player","6","651ce06d12a91937718efb34496d43f353bf79dd84c44bb9249147604f148330",": Hm?"
 "1724/43595","line","Emi","62","b1753c3710ad8e39221def2decfcaeaf1d56dbe2fc49892fa57b6d0b9edd5db8","I heard a glass break. Are
 you all right? You're not hurt?"
-"1724/43666","line","Player","16","60807ebec7fc453593b461df3d723ca0ac6b78c3944059be80c6b5952d037063",": Y-Yeah..."
+"1724/43666","line","Player","16","60807ebec7fc453593b461df3d723ca0ac6b78c3944059be80c6b5952d037063",": I-I'm okay..."
 "1724/43750","line","Emi","55","1848e1018d6042c017a6ef3a6f3e4dabcd398f8fcd3d0f6c997e033012e7484f","What a relief. Here, let's
 get this cleaned up at once."
 "1724/43814","line","Player","22","c7e6b44c0791c7b12bebcac53942a28baf5cd84259c42ce50be055870cbcb6dc",": Oh? Uh, sure..."
@@ -987,7 +990,7 @@ What's up?"
 "1724/86924","line","Kazumi","14","4b6f475456b91b17d48bdd9fd4dfdd338fc448c8de6feb15888e4748338850c8","H-Hey... "
 "1724/87039","addressed","Kazumi","59","e9fc5ca7417048ac2d13553d52a4dba4219451e1cb2b372d40088575e0f22139","It's your birthday, right?
 So I brought a present!"
-"1724/87112","line","Player","6","71cb349ca64b001f0312d9be9bbb7a8a64cd19712d9709214ad59f8d149d9cbe",": Huh...?"
+"1724/87112","line","Player","6","71cb349ca64b001f0312d9be9bbb7a8a64cd19712d9709214ad59f8d149d9cbe",": Huh..."
 "1724/87120","line","Player","31","1795e1cdab8ab3d94ce6075fae13a2dd645f3a03d114472da57151d00ce583a6","
 This is great! Thanks!"
 "1724/87215","line","Kazumi","18","2fddb65cd4a3bdec1c463530bc4a8f46919080a74c9934dbcaf28e6c44e9994e","Oh, and..."
@@ -1132,7 +1135,7 @@ We get to watch all this
 beautiful snow together..."
 "1724/98728","line","Kazumi","47","49645ccbd1f90185a79d47e11401e20f582f3d2550e4e3d8910771cf1e45f824","I hope we get another day
 like this. I really do..."
-"1724/98784","line","Player","18","6c931f34e7914eac104a15a7687ef354cfd9f7189a9f34e9cc523295859b74bd",": Yeah... True."
+"1724/98784","line","Player","18","6c931f34e7914eac104a15a7687ef354cfd9f7189a9f34e9cc523295859b74bd",": Yeah... Me too."
 "1724/98865","line","Kazumi","20","ce54056f106c9788e1919358d57b707d1e5e4b688d2d7f1e371960c78a3d7aff","Good night, then."
 "1724/98894","line","Player","18","389ee69e0eb2f3c38e87db3a56f315823cca74d126b73c4616c160ddad213c15",": Yeah. Night."
 "1724/99271 1724/100592 1724/101962 1724/103242 1724/104894 1724/106145 1724/107384 1724/108941","line","Player","18","461f1ad77e244f1c8d470c95057f31c9e543d57077ac48849b62356b2091c807",": (Hm? Who's that?)"
@@ -1186,9 +1189,9 @@ a Christmas present?"
 "1724/103981","addressed","Chitose","51","325642031d7398ac0b8ae5d50022c044f91f23a999660067f5116fdf1ab7c2d9","It's
 your birthday today, right?
 It's a birthday present!"
-"1724/104049","line","Player","80","5fdc2e6be9cc56baa47577b41c6099f64f6f3fa168ff40369733310973a056a9"," Mine? Thanks! I forgot
-all about it with Christmas
-and all. Same day every year..."
+"1724/104049","line","Player","80","5fdc2e6be9cc56baa47577b41c6099f64f6f3fa168ff40369733310973a056a9"," Mine? Thanks! I always
+forget my birthday with
+Christmas so close..."
 "1724/104227","line","Chitose","88","651da94b3f58b1e00653cc178f9d7d1c530e06e9e985a4c829e2018be91a6902","Haha, poor thing! But hey,
 Christmas Eve's a great
 birthday. Easy to remember!"
@@ -1230,7 +1233,7 @@ Later."
 "1724/107851","addressed","Kazumi","51","ef0e36be767381d72eef9246e156daef61c82f7872b9fcc99e77b4ed9203aa91","It's
 your birthday, right? So...
 here's a present."
-"1724/107928","line","Player","12","c3e5446cc453e83ae141ffbd6c19ee56121724e3cdd746801317190b4c7f7c55",": For me...?"
+"1724/107928","line","Player","12","c3e5446cc453e83ae141ffbd6c19ee56121724e3cdd746801317190b4c7f7c55",": For me..."
 "1724/108035","line","Kazumi","98","6baaff5410401a64835381065fe29f273092aa1dd33362ddb15bdeffbeda2cf2","Ahaha, I was gonna give
 it to you at the party,
 but I couldn't go. Had to work!"

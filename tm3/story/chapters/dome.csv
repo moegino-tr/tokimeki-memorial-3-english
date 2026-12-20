@@ -144,7 +144,7 @@ Even the crowd's fired up!)"
 "14/11378 389/11187 711/14288 1754/11786 2125/11101 12638/12272 12936/11239 13344/12880","line","Player","63","9615305e909906310941541919575637331da18f35f33dd3a098bb799f1c4309",": (Come on, ace! Sink this penalty
 and it's a golden goal!)"
 "14/11691 389/11500 711/14601 1754/12099 2125/11414 12638/12585 12936/11552 13344/13193","line","Player","47","1dd9f9472a01e4b0bd091fc34071894de971513eae8de816f326614ac441d061",": (What was that move?!
-I couldn't even see it"
+Did anyone see that"
 "14/11740 389/11549 711/14650 1754/12148 2125/11463 12638/12634 12936/11601 13344/13242","line","Player","33","9b48691a50a24b67c937313458f833b9556e39d9ce971e86c7fc35b8aeb99f68","
 Show it again in slow motion!)"
 "14/11794 389/11603 711/14704 1754/12202 2125/11517 12638/12688 12936/11655 13344/13296","line","Player","82","88af2885a201312b09358c64f2627ef9081d7427c6d963d2df0fcff6d9ebeddd",": (The ring's so far away...
@@ -202,7 +202,7 @@ interested in baseball,
 are they? I wonder why."
 "1754/16074","choice","Menu","38","cc7cced0bf85aef57a760a8a0082eec2329c24aca279b9df680a0dc8f4345262","Start a girls' team!"
 "1754/16115","choice","Menu","32","df9012dc2b578f07fe51caf10572a108ce4c2da7af8fcb9322688cb0767bf32b","Weird. It's so much fun!"
-"1754/16150","direct","Menu","41","954626a57b84eb2fe8029ef1529f712d8e694c36dd142f8cfc6e2622b0cb1f0e","Even a klutz like you?"
+"1754/16150","direct","Menu","41","954626a57b84eb2fe8029ef1529f712d8e694c36dd142f8cfc6e2622b0cb1f0e","A fan? You're a klutz!"
 "1754/16239","line","Yukiko","61","840b2aaa39d4665596add7cffb8aa50b64a8388b5b00c0c07349110283798b17","Oh, that's a good idea!
 Then they'd see
 how much fun baseball is."
@@ -509,7 +509,7 @@ a tiny bit."
 the ball and the crowd went wild."
 "711/22315","line","Rika","32","05b7f608c49654a6774aa83112c5a8cea46c5585e1e02df9a8b5429662e51c7e","Was it really that big a deal?"
 "711/22356","choice","Menu","36","c83b60ab0375a5fb20c5bdf9ead6c56b4528f9f62bdee3b346143d06f6e6d7db","I could score like that."
-"711/22395","choice","Menu","38","35dd2fb2c6d5171f892156a85135374b23a9534aa8155543468de574b4cdd2be","Didn't you see how good?"
+"711/22395","choice","Menu","38","35dd2fb2c6d5171f892156a85135374b23a9534aa8155543468de574b4cdd2be","You didn't get the fuss?"
 "711/22436","choice","Menu","26","f7900d91ac3cd8841eef605f1445439f6148887a3acd37e845f4b26f3d213a78","Just a fluke."
 "711/22629","line","Rika","82","8d0f274597d869a6ce919b467e3e4744eb4a1db9aa2367945f42d3d161c8014a","Based on available data...
 Wow! I had no idea!
@@ -578,7 +578,7 @@ But hey, she's happy.)"
 "711/28592","line","Rika","16","c26dd7e36f19c7ffd99236725dafc7c4e7fc8b77e91074c041c12b87392b7c66","what did you think?"
 "711/28617","choice","Menu","36","cc70e0d0d27c4ce1f610e40a960f78019159a3b26fd20c26761158209f49fb72","I'm still buzzing!"
 "711/28656","choice","Menu","32","74340cce0f560bd9f8cd9dbdf7570920ad95a58002ce2e15f32f596a75297cd7","What a rush!"
-"711/28691","direct","Menu","39","7bcbe6fe18d38f17eb2dc3e5aaaff951f75d7cb85a0f2960cc078f2effd94999","Fun 'cause I had you."
+"711/28691","direct","Menu","39","7bcbe6fe18d38f17eb2dc3e5aaaff951f75d7cb85a0f2960cc078f2effd94999","I had fun with you."
 "711/28896","line","Rika","53","10b193d09ac0943089f7550786d0929900deffba09b5f3f27dd4410b29e4b4f0","...Pulse rate indicates
 extreme excitement."
 "711/28976","line","Rika","30","c37379b01940b5bc43d9b0df783eb89119c6be96352295bbb9797584e901aa7f","Hmm. Strong aggressive urges."
@@ -754,7 +754,7 @@ than baseball.
 It's every bit as tedious."
 "2125/17250","line","Mari","49","30ebdeffe823246c879fd3b0c204367f32ba6a86b6d64617dc7a7def76e4002d","...Are you implying
 I'm simple, too? How insulting."
-"2125/17337","line","Player","20","4c28f5cf78dcd9fa91143498b5efb28ef783de676d9cbe2421ff0929c8b790d7",": (N-No, I didn't...)"
+"2125/17337","line","Player","20","4c28f5cf78dcd9fa91143498b5efb28ef783de676d9cbe2421ff0929c8b790d7",": (N-No, I'm not...)"
 "2125/17528","line","Mari","20","1ba2e23fc118e5b5619145a7b47211e764f24ed63246d029b9a98777196b8982","Who can say...?"
 "2125/17675","line","Mari","39","c76a3e357e16e0b1d73490a92dbb4a6adab716b46f3ff6cd0f721174a3f27ec4","I doubt I'd come
 with anyone but you."
@@ -1401,7 +1401,7 @@ Did she go home?"
 Next time, be on time."
 "12638/4332","line","Player","26","b4455f6d7c215be3484a535ecfd545af7aa60bc82fe1ef149061734daa936290",": (This is awkward...)"
 "12638/4582","line","Serika","16","7311e3764e2f563b5b6db93d36662e7abc1c54413271e2b53837aeae10e2ebfe","...Let's get going."
-"12638/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"12638/4607","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "12638/4845","line","Serika","20","57b3f3b5cfe978e1ee7219f7c5bf4ab1a193c3dff8b19fb95a983490011d9b91","Right on time, huh?"
 "12638/5106","line","Serika","32","08f91fac7cf881faf422bb3d3f6dbcbebd043af0b300f7c5edc3a495c13a95f0","Ha! Same time! We're in sync."
 "12638/5373","line","Serika","34","b152a69f9b6a0f8aa60c74045792cc37dbfe1abae9de577f128b517ee4c81a04","What are you wearing?
@@ -1613,7 +1613,7 @@ I've got something to do.
 Gotta run. See ya!"
 "13344/4346","line","Player","47","db26ea53c1038f054a9b17c6396c0683105a8c27fc80676456d61b264e31f192",": (She left... She must be mad.)"
 "13344/4714","line","Kazumi","22","8b3eb21cbbbc25d2cfd69d2187cdcfbba130ed30e3de63dc27ea5dc1b081d911","Hey, you! You're late!"
-"13344/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-sorry."
+"13344/4745","line","Player","14","4015d45779b2cf67ea2c6e98afd98333afb7de1dd24c84f12b1fa544dad2b3f2",": S-Sorry."
 "13344/4786","line","Kazumi","30","d037409525ed2aebf1f13faf36e279e57a3fc1dd877255ebe99b589aefbd445d","If this was work, they'd dock
 your pay!"
 "13344/4825","line","Player","16","c72675e45fcfb299b497665c19d0a10c616c4ade9fe68e3cf60b3bb25370a7f1",": I'm really sorry."
@@ -2092,9 +2092,9 @@ like that sort of thing..."
 manners for a supporter."
 "389/21319","line","Hotaru","59","c3cc64b0eaefbf694602fbd17eff4dd0b85ae85a870b4485dcff51f70fedc71b","I'm not at all interested in
 martial arts. Do you enjoy them?"
-"389/21409","choice","Menu","40","3c144f7134c51677ab99c3a132b08e59e047241fa4f96600fae90afd9d53b7af","Love it! Such a rush!"
+"389/21409","choice","Menu","40","3c144f7134c51677ab99c3a132b08e59e047241fa4f96600fae90afd9d53b7af","Love them! Such a rush!"
 "389/21452","choice","Menu","42","586669c8d902025356e867a93eca4f178ff3b2ba4a1a8e728e150645381cfa10","Tough sell for girls."
-"389/21497","choice","Menu","38","1da7129efacf229af37e73ababdf7a60b18ffc5846455c5c8171b582f2ae8767","How can you not like it?"
+"389/21497","choice","Menu","38","1da7129efacf229af37e73ababdf7a60b18ffc5846455c5c8171b582f2ae8767","Can't see the appeal?"
 "389/21605","line","Hotaru","88","66ba67bcc66cfc34edb697641ff48855f9546978e15e1154cee2cbf2f4769edb","Hmm... I'm not sure
 what you see in it...
 But we all have our own tastes."

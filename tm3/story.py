@@ -403,7 +403,7 @@ def replacements(iso, *, play=False):
     patches.update(arcade.replacements(iso, minigames.BASE, checksum))
     patches.update(models.replacements(iso, minigames.BASE, checksum))
     patches.update(monologues.replacements(iso, DATA5, checksum))
-    patches.update(activities.replacements(iso, DATA5, checksum, lettering))
+    patches.update(activities.replacements(iso, DATA5, checksum, lettering, dash_captions=play))
     patches.update(newyear.replacements(iso, checksum))
     patches.update(school.replacements(iso, ELF, TEXT, lettering))
     minivoices.localize(patches, ELF)
@@ -489,7 +489,7 @@ def main():
     group.add_argument('--output', type=Path, help='new preview ISO')
     group.add_argument('--extract', type=Path, help='new private Japanese CSV')
     parser.add_argument('--play', action='store_true',
-                        help='keep controller input after the dash in Play! 0.70')
+                        help='use the Play! 0.70 controller fix and enable 100 m dash captions')
     args = parser.parse_args()
     if args.extract and args.play:
         parser.error('--play requires --output')

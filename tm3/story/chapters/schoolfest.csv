@@ -15,7 +15,8 @@ combining military robots.)"
 "1143/759","line","Rika","108","0234bd4f7e1104e71086f3ec4712f3b6f66a8853f45f81943f96312c942cbf92","Sounds like fun. Every giant
 robot needs a beam cannon!
 Let's build it together!"
-"1143/876 1143/1102 1143/1409 1143/1756 1143/2137 1144/1152 1144/1773 1144/2544 1145/1185 1145/1539 1145/2081 1145/2933 1146/1684 1146/1831 1146/1978 1146/2269 1146/2416 1146/2571 1553/1960 1553/2156","line","Player","20","8cac0073b9d95f3771e05c2cb4761032d8c4f4d31f7a5a396265888f501ba0b2",": Yeah. Let's do it!"
+"1143/876 1143/1102 1143/1409 1143/1756 1143/2137 1144/1152 1144/1773 1145/1185 1145/1539 1145/2081 1145/2933 1146/1684 1146/1831 1146/1978 1146/2269 1146/2416 1146/2571 1553/1960 1553/2156","line","Player","20","8cac0073b9d95f3771e05c2cb4761032d8c4f4d31f7a5a396265888f501ba0b2",": Yeah. Let's do it!"
+"1144/2544","line","Player","20","8cac0073b9d95f3771e05c2cb4761032d8c4f4d31f7a5a396265888f501ba0b2",": You bet!"
 "1143/991","line","Rika","102","d592c9456d8759d2b669cd06f1f992762aa2b91e7d5f419249de26230ab92269","Our exhibit sounds fun.
 Every giant robot needs a beam
 cannon! Let's get building!"
@@ -52,7 +53,8 @@ It needs a more artistic touch."
 "1144/871","line","Mari","78","8979273dd304d52d5c63938098841b04d044ed20be933479bd4741fcaffa2203","I still have my doubts
 about the ensemble.
 I expect you to work on that."
-"1144/958 1144/1565 1543/3240 1548/1176 1548/3579 1553/3098 1553/5499","line","Player","20","c5c2ba9a85a1ecbf744f1f7009e0b02a1ce3a7a3cc7a65166b04ced3d362a1e2",": Yeah, I will."
+"1144/958 1144/1565","line","Player","20","c5c2ba9a85a1ecbf744f1f7009e0b02a1ce3a7a3cc7a65166b04ced3d362a1e2",": Yeah, I will."
+"1543/3240 1548/1176 1548/3579 1553/3098 1553/5499","line","Player","20","c5c2ba9a85a1ecbf744f1f7009e0b02a1ce3a7a3cc7a65166b04ced3d362a1e2",": I'll do my best."
 "1144/1073","line","Mari","70","7c12c90986d9b8e1b1f59b74713596e45db4c08667438ffbab6c595acbe678f1","We're nearly there with this
 year's production... Let's
 strive for perfection together."
@@ -87,7 +89,9 @@ contest in the gym.)"
 "1145/771 1145/1300","line","Chitose","69","ded95639ff4019e7e2497856978584f1e116df527c0abfb34f8c693c73d137db","Our own FM station, huh?
 Sounds fun! I love a project
 with a little bounce to it."
-"1145/849 1145/1378 1145/3255 1563/25370","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, me too."
+"1145/849 1145/1378","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, me too."
+"1145/3255","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, let's!"
+"1563/25370","line","Player","18","2bbf8ae86f5dfa61e2a24258cb85ea2aa321f45855be621ed9d52ef592a0c21c",": Yeah, it does!"
 "1145/925 1145/1454","line","Chitose","76","663aed0997598831b8201647e6008fe310b8c41f95327e3d19d5c405885b084e","Leave the music to me. I've
 always wanted to pick the tunes!"
 "1145/1144","addressed","Chitose","32","ea844a99db58426a33a3d0afa5fee1cac4bd5b6a58336e82d73f0c0790cd71c9","Let's get the place jumpin'
@@ -343,7 +347,7 @@ What else was she planning to do?)"
 why, "
 "1431/12389 1431/37715 1431/58512 1431/79891 1431/103155 1451/12114 1451/46857 1451/72265 1451/99570 1451/123454 1474/12191 1474/40416 1474/62881 1474/88521 1474/114259","addressed","Rika","16","7b89e8052fc37755fb322534441caae4a2a4fd62c3d3f2b367dab978618d6979","You're
 not alone?"
-"1431/12414 1431/37740 1431/58537 1431/79916 1431/103180 1451/12139 1451/46882 1451/72290 1451/99595 1451/123479 1474/12216 1474/40441 1474/62906 1474/88546 1474/114284","line","Player","6","71cb349ca64b001f0312d9be9bbb7a8a64cd19712d9709214ad59f8d149d9cbe",": Huh...?"
+"1431/12414 1431/37740 1431/58537 1431/79916 1431/103180 1451/12139 1451/46882 1451/72290 1451/99595 1451/123479 1474/12216 1474/40441 1474/62906 1474/88546 1474/114284","line","Player","6","71cb349ca64b001f0312d9be9bbb7a8a64cd19712d9709214ad59f8d149d9cbe",": Huh..."
 "1431/12480 1431/79982 1451/12205 1451/99661 1474/12282 1474/88612","line","Rika","49","684af8f5e97fc6b1263c9e7f699c58c40d4b3c0c808b4a3ad4ac9190f06dee61","...Hmph! Forget it.
 I have to clean up."
 "1431/12538 1431/17327 1431/37898 1431/42578 1431/63633 1431/80040 1431/85966 1431/103294 1431/107227 1451/12263 1451/17160 1451/46998 1451/52294 1451/72404 1451/77513 1451/99719 1451/104621 1451/123593 1451/128307 1474/12340 1474/18484 1474/40557 1474/46267 1474/63020 1474/88670 1474/97175 1474/114398 1474/119803","line","Player","14","08807a0098308a42ef0e28b4b5afcf2a54ad1c8b1162542e4e14aa688e7a7300",": Hey, wait, "
@@ -950,7 +954,7 @@ pretty sore."
 "1431/86807","line","Kazumi","78","97b1a8e5d894a215adf534271a09bd4552ee0ac7f1bed0180c0bf99708da50b3","Wow, they're doing this for real!
 Yep, pretty high standard."
 "1431/86894","line","Player","4","2c4bab713737e185c14a73aff5dfab06197fcb0e0e396cf99577f141009c7ccf",": ... "
-"1431/86903","line","Player","12","ab2c7c79080518e618cded92b1a340c80a3d4f707019187909a416c15b3fe3fd",", you know?"
+"1431/86903","line","Player","12","ab2c7c79080518e618cded92b1a340c80a3d4f707019187909a416c15b3fe3fd",", you can tell?"
 "1431/86973","line","Kazumi","86","903aed6b9574ec7e2d7a18227122189382a1d44d7e0f4b66775847acfb1c8344","Haha! I worked at a radio
 station once. I know quite
 a bit about this stuff!"
@@ -1211,7 +1215,7 @@ FM station? Let's tune in."
 "1431/124069","line","Player","26","dd8e09bdf164edc20544247e43d380605dfd7a6d02205d3fba46349f934e0c83",": Sounds pretty professional."
 "1431/124474 1474/140187","line","Chitose","51","a549dee6624c6f349b4cfc1ff27d96f9cb3621c3f08f27890f4a170cce2b1862","Oh, it's you. Try to stay
 outta the way."
-"1431/124534 1451/150604 1474/137857 1474/140247","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-yeah..."
+"1431/124534 1451/150604 1474/137857 1474/140247","line","Player","14","a03db6cde5ee1aa03be3b6f6eb46fc5eea70a491a7bcd10a347fea6edf637584",": Y-Yeah..."
 "1431/124577 1451/150647 1474/140290","line","Player","28","155882e25987c65aa6306dc8c1b53e3424e9be37098ad973b641030ea9bbc0f1",": (...A bit cold, huh?)"
 "1431/124743","addressed","Chitose","43","4f3eb76dd1af7f5416325dd62f48463042d33b9402fcec9bdda1680d21fc08c7","Ya came!
 Pretty professional, huh?"
@@ -1472,7 +1476,7 @@ it seems..."
 a good result.)"
 "1451/25757","line","Yukiko","68","165b2e6a84231469c7639161d18e0c79100218ac612481ecb053691bcb02ad2e","Oh, we're a pretty good match,
 you and me. Here's to us, then!"
-"1451/25834","line","Player","18","2c9c67b796b0276ae46c730ba1d03292a21489c566f9738c4a892dc597f0f8df",": (Yeah, let's.)"
+"1451/25834","line","Player","18","2c9c67b796b0276ae46c730ba1d03292a21489c566f9738c4a892dc597f0f8df",": (Here's to us!)"
 "1451/25947","line","Yukiko","35","01c7d7805a5fc64ce3717db6942336eb55aee58e6a338bef51b3d6f89d5b815f","We're a pretty good match..."
 "1451/26067","line","Yukiko","39","34dd085c9be0f5184c4963d286452b238ba6a9dc0f9d7a981ae5dc8379acb29d","I... I think it's
 a little broken."
@@ -1681,7 +1685,7 @@ good nor bad, then?"
 "1451/60966 1451/61744","line","Player","24","290fbc23db205f80637027a7b7f7fc5045d6b8ca9eba07f5d7808ac196d56b4b",": (Mixed feelings, huh?)"
 "1451/61054","line","Emi","45","8a389945bea9d8e7a62def43221dc118f30215f0448fc7821cecb4aa9895088b","A fair match... I see.
 Thank you."
-"1451/61108","line","Player","18","88a38745b6f87c1eedb7b3d3bc82d0f0139b673aff5cad7efafd5cdfd0c3751b",": (Th-That's it? "
+"1451/61108","line","Player","18","88a38745b6f87c1eedb7b3d3bc82d0f0139b673aff5cad7efafd5cdfd0c3751b",": (Th-That's it"
 "1451/61433","line","Emi","51","fd055c091427ffc2f53294b11638796766d6fd84872ec2f3c56a71c1defc9d72","Not a very good match...
 A bit disappointing."
 "1451/61493","line","Player","38","c21593b16cfde3d07066adcb6a4cf7d85165e170c80e3ffbfa65fc789cb72344",": (She looks a bit troubled.)"
@@ -1840,7 +1844,7 @@ than compatibility."
 "1451/87620","line","Serika","57","b2954be597377f26f5b4969f5aec642c28903e5feeb892c72abf958d4fa22749","Hmm, so-so. Well, it's
 up to us if we get along."
 "1451/87766","line","Serika","47","fb2ae61e47cec9b9d0d0b8e541da53570e7bd9fb8c49c8804471c7e3c4f12ff3","Hmm, so-so. Yeah, figures."
-"1451/87822","line","Player","24","3be5b4bfa49fd4732be43e161cc41de336d8c74dd5777f7e48220f5408ac06f5",": (Does it...?)"
+"1451/87822","line","Player","24","3be5b4bfa49fd4732be43e161cc41de336d8c74dd5777f7e48220f5408ac06f5",": (Is that so...?)"
 "1451/87941","line","Serika","52","ca2e4793213e3410d49b7308d1c60d481b8e3805fd62cd242983e4b1161bbf23","So-so, huh? I wouldn't
 have minded if it'd been worse."
 "1451/88002","line","Player","24","8d1f2c96f1576575a851d306b759caaeab237b51e70e298483929ca018fe9440",": (Ouch. That hurts...)"
@@ -2144,7 +2148,7 @@ about the experiment, then?"
 "1451/147102","line","Rika","37","47bcf3c139d67d1d0f6e9abb72780eae430b9d6dd4ee26177a354eea112cc4bb","I've gotta go. See ya!"
 "1451/147349","line","Player","35","b99fa84d18e13c9cc1d60b7108cbe87cd1a5ff292b8aa19b149955de5761678c",": Drama club... A period piece."
 "1451/147628 1451/147934","line","Player","28","5a372f499617a8778920fa69ce1648da4b2fb43b4ad84cf27fa82fab5d0918ff",": (The play moves right along.)"
-"1451/148954","line","Player","22","e4899a50cbafef5a4063cbd79a7a6a55d17a1276ad8fbe074eda2d82da97be75",": Y-Yeah... True."
+"1451/148954","line","Player","22","e4899a50cbafef5a4063cbd79a7a6a55d17a1276ad8fbe074eda2d82da97be75",": Y-Yeah... I hope so."
 "1451/149228 1474/138672","line","Player","22","91516dc9d887dc0f428e32d56a8057addf1377733bc0da09f5fa6ad94b537d63",": Y-Yeah, I guess..."
 "1451/149509","line","Player","22","6cfd4bed2ec18118928cedd5efe10b7fa1c6f0cd7d16c574dc17a3228865ca6c",": (Like it or
 not, "
@@ -2535,7 +2539,7 @@ different...)"
 did you find our performance?"
 "1474/67786","line","Mari","58","0d4531b7cd8c796d1b0b8b8aafb800a2c704a411e6b8cf7dec8e4bc2e611513d","...Thank you. But I have so
 far to go. I must work harder."
-"1474/68113","line","Player","18","55036a9b41af1569550d9e9d9d66faf0757a080e3e9e01634f94089b576303b9",": I-Is it...?"
+"1474/68113","line","Player","18","55036a9b41af1569550d9e9d9d66faf0757a080e3e9e01634f94089b576303b9",": D-Does she...?"
 "1474/69200","line","Player","16","1d852af7a308db69b899d9b255fd5e02566c65b447f41381b1b594b47103e0d2",": Oh, wait, "
 "1474/69763","line","Player","56","9dc7a6453ab5f6bfdada8bfdb37618080c560fb95c71fef62744fe631a814e52",": Broadcast club... A speech
 contest. They're really fired up!"
@@ -2813,7 +2817,7 @@ I wonder what they'll talk about."
 to think about...)"
 "1474/140456 1474/141132","addressed","Chitose","43","f2c00fc962abbdf0ad30a8b572b09728c1aa60a1ef9cad729560407a74e63ce7","Ya came!
 How'd ya like this year's event?"
-"1474/140508 1474/141184","line","Player","16","20ff5a11ac5656550a3768cd08ee85bcae9f01870bb2a1481a057eed2bbf0b69",": Y-yeah..."
+"1474/140508 1474/141184","line","Player","16","20ff5a11ac5656550a3768cd08ee85bcae9f01870bb2a1481a057eed2bbf0b69",": Y-Yeah..."
 "1474/140626 1474/141280","line","Chitose","84","2e5dcf57a910f11a9f644b8da7ece5e5f34965422ef5f7d25a2c4b7a064472d2","I thought it'd be one
 of those stiff, formal things.
 But this kinda thing's nice, too."
@@ -3817,7 +3821,7 @@ Let's give them a marvelous
 performance, you and I."
 "1553/1235","line","Mari","55","bc820572d688dfd66dde8c1db3332d001cc4abb3429d683930d832104dadff8d","I'm a little nervous...
 Let's give it our all."
-"1553/1299","line","Player","28","f14514c705dfca17d5936bb688f3fe63df721b12e343991c85fb3b4c11913c14",": Maybe we weren't ready..."
+"1553/1299","line","Player","28","f14514c705dfca17d5936bb688f3fe63df721b12e343991c85fb3b4c11913c14",": Maybe we need more practice..."
 "1553/1414","line","Mari","77","508a4a4f65d11cd2dc8263ecefa7c4653510fdb9f1103820765d60fd407e5316","Can we really go on like this...?
 I'm worried... Still, let's give it
 our all, you and I."
