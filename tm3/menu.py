@@ -230,16 +230,64 @@ def title(sheet):
         sheet.strip(9+i, 0, 0, 20*i, 108, 20, letters, -54, -10)
 
 
+def file_columns(data):
+    """Move the button artwork, its dim background and the selection frames together."""
+    # The background uses left edges in SAVE, COPY, LOAD, CLEAR order.
+    # Disabled buttons are translucent, so a misplaced copy shows through.
+    for i, left in enumerate((47, 47, 143, 143)):
+        width, _, x = struct.unpack_from('<3h', data, 0x2d258 + 16*i)
+        if (width, x) != (92, left):
+            raise ValueError("Unexpected Data Select background")
+
+    # The foreground and pink frames use centers. NEW shares SAVE's
+    # position but has a separate frame.
+    for center, background, positions in (
+            (89, 0x2d25c, (0x30d04, 0x30d1c, 0x30f38, 0x30f40, 0x30f50)),
+            (193, 0x2d27c, (0x30d10, 0x30d28, 0x30f48, 0x30f58))):
+        for offset in (background, background+16):
+            struct.pack_into('<h', data, offset, center-46)
+        for offset in positions:
+            struct.pack_into('<f', data, offset, center)
+
+
+def file_layout(data):
+    """Keep the hand between the centered labels on Data Select."""
+    if hashlib.sha256(data[0x4ec:0x580]).hexdigest() != (
+            '59f5357bce7696e02af14b558730ff6dc97d9e7045a50d2d7fbdc06075671e1c'):
+        raise ValueError("Unexpected Data Select controls")
+
+    file_columns(data)
+
+    # The pad snaps to the inner edge of a selection when pointing
+    # across the gap. Leave 48 pixels for the hand in either direction.
+    # Mouse mode keeps the full 92-pixel width. Share NEW/SAVE's call
+    # to fit both layouts before the original slot registration loop.
+    struct.pack_into('<13I', data, 0x4ec,
+                     0x3c020094, 0x90425ff4,  # cursor movement setting
+                     0x24110001,              # s1 = 1 for the following loop
+                     0x2412ffec, 0x2414000e,  # pad: trim 20 on left, 14 on right
+                     0x0002900b, 0x0002a00b,  # mouse: zero both trims
+                     0x2415005c, 0x02b4a823,  # s5 = right width
+                     0x3c020013, 0x9450269a,  # s0 = in-game flag
+                     0x0010202b, 0x24840001)  # a0 = NEW (1) or SAVE (2)
+    # Register (id, x, y, width, height) in the original order.
+    left = 0x2405002b, 0x2647005c   # x = 43, width = 92 + s2
+    right = 0x26850093, 0x02a03821  # x = 147 + s4, width = s5
+    for offset, (x, width), y in ((0x520, left, 34), (0x53c, left, 48),
+                                   (0x554, right, 48), (0x56c, right, 34)):
+        struct.pack_into('<5I', data, offset, x, 0x24060000+y, width, 0x0c0bfc6a, 0x2408000c)
+    struct.pack_into('<2I', data, 0x534, 0x1600000c, 0x24040004)  # skip COPY/CLEAR in game
+    struct.pack_into('<I', data, 0x550, 0x24040005)  # CLEAR
+    struct.pack_into('<I', data, 0x568, 0x24040003)  # LOAD
+
+
 def files(sheet):
     tile = sheet.tiles[3]
     for i, word in enumerate(('SAVE', 'COPY', 'LOAD', 'CLEAR', 'NEW')):
         # Preserve the rounded ends and the highlight across each button.
-        # The cursor on NEW (or SAVE) and COPY reaches halfway across
-        # the button on its right. Leave that part of the button clear.
-        inset = 37 if word in ('LOAD', 'CLEAR') else 0
-        art = label(word, 72-inset, 20, ink=1, edge=15)
+        art = label(word, 72, 20, ink=1, edge=15)
         for j, row in enumerate(art, i*25+2):
-            tile[j][30:102] = bytes(v or tile[j][30] for v in bytes(inset)+row)
+            tile[j][30:102] = bytes(v or tile[j][30] for v in row)
     no_button(sheet.tiles[5], 73)
 
 
@@ -697,6 +745,7 @@ def replacements(iso, elf, data5, setup, checksum):
         if offset in sources and hashlib.sha256(data).hexdigest() != sources[offset]:
             raise ValueError(f"Unexpected source for menu at {offset}")
         if offset == setup[0]:
+            file_layout(data)
             birthday_layout(data)
             for address, text in (PROFILE | CELLS).items():
                 i = data5 + address - offset
