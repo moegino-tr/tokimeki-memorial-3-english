@@ -4215,6 +4215,14 @@ class Machine:
                               f"Lowercase opening at {sector}/{start}")
                     self.check_line(raw, prefixes.get(start, item.text), sector, start)
             restored[start:end] = before[start:end]
+        if sector == 1724:
+            # Only the spacing operand immediately before each 生徒 label may change.
+            prefix = bytes.fromhex('5f1b200b0000') + '生徒'.encode('cp932')
+            labels = [m.start() for m in re.finditer(re.escape(prefix), before)]
+            check(len(labels) == 5, "Missing Christmas host labels")
+            for pos in labels:
+                check(script[pos+3] == 0, f"Christmas host spacing at {pos}")
+                restored[pos+3] = before[pos+3]
         menus, total = self.chapter_choices(sector, before, script, entries)
         base = story.preview_text(before, sector, limit) if sector in story.SCENES else before
         if restored != base:

@@ -378,6 +378,22 @@ class StoryTest(unittest.TestCase):
         self.assertEqual((standalone.kind, standalone.text), ('line', 'Good morning.'))
         self.assertEqual(chapters.replacement('addressed', voiced.text, voiced.size)[0], 0xdf)
 
+    def test_christmas_host_spacing(self):
+        rows = [r for r in chapters.index()[1724] if r.start in (3663, 3753, 3979, 4129, 4203)]
+        self.assertEqual(len(rows), 5)
+        source = bytearray(4250)
+        original = bytes.fromhex('7d04 5f1b200b0000') + '生徒'.encode('cp932')
+        suffix = bytes.fromhex('091b215300 5f1b20000000 8175')
+        for row in rows:
+            source[row.start-8:row.end+len(suffix)] = original + suffix
+        with patch.object(chapters, 'index', return_value={1724: rows}):
+            result = chapters.apply(source, 1724, source)
+            expected = source.replace(original, bytes.fromhex('7d04 5f1b20000000') + lexicon.encode('Host'))
+            self.assertEqual(result, expected)
+            source[rows[-1].start-3] = 10
+            with self.assertRaisesRegex(ValueError, 'Christmas host'):
+                chapters.apply(source, 1724, source)
+
     def test_chapter_index(self):
         groups = chapters.index()
         self.assertTrue({1884, 836, 2230, 132, 13045, 12737, 13402, 485} <= groups.keys())
