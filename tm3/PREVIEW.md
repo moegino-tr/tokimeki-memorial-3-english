@@ -14,7 +14,7 @@ This fan translation covers all 944 DATA3 story scripts, 225 illustrated backgro
 
 1. Boot `TM3-English-v19.iso` from the beginning. Use a separate test memory card. Old emulator states can restore old code or graphics. Circle confirms and Cross cancels on the tested setup.
 2. Choose **Start → New → Yes**. On an existing card, the menu may highlight Load first.
-3. Name entry opens on **ABC** for English letters. Enter a family name, given name and nickname. Choose **Done** after each field. On the birthday screen, confirm each selection with Circle. Press Start to move to Done.
+3. Name entry opens on **ABC** for English letters. Put your **last name on the left** and your **first name on the right**. For Ken Ito, enter **Ito**, then **Ken**, then a nickname. Choose **Done** after each field. On the birthday screen, confirm each selection with Circle. Press Start to move to Done.
 4. Confirm your details. Choose **No** at “Create EVS?” to skip name pronunciation, or **Yes** to enter the readings described below. The opening ceremony starts automatically.
 5. At school, pause over a command to see its English name. The open book is **Lit** (humanities). **Sci** means science and **PE** means physical education. **Week** lists scheduled events. “None” means no scheduled event. On weekends the heading changes to **Today**.
 6. The route tested here used **Lit** on Wednesday, April 10, **Sci Prep** on Saturday and **Rest** on Sunday. The next school menu appeared on Monday, April 15.
@@ -40,15 +40,27 @@ This fan translation covers all 944 DATA3 story scripts, 225 illustrated backgro
 
 ### Making the characters say your name
 
-1. At **Create EVS?** choose **Yes**. Enter how each part of your name sounds, in the same order as on the profile screen. The screen displays English syllable labels while storing the game’s Japanese phonetic letters (hiragana) underneath. It keeps your display name separately.
+1. At **Create EVS?** choose **Yes**. **Last Name** is the pronunciation of the left field, **First Name** the right field, and **Nick Name** the separate nickname. The game stores these sounds in Japanese phonetic letters (hiragana) separately from the written names.
 2. For example, to pronounce **Ito Ken** and the nickname **K** (“Kei”), choose **I**, **To**, **U** (いとう), **Ke**, **N** (けん), and **Ke**, **I** (けい). Lowercase vowels and `y` mark small kana; `x2` doubles the next consonant. Choose each syllable with Circle. **Delete** removes one. Press Start to jump to **OK**, then Circle to move to the next field.
 3. After the nickname, check all three spellings and choose **Create**. Wait for “EVS data ready.” Choose **Yes** to save. The game asks for at least 1,381 KB of free space.
 4. Pick a card slot. Check the name, nickname and date before overwriting an existing file. On the card I tested, **No** was selected by default for overwrite. Leaving the card screen after declining did not replace my file.
 5. At **Load EVS?** select **Yes** if you saved a matching voice file. The game keeps this data separately from your normal saves. In **Options → Voice / EVS**, you can turn the spoken name on or off separately from a character's other lines.
 
+### If you hear one name and see the other
+
+In your room, open **System → EVS Setup**. Check the written name at the top. Choose **Edit**, select a character and use the play button beside each available reading. You can back out without saving.
+
+1. **Names already match, or starting a new game?** Use the standard build. For Ken Ito, the standard order is **Ito** on the left and **Ken** on the right.
+2. **You wrote Ken on the left and Ito on the right, but entered Ito under Last Name and Ken under First Name for the voice?** Use the **First-Name-Left** patch for that save. For example, if Rika says “Ken-kun” while you see “Ito-kun”, the line will now read “Ken-kun”. Keep your EVS file. Boot the new ISO and load your game and EVS from the memory card.
+3. **Written order is correct but the pronunciations are wrong?** Choose **New** to rebuild the readings. Check the result before choosing **Save**. Replacing the voice file can affect other saves that load it.
+
+First-Name-Left changes how the eight girls address you in text. Nicknames, voice recordings, menus, the exam board and the names stored on the card stay the same. It applies to every game loaded with that ISO. Keep a standard ISO for other saves.
+
 Japanese remains in the original voice audio, on the Japanese name-entry keyboards (outside **ABC**), in the small printed class-list names, in the small room name next to the hotel on the party invitation (where the first character could not be identified reliably), in unconfirmed staff readings, backer names and legal text in the credits, and in fine seals or decorative props on some New Year’s cards and backgrounds.
 
 ## Building a new ISO
+
+For an existing save with reversed written names as described above, add `--first-name-left` to both the `story.py --output` and `check_story.py` commands. Leave it off for the standard build.
 
 Use Python 3.9 or later. The preview builder uses only the standard library and runs offline. Extract the patch zip first. Pass an uncompressed Japanese PS2 ISO of SLPM-65080, version 1.03. A .7z archive must be unpacked first.
 

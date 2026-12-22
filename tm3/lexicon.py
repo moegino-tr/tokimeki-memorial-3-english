@@ -221,6 +221,28 @@ def payload():
     return blob.ljust(CASE, b'\0') + case
 
 
+def first_name_left(iso, elf):
+    """Match spoken names on saves with reversed written names and normal EVS.
+
+    Each row has five (name, honorific) pointer pairs. Only the first
+    pointer of a surname or given-name pair changes. Leave the save,
+    nickname, silent forms and EVS voice selection alone.
+    """
+    start = elf + 0x426608 - 0x1d7f00
+    rows = ('-SSNN', '-GNNN', '-SSNN', 'SSSN_', 'SSSGN', 'SSSNN', '-GGNN', '-SSGN')
+    pointers = {'S': 0x9322b8, 'G': 0x9322bf, 'N': 0x9322c6, '-': 0x603250, '_': 0}
+    swap = {'S': 'G', 'G': 'S'}
+    result = {}
+    iso.seek(start)
+    for i, kind in enumerate(''.join(rows)):
+        pair = iso.read(8)
+        if len(pair) != 8 or struct.unpack_from('<I', pair)[0] != pointers[kind]:
+            raise ValueError(f"Unexpected player name pointer at index {i}")
+        if kind in swap:
+            result[start + i*8] = struct.pack('<I', pointers[swap[kind]])
+    return result
+
+
 def install(iso, elf):
     result = {}
     def put(relative, original, new):

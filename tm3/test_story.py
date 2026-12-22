@@ -30,6 +30,37 @@ import topics
 
 
 class StoryTest(unittest.TestCase):
+    def test_reversed_written_names(self):
+        # The slots alternate between a name and its suffix. Neither
+        # nicknames nor the unused last slot of row four should move.
+        surname, given, nick, silent = 0x9322b8, 0x9322bf, 0x9322c6, 0x603250
+        names = [silent, surname, surname, nick, nick,
+                 silent, given, nick, nick, nick,
+                 silent, surname, surname, nick, nick,
+                 surname, surname, surname, nick, 0,
+                 surname, surname, surname, given, nick,
+                 surname, surname, surname, nick, nick,
+                 silent, given, given, nick, nick,
+                 silent, surname, surname, given, nick]
+        table = b''.join(struct.pack('<II', name, i) for i, name in enumerate(names))
+        start = 0x30d708
+        source = io.BytesIO(bytes(start)+table)
+        patches = lexicon.first_name_left(source, story.ELF)
+        self.assertEqual(len(patches), 20)
+        for i, name in enumerate(names):
+            target = {surname: given, given: surname}.get(name)
+            expected = struct.pack('<I', target) if target else None
+            self.assertEqual(patches.get(start+8*i), expected)
+        source.seek(start)
+        self.assertEqual(source.read(), table)
+        source.truncate(start+len(table)-1)
+        with self.assertRaisesRegex(ValueError, 'index 39'):
+            lexicon.first_name_left(source, story.ELF)
+        source.seek(start+24)
+        source.write(bytes(4))
+        with self.assertRaisesRegex(ValueError, 'index 3'):
+            lexicon.first_name_left(source, story.ELF)
+
     def test_english_tiles(self):
         original = bytes([0x96]) * (47 * 416)
         strokes = cardtype.STROKES.copy()

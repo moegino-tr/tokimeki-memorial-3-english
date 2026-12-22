@@ -370,10 +370,12 @@ def play_controller(iso):
     return {pos: bytes(4)}
 
 
-def replacements(iso, *, play=False):
+def replacements(iso, *, play=False, first_name_left=False):
     entries = directory(iso)
 
     patches = dialogue.executable(iso, ELF)
+    if first_name_left:
+        patches.update(lexicon.first_name_left(iso, ELF))
     patches.update(latin.replacements(iso, ELF))
     if play:
         patches.update(play_controller(iso))
@@ -436,7 +438,7 @@ def replacements(iso, *, play=False):
     return patches
 
 
-def build(iso, path, *, play=False):
+def build(iso, path, *, play=False, first_name_left=False):
     if path.exists():
         raise FileExistsError(path)
     # A same-filesystem hard link publishes the complete verified file in
@@ -450,13 +452,13 @@ def build(iso, path, *, play=False):
         except OSError as exc:
             raise OSError(f"Cannot create a hard link on the output drive: {exc}") from exc
         partial = Path(temp)/'preview.partial'
-        digest = write_preview(iso, partial, play=play)
+        digest = write_preview(iso, partial, play=play, first_name_left=first_name_left)
         os.link(partial, path)
     print(f"Preview ISO SHA-256 {digest}")
 
 
-def write_preview(iso, path, *, play=False):
-    patches = replacements(iso, play=play)
+def write_preview(iso, path, *, play=False, first_name_left=False):
+    patches = replacements(iso, play=play, first_name_left=first_name_left)
     digest = hashlib.sha256()
     iso.seek(0)
     with path.open('xb') as out:
@@ -490,16 +492,18 @@ def main():
     group.add_argument('--extract', type=Path, help='new private Japanese CSV')
     parser.add_argument('--play', action='store_true',
                         help='use the Play! 0.70 controller fix and enable 100 m dash captions')
+    parser.add_argument('--first-name-left', action='store_true',
+                        help='for existing saves with first name on the left and surname read first by EVS')
     args = parser.parse_args()
-    if args.extract and args.play:
-        parser.error('--play requires --output')
+    if args.extract and (args.play or args.first_name_left):
+        parser.error('--play and --first-name-left require --output')
     with args.original.open('rb') as iso:
         if sha256(iso) != SHA256:
             parser.error('Expected original SLPM-65080 ISO with SHA-256 ' + SHA256)
         if args.extract:
             extract(iso, args.extract)
         else:
-            build(iso, args.output, play=args.play)
+            build(iso, args.output, play=args.play, first_name_left=args.first_name_left)
 
 
 if __name__ == '__main__':

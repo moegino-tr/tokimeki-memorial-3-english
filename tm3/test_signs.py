@@ -225,14 +225,20 @@ class SignTest(unittest.TestCase):
 
     def test_build_modes(self):
         original = io.BytesIO(b'aaaaaaaa')
-        def emit(iso, *, play):
-            return {2: b'bbbb'} if play else {}
+        def emit(iso, *, play, first_name_left):
+            patches = {2: b'bbbb'} if play else {}
+            if first_name_left:
+                patches[6] = b'cc'
+            return patches
         import tempfile
         with tempfile.TemporaryDirectory() as temp, patch.object(story, 'replacements', emit):
-            for play in (False, True):
-                output = Path(temp)/str(play)
+            for options, expected in (
+                    ({}, b'aaaaaaaa'), ({'play': True}, b'aabbbbaa'),
+                    ({'first_name_left': True}, b'aaaaaacc'),
+                    ({'play': True, 'first_name_left': True}, b'aabbbbcc')):
+                output = Path(temp)/expected.decode()
                 original.seek(0)
                 with patch('builtins.print'):
-                    story.build(original, output, **({'play': True} if play else {}))
-                self.assertEqual(output.read_bytes(), b'aabbbbaa' if play else b'aaaaaaaa')
+                    story.build(original, output, **options)
+                self.assertEqual(output.read_bytes(), expected)
                 self.assertEqual(original.getvalue(), b'aaaaaaaa')
