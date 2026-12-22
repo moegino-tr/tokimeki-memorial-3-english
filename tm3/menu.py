@@ -493,6 +493,31 @@ CELLS = {
 }
 
 
+def name_labels(data):
+    """Show which half of the name is being edited, in EVS row order."""
+    if (hashlib.sha256(data[0xc568:0xc838]).hexdigest() !=
+            '247830749af3e12333837c442a7abde1bbb1748739ed05bf0023d1864e0f37aa'
+            or data[0x77a28:0x77a50] !=
+            b'Name:\0\0\0Nick:\0\0\0' + bytes(8) + b'Search:\0' + bytes(8)):
+        raise ValueError("Unexpected name entry layout")
+
+    # Use the spare bytes after Nick and Search. Align all three colons.
+    # Keep Name while editing the separate nickname on the right.
+    for pos, word in ((0x77a28, b'Last:'), (0x77a38, b'First:'), (0x77a48, b'Name:')):
+        data[pos:pos+8] = word.rjust(6) + b'\0\0'
+
+    # Both labels are plain strings. Pass them directly to the printer
+    # instead of formatting them on the stack. This frees enough room to
+    # select the label without moving either name buffer or its cursor.
+    data[0xc7d0:0xc7f0] = data[0xc7c4:0xc7e4]  # same two name draws
+    struct.pack_into('<11I', data, 0xc7a4,
+                     0x92220060, 0x2442fffd,  # field 3/4/5 -> index 0/1/2
+                     0x2c430003, 0x0003100a,  # use Last during the fade-in
+                     0x00021100, 0x00a23021, 0x24c67a28,  # 0x177a28 + 16*index
+                     0x24040030, 0x2407ffff, 0x0c04314c, 0x24050014)  # x=48, y=20
+    struct.pack_into('<3I', data, 0xc7f0, 0x3c060017, 0x24040179, 0x24c67a30)  # Nick
+
+
 def birthday_layout(data):
     """Align the setup overlay's text, selectable areas and cursor sprites."""
     routines = data[0xc170:0xc2b0] + data[0xc990:0xcc38] + data[0xefd8:0xf5b0]
@@ -751,6 +776,7 @@ def replacements(iso, elf, data5, setup, checksum):
                 i = data5 + address - offset
                 value = string(data[i:i+80], text, address in CELLS)
                 data[i:i+len(value)] = value
+            name_labels(data)
         for base, bounds, draw in layouts:
             sheet = Sheet(data, base, bounds)
             draw(sheet)

@@ -45,7 +45,7 @@ import webart
 INPUT, SCRIPT, STATE = 0x1000000, 0x1040000, 0x1140000
 # Independently reviewed SLPM-65080 setup block, including the selection
 # buttons, prompts, birthday tables, padding and checksum. No precedes Yes.
-SETUP_SHA256 = '80f0cbd182b9e5714573bfbc3e46b899476b1a160530a313613edcecbcfad38a'
+SETUP_SHA256 = 'b7789a6141c0e9daf55c25c709e69be1837914262e05e8019d238316eed2e882'
 SYSTEM_SHA256 = '455fe5eef93c0368aab9e230040ecb7df779d2c5c1241a37586abec9b8c41ccb'
 CLUB_HEADERS = (4, 3, 4, 13, 2, 15, 15, 15, 6, 13, 3, 3, 4, 3, 3, 15, 15, 15, 4, 3)
 WALK_HEADERS = (150, 150, 137, 166, 166, 158, 142, 142, 134, 143, 143, 133,
@@ -115,6 +115,7 @@ def check_setup(preview):
     check(hashlib.sha256(preview.read(24576)).hexdigest() == SYSTEM_SHA256,
           "System menu differs from the reviewed preview")
     check_file_layout(preview, block)
+    check_name_layout(preview, block)
     check_birthday_layout(preview, block)
 
 
@@ -148,6 +149,45 @@ def check_file_layout(preview, block):
             expected.append((right, 34, width, 12, 3))
             check([area for area in areas if area[-1]] == expected,
                   f"Data Select hit areas changed (mouse={mouse}, playing={playing})")
+
+
+def check_name_layout(preview, block):
+    """Trace the active prompt, cursor and three unchanged display-name fields."""
+    machine = Machine(preview)
+    cpu = machine.cpu
+    cpu.mem_write(0x100000, block)
+    draws, cursor = [], []
+
+    def record(cpu, pc, *_):
+        if pc == 0x10c368:
+            if cpu.reg_read(reg.UC_MIPS_REG_A3):
+                x = cpu.reg_read(reg.UC_MIPS_REG_F12)
+                cursor.append(struct.unpack('<f', struct.pack('<I', x & 0xffffffff))[0])
+            return
+        x, y, ptr = (cpu.reg_read(r) for r in
+                     (reg.UC_MIPS_REG_A0, reg.UC_MIPS_REG_A1, reg.UC_MIPS_REG_A2))
+        text = bytes(cpu.mem_read(ptr, 12)).split(b'\0', 1)[0]
+        draws.append((x, y, text))
+
+    # Stub only the pulse timer and the three rendering calls.
+    for pc in (0x2d55e0, 0x10c368, 0x10c530, 0x10c478):
+        cpu.mem_write(pc, struct.pack('<II', 0x03e00008, 0))
+        if pc != 0x2d55e0:
+            cpu.hook_add(uc.UC_HOOK_CODE, record, begin=pc, end=pc)
+    for field, label, start in ((2, b' Last:', 121), (3, b' Last:', 121),
+                                (4, b'First:', 217), (5, b' Name:', 469)):
+        for column in range(5 if field == 5 else 3):
+            state = bytearray(256)
+            state[0x60], state[0x92] = field, column
+            state[0xa5:0xab], state[0xac:0xb2], state[0xe5:0xe7] = wide('Ito'), wide('Ken'), wide('K')
+            cpu.mem_write(STATE, bytes(state))
+            draws.clear()
+            cursor.clear()
+            machine.run(0x10c568, A0=STATE)
+            check(draws == [(48, 20, label), (121, 20, wide('Ito')), (217, 20, wide('Ken')),
+                            (377, 20, b'Nick:'), (469, 20, wide('K'))]
+                  and cursor == [start + 24*column] and cpu.mem_read(STATE, 256) == state,
+                  f"Wrong name field, cursor or text in setup ({field}, {column})")
 
 
 def check_birthday_layout(preview, block):
@@ -3432,7 +3472,39 @@ class Machine:
             cpu.ctl_remove_cache(0x2aef6c, 0x2af47c)
         self.checked_titles.add((raw, expected))
 
-    def check_diaries(self, original, preview):
+    def check_player_names(self, *, first_name_left=False):
+        """Call the game's address routine with the same EVS order on both builds."""
+        self.scalar_strings()
+        cpu = self.cpu
+        left, right = ('Ken', 'Ito') if first_name_left else ('Ito', 'Ken')
+        for addr, value in ((0x9322b8, left), (0x9322bf, right), (0x9322c6, 'K')):
+            cpu.mem_write(addr, wide(value)+b'\0')
+        surname, given, nick = wide('Ito'), wide('Ken'), wide('K')
+        kun, san = lexicon.line('-kun'), lexicon.line('-san')
+        silent = '………'.encode('cp932')
+        # Some characters switch to the nickname before the final stage.
+        forms = (
+            (silent, surname+kun, surname+kun, nick, nick),
+            (silent, given+kun, nick, nick, nick),
+            (silent, surname+kun, surname+kun, nick, nick),
+            (surname, surname, surname, nick, nick),
+            (surname+san, surname+san, surname+san, given+san, nick),
+            (surname, surname, surname, nick, nick),
+            (silent, given+kun, given+kun, nick, nick),
+            (silent, surname+kun, surname+kun, given+kun, nick),
+        )
+        levels = ((0, 0), (20, 20), (20, 90), (90, 90), (190, 190))
+        for index, row in enumerate(forms):
+            offset = 0x2e0*index
+            for stage, (friendship, affection) in enumerate(levels):
+                cpu.mem_write(0x939de4+offset, struct.pack('<II', friendship, affection))
+                cpu.mem_write(0x939ed4+offset, bytes([64 if stage == 0 else 0]))
+                ptr = self.run(0x256ee0, A0=0, A1=index+1)
+                expected = row[stage]+b'\0'
+                check(cpu.mem_read(ptr, len(expected)) == expected,
+                      f"Wrong form of address for character {index+1}, stage {stage}")
+
+    def check_diaries(self, original, preview, *, first_name_left=False):
         """Run the disc's page reader and line counter on each English entry.
 
         Use a separate CPU for this overlay. Its working state, player names
@@ -3462,7 +3534,8 @@ class Machine:
         # from save data. The two special Mari mentions use her own name.
         forms = ('Ito-kun', 'Ken-kun', 'Ito-kun', 'Ito',
                  'Ito-san', 'Ito', 'Ken-kun', 'Ito-kun')
-        for addr, value in ((0x9322b8, 'Ito'), (0x9322bf, 'Ken'),
+        left, right = ('Ken', 'Ito') if first_name_left else ('Ito', 'Ken')
+        for addr, value in ((0x9322b8, left), (0x9322bf, right),
                             (0x9322c6, 'K')):
             cpu.mem_write(addr, wide(value)+b'\0')
         cpu.mem_write(0x938049, b'\x01\x02')
@@ -3512,8 +3585,8 @@ class Machine:
                            else 'Dance Dance Ravolution')
                 for tag, value in (
                         ('{name}', forms[n]), ('{name:hide}', ''),
-                        ('{mail:hide}', ''), ('{mari}', 'Oda-san'), ('{family}', 'Ito'),
-                        ('{given}', 'Ken'), ('{dance}', pattern)):
+                        ('{mail:hide}', ''), ('{mari}', 'Oda-san'), ('{family}', left),
+                        ('{given}', right), ('{dance}', pattern)):
                     expected = expected.replace(tag, value)
                 for index in range(5):
                     expected = expected.replace(f'{{icon{index}}}', chr(0xe000+index))
@@ -4656,6 +4729,8 @@ def main():
     parser.add_argument('original', type=Path)
     parser.add_argument('preview', type=Path)
     parser.add_argument('--play', action='store_true', help='verify Play! input and dash captions')
+    parser.add_argument('--first-name-left', action='store_true',
+                        help='verify the optional build for reversed written names')
     args = parser.parse_args()
     with args.original.open('rb') as original, args.preview.open('rb') as preview:
         check(story.sha256(original) == story.SHA256, "Wrong disc")
@@ -4665,7 +4740,7 @@ def main():
         # Compute the expected digest from the unchanged portions of the
         # original and the exact replacements, independently of the output.
         digest = hashlib.sha256()
-        patches = story.replacements(original, play=args.play)
+        patches = story.replacements(original, play=args.play, first_name_left=args.first_name_left)
         original.seek(0)
         for offset, block in sorted(patches.items()):
             while original.tell() < offset:
@@ -4739,7 +4814,9 @@ def main():
         print("All 143 post-graduation outcomes and 224 forms of address passed.")
         Machine(preview).check_reflections(original, preview)
         print("Graduation scroll passed 1,061 branch targets and 1,537 simulated results.")
-        Machine(preview).check_diaries(original, preview)
+        Machine(preview).check_player_names(first_name_left=args.first_name_left)
+        print("Player names, suffixes and nicknames passed for eight characters at five stages.")
+        Machine(preview).check_diaries(original, preview, first_name_left=args.first_name_left)
         print("The page reader and line counter passed all 1,620 entries and 311 titles.")
         Machine(preview).check_fieldday(preview, dash_captions=args.play)
         print("Sports Day announcements, starter, skips and restarts passed.")
