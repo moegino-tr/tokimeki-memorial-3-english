@@ -326,6 +326,14 @@ def apply(source, sector, base):
     check_lines(source, sector, ((r.start, r.end, r.text) for r in entries
                                  if r.kind in ('line', 'addressed', 'spoken', 'full')))
     result = bytearray(base)
+    if sector == 1724:
+        # The Christmas host's two Japanese glyphs have extra spacing.
+        # In English the same command splits the packed pairs "Ho" and "st".
+        host = bytes.fromhex('7d04 5f1b200b0000 90b6936b 091b215300 5f1b20000000 8175')
+        for start in (3663, 3753, 3979, 4129, 4203):
+            if not base.startswith(host, start-8):
+                raise ValueError(f"Unexpected Christmas host label at {sector}/{start}")
+            result[start-3] = 0
     endings = final_names(source, entries)
     for item in entries:
         original = source[item.start:item.end]
